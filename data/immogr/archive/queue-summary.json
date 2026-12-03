@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T10:32:50.091Z",
+  "generatedAt": "2026-12-03T10:33:36.842Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -15,8 +15,8 @@
         "total": 127,
         "pending": 1,
         "captured": 109,
-        "metadata_only": 7,
-        "manual_review": 10,
+        "metadata_only": 8,
+        "manual_review": 9,
         "error": 0,
         "other": 0
       },
@@ -105,8 +105,8 @@
         "newspaper_archives": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -291,8 +291,8 @@
         "total": 117,
         "pending": 1,
         "captured": 104,
-        "metadata_only": 3,
-        "manual_review": 9,
+        "metadata_only": 4,
+        "manual_review": 8,
         "error": 0,
         "other": 0
       },
@@ -336,8 +336,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -531,8 +531,8 @@
         "total": 60,
         "pending": 0,
         "captured": 44,
-        "metadata_only": 3,
-        "manual_review": 13,
+        "metadata_only": 4,
+        "manual_review": 12,
         "error": 0,
         "other": 0
       },
@@ -567,8 +567,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -735,8 +735,8 @@
         "total": 262,
         "pending": 1,
         "captured": 217,
-        "metadata_only": 7,
-        "manual_review": 37,
+        "metadata_only": 8,
+        "manual_review": 36,
         "error": 0,
         "other": 0
       },
@@ -771,8 +771,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -1002,8 +1002,8 @@
         "total": 2,
         "pending": 0,
         "captured": 0,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -1011,8 +1011,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -1143,8 +1143,8 @@
         "total": 9,
         "pending": 0,
         "captured": 7,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -1161,8 +1161,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -1302,8 +1302,8 @@
         "total": 15,
         "pending": 1,
         "captured": 11,
-        "metadata_only": 0,
-        "manual_review": 3,
+        "metadata_only": 1,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -1320,8 +1320,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -1461,8 +1461,8 @@
         "total": 15,
         "pending": 1,
         "captured": 11,
-        "metadata_only": 0,
-        "manual_review": 3,
+        "metadata_only": 1,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -1479,8 +1479,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -1629,8 +1629,8 @@
         "total": 4,
         "pending": 1,
         "captured": 2,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -1647,8 +1647,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -1779,8 +1779,8 @@
         "total": 8,
         "pending": 1,
         "captured": 5,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -1788,8 +1788,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -1929,8 +1929,8 @@
         "total": 4,
         "pending": 0,
         "captured": 2,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -1938,8 +1938,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -2079,8 +2079,8 @@
         "total": 10,
         "pending": 1,
         "captured": 8,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -2097,8 +2097,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -2256,8 +2256,8 @@
         "total": 11,
         "pending": 1,
         "captured": 9,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -2265,8 +2265,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -2406,8 +2406,8 @@
         "total": 3,
         "pending": 1,
         "captured": 1,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -2415,8 +2415,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -2547,8 +2547,8 @@
         "total": 7,
         "pending": 0,
         "captured": 5,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -2556,8 +2556,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -2706,8 +2706,8 @@
         "total": 9,
         "pending": 0,
         "captured": 7,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -2724,8 +2724,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -2874,8 +2874,8 @@
         "total": 4,
         "pending": 0,
         "captured": 2,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -2892,8 +2892,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3024,8 +3024,8 @@
         "total": 6,
         "pending": 1,
         "captured": 2,
-        "metadata_only": 0,
-        "manual_review": 3,
+        "metadata_only": 1,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -3042,8 +3042,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3174,8 +3174,8 @@
         "total": 8,
         "pending": 1,
         "captured": 5,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -3192,8 +3192,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3333,8 +3333,8 @@
         "total": 5,
         "pending": 0,
         "captured": 3,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -3342,8 +3342,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3483,8 +3483,8 @@
         "total": 8,
         "pending": 0,
         "captured": 6,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -3492,8 +3492,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3633,8 +3633,8 @@
         "total": 9,
         "pending": 1,
         "captured": 7,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -3651,8 +3651,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3792,8 +3792,8 @@
         "total": 11,
         "pending": 1,
         "captured": 9,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -3810,8 +3810,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -3960,8 +3960,8 @@
         "total": 8,
         "pending": 1,
         "captured": 5,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -3978,8 +3978,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -4119,8 +4119,8 @@
         "total": 5,
         "pending": 0,
         "captured": 3,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -4137,8 +4137,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -4278,8 +4278,8 @@
         "total": 13,
         "pending": 0,
         "captured": 10,
-        "metadata_only": 0,
-        "manual_review": 3,
+        "metadata_only": 1,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -4296,8 +4296,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -4455,8 +4455,8 @@
         "total": 8,
         "pending": 1,
         "captured": 6,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -4473,8 +4473,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -4623,8 +4623,8 @@
         "total": 4,
         "pending": 0,
         "captured": 2,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -4641,8 +4641,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -4773,8 +4773,8 @@
         "total": 7,
         "pending": 1,
         "captured": 2,
-        "metadata_only": 0,
-        "manual_review": 4,
+        "metadata_only": 1,
+        "manual_review": 3,
         "error": 0,
         "other": 0
       },
@@ -4791,8 +4791,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -4923,8 +4923,8 @@
         "total": 15,
         "pending": 2,
         "captured": 12,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -4941,8 +4941,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -5100,8 +5100,8 @@
         "total": 7,
         "pending": 1,
         "captured": 5,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -5109,8 +5109,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -5250,8 +5250,8 @@
         "total": 8,
         "pending": 1,
         "captured": 6,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -5268,8 +5268,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -5418,8 +5418,8 @@
         "total": 9,
         "pending": 0,
         "captured": 6,
-        "metadata_only": 0,
-        "manual_review": 3,
+        "metadata_only": 1,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -5436,8 +5436,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -5577,8 +5577,8 @@
         "total": 2,
         "pending": 0,
         "captured": 1,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -5586,8 +5586,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -5718,8 +5718,8 @@
         "total": 2,
         "pending": 1,
         "captured": 0,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -5727,8 +5727,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -5859,8 +5859,8 @@
         "total": 11,
         "pending": 1,
         "captured": 8,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -5868,8 +5868,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -6009,8 +6009,8 @@
         "total": 7,
         "pending": 1,
         "captured": 5,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -6018,8 +6018,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -6159,8 +6159,8 @@
         "total": 16,
         "pending": 1,
         "captured": 14,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -6177,8 +6177,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -6318,8 +6318,8 @@
         "total": 20,
         "pending": 0,
         "captured": 17,
-        "metadata_only": 0,
-        "manual_review": 3,
+        "metadata_only": 1,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -6327,8 +6327,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -6468,8 +6468,8 @@
         "total": 12,
         "pending": 1,
         "captured": 10,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -6486,8 +6486,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -6627,8 +6627,8 @@
         "total": 15,
         "pending": 1,
         "captured": 13,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -6645,8 +6645,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -6786,8 +6786,8 @@
         "total": 8,
         "pending": 1,
         "captured": 5,
-        "metadata_only": 0,
-        "manual_review": 2,
+        "metadata_only": 1,
+        "manual_review": 1,
         "error": 0,
         "other": 0
       },
@@ -6795,8 +6795,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -6936,8 +6936,8 @@
         "total": 3,
         "pending": 1,
         "captured": 1,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -6945,8 +6945,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -7077,8 +7077,8 @@
         "total": 15,
         "pending": 1,
         "captured": 13,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -7095,8 +7095,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
@@ -7245,8 +7245,8 @@
         "total": 2,
         "pending": 1,
         "captured": 0,
-        "metadata_only": 0,
-        "manual_review": 1,
+        "metadata_only": 1,
+        "manual_review": 0,
         "error": 0,
         "other": 0
       },
@@ -7254,8 +7254,8 @@
         "swiss_newspapers_discovery": {
           "pending": 0,
           "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 1,
+          "metadata_only": 1,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
