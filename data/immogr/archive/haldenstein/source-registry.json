@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T21:31:03.342Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ca57667c0a395975",
+      "localityId": "haldenstein",
+      "name": "Wohnung mieten in Haldenstein (7023) - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:37:38.692Z",
+      "lastCheckedAt": "2026-12-03T07:37:38.692Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
