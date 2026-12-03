@@ -1,4 +1,4 @@
-import { invalidateLocalityArchiveCache, mergeSavedImmoGRCardsIntoArchiveResults, readLocalityArchiveStatus, searchAllLocalitiesArchive, searchLocalityArchive } from './locality-archive.ts';
+import { invalidateLocalityArchiveCache, readLocalityArchiveStatus, searchAllLocalitiesArchive, searchLocalityArchive } from './locality-archive.ts';
 import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle, runArchiveSearchCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
@@ -7,7 +7,7 @@ import { readImmoGRBatchProgress, startOrResumeImmoGRBatch } from './batch-proce
 import { getPool } from '../database.ts';
 import { recordApplicationLog } from '../projectDiagnostics.ts';
 import { IMMOGR_LOCALITIES, isImmoGRGroupMode, localitiesForMode } from './localities.ts';
-import { persistImmoGRRun, persistImmoGRRunToGitHub, readLatestImmoGRRun, readLatestImmoGRRunFromGitHub, readSavedImmoGRCardsFromGitHub } from './run-diagnostics.ts';
+import { persistImmoGRRun, persistImmoGRRunToGitHub, readLatestImmoGRRun, readLatestImmoGRRunFromGitHub } from './run-diagnostics.ts';
 type ImmoGRDependencies = { appAuthEnabled?: boolean; authenticated?: (req: any) => boolean };
 type ManualSource = { id: string; name: string; category: string; ownerSignal?: string; homepageUrl?: string; searchUrlTemplates?: string[]; searchUrlTemplatesByLocality?: Record<string,string[]>; discoveryDefault?: boolean; manualReview?: Record<string, unknown> };
 const sourceRegistry = { sources: [] as ManualSource[] }; // Legacy source registry is intentionally not loaded by the active search runtime.
@@ -219,8 +219,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     res.setHeader('Cache-Control', 'no-store');
     const localityId = String(req.query.localityId || '').trim().slice(0, 120);
     try {
-      const cards = await readSavedImmoGRCardsFromGitHub({ localityId: localityId || undefined });
-      return res.json({ success: true, cards, count: cards.length, storage: 'github_saved_card_register' });
+      const registry = await searchAllLocalitiesArchive();
+      const cards = localityId ? registry.cards.filter((card: any) => card.localityId === localityId) : registry.cards;
+      return res.json({ success: true, cards, count: cards.length, storage: 'canonical_residential_property_registry' });
     } catch {
       return res.status(503).json({ success: false, code: 'IMMOGR_SAVED_CARDS_READ_FAILED' });
     }
@@ -325,8 +326,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const startedAt = Date.now();
     console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'all_localities_search_started', requestId, localityCount: IMMOGR_LOCALITIES.length }));
     try {
-      const savedCards = await readSavedImmoGRCardsFromGitHub();
-      const result = await searchAllLocalitiesArchive(savedCards);
+      const result = await searchAllLocalitiesArchive();
       console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'all_localities_search_completed', requestId, durationMs: Date.now() - startedAt, summary: result.summary }));
       return res.json({ success: true, mode: 'github_all_locality_archives', externalSearchProvidersInvoked: false, ...result });
     } catch (error) {
@@ -346,9 +346,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'search_started', requestId, localityId, queryLength: query.length }));
     try {
       const result = await searchLocalityArchive(localityId, query);
-      const savedCards = query ? [] : await readSavedImmoGRCardsFromGitHub({ localityId });
-      const cards = mergeSavedImmoGRCardsIntoArchiveResults(result.cards, savedCards, result.localityName);
-      const combined = { ...result, cards, summary: { ...result.summary, savedCards: savedCards.length, searchMatches: cards.length } };
+      const cards = result.cards;
+      const combined = { ...result, cards, summary: { ...result.summary, searchMatches: cards.length } };
       console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'search_completed', requestId, localityId, queryLength: query.length, durationMs: Date.now() - startedAt, summary: combined.summary, cardsReturned: cards.length, cardsWithEvidence: cards.filter((card: any) => card.evidence?.length).length, cardsWithOwnerRole: cards.filter((card: any) => card.roles?.some((role: any) => /owner|landlord/i.test(String(role.role || '')))).length, cardsWithPublicContacts: cards.filter((card: any) => card.contacts?.length).length, documentMatchesReturned: result.documentMatches.length }));
       return res.json({ success: true, mode: 'github_locality_archive', externalSearchProvidersInvoked: false, ...combined });
     }

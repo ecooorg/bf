@@ -6,6 +6,8 @@ on:
     paths:
       - 'scripts/immogr-archive-process.mjs'
       - 'server/immogr/archive-collector.ts'
+      - 'server/immogr/canonical-registry.ts'
+      - 'server/immogr/locality-archive.ts'
       - 'scripts/immogr-manual-zip-import.py'
       - 'scripts/immogr-extract-manual-zips.py'
       - 'scripts/immogr-second-pass-enrichment.py'
@@ -72,9 +74,10 @@ jobs:
           python3 scripts/immogr-second-pass-enrichment.py
           python3 scripts/immogr-contact-enrichment.py
           node --import tsx scripts/immogr-property-card-export.mjs
+          node --import tsx -e "import { buildCanonicalRegistryFromCheckout } from './server/immogr/canonical-registry.ts'; const summary = await buildCanonicalRegistryFromCheckout(); console.log('[ImmoGRCanonicalRegistry]', JSON.stringify(summary));"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/immogr/archive data/PROPERTY_CARDS_ARCHIVE_401.md
+          git add data/immogr/archive data/immogr/registry data/PROPERTY_CARDS_ARCHIVE_401.md
           if ! git diff --cached --quiet; then
             git commit -m "ImmoGR: second and third pass contact enrichment with review flags"
             git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"

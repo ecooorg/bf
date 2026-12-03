@@ -3,6 +3,8 @@ import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
+import { IMMOGR_LOCALITIES } from './localities.ts';
+import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from './canonical-registry.ts';
 import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
 
@@ -1113,42 +1115,15 @@ export function reconcileUnitType(existing:string,candidate:string):string { ret
 
 
 export function dedupeRentalPortalPropertyRecords(records:any[]):any[] {
- const output:any[]=[];const byIdentity=new Map<string,any>();
- const mergeUnique=(left:any[],right:any[],keyOf:(value:any)=>string)=>{const map=new Map<string,any>();for(const value of [...(Array.isArray(left)?left:[]),...(Array.isArray(right)?right:[])]){const key=keyOf(value);if(!map.has(key))map.set(key,value);}return [...map.values()];};
- const statusRank=(status:string)=>status==='verified'?0:status==='cross_checked_historical_current'?1:status==='provisional_historical_candidate'?2:status==='needs_review'?3:4;
- for(const rawProperty of records||[]){
-  if(String(rawProperty?.extraction?.sourceFamily||'')!=='rental_portals'){output.push(rawProperty);continue;}
-  const property={...rawProperty};
-  const sourceQuotes=(property.evidence||[]).map((item:any)=>String(item.quote||'')).filter(Boolean);
-  const sourceText=sourceQuotes.join(' — ');
-  const evidencedArea=reliableAreaSqmFromQuote(sourceText);
+ const normalized=(Array.isArray(records)?records:[]).map((raw:any)=>{
+  const property={...raw};
+  const quotes=(property.evidence||[]).map((item:any)=>String(item.quote||'')).filter(Boolean);
+  const evidencedArea=reliableAreaSqmFromQuote(quotes.join(' — '));
   if(evidencedArea!=null)property.areaSqm=evidencedArea;
-  else if(/(?:CHF|EUR|USD|GBP)\s*\d[\d'’.,]*\s*m²\s*\/\s*(?:jahr|year)/i.test(sourceText))property.areaSqm=null;
-  const titleIdentity=normalizePropertyIdentity(property.displayName||'')
-   .replace(/^\d+(?:\s+\d+)?\s+zimmer\s*/,'')
-   .replace(/\b\d+(?:\s+\d+)?\s+m2\b/g,'')
-   .replace(/\bmieten\b/g,' ')
-   .replace(/\s+/g,' ').trim();
-  const identity=[normalizePropertyIdentity(property.address||''),titleIdentity,String(property.unitType||''),String(property.rooms??''),String(property.areaSqm??'')].join('|');
-  if(!identity){output.push(property);continue;}
-  const existing=byIdentity.get(identity);
-  if(!existing){
-   const copy={...property,evidence:[...(property.evidence||[])],rentalEpisodes:[...(property.rentalEpisodes||[])],contacts:[...(property.contacts||[])],roles:[...(property.roles||[])],aliases:[...(property.aliases||[])]};
-   byIdentity.set(identity,copy);output.push(copy);continue;
-  }
-  existing.evidence=mergeUnique(existing.evidence,property.evidence,(item:any)=>[item.sourceId,item.url,item.page,item.entry,normalizePropertyIdentity(item.quote||'')].join('|'));
-  existing.rentalEpisodes=mergeUnique(existing.rentalEpisodes,property.rentalEpisodes,(item:any)=>[item.from,item.to,item.amount,item.currency,item.period,item.format,item.sourceId].join('|'));
-  existing.contacts=mergeUnique(existing.contacts,property.contacts,(item:any)=>[item.value,item.role,item.directness,item.sourceId].join('|'));
-  existing.roles=mergeUnique(existing.roles,property.roles,(item:any)=>[item.name,item.role,item.sourceId].join('|'));
-  existing.aliases=[...new Map([...(existing.aliases||[]),...(property.aliases||[])].map((value:any)=>[normalizePropertyIdentity(value),value])).values()];
-  if(!existing.address&&property.address)existing.address=property.address;
-  if(!existing.description&&property.description)existing.description=property.description;
-  if(existing.rooms==null&&property.rooms!=null)existing.rooms=property.rooms;
-  if(existing.areaSqm==null&&property.areaSqm!=null)existing.areaSqm=property.areaSqm;
-  if(statusRank(String(property.status||''))<statusRank(String(existing.status||'')))existing.status=property.status;
-  if(String(property.updatedAt||'')>String(existing.updatedAt||''))existing.updatedAt=property.updatedAt;
- }
- return output;
+  else if(/(?:CHF|EUR|USD|GBP)\s*\d[\d'’.,]*\s*m²\s*\/\s*(?:jahr|year)/i.test(quotes.join(' ')))property.areaSqm=null;
+  return property;
+ });
+ return canonicalizeResidentialProperties(normalized);
 }
 
 export function isValidCurrentTourismPropertyRecord(property:any,localityId:string):boolean {
@@ -1482,6 +1457,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
         const propertyManifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
         if(updates[propertyManifestPath]){const manifest=JSON.parse(String(updates[propertyManifestPath]));manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\n';}
       }
+      if(Object.keys(updates).some(path=>path.endsWith('/properties.jsonl')))await refreshCanonicalRegistry(entries,updates);
       continue;
     }
     const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] [skip ci] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
@@ -1515,11 +1491,34 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
           updates[manifestPath]=JSON.stringify(manifest,null,2)+'\n';
         }
       }
+      if(propertyPaths.length)await refreshCanonicalRegistry(entries,updates);
     }
   }
   throw new Error('ARCHIVE_COMMIT_RETRY_EXHAUSTED');
 }
 async function getBaseTreeSha(parentSha:string):Promise<string>{const c=await apiRequest('/git/commits/'+parentSha);return String(c.tree.sha);}
+async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>):Promise<void>{
+ const staged:any[]=[];
+ for(const locality of IMMOGR_LOCALITIES){
+  const propertyPath='data/immogr/archive/'+locality.id+'/properties.jsonl';
+  const text=Object.prototype.hasOwnProperty.call(updates,propertyPath)?String(updates[propertyPath]||''):await readExistingBlobFromTree(entries,propertyPath);
+  staged.push(...parseJsonl(text).filter((row:any)=>row&&row.localityId===locality.id&&typeof row.propertyId==='string'&&Array.isArray(row.evidence)));
+ }
+ let legacy:any[]=[];
+ const legacyText=await readExistingBlobFromTree(entries,'data/immogr/saved-cards.json');
+ try{const payload=JSON.parse(legacyText||'{}');legacy=Array.isArray(payload.cards)?payload.cards:[];}catch{}
+ const names=new Map(IMMOGR_LOCALITIES.map(item=>[item.id,item.name]));
+ const canonical=canonicalizeResidentialProperties([...staged,...legacyCardsToResidentialProperties(legacy,names)]);
+ updates['data/immogr/registry/properties.jsonl']=jsonl(canonical);
+ updates['data/immogr/registry/manifest.json']=JSON.stringify({
+  schemaVersion:1,registryType:'immogr-canonical-residential-property-registry',generatedAt:new Date().toISOString(),
+  localities:IMMOGR_LOCALITIES.length,stagedPropertyRecords:staged.length,legacyCardsRead:legacy.length,
+  legacyResidentialRecordsImported:legacyCardsToResidentialProperties(legacy,names).length,
+  canonicalResidentialUnits:canonical.length,
+  deduplication:'source URL or evidenced dwelling identity; address and EGID/EGAID alone never merge',
+  contactPolicy:'union unique public contacts with source, role, directness and review provenance'
+ },null,2)+'\\n';
+}
 async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{
   const item=entries.find((x:any)=>x.path===path);if(!item)return '';
   const sha=String(item.sha||'');

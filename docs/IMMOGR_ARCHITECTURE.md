@@ -1,3 +1,11 @@
+## Canonical residential property registry (Owner directive 2026-12-03)
+
+`data/immogr/registry/properties.jsonl` is the sole runtime authority for ImmoGR property cards. Locality `properties.jsonl` files are ingestion staging only; `saved-cards.json` is migration input only. The scheduled processing workflow rebuilds the canonical file after extraction and contact enrichment, then commits it together with the staging updates. All locality and all-locality card endpoints read the canonical registry and filter by locality; no endpoint merges legacy cards at request time.
+
+Canonical identity is evidence-led: exact normalized listing URL can identify the same listing; address-based merges require matching dwelling-level characteristics or unit reference. EGID/EGAID and street address are not sufficient by themselves because one building/entrance can contain multiple apartments. Merging unions evidence, aliases, rental episodes, owner/manager roles and unique contacts, retaining contact source, role, directness and review status. Residential validation excludes hotel rooms, parking, lift access, offices, commercial premises and other non-dwellings. Ambiguous records remain separate for review.
+
+The migration imports legacy saved cards only when a residential unit can be identified from the listing title/content. Public phone/email values are extracted from saved source text and marked as unverified source contacts; they are not promoted to owner contacts. Legacy staging remains untouched for auditability but is no longer a runtime card source.
+
 # ImmoGR — Architecture and Implementation Boundary
 
 **Product authority:** `docs/IMMOGR_MISSION_AND_METHOD.md`. This document distinguishes the required target architecture from capabilities verified in the current implementation.

@@ -2,6 +2,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
+import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from './canonical-registry.ts';
 export type ArchiveCoverageStatus = 'not_started' | 'sources_discovered' | 'partially_collected' | 'collected' | 'unavailable' | 'manual_review';
 export type ArchiveSourceFamily = { id: string; label: string; priority: number; status: ArchiveCoverageStatus; sourceCount: number; documentCount: number; note?: string };
 export type LocalityArchiveManifest = {
@@ -76,10 +77,12 @@ export function invalidateLocalityArchiveCache(localityId:string):void {
  const branch=process.env.IMMOGR_GITHUB_BRANCH||'main';
  const prefix=repository+'@'+branch+':data/immogr/archive/'+id+'/';
  for(const key of REMOTE_ARCHIVE_CACHE.keys())if(key.startsWith(prefix))REMOTE_ARCHIVE_CACHE.delete(key);
+ REMOTE_ARCHIVE_CACHE.delete(repository+'@'+branch+':data/immogr/registry/properties.jsonl');
+ REMOTE_ARCHIVE_CACHE.delete(repository+'@'+branch+':data/immogr/registry/manifest.json');
 }
 export async function readArchiveRepositoryText(repositoryPath:string):Promise<string|null> {
  const normalized=String(repositoryPath||'').replace(/\\/g,'/').replace(/^\/+/,'');
- if(!normalized.startsWith('data/immogr/archive/')||normalized.split('/').includes('..'))return null;
+ if((!normalized.startsWith('data/immogr/archive/')&&!normalized.startsWith('data/immogr/registry/'))||normalized.split('/').includes('..'))return null;
  const repository=process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf';
  const branch=process.env.IMMOGR_GITHUB_BRANCH||'main';
  const cacheKey=repository+'@'+branch+':'+normalized;
@@ -106,7 +109,7 @@ export async function readArchiveRepositoryText(repositoryPath:string):Promise<s
    return text;
   }
  }catch{/* fall back to the deployed checkout if GitHub is temporarily unavailable */}
- const localRoot=path.resolve(process.cwd(),'data/immogr/archive');
+ const localRoot=path.resolve(process.cwd(),'data/immogr');
  const localPath=path.resolve(process.cwd(),normalized);
  if(!localPath.startsWith(localRoot+path.sep))return null;
  try{return await readFile(localPath,'utf8');}
@@ -126,7 +129,7 @@ export async function readLocalityArchive(localityId: string) {
  const base='data/immogr/archive/'+safeLocality(localityId).id;
  const [manifestText,registryText,documentsText,propertiesText]=await Promise.all([
   readArchiveRepositoryText(base+'/manifest.json'),readArchiveRepositoryText(base+'/source-registry.json'),
-  readArchiveRepositoryText(base+'/documents.jsonl'),readArchiveRepositoryText(base+'/properties.jsonl')
+  readArchiveRepositoryText(base+'/documents.jsonl'),readArchiveRepositoryText('data/immogr/registry/properties.jsonl')
  ]);
  const manifest=manifestText?JSON.parse(manifestText) as LocalityArchiveManifest:emptyManifest(localityId);
  const sourceRegistry=registryText?JSON.parse(registryText):{sources:[]};
@@ -134,7 +137,8 @@ export async function readLocalityArchive(localityId: string) {
  const storedDocuments=parseJsonlContent<ArchiveDocument>(documentsText||'');
  const manualDocuments=await readManualUploadDocuments(localityId);
  const documents:ArchiveDocument[]=[...storedDocuments,...manualDocuments];
- const properties=parseJsonlContent<ArchiveProperty>(propertiesText||'');
+ const propertySourceText=propertiesText??await readArchiveRepositoryText(base+'/properties.jsonl');
+ const properties=canonicalizeResidentialProperties(parseJsonlContent<ArchiveProperty>(propertySourceText||'').filter(item=>item.localityId===localityId) as any) as ArchiveProperty[];
  return {
   manifest, sources: [...sources.filter(item => item && item.localityId === localityId && typeof item.sourceId === 'string'),
    ...manualDocuments.map(document => ({ sourceId: document.sourceId, localityId, sourceFamily: document.sourceFamily,
@@ -201,11 +205,15 @@ export function mergeSavedImmoGRCardsIntoArchiveResults(archiveCards:any[],saved
 /** Build the single-page register from every locality archive plus the durable legacy card register. */
 export function buildAllLocalityArchiveCards(
  localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>,
- savedCards:any[]=[]
+ migrationCards:any[]=[]
 ):any[] {
  const result:any[]=[];
+ const localityNames = new Map(localityArchives.map(item => [item.localityId, item.localityName]));
+ const legacy = legacyCardsToResidentialProperties(migrationCards, localityNames as Map<string,string>);
+ const canonicalByLocality = new Map<string, ArchiveProperty[]>();
+ for (const item of localityArchives) canonicalByLocality.set(item.localityId, canonicalizeResidentialProperties([...item.properties, ...legacy.filter(p => p.localityId === item.localityId)] as any) as ArchiveProperty[]);
  for(const localityArchive of localityArchives){
-  const archiveCards=localityArchive.properties.map(property=>{
+  const archiveCards=(canonicalByLocality.get(localityArchive.localityId)||[]).map(property=>{
    const evidence=property.evidence.filter(item=>item&&typeof item.url==='string'&&typeof item.sourceId==='string');
    const first=evidence[0];
    return {
@@ -221,31 +229,33 @@ export function buildAllLocalityArchiveCards(
     supportingDocuments:[],status:property.status||'unverified'
    };
   });
-  const localitySaved=savedCards.filter(card=>String(card?.localityId||'')===localityArchive.localityId);
-  const merged=mergeSavedImmoGRCardsIntoArchiveResults(archiveCards,localitySaved,localityArchive.localityName);
-  for(const card of merged)result.push({...card,id:localityArchive.localityId+':'+String(card.id),localityId:localityArchive.localityId,locality:localityArchive.localityName});
+  for(const card of archiveCards)result.push({...card,id:localityArchive.localityId+':'+String(card.id),localityId:localityArchive.localityId,locality:localityArchive.localityName});
  }
  result.sort((a,b)=>String(a.locality).localeCompare(String(b.locality),'de-CH')||String(a.title).localeCompare(String(b.title),'de-CH'));
  return result;
 }
-export async function searchAllLocalitiesArchive(savedCards:any[]=[]):Promise<{localityId:string;localityName:string;cards:any[];summary:Record<string,number>}> {
+export async function searchAllLocalitiesArchive():Promise<{localityId:string;localityName:string;cards:any[];summary:Record<string,number>}> {
  const localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>=[];
- // Keep GitHub reads bounded: one compact properties.jsonl read per locality, no OCR/text fetches.
- for(let offset=0;offset<IMMOGR_LOCALITIES.length;offset+=9){
-  const batch=IMMOGR_LOCALITIES.slice(offset,offset+9);
-  const rows=await Promise.all(batch.map(async locality=>{
-   const text=await readArchiveRepositoryText('data/immogr/archive/'+locality.id+'/properties.jsonl');
-   const properties=parseJsonlContent<ArchiveProperty>(text||'').filter(item=>item&&item.localityId===locality.id&&typeof item.propertyId==='string'&&typeof item.displayName==='string'&&Array.isArray(item.evidence));
-   return {localityId:locality.id,localityName:locality.name,properties};
-  }));
-  localityArchives.push(...rows);
+ // The canonical registry is the only property-card read path. Locality archives are ingestion staging only.
+ const registryText=await readArchiveRepositoryText('data/immogr/registry/properties.jsonl');
+ let canonical=parseJsonlContent<ArchiveProperty>(registryText||'').filter(item=>item&&typeof item.propertyId==='string'&&typeof item.displayName==='string'&&Array.isArray(item.evidence));
+ if(registryText===null){
+  // Bootstrap only: canonicalize staging records in memory until the first persisted registry build completes.
+  for(const locality of IMMOGR_LOCALITIES){
+   const stagedText=await readArchiveRepositoryText('data/immogr/archive/'+locality.id+'/properties.jsonl');
+   canonical.push(...parseJsonlContent<ArchiveProperty>(stagedText||'').filter(item=>item&&item.localityId===locality.id&&typeof item.propertyId==='string'&&Array.isArray(item.evidence)));
+  }
+  canonical=canonicalizeResidentialProperties(canonical as any) as ArchiveProperty[];
  }
- const cards=buildAllLocalityArchiveCards(localityArchives,savedCards);
+ for(const locality of IMMOGR_LOCALITIES){
+  localityArchives.push({localityId:locality.id,localityName:locality.name,properties:canonical.filter(item=>item.localityId===locality.id)});
+ }
+ const cards=buildAllLocalityArchiveCards(localityArchives);
  return {localityId:'all',localityName:'Все 45 населённых пунктов',cards,summary:{
   localitiesTotal:IMMOGR_LOCALITIES.length,
   localitiesWithCards:new Set(cards.map(card=>card.localityId)).size,
   archivePropertyRecords:localityArchives.reduce((sum,item)=>sum+item.properties.length,0),
-  legacySavedCards:savedCards.length,totalCards:cards.length
+  totalCards:cards.length
  }};
 }
 export async function searchLocalityArchive(localityId: string, query = '', limit = 100) {
