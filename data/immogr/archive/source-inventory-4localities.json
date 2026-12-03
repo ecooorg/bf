@@ -16986,19 +16986,6 @@
       "capturedAt": "2026-12-03T11:58:03.009Z"
     },
     {
-      "recordId": "src-e6bebaccc8e48fa9",
-      "sourceId": "src-e6bebaccc8e48fa9",
-      "locality": "parpan",
-      "family": "rental_portals",
-      "title": "Engadin",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/engadin",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Parpan | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/parpan/"
-    },
-    {
       "recordId": "src-2f641838d69b5fb5",
       "sourceId": "src-2f641838d69b5fb5",
       "locality": "pratval",
@@ -17428,7 +17415,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "parpan",
-  "lastCollectionAt": "2026-12-03T17:43:52.345Z",
+  "lastCollectionAt": "2026-12-03T17:43:57.647Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
