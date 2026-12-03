@@ -44,7 +44,8 @@ test('filters non-residential objects',()=>{
 test('imports legacy cards only when a residential unit is identifiable and extracts public contacts',()=>{
  const rows=legacyCardsToResidentialProperties([
   {title:'Ferienwohnung Caluori',url:'https://tourism.test/flat',localityId:'tschiertschen',locality:'Tschiertschen',excerpt:'Kontakt info@example.test +41 81 252 18 18'},
-  {title:'Hotelzimmer Deluxe',url:'https://tourism.test/hotel',localityId:'tschiertschen',excerpt:'Hotel room'}
+  {title:'Hotelzimmer Deluxe',url:'https://tourism.test/hotel',localityId:'tschiertschen',excerpt:'Hotel room'},
+  {title:'Tschiertschen Unterkunft privat at DuckDuckGo',url:'https://html.duckduckgo.com/html/?q=tschiertschen',localityId:'tschiertschen',excerpt:'Unterkunft privat'}
  ],new Map([['tschiertschen','Tschiertschen']]));
  assert.equal(rows.length,1);
  assert.equal(rows[0].contacts.length,2);
