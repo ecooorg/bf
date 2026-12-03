@@ -17,6 +17,10 @@ export type PropertyCardInput = {
   buildingYear?: string | number | null;
   buildingAreaSqm?: string | number | null;
   buildingFloors?: string | number | null;
+  buildingCategoryText?: string | null;
+  buildingClassText?: string | null;
+  dwellingFloorText?: string | null;
+  dwellingStatusText?: string | null;
   reviewFlags?: string[];
   excerpt?: string | null;
   status?: string | null;
@@ -77,7 +81,11 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     clean(card.bedsText),
     card.buildingYear != null ? 'Building year: ' + String(card.buildingYear) : null,
     card.buildingAreaSqm != null ? 'Building area: ' + String(card.buildingAreaSqm) + ' m² (not dwelling area)' : null,
-    card.buildingFloors != null ? 'Building floors: ' + String(card.buildingFloors) : null
+    card.buildingFloors != null ? 'Building floors: ' + String(card.buildingFloors) : null,
+    clean(card.buildingCategoryText) ? 'Building category: ' + String(card.buildingCategoryText) : null,
+    clean(card.buildingClassText) ? 'Building class: ' + String(card.buildingClassText) : null,
+    clean(card.dwellingFloorText) ? 'Dwelling floor: ' + String(card.dwellingFloorText) : null,
+    clean(card.dwellingStatusText) ? 'Dwelling register status: ' + String(card.dwellingStatusText) : null
   ].filter((value): value is string => Boolean(value));
   const rentalHistory = (card.rentalEpisodes || []).map(item => {
     const period = [clean(item.from), clean(item.to)].filter(Boolean).join('–');
