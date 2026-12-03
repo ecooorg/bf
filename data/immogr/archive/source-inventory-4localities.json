@@ -17166,19 +17166,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/parpan/"
-    },
-    {
-      "recordId": "src-b4ca634c9b2ee53c",
-      "sourceId": "src-b4ca634c9b2ee53c",
-      "locality": "parpan",
-      "family": "rental_portals",
-      "title": "Toggenburg",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/toggenburg",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Parpan | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/parpan/"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -17207,7 +17194,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "parpan",
-  "lastCollectionAt": "2026-12-03T12:22:07.793Z",
+  "lastCollectionAt": "2026-12-03T12:22:29.294Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
