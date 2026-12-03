@@ -16750,22 +16750,32 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T10:23:30.571Z",
+      "lastProbedAt": "2026-12-03T10:50:02.335Z",
       "leadsAdded": 20,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
-      "lastStatus": "probed_no_candidates",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
+      "lastStatus": "provider_error",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "no_results",
-        "public_property_search": "no_results"
+        "openalex": "http_429",
+        "public_property_search": "seed_only:The operation was aborted due to timeout",
+        "swiss_newspapers": "veridian_http_403"
       },
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastErrorProviders": [
+        [
+          "openalex",
+          "http_429"
+        ],
+        [
+          "swiss_newspapers",
+          "veridian_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:26:38.564Z"
@@ -16782,22 +16792,32 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T10:23:30.571Z",
+      "lastProbedAt": "2026-12-03T10:50:02.335Z",
       "leadsAdded": 31,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
-      "lastStatus": "probed_no_candidates",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
+      "lastStatus": "provider_error",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches",
-        "public_property_search": "no_results"
+        "openalex": "http_429",
+        "public_property_search": "seed_only:The operation was aborted due to timeout",
+        "swiss_newspapers": "veridian_http_403"
       },
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastErrorProviders": [
+        [
+          "openalex",
+          "http_429"
+        ],
+        [
+          "swiss_newspapers",
+          "veridian_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:30:19.098Z"
@@ -16957,22 +16977,32 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T10:23:30.571Z",
+      "lastProbedAt": "2026-12-03T10:50:02.335Z",
       "leadsAdded": 27,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "no_local_matches",
-        "public_property_search": "leads_added"
+        "openalex": "http_429",
+        "public_property_search": "seed_only:The operation was aborted due to timeout",
+        "swiss_newspapers": "veridian_http_403"
       },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "openalex",
+          "http_429"
+        ],
+        [
+          "swiss_newspapers",
+          "veridian_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:47:54.740Z"
@@ -17085,22 +17115,32 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T10:23:30.571Z",
+      "lastProbedAt": "2026-12-03T10:50:02.335Z",
       "leadsAdded": 22,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "no_results",
-        "public_property_search": "no_results"
+        "openalex": "http_429",
+        "public_property_search": "seed_only:The operation was aborted due to timeout",
+        "swiss_newspapers": "veridian_http_403"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "openalex",
+          "http_429"
+        ],
+        [
+          "swiss_newspapers",
+          "veridian_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T21:10:33.213Z"
@@ -17154,22 +17194,32 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T10:23:30.571Z",
+      "lastProbedAt": "2026-12-03T10:50:02.335Z",
       "leadsAdded": 30,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "no_local_matches",
-        "public_property_search": "no_results"
+        "openalex": "http_429",
+        "public_property_search": "seed_only:The operation was aborted due to timeout",
+        "swiss_newspapers": "veridian_http_403"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "openalex",
+          "http_429"
+        ],
+        [
+          "swiss_newspapers",
+          "veridian_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:06:04.818Z"
@@ -18197,8 +18247,8 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "says",
-  "lastDiscoveryAt": "2026-12-03T10:34:39.372Z",
+  "discoveryCursorLocality": "reichenau",
+  "lastDiscoveryAt": "2026-12-03T10:50:02.335Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
