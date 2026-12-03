@@ -109,10 +109,10 @@ export function legacyCardsToResidentialProperties(cards: any[], localityIds: Ma
     const url = canonicalUrl(card?.url); const localityId = String(card?.localityId || '');
     if (!url || !localityIds.has(localityId) || !String(card?.title || '').trim()) continue;
     const host = (() => { try { return new URL(url).hostname.toLowerCase(); } catch { return ''; } })();
-    if (/(^|\\.)(duckduckgo|google|bing|yandex|ecosia)\\./i.test(host) || /at\\s+(duckduckgo|google|bing)\\b/i.test(String(card.title))) continue;
+    if (/(^|\.)(duckduckgo|google|bing|yandex|ecosia)\./i.test(host) || /at\s+(duckduckgo|google|bing)\b/i.test(String(card.title))) continue;
     const text = String(card.excerpt || '');
     const unitText = card.title+' '+text;
-    const unitType = /chalet/i.test(unitText) ? 'chalet' : /walserhaus|maiensäss|maiensaess|ferienhaus|einfamilienhaus|wohnhaus|\\bhaus\\b/i.test(unitText) ? 'house' : /wohnung|apartment|appartement|studio|flat|ferienwohnung|maisonette/i.test(unitText) ? 'apartment' : 'unknown';
+    const unitType = /chalet/i.test(unitText) ? 'chalet' : /walserhaus|maiensäss|maiensaess|ferienhaus|einfamilienhaus|wohnhaus|\bhaus\b/i.test(unitText) ? 'house' : /wohnung|apartment|appartement|studio|flat|ferienwohnung|maisonette/i.test(unitText) ? 'apartment' : 'unknown';
     const property: CanonicalProperty = {
       propertyId: 'legacy-' + createHash('sha256').update(url).digest('hex').slice(0,18), localityId,
       displayName: String(card.title).trim(), unitType, address: null, rooms: card.rooms ?? null, areaSqm: null,
