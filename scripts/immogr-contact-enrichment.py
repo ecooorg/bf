@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Third-pass ImmoGR contact enrichment v1.3 from property-specific evidence and verified agency contacts."""
+"""Third-pass ImmoGR contact enrichment v1.4 from property-specific evidence and verified agency contacts."""
 from __future__ import annotations
 import json, re, unicodedata
 from pathlib import Path
@@ -44,6 +44,13 @@ AGENCIES = {
     "BRIC Immobilien AG": {"phone":None,"email":None,"url":None},
     "RE/MAX Immobilien": {"phone":None,"email":None,"url":None},
     "Nocasa Partner AG": {"phone":"+41 81 252 90 62","email":"info@nocasa.ch","url":"https://www.nocasa.ch/kontakt"},
+}
+
+PROPERTY_CONTACTS = {
+    "Haus Montana 1/9": {"address":"Fadail 3, 7078 Lenzerheide","phone":"+41 77 466 93 60","email":"haus-montana@bluewin.ch","url":"https://www.graubuenden.ch/de/beherbergung/haus-montana-19","confidence":"high","note":"Öffentliche Objektkontaktangaben im Tourismus-Eintrag; Objektadresse/Verwaltungsadresse bitte vor Ort bestätigen."},
+    "Tgesa La Roiva 30": {"address":"Voa Davos Lai 15, 7078 Lenzerheide","phone":"+41 81 385 01 01","email":"info@tgesalaroiva.ch","url":"https://www.graubuenden.ch/de/beherbergung/tgesa-la-roiva-30","confidence":"high","note":"Öffentlicher Kontakt und Adresse im objektbezogenen Tourismus-Eintrag."},
+    "Casa Admisa": {"address":"Via Cangina 8B, 7017 Flims","phone":"+41 79 337 07 23","email":"casa.admisa@gmail.com","url":"https://www.allbiz.ch/casa-admisa-ferienwohnung-079-337-07-23","confidence":"medium","note":"Öffentlicher Verzeichniseintrag für Casa Admisa; Kontaktdaten und Objektzuordnung bestätigen."},
+    "Hapimag Resort Flims": {"address":"Via Gutveina 8A, 7018 Flims Waldhaus","phone":"+41 81 928 11 11","email":"flims@hapimag.com","url":"https://www.local.ch/en/d/flims-waldhaus/7018/hapimag-resort-flims-BbLd3pUzeFxq-3XyRlaVQw","confidence":"high","note":"Öffentlicher Resort-Kontakt; Zuordnung zu einer einzelnen Wohnung im Resort bestätigen."}
 }
 
 def jsonl(path):
@@ -197,6 +204,26 @@ for target in INDEX.get("targets",[]):
                 roles.append({"name":company,"role":"agency","confidence":"high","sourceUrl":details["url"],
                               "note":"Agency named in property listing; intermediary only, not owner/landlord."})
                 changed=True
+        # Exact named holiday-property contact records found in property-level tourism listings.
+        for property_name,details in PROPERTY_CONTACTS.items():
+            if norm(card.get("displayName")) != norm(property_name): continue
+            src={"url":details["url"],"title":property_name+" — property-specific public listing"}
+            if details.get("address") and not clean_address_from_text(str(card.get("address") or ""),locality,postcodes):
+                card["address"]=details["address"]
+                mark(card,"address",src,details["confidence"],details["note"])
+                REPORT["cardsWithAddressAdded"]+=1; changed=True
+            role="Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения."
+            if add_contact("phone",details.get("phone"),role,"property_specific_public_listing",src,details["confidence"]):
+                REPORT["propertyPhonesAdded"]+=1; changed=True
+            if add_contact("email",details.get("email"),role,"property_specific_public_listing",src,details["confidence"]):
+                REPORT["propertyEmailsAdded"]+=1; changed=True
+            card.setdefault("evidence",[])
+            if not any(str(x.get("url") or "")==details["url"] for x in card["evidence"]):
+                card["evidence"].append({"sourceId":"property-contact-"+re.sub(r"[^a-z0-9]+","-",property_name.casefold()).strip("-"),
+                    "documentId":None,"url":details["url"],"title":property_name+" — public contact details",
+                    "entry":property_name,"quote":details["note"],"publishedAt":None,"retrievedAt":NOW,
+                    "confidence":details["confidence"]})
+                changed=True
         if len(contacts)>before_counts[0] or bool(card.get("address"))!=before_counts[1]:
             REPORT["cardsWithAnyContactAdded"]+=1; changed=True
     if changed:
@@ -205,7 +232,7 @@ for target in INDEX.get("targets",[]):
 # Recompute cumulative completeness across the full 401-card set.
 coverage={"cardsWithAddress":0,"cardsMissingAddress":0,"cardsWithPhone":0,"cardsMissingPhone":0,
           "cardsWithEmail":0,"cardsMissingEmail":0,"cardsWithAnyContact":0,"agencyContactRecords":0,
-          "propertySpecificContactRecords":0}
+          "propertySpecificContactRecords":0,"cardsWithPropertySpecificContact":0,"cardsWithAgencyContact":0}
 for target in INDEX.get("targets",[]):
     for card in jsonl(ARCHIVE/target["id"]/"properties.jsonl"):
         coverage["cardsWithAddress"] += int(bool(card.get("address")))
@@ -219,7 +246,9 @@ for target in INDEX.get("targets",[]):
         coverage["cardsMissingEmail"] += int(not bool(emails))
         coverage["cardsWithAnyContact"] += int(bool(phones or emails))
         coverage["agencyContactRecords"] += sum(1 for x in contacts if x.get("directness")=="listing_agency")
-        coverage["propertySpecificContactRecords"] += sum(1 for x in contacts if x.get("directness")=="property_specific_public_listing")
+        coverage["propertySpecificContactRecords"] += sum(1 for x in contacts if x.get("directness")!="listing_agency")
+        coverage["cardsWithAgencyContact"] += int(any(x.get("directness")=="listing_agency" for x in contacts))
+        coverage["cardsWithPropertySpecificContact"] += int(any(x.get("directness")!="listing_agency" for x in contacts))
 REPORT.update(coverage)
 report_path=ARCHIVE/"contact-enrichment-report.json"
 report_path.write_text(json.dumps(REPORT,ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
