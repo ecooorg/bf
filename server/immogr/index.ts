@@ -219,7 +219,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     res.setHeader('Cache-Control', 'no-store');
     const localityId = String(req.query.localityId || '').trim().slice(0, 120);
     try {
-      const registry = await searchAllLocalitiesArchive([]);
+      const registry = await searchAllLocalitiesArchive();
       const cards = localityId ? registry.cards.filter((card: any) => card.localityId === localityId) : registry.cards;
       return res.json({ success: true, cards, count: cards.length, storage: 'canonical_residential_property_registry' });
     } catch {
@@ -326,7 +326,7 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     const startedAt = Date.now();
     console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'all_localities_search_started', requestId, localityCount: IMMOGR_LOCALITIES.length }));
     try {
-      const result = await searchAllLocalitiesArchive([]);
+      const result = await searchAllLocalitiesArchive();
       console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'all_localities_search_completed', requestId, durationMs: Date.now() - startedAt, summary: result.summary }));
       return res.json({ success: true, mode: 'github_all_locality_archives', externalSearchProvidersInvoked: false, ...result });
     } catch (error) {
