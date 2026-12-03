@@ -68,6 +68,7 @@ def main():
         for zp in zips:
             dest = temp / zp.stem
             dest.mkdir()
+            archive_sha = hashlib.sha256(zp.read_bytes()).hexdigest()
             try:
                 # Expand nested ZIPs too (some supplied bundles wrap the actual SQLite/GeoJSON).
                 pending = [zp]
@@ -125,7 +126,7 @@ def main():
                                   "address":{"street":get(e,"STRNAME","streetName","street"),"houseNumber":get(e,"DEINR","houseNumber","buildingEntranceNo"),"postcode":get(e,"DPLZ4","postcode","swissZipCode"),"locality":get(e,"DPLZNAME","placeName","locality")},
                                   "building":{"category":get(row,"GKAT","buildingCategory"),"class":get(row,"GKLAS","buildingClass"),"yearOfConstruction":get(row,"GBAUJ","yearOfConstruction"),"areaM2":get(row,"GAREA","surfaceAreaOfBuilding"),"floors":get(row,"GASTW","numberOfFloors")},
                                   "dwelling":{"rooms":get(d or {},"WAZIM","noOfHabitableRooms"),"areaM2":get(d or {},"WFL","surfaceAreaOfDwelling"),"floor":get(d or {},"WSTWK","floor"),"status":get(d or {},"WSTAT","dwellingStatus")},
-                                  "source":{"publisher":"Swiss Federal Statistical Office (BFS)","dataset":"Federal Register of Buildings and Dwellings (GWR), public access level A","sourceUrl":SOURCE_URL,"archive":zp.name,"sha256":hashlib.sha256(zp.read_bytes()).hexdigest()},
+                                  "source":{"publisher":"Swiss Federal Statistical Office (BFS)","dataset":"Federal Register of Buildings and Dwellings (GWR), public access level A","sourceUrl":SOURCE_URL,"archive":zp.name,"sha256":archive_sha},
                                   "evidenceStatus":"official_public_register_record"
                                 }
                                 out[lid].append(rec)
