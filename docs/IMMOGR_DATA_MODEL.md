@@ -55,3 +55,10 @@ Public accessibility does not mean unrestricted use. Store only necessary public
 ## 7. Archive storage model
 
 Each locality folder under `data/immogr/archive/<locality-id>/` contains a manifest, source registry, document JSONL and property JSONL. Document records retain publisher, source family, canonical/archive URLs, issue/version, publication/retrieval dates, page/entry provenance, checksum, access/rights state and extracted text or a text reference. Property records retain one independent residential unit, rental episodes, role/contact attribution and exact evidence references. A URL, document or catalogue entry is not automatically a property record.
+
+
+## 8. User-facing display projection
+
+PropertyDisplayModel is the shared read-only projection for the application card and Markdown export. It is not a replacement for the archive schema and must never mutate or discard provenance. It groups property facts, confirmed owner/landlord attribution, other parties, public contacts, rental history, status, last-check date and source links into one stable presentation contract.
+
+Internal identifiers, aliases, map references, raw role payloads, source/document IDs, parser/extraction metadata, confidence internals, checksums and deduplication keys remain in archive records but are excluded from user-facing exports. Property postal address and party postal address remain separate fields. Owner/landlord display requires explicit role semantics and strong attribution confidence.
