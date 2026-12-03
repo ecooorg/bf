@@ -22,7 +22,7 @@
 
 The only captured public contact is the existing phone `+41 78 636 02 63` on `supplied-20261203-b1-029` (Ferienwohnung La Scala), sourced from `https://bnb.ch/bb-la-scala-3095/`. Its role remains `public_contact_role_unverified` and review status remains `requires_confirmation`; it is not attributed to a confirmed owner.
 
-The supplied candidates' source document IDs did not match any of the 420 archived documents inspected. No additional phone, email, named owner, or landlord contact could therefore be added from the checked archive evidence. No contact was invented, and no agency or tourism-office contact was relabelled as an owner.
+The supplied candidates' source document IDs did not match any of the 420 archived documents inspected. The two original input files contain two phone contacts: La Scala (part of the 96 and already preserved above) and Kurhaus Praden (not part of the 96; excluded from the residential set as a whole guesthouse). No additional contact could be added to the 96. No contact was invented, and no agency or tourism-office contact was relabelled as an owner.
 
 ## Duplicate reconciliation
 
