@@ -12,7 +12,7 @@ for (const [localityId, locality] of localities) {
   const file = join(archiveRoot, localityId, 'properties.jsonl');
   let content = '';
   try { content = readFileSync(file, 'utf8'); } catch { continue; }
-  for (const line of content.split(/\\r?\\n/).filter(Boolean)) {
+  for (const line of content.split(/\r?\n/).filter(Boolean)) {
     const property = JSON.parse(line);
     cards.push({
       id: property.propertyId,
