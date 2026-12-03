@@ -99,3 +99,6 @@ Diagnostic counts distinguish source documents, extracted candidates, saved prop
 - The collector rotates one locality per discovery cycle, persists provider cursors even when a page contains no new leads, and deduplicates against the saved source inventory. Wayback CDX has a 24-hour per-locality cooldown.
 - Each KeepAlive collection cycle captures at most two sources within 150 seconds. Property processing remains one locality per 10-minute cycle; its round-robin cursor is persisted to the GitHub inventory even when a locality has no new evidence.
 - A document extraction checkpoint records parser version, text SHA-256 and candidate count. Unchanged documents are skipped on repeated button presses; only new or changed evidence is processed. Existing property records are loaded first and merged by property identity rather than rebuilt.
+
+
+The generated `properties.jsonl` file is strict JSONL (one complete JSON object per physical line). `manifest.json` records the source-row count, legacy import/exclusion counts and final canonical residential-unit count. A successful build is not complete until both files are committed to `main` and Render is running that commit.
