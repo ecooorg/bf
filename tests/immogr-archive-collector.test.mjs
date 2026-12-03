@@ -802,3 +802,20 @@ test('New Search invalidates the selected locality remote archive cache before U
   if(previousRepo===undefined)delete process.env.IMMOGR_GITHUB_REPOSITORY;else process.env.IMMOGR_GITHUB_REPOSITORY=previousRepo;
  }
 });
+
+
+test('rental portal extraction keeps the selected locality and rejects portal UI labels',()=>{
+ const doc={localityId:'malans',sourceFamily:'rental_portals',title:'Wohnung mieten in Malans'};
+ const text=[
+  '2 Zimmer • 50 m² • Wohnung','Löwengasse 1, 7208 Malans GR','CHF 1’200 pro Monat',
+  '5.5 Zimmer • 204 m² • Wohnung','7208 Malans GR','CHF 3’000 pro Monat',
+  '4.5 Zimmer • 90 m² • Wohnung','7310 Bad Ragaz','CHF 2’000 pro Monat'
+ ].join(String.fromCharCode(10));
+ const candidates=extractArchivedRentalCandidates(doc,{id:'malans',name:'Malans',canonicalName:'Malans'},text,'2026-12-03T00:00:00.000Z');
+ assert.equal(candidates.length,2);
+ assert.ok(candidates.every(candidate=>!candidate.displayName.includes('Bad Ragaz')));
+ for(const displayName of ['10 Kinder','Anzeige','Fertig','Mietobjekt in Lenzerheide','WG-Zimmer zur Miete','3.5 Zimmer — 2026 Blaesi']){
+  const noise={displayName,unitType:'apartment',address:null,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:'rental_portals'},evidence:[{title:'Ferienwohnungen in Lenzerheide',url:'https://example.com/lenzerheide',quote:'Ferienwohnungen in Lenzerheide — 1 Woche ab CHF 1185.–'}]};
+  assert.equal(isValidCurrentTourismPropertyRecord(noise,'lenzerheide'),false,displayName);
+ }
+});
