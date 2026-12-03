@@ -153,6 +153,13 @@ export function mergeSavedImmoGRCardsIntoArchiveResults(archiveCards:any[],saved
 
 export async function searchLocalityArchive(localityId: string, query = '', limit = 100) {
  const locality = safeLocality(localityId), archive = await readLocalityArchive(localityId), terms = normalize(query).split(/\s+/).filter(Boolean);
+ // Read and normalize each document exactly once. The previous implementation normalized
+ // every full document again for every property, producing O(properties × documents × text)
+ // work and causing the 30-second Render request timeout for larger localities.
+ const documentIndex = await Promise.all(archive.documents.map(async document => {
+  const content = await documentText(localityId, document);
+  return { document, content, searchable: normalize([document.title, document.publisher, document.sourceFamily, document.url, document.archiveUrl, content].join(' ')) };
+ }));
  const cards: Array<ArchiveSearchCard & { score: number }> = [];
  for (const property of archive.properties) {
   const evidence = property.evidence.filter(item => item && typeof item.url === 'string' && typeof item.sourceId === 'string');
@@ -164,25 +171,23 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
   const matched = terms.filter(term => haystack.includes(term));
   if (terms.length && !matched.length) continue;
   const first = evidence[0];
+  const propertyNeedles = [property.displayName, property.address, ...(property.aliases || [])]
+   .filter(Boolean).map(value => normalize(value)).filter(value => value.length >= 5);
+  const supportingDocuments = documentIndex.filter(item => item.content && propertyNeedles.some(needle => item.searchable.includes(needle)))
+   .slice(0, 5).map(({ document, content }) => ({ id: document.documentId, title: document.title, url: document.url,
+    excerpt: documentExcerpt(content, [normalize(property.displayName)]), sourceFamily: document.sourceFamily,
+    pageCount: document.pageCount, sha256: document.sha256 }));
   cards.push({ id: property.propertyId, title: property.displayName, url: first?.url || '',
    host: (() => { try { return new URL(first?.url || '').hostname; } catch { return ''; } })(),
    locality: locality.name, address: property.address || null, unitType: property.unitType || 'unknown', priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: property.rooms ?? null, areaSqm: property.areaSqm ?? null, mapReference: property.mapReference || null, bedsText: (property as ArchiveProperty & { bedsText?: string | null }).bedsText || null,
    excerpt: [property.address, property.description, first?.quote].filter(Boolean).join(' · ').slice(0, 1200),
    sourceId: first?.sourceId || '', httpStatus: 0, fetchedAt: first?.retrievedAt || property.updatedAt || '',
    evidence, rentalEpisodes: property.rentalEpisodes || [], roles: property.roles || [], contacts: property.contacts || [],
-   status: property.status || 'unverified', score: terms.length ? matched.length / terms.length : 1,
-   supportingDocuments: archive.documents.filter(document => document.extractedText &&
-    [property.displayName, property.address, ...(property.aliases || [])].filter(Boolean).some(value => {
-     const needle = normalize(value); return needle.length >= 5 && normalize(document.extractedText).includes(needle);
-    })).slice(0, 5).map(document => ({ id: document.documentId, title: document.title, url: document.url,
-      excerpt: documentExcerpt(document.extractedText || '', [normalize(property.displayName)]),
-      sourceFamily: document.sourceFamily, pageCount: document.pageCount, sha256: document.sha256 })) });
+   status: property.status || 'unverified', score: terms.length ? matched.length / terms.length : 1, supportingDocuments });
  }
  const statusRank = (status: string) => status === 'cross_checked_historical_current' ? 0 : status === 'verified' ? 1 : status === 'provisional_historical_candidate' ? 2 : status === 'needs_review' ? 3 : 4;
  cards.sort((a, b) => b.score - a.score || statusRank(a.status || '') - statusRank(b.status || '') || b.evidence.length - a.evidence.length || a.title.localeCompare(b.title, 'de-CH'));
- const documentMatches = (await Promise.all(archive.documents.map(async document => {
-  const content = await documentText(localityId, document);
-  const searchable = normalize([document.title, document.publisher, document.sourceFamily, document.url, document.archiveUrl, content].join(' '));
+ const documentMatches = documentIndex.map(({ document, content, searchable }) => {
   const matched = terms.filter(term => searchable.includes(term));
   if (terms.length && !matched.length) return null;
   const titleMatches = terms.filter(term => normalize(document.title).includes(term));
@@ -190,7 +195,7 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
    publisher: document.publisher || null, sourceFamily: document.sourceFamily, publishedAt: document.publishedAt || null,
    retrievedAt: document.retrievedAt, excerpt: documentExcerpt(content || document.title, terms),
    score: terms.length ? matched.length / terms.length + titleMatches.length / terms.length : 1 };
- }))).filter((item): item is NonNullable<typeof item> => Boolean(item));
+ }).filter((item): item is NonNullable<typeof item> => Boolean(item));
  documentMatches.sort((a,b) => b.score - a.score || a.title.localeCompare(b.title, 'de-CH'));
  return { localityId, localityName: locality.name, query,
   summary: { archiveSources: archive.sources.length, archiveDocuments: archive.documents.length, propertyRecords: archive.properties.length,
