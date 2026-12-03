@@ -1,6 +1,6 @@
 # ImmoGR property cards
 
-User-facing export generated from the same display model as the application. Internal IDs, aliases, raw role payloads, map references and extraction metadata are intentionally omitted.
+User-facing export generated from the same display model as the application. Technical metadata and internal archive fields are intentionally omitted.
 
 ## 1.5 Zimmer — Wohnung Dorfstrasse 34, 7402 Bonaduz
 - **Locality:** Bonaduz
