@@ -131,6 +131,18 @@
       "lastCheckedAt": "2026-12-03T09:32:20.495Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-86d19ecc76a2b110",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: FPC Breakfast Talk - Democracy Journeys 12/6/25",
+      "canonicalUrl": "https://archive.org/details/stvma-FPC_Breakfast_Talk_-_Democracy_Journeys_12_6_25",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T09:59:06.127Z",
+      "lastCheckedAt": "2026-12-03T09:59:06.127Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
