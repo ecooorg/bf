@@ -21,6 +21,7 @@ export type PropertyCardInput = {
   buildingClassText?: string | null;
   dwellingFloorText?: string | null;
   dwellingStatusText?: string | null;
+  mapReference?: string | null;
   reviewFlags?: string[];
   excerpt?: string | null;
   status?: string | null;
@@ -85,7 +86,8 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     clean(card.buildingCategoryText) ? 'Building category: ' + String(card.buildingCategoryText) : null,
     clean(card.buildingClassText) ? 'Building class: ' + String(card.buildingClassText) : null,
     clean(card.dwellingFloorText) ? 'Dwelling floor: ' + String(card.dwellingFloorText) : null,
-    clean(card.dwellingStatusText) ? 'Dwelling register status: ' + String(card.dwellingStatusText) : null
+    clean(card.dwellingStatusText) ? 'Dwelling register status: ' + String(card.dwellingStatusText) : null,
+    clean(card.mapReference)
   ].filter((value): value is string => Boolean(value));
   const rentalHistory = (card.rentalEpisodes || []).map(item => {
     const period = [clean(item.from), clean(item.to)].filter(Boolean).join('–');
