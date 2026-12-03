@@ -782,7 +782,10 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       previousRentPriceIndex=lineIndex;
       const quote=documentTitle+' — '+contextLines.join(' — ');
       if(quote.length>1800||!/(?:wohnung|zimmer|apartment|appartement|haus|chalet|ferienwohnung|ferienhaus|mietobjekt|studio|holiday rentals|ferienwohnungen)/i.test(quote))continue;
-      if(!hasLocalitySignal(locality.id,quote))continue;
+      // A regional catalogue title may mention several villages (e.g. Flims-Laax-Falera).
+      // Accept a listing only when its own nearby block names this locality, unless the
+      // source URL itself is a locality-specific page such as /ferienwohnung/flims/.
+      if(!hasLocalitySignal(locality.id,contextLines.join(' '))&&!hasLocalitySignal(locality.id,String(doc.url||'')))continue;
       const postalMatches=[...contextLines.join(' ').matchAll(/\b\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß/-]+/g)];
       const localPostalMatch=postalMatches.find((match:any)=>{
         const town=String(match[0]||'');const inferred=inferLocalityFromText(town);
