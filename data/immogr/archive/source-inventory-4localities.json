@@ -15865,11 +15865,16 @@
       "title": "Ferienwohnungen in Praden | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/praden/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T08:01:31.175Z",
+      "lastError": "fetch failed",
+      "nextAttemptAt": "2026-12-03T08:06:51.141Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-3203d0608e76d341",
@@ -16240,8 +16245,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-03T08:01:24.824Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-03T08:01:31.175Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
