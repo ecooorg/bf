@@ -412,7 +412,7 @@ test('contact coverage audit flags source contact details omitted from a card',a
 test('contact coverage audit prefers property-specific evidence quotes over neighbouring catalogue entries',async()=>{
  const {auditPropertyContactCoverage}=await import('../scripts/immogr-contact-audit.mjs');
  const property={propertyId:'p3',displayName:'Hasslers Hüsli',roles:[{name:'A. Margreth Duvel-Hassler',contactAddress:'Bachtelweg 1, 8132 Egg'}],contacts:[],evidence:[{documentId:'d3',entry:'Hasslers Hüsli',quote:'Hasslers Hüsli — A. Margreth Duvel-Hassler; contact address Bachtelweg 1, 8132 Egg; telephone none visible.'}]};
- const documents=[{documentId:'d3',extractedText:'Hasslers Hüsli — A. Margreth Duvel-Hassler; telephone none visible.\\nNearby listing — phone +41 81 373 12 56; email neighbour@example.org'}];
+ const documents=[{documentId:'d3',extractedText:'Hasslers Hüsli — A. Margreth Duvel-Hassler; telephone none visible.\nNearby listing — phone +41 81 373 12 56; email neighbour@example.org'}];
  assert.deepEqual(auditPropertyContactCoverage('tschiertschen',[property],documents),[]);
 });
 test('contact coverage audit ignores contacts outside the matching listing context',async()=>{
