@@ -155,6 +155,18 @@
       "lastCheckedAt": "2026-12-02T23:37:22.049Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-06ed431698252fec",
+      "localityId": "sils-im-domleschg",
+      "name": "Ferienwohnungen in Sils im Domleschg | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/sils-im-domleschg/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:00:51.172Z",
+      "lastCheckedAt": "2026-12-03T08:00:51.172Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
