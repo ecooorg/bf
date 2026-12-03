@@ -225,7 +225,7 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
       },
       mapReference: coordMatch ? 'LV95 entrance coordinates: ' + coordMatch[1] + ', ' + coordMatch[2] : null,
       buildingYear: (characteristics.match(/Building year:\s*([^·]+)/i) || [])[1]?.trim() || null,
-      buildingAreaSqm: parseMarkdownNumber((characteristics.match(/Building area:\s*(\\d+(?:[.,]\\d+)?)/i) || [])[1]),
+      buildingAreaSqm: parseMarkdownNumber((characteristics.match(/Building area:\s*([0-9]+(?:[.,][0-9]+)?)/i) || [])[1]),
       buildingFloors: (characteristics.match(/Building floors:\s*([^·]+)/i) || [])[1]?.trim() || null,
       buildingCategoryText: (characteristics.match(/Building category:\s*([^·]+)/i) || [])[1]?.trim() || null,
       buildingClassText: (characteristics.match(/Building class:\s*([^·]+)/i) || [])[1]?.trim() || null,
