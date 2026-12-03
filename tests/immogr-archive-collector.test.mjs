@@ -915,6 +915,7 @@ test('locality archive reads current GitHub files instead of relying on stale Re
   assert.equal(archive.properties.length,1);
   assert.equal(archive.properties[0].displayName,'Remote archive card');
  }finally{
+  invalidateLocalityArchiveCache('chur');
   global.fetch=previousFetch;
   if(previousToken===undefined)delete process.env.IMMOGR_GITHUB_TOKEN;else process.env.IMMOGR_GITHUB_TOKEN=previousToken;
   if(previousRepo===undefined)delete process.env.IMMOGR_GITHUB_REPOSITORY;else process.env.IMMOGR_GITHUB_REPOSITORY=previousRepo;
