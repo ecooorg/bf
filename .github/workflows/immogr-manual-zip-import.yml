@@ -1,11 +1,6 @@
 name: ImmoGR manual ZIP archive ingestion
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/immogr-extract-manual-zips.py'
-      - '.github/workflows/immogr-manual-zip-import.yml'
 
 permissions:
   contents: write
