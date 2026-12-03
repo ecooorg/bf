@@ -1530,7 +1530,7 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
   excludedNonResidentialOrUnidentifiedLegacyCards:previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards??Math.max(0,legacy.length-importedLegacy.length),
   deduplication:'true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings',
   contactPolicy:'union unique public contacts with source, role, directness and review provenance'
- },null,2)+'\\n';
+ },null,2)+'\n';
 }
 
 async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{
