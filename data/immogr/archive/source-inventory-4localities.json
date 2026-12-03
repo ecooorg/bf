@@ -14676,69 +14676,23 @@
       "capturedAt": "2026-12-03T06:11:32.949Z"
     },
     {
-      "recordId": "src-f1ba4be6ba0bb715",
-      "locality": "churwalden",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Churwalden: Band 5 (1927)",
-      "url": "https://www.e-periodica.ch/view/mar-001/1927/5/64",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Churwalden%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-8067e4d9e1bcb6f2",
-      "locality": "churwalden",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Churwalden: /view/mar-001/1927/5/74",
-      "url": "https://www.e-periodica.ch/view/mar-001/1927/5/74",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Churwalden%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-86af965ad405abaf",
-      "locality": "churwalden",
-      "family": "e_periodica_discovery",
-      "title": "E-Periodica record for Churwalden: Band 136 (1968)",
-      "url": "https://www.e-periodica.ch/view/skz-004/1968/136/619",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://www.e-periodica.ch/search?q=Churwalden%20Graub%C3%BCnden&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
       "recordId": "src-365b6490001465e0",
       "locality": "churwalden",
       "family": "swisscollections_bibliographic_discovery",
       "title": "SwissCollections record for Churwalden: Hôtel und Pension Krone Churwalden Graubünden Schweiz [Erscheinungsdatum nicht ermittelbar] s. l. Basel, Universitätsbibliothek , UBH hw IV 31:23",
       "url": "https://swisscollections.ch/Record/991091868509705501?sid=268753208",
       "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
-    },
-    {
-      "recordId": "src-49308c8cadb1b989",
-      "locality": "churwalden",
-      "family": "swisscollections_bibliographic_discovery",
-      "title": "SwissCollections record for Churwalden: Churwalden Ca. 1930 Teilserie=Sub-series=Sous-série Basel, Schweiz. Wirtschaftsarchiv , SWA PA 618 6",
-      "url": "https://swisscollections.ch/Record/991170432914805501?sid=268753208",
-      "period": "Public archival catalogue record; locality relevance requires capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://swisscollections.ch/Search/Results?lookfor=Churwalden%20Graub%C3%BCnden&type=AllFields&limit=50&page=2",
-      "sourceType": "public_catalogue_record"
+      "sourceType": "public_catalogue_record",
+      "sourceId": "src-365b6490001465e0",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T06:15:25.348Z",
+      "finalUrl": "https://swisscollections.ch/Record/991091868509705501?sid=268753208",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T06:15:25.348Z"
     },
     {
       "recordId": "src-8197f2855f4a836f",
@@ -14779,8 +14733,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "bonaduz",
-  "lastCollectionAt": "2026-12-03T06:11:32.949Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-03T06:15:25.348Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
