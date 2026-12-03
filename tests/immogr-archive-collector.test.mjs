@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('historic newspaper and archive document families are eligible for rental-card extraction',()=>{
@@ -96,6 +96,17 @@ test('New search runs selected-locality extraction before refreshing the cards',
  assert.match(processor,/if\(!requestedLocalityId\)\{\s*propertyProcessingCursorLocality=locality\.id/);
 });
 
+test('archive locality batches prioritize empty-card localities and rotate through five-place windows',()=>{
+ const localities=ARCHIVE_LOCALITIES.map(item=>({id:item.id}));
+ const emptyIds=localities.slice(0,12).map(item=>item.id);
+ const first=selectPriorityArchiveLocalities(localities,'',emptyIds,5);
+ const second=selectPriorityArchiveLocalities(localities,first[4].id,emptyIds,5);
+ const third=selectPriorityArchiveLocalities(localities,second[4].id,emptyIds,5);
+ assert.deepEqual(first.map(item=>item.id),emptyIds.slice(0,5));
+ assert.deepEqual(second.map(item=>item.id),emptyIds.slice(5,10));
+ assert.deepEqual(third.map(item=>item.id),[...emptyIds.slice(10,12),...localities.slice(12,15).map(item=>item.id)]);
+});
+
 test('archive collector skips retry cooldown records without starving configured localities',()=>{
  const [first,second]=ARCHIVE_LOCALITIES;
  const delayed={locality:first.id,fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
@@ -132,7 +143,9 @@ test('existing KeepAlive callback is wired to archive collection without touchin
  assert.match(routes,/return async \(\) => \{ const result = await runArchiveCollectionCycle\(\)/);
  assert.match(keepAlive,/onScheduledVisit\(\)/);
  assert.match(collector,/message:'\[skip render\] \[skip ci\] ImmoGR archive capture/);
-  assert.match(collector,/ARCHIVE_BATCH_SIZE = 15/);
+  assert.match(collector,/ARCHIVE_BATCH_SIZE = 5/);
+ assert.match(collector,/selectPriorityArchiveLocalities\(targets,cursor,emptyCardIds,ARCHIVE_BATCH_SIZE\)/);
+ assert.match(collector,/localityBatch=requestedLocalityId\?\[requestedLocalityId\]:Array\.isArray\(discovery\.localitiesProbed\)/);
  assert.match(collector,/numFound/);assert.match(collector,/startIndex/);assert.match(collector,/next_cursor/);assert.match(collector,/search-continue/);assert.match(collector,/hydra:member/);assert.match(collector,/hydra:next/);assert.match(collector,/json\?\.datasets/);assert.match(collector,/json\?\.records/);assert.match(collector,/api\/explore\/v2\.1/);assert.match(collector,/secondary rate/);assert.match(collector,/GITHUB_RETRY_EXHAUSTED/);assert.match(collector,/ARCHIVE_ROOT_PATH='data\/immogr\/archive\//);
  assert.match(keepAlive,/cadence 3–4 min/);assert.match(keepAlive,/scheduled visit deferred while archive batch is running/);assert.match(keepAlive,/schedule\(nextGapMs\(\)\)/);
  const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];

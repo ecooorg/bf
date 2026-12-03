@@ -144,6 +144,8 @@ test('ImmoGR instructions enforce the direct-to-owner historical rental prospect
 test('ImmoGR shows only locality selection, search action and rental-register-style property cards', () => {
   const immo = read('src/ImmoGR.tsx');
   assert.match(immo, /Выбрать населённый пункт/);
+  assert.match(immo, /data-testid="immogr-locality-dropdown"/);
+  assert.doesNotMatch(immo, /selectorOpen|setSelectorOpen/);
   assert.match(immo, /Новый поиск/);
   assert.match(immo, /data-testid="immogr-candidate-cards"/);
   for (const label of ['Адрес:', 'Владелец:', 'Контакты:', 'Характеристики:', 'Цена \/ тариф:', 'Источники:']) assert.ok(immo.includes(label), label);

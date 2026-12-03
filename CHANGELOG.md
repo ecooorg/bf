@@ -1,3 +1,16 @@
+## 2026-12-03 — P132.41 — five-locality sequential archive collection and direct locality dropdown
+
+### Change record
+
+Scheduled archive collection now prioritizes localities with zero saved property cards and probes/captures five localities sequentially every five minutes. The locality chooser is a native dropdown that opens directly, removing the extra reveal-button click.
+
+### Technical record
+
+- **Collector:** five localities per cycle, up to one source capture per locality, 240-second budget and durable 45-locality cursor. Nine successful cycles cover the target set in approximately 45 minutes. GitHub Actions is the scheduler; Render KeepAlive remains liveness-only.
+- **UI:** one native select styled as the locality control; preserve `immogr-locality-select` and `immogr-locality-dropdown` test hooks.
+- **Regression:** assert empty-card priority/round-robin order, five-locality scheduling and absence of the extra selector state.
+- **Verification:** CI and Render deployment pending after the commit.
+
 ## 2026-12-02 — P132.40 — do not classify room-count metadata as hotel-room inventory
 
 ### Change record

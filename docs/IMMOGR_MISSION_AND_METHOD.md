@@ -235,6 +235,10 @@ Tschiertschen is the test locality only. No locality-specific name, URL, seed, p
 7. **Rotating catalogues.** If a catalogue returns a different subset on each load, re-read it until repeated loads reveal no new entries. Observed on the Chur Tourismus shop on 2026-12-01: two runs saw 24 and 11 detail pages, 27 together.
 8. **Efficiency metrics in every report:** share of queued URLs that are on-locality; new verified properties per 100 fetched pages; yield per source; duplicates merged. These are reported next to, never instead of, the counts in section 8.
 
+## 13.9 Scheduled archive throughput (Owner directive, 2026-12-03)
+
+The GitHub Actions collector runs every five minutes and handles five localities sequentially per cycle. It prioritizes locality archives with zero saved property cards, then advances a durable round-robin discovery cursor across the 45 configured localities. For each selected locality, registered archival/catalogue providers are probed and up to one pending source is captured before moving to the next locality. Nine successful on-time cycles therefore cover all 45 localities in approximately 45 minutes. The 240-second cycle budget, provider latency, GitHub rate limits, failed captures and Actions scheduling delays can extend elapsed time; a scheduled cycle is not proof of completed source coverage. Property extraction remains a separate ten-minute workflow. The manual New search button remains archive-only and is not changed by this scheduler.
+
 ## 14. Comparison with a reference list
 
 A reference list in `data/` is never a search input. Only when the Owner explicitly asks, after the result set is frozen, compare results with it and report per reference property: found or not, by which independent path, and why it was missed. A miss may justify a general mechanism fix (for example an unhandled source type), never a rule, seed or URL specific to one property.

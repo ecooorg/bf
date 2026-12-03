@@ -73,7 +73,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  </article>;
 }
 export default function ImmoGR() {
- const [selected,setSelected]=useState('tschiertschen'),[selectorOpen,setSelectorOpen]=useState(false),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
+ const [selected,setSelected]=useState('tschiertschen'),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
  const [report,setReport]=useState<ArchiveReport|null>(null),[error,setError]=useState('');
  const [processingReport,setProcessingReport]=useState<Record<string,any>|null>(null);
  const reportCache=useRef(new Map<string,ArchiveReport>()),requestSequence=useRef(0);
@@ -115,12 +115,9 @@ export default function ImmoGR() {
  const localityName=LOCALITIES.find(([id])=>id===selected)?.[1]||'Tschiertschen';
  return <main data-testid="immogr-root" style={{maxWidth:1240,margin:'0 auto',padding:'12px',fontFamily:'system-ui,sans-serif'}}>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
-   <button type="button" data-testid="immogr-locality-select" onClick={()=>setSelectorOpen(v=>!v)} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700}}>Выбрать населённый пункт: {localityName} ▾</button>
+   <label data-testid="immogr-locality-select" style={{flex:'1 1 190px',minHeight:48,display:'flex',alignItems:'center',gap:8,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}><span>Выбрать населённый пункт:</span><select aria-label="Выбрать населённый пункт" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>setSelected(e.target.value)} style={{flex:1,minWidth:0,minHeight:46,appearance:'none',border:0,outline:0,background:'transparent',color:'#eef4ff',font:'inherit',cursor:'pointer'}}>{LOCALITIES.map(([id,name])=><option key={id} value={id} style={{background:'#14283e',color:'#eef4ff'}}>{name}</option>)}</select><span aria-hidden="true">▾</span></label>
    <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Обрабатываю архив…':'Новый поиск'}</button>
   </section>
-  {selectorOpen&&<div style={{marginBottom:12,padding:10,border:'1px solid #29435f',borderRadius:9,background:'#0d1b2c'}}>
-   <select aria-label="Населённый пункт" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>{setSelected(e.target.value);setSelectorOpen(false);}} style={{width:'100%',minHeight:44,borderRadius:7,padding:8,color:'#eef4ff',background:'#14283e',border:'1px solid #52708e'}}>{LOCALITIES.map(([id,name])=><option key={id} value={id}>{name}</option>)}</select>
-  </div>}
   {processingReport&&<p role="status" data-testid="immogr-processing-result" style={{padding:10,marginBottom:12,borderRadius:8,background:'#17334a',color:'#d9edff'}}>
    {processingReport.status==='waiting'?'Архив занят фоновым процессом; ожидаю освобождения и повторяю запуск…':'Источники проверены: найдено источников '+Number(processingReport.sourceCollection?.discovery?.leadsAdded||0)+', сохранено документов '+Number(processingReport.sourceCollection?.captured||0)+', обработано документов '+Number(processingReport.byLocality?.[selected]?.documents||0)+', кандидаты '+Number(processingReport.byLocality?.[selected]?.candidates||0)+', новые карточки '+Number(processingReport.byLocality?.[selected]?.newCards||0)+', дополнено карточек '+Number(processingReport.byLocality?.[selected]?.updatedCards||0)+'.'}
    {processingReport.status==='idle'?' Новых карточек не найдено.':''}

@@ -31,7 +31,7 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
-      - name: Capture up to fifteen pending public archive sources
+      - name: Probe and capture five localities sequentially
         env:
           IMMOGR_GITHUB_TOKEN: ${{ github.token }}
           IMMOGR_GITHUB_REPOSITORY: ${{ github.repository }}
