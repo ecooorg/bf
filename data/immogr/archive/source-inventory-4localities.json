@@ -16809,19 +16809,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/"
     },
     {
-      "recordId": "src-7487d76481e2899b",
-      "sourceId": "src-7487d76481e2899b",
-      "locality": "says",
-      "family": "rental_portals",
-      "title": "Rougemont",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/rougemont",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Says | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/says/"
-    },
-    {
       "recordId": "src-74abb3351b1435e8",
       "sourceId": "src-74abb3351b1435e8",
       "locality": "says",
@@ -16939,7 +16926,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T10:00:32.387Z",
+  "lastCollectionAt": "2026-12-03T10:00:37.949Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
