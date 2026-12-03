@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:28:47.405Z",
+  "generatedAt": "2026-12-03T07:31:13.198Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6477,8 +6477,8 @@
     },
     "st-peter": {
       "queue": {
-        "total": 6,
-        "pending": 0,
+        "total": 9,
+        "pending": 3,
         "captured": 4,
         "metadata_only": 0,
         "manual_review": 2,
@@ -6496,13 +6496,13 @@
           "total": 1
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 4,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 5
+          "total": 8
         }
       },
       "documents": 4,
@@ -6618,8 +6618,8 @@
     },
     "summaprada": {
       "queue": {
-        "total": 1,
-        "pending": 0,
+        "total": 2,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 1,
@@ -6632,6 +6632,15 @@
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 1,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        },
+        "rental_portals": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
