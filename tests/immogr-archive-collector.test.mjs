@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('historic newspaper and archive document families are eligible for rental-card extraction',()=>{
@@ -108,11 +108,26 @@ test('archive locality batches prioritize empty-card localities and rotate throu
  assert.deepEqual(third.map(item=>item.id),[...emptyIds.slice(10,12),...localities.slice(12,15).map(item=>item.id)]);
 });
 
-test('archive collector skips retry cooldown records without starving configured localities',()=>{
+test('archive collector immediately advances past a failed URL without a retry cooldown',()=>{
  const [first,second]=ARCHIVE_LOCALITIES;
- const delayed={locality:first.id,fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/delayed'};
- const eligible={locality:second.id,fullCaptureStatus:'pending',url:'https://example.org/eligible'};
- assert.equal(selectNextArchiveLead([delayed,eligible]).url,eligible.url);
+ const delayed={locality:first.id,fullCaptureStatus:'pending',nextAttemptAt:'2999-01-01T00:00:00.000Z',url:'https://example.org/first'};
+ const next={locality:first.id,fullCaptureStatus:'pending',url:'https://example.org/second'};
+ const other={locality:second.id,fullCaptureStatus:'pending',url:'https://example.org/other'};
+ assert.equal(selectNextArchiveLead([delayed,next,other],'',[],first.id).url,delayed.url);
+ assert.equal(selectNextArchiveLead([delayed,next,other],'', [delayed.url],first.id).url,next.url);
+ assert.equal(selectNextArchiveLead([delayed,next,other],'', [delayed.url,next.url],first.id),null);
+ assert.equal(selectNextArchiveLead([delayed,next,other]).url,delayed.url);
+});
+
+test('manual-download queue exposes actionable URLs without mislabeling unavailable sources',()=>{
+ const queue=JSON.parse(buildManualDownloadQueue([
+  {locality:'chur',title:'OCR PDF',url:'https://example.org/ocr.pdf',family:'public_documents_and_maps',fullCaptureStatus:'manual_review',captureReason:'PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED'},
+  {locality:'chur',title:'Blocked page',url:'https://example.org/blocked',family:'municipal_and_tourism_archives',fullCaptureStatus:'manual_review',lastError:'SOURCE_HTTP_403'},
+  {locality:'chur',title:'Missing page',url:'https://example.org/missing',family:'public_documents_and_maps',fullCaptureStatus:'manual_review',lastError:'SOURCE_HTTP_404'}
+ ],'2026-12-03T00:00:00.000Z'));
+ assert.equal(queue.totalManualReview,3);
+ assert.equal(queue.manualDownloadCandidates,2);
+ assert.deepEqual(queue.manualReviewItems.filter(row=>row.manualDownloadRequired).map(row=>row.url),['https://example.org/blocked','https://example.org/ocr.pdf']);
 });
 
 test('archive collector prioritizes localities according to the locality profile',()=>{
