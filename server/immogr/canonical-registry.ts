@@ -1,3 +1,6 @@
+import { readFile, mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { IMMOGR_LOCALITIES } from './localities.ts';
 import { createHash } from 'node:crypto';
 
 type Contact = Record<string, any> & { type?: string; value?: string; role?: string };
@@ -106,4 +109,46 @@ export function legacyCardsToResidentialProperties(cards: any[], localityIds: Ma
     if (isResidentialUnit(property)) rows.push(property);
   }
   return rows;
+}
+
+
+/** Rebuild the persisted, single-source-of-truth registry from ingestion staging archives. */
+export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
+  const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
+  const staged: CanonicalProperty[] = [];
+  for (const locality of IMMOGR_LOCALITIES) {
+    const file = path.join(root, 'data/immogr/archive', locality.id, 'properties.jsonl');
+    let text = '';
+    try { text = await readFile(file, 'utf8'); } catch (error) { if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error; }
+    for (const line of text.split(/\\r?\\n/)) {
+      if (!line.trim()) continue;
+      try {
+        const row = JSON.parse(line);
+        if (row?.localityId === locality.id && typeof row.propertyId === 'string' && Array.isArray(row.evidence)) staged.push(row);
+      } catch { /* malformed staging rows are excluded and remain in source archives for repair */ }
+    }
+  }
+  let legacy: any[] = [];
+  try {
+    const payload = JSON.parse(await readFile(path.join(root, 'data/immogr/saved-cards.json'), 'utf8'));
+    legacy = Array.isArray(payload.cards) ? payload.cards : [];
+  } catch { /* old register may already have been retired */ }
+  const importedLegacy = legacyCardsToResidentialProperties(legacy, localityNames);
+  const properties = canonicalizeResidentialProperties([...staged, ...importedLegacy]);
+  const directory = path.join(root, 'data/immogr/registry');
+  await mkdir(directory, { recursive: true });
+  const jsonl = properties.map(property => JSON.stringify(property)).join('\\n') + (properties.length ? '\\n' : '');
+  await writeFile(path.join(directory, 'properties.jsonl'), jsonl, 'utf8');
+  const summary = {
+    schemaVersion: 1, registryType: 'immogr-canonical-residential-property-registry',
+    generatedAt: new Date().toISOString(), localities: IMMOGR_LOCALITIES.length,
+    stagedPropertyRecords: staged.length, legacyCardsRead: legacy.length,
+    legacyResidentialRecordsImported: importedLegacy.length,
+    canonicalResidentialUnits: properties.length,
+    excludedNonResidentialOrUnidentifiedLegacyCards: Math.max(0, legacy.length - importedLegacy.length),
+    deduplication: 'source URL or verified unit identity; address alone never merges separate dwellings',
+    contactPolicy: 'union of unique public contacts, preserving role, source and review status'
+  };
+  await writeFile(path.join(directory, 'manifest.json'), JSON.stringify(summary, null, 2) + '\\n', 'utf8');
+  return summary;
 }
