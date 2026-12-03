@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T07:37:38.692Z",
+  "updatedAt": "2026-12-03T07:38:26.003Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -242,7 +242,7 @@
     "documents": 5,
     "pages": 0,
     "entries": 0,
-    "propertyRecords": 0
+    "propertyRecords": 1
   },
   "completeness": {
     "assessedAt": null,
@@ -282,39 +282,45 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-03T07:33:39.123Z",
-    "documentsScanned": 4,
-    "extractedCandidates": 0,
-    "newCards": 0,
+    "lastProcessedAt": "2026-12-03T07:38:26.003Z",
+    "documentsScanned": 5,
+    "extractedCandidates": 1,
+    "newCards": 1,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
-    "reviewRequired": 0,
+    "reviewRequired": 1,
     "documentExtraction": {
       "doc-fa5d466fbc7d2760": {
-        "parserVersion": 19,
+        "parserVersion": 20,
         "textSha256": "b3a9958ebb1dc0c2a04e81fd45cae7ef05f7dea4631c76c686962a13637be074",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:33:39.123Z"
+        "processedAt": "2026-12-03T07:38:26.003Z"
       },
       "doc-d4f6d02c7486ec08": {
-        "parserVersion": 19,
+        "parserVersion": 20,
         "textSha256": "b3a9958ebb1dc0c2a04e81fd45cae7ef05f7dea4631c76c686962a13637be074",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:33:39.123Z"
+        "processedAt": "2026-12-03T07:38:26.003Z"
       },
       "doc-e0b1fafc08ec2d03": {
-        "parserVersion": 19,
+        "parserVersion": 20,
         "textSha256": "b3a9958ebb1dc0c2a04e81fd45cae7ef05f7dea4631c76c686962a13637be074",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:33:39.123Z"
+        "processedAt": "2026-12-03T07:38:26.003Z"
       },
       "doc-fd2b9e243c1ed8ba": {
-        "parserVersion": 19,
+        "parserVersion": 20,
         "textSha256": "b3a9958ebb1dc0c2a04e81fd45cae7ef05f7dea4631c76c686962a13637be074",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:33:39.123Z"
+        "processedAt": "2026-12-03T07:38:26.003Z"
+      },
+      "doc-ca57667c0a395975": {
+        "parserVersion": 20,
+        "textSha256": "312afbc56932df4f52edf9bc4803e7b15f648dcae1a3240a9da98c6b9edc9ce1",
+        "candidateCount": 2,
+        "processedAt": "2026-12-03T07:38:26.003Z"
       }
     }
   },
@@ -422,7 +428,7 @@
     "2026": {
       "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
-      "propertyCandidates": 0
+      "propertyCandidates": 1
     }
   }
 }

@@ -15165,63 +15165,6 @@
       "finalUrl": "https://archive.org/details/mein-herz-ruft-immer-nur-nach-dir-oh-marita-jan-kiepura-robert-stolz-tonfilm-orchester-2",
       "captureReason": null,
       "capturedAt": "2026-12-03T07:35:07.444Z"
-    },
-    {
-      "recordId": "src-974e4b9d0d04796a",
-      "locality": "domat-ems",
-      "family": "rental_portals",
-      "title": "Wohnung mieten in Domat/Ems (7013) - 18 Angebote - RealAdvisor",
-      "url": "https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung",
-      "period": "Current rental/accommodation listing result for domat-ems; verify the exact unit from captured page text.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Domat%2FEms%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result",
-      "sourceId": "src-94a6ab1796c946e1",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-03T07:37:29.373Z",
-      "finalUrl": "https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung",
-      "captureReason": null,
-      "capturedAt": "2026-12-03T07:37:29.373Z"
-    },
-    {
-      "recordId": "src-f2b799cd326f42f7",
-      "locality": "felsberg",
-      "family": "rental_portals",
-      "title": "Wohnung mieten in Felsberg (7012) - 4 Angebote - RealAdvisor",
-      "url": "https://realadvisor.ch/de/mieten/7012-felsberg/wohnung",
-      "period": "Current rental/accommodation listing result for felsberg; verify the exact unit from captured page text.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Felsberg%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result",
-      "sourceId": "src-954b926d7b022ac1",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-03T07:37:34.444Z",
-      "finalUrl": "https://realadvisor.ch/de/mieten/7012-felsberg/wohnung",
-      "captureReason": null,
-      "capturedAt": "2026-12-03T07:37:34.444Z"
-    },
-    {
-      "recordId": "src-d2bf099821941b74",
-      "locality": "haldenstein",
-      "family": "rental_portals",
-      "title": "Wohnung mieten in Haldenstein (7023) - RealAdvisor",
-      "url": "https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung",
-      "period": "Current rental/accommodation listing result for haldenstein; verify the exact unit from captured page text.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Haldenstein%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result",
-      "sourceId": "src-ca57667c0a395975",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-03T07:37:38.692Z",
-      "finalUrl": "https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung",
-      "captureReason": null,
-      "capturedAt": "2026-12-03T07:37:38.692Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15249,8 +15192,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-03T07:37:38.692Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-03T07:35:22.456Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -15339,22 +15282,21 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:37:22.342Z",
+      "lastProbedAt": "2026-12-03T06:11:22.511Z",
       "leadsAdded": 30,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
-      "lastStatus": "probed_no_candidates",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches",
-        "public_property_search": "no_results"
+        "openalex": "no_local_matches"
       },
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:30:19.098Z"
@@ -15371,22 +15313,21 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:37:22.342Z",
+      "lastProbedAt": "2026-12-03T06:18:35.345Z",
       "leadsAdded": 30,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
-      "lastStatus": "probed_no_candidates",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_results",
-        "public_property_search": "no_results"
+        "openalex": "no_results"
       },
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:32:10.386Z"
@@ -15403,22 +15344,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:37:22.342Z",
-      "leadsAdded": 34,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
+      "lastProbedAt": "2026-12-03T06:22:58.141Z",
+      "leadsAdded": 33,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "e_periodica": "http_404",
+        "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches",
-        "public_property_search": "leads_added"
+        "openalex": "no_local_matches"
       },
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "lastErrorProviders": [
+        [
+          "e_periodica",
+          "http_404"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:35:37.994Z"
@@ -15435,22 +15380,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:37:22.342Z",
-      "leadsAdded": 25,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
+      "lastProbedAt": "2026-12-02T21:25:10.395Z",
+      "leadsAdded": 24,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches",
-        "public_property_search": "leads_added"
+        "openalex": "http_429"
       },
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastErrorProviders": [
+        [
+          "openalex",
+          "http_429"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:42:14.534Z"
@@ -15467,22 +15416,26 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:37:22.342Z",
-      "leadsAdded": 25,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
+      "lastProbedAt": "2026-12-02T21:27:07.427Z",
+      "leadsAdded": 24,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "e_periodica": "leads_added",
+        "swisscollections": "leads_added",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches",
-        "public_property_search": "leads_added"
+        "openalex": "http_429"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastErrorProviders": [
+        [
+          "openalex",
+          "http_429"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:45:12.846Z"
@@ -16749,7 +16702,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "haldenstein",
-  "lastDiscoveryAt": "2026-12-03T07:37:22.342Z",
+  "discoveryCursorLocality": "araschgen",
+  "lastDiscoveryAt": "2026-12-03T07:34:34.184Z",
   "propertyProcessingCursorLocality": "malans"
 }
