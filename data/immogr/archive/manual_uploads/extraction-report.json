@@ -1,0 +1,78 @@
+{
+  "destination": "data/immogr/archive/manual_uploads",
+  "archives": [
+    {
+      "archive": "data.sqlite.zip",
+      "destination": "data/immogr/archive/manual_uploads/data.sqlite",
+      "files": 1,
+      "expanded_bytes": 69574656,
+      "members": [
+        {
+          "path": "data/immogr/archive/manual_uploads/data.sqlite/data.sqlite",
+          "bytes": 69574656
+        }
+      ]
+    },
+    {
+      "archive": "buildings.geojson.zip",
+      "destination": "data/immogr/archive/manual_uploads/buildings.geojson",
+      "files": 1,
+      "expanded_bytes": 112082402,
+      "members": [
+        {
+          "path": "data/immogr/archive/manual_uploads/buildings.geojson/buildings.geojson",
+          "bytes": 112082402
+        }
+      ]
+    },
+    {
+      "archive": "other.zip",
+      "destination": "data/immogr/archive/manual_uploads/other",
+      "files": 10,
+      "expanded_bytes": 88715449,
+      "members": [
+        {
+          "path": "data/immogr/archive/manual_uploads/other/entrances.geojson",
+          "bytes": 30545368
+        },
+        {
+          "path": "data/immogr/archive/manual_uploads/other/gebaeude_batiment_edificio.csv",
+          "bytes": 27227723
+        },
+        {
+          "path": "data/immogr/archive/manual_uploads/other/gebaeude-batiment-edificio_specifications.pdf",
+          "bytes": 272038
+        },
+        {
+          "path": "data/immogr/archive/manual_uploads/other/readme.pdf",
+          "bytes": 117202
+        },
+        {
+          "path": "data/immogr/archive/manual_uploads/other/wohnung_logement_abitazione.csv",
+          "bytes": 11841274
+        },
+        {
+          "path": "data/immogr/archive/manual_uploads/other/wohnung-logement-abitazione_specifications.pdf",
+          "bytes": 222152
+        },
+        {
+          "path": "data/immogr/archive/manual_uploads/other/kodes_codes_codici.csv",
+          "bytes": 59030
+        },
+        {
+          "path": "data/immogr/archive/manual_uploads/other/eingang-entree-entrata_specifications.pdf",
+          "bytes": 219724
+        },
+        {
+          "path": "data/immogr/archive/manual_uploads/other/eingang_entree_entrata.csv",
+          "bytes": 18091319
+        },
+        {
+          "path": "data/immogr/archive/manual_uploads/other/license.pdf",
+          "bytes": 119619
+        }
+      ]
+    }
+  ],
+  "errors": []
+}
