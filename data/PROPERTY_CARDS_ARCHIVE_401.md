@@ -168,13 +168,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 30 m² · Building area: 574 m² (not dwelling area) · Building category: Gebäude ohne Wohnnutzung · Building class: Landwirtschaftliche Betriebsgebäude · LV95 entrance coordinates: 2752245.984, 1176387.281
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Blaues Kreuz Chur Graubünden — agency
+- **Public contacts:** phone: +41 81 252 43 41: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@blaueskreuz-gr.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T08:05:18.583Z
+- **Last checked:** 2026-12-03T16:10:00Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung)
+- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung); [Blaues Kreuz Chur Graubünden — official public contact details](https://gr.blaueskreuz.ch/kontakt)
 
 ---
 
@@ -280,13 +280,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 392 m² · Building area: 574 m² (not dwelling area) · Building category: Gebäude ohne Wohnnutzung · Building class: Landwirtschaftliche Betriebsgebäude · LV95 entrance coordinates: 2752245.984, 1176387.281
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Blaues Kreuz Chur Graubünden — agency
+- **Public contacts:** phone: +41 81 252 43 41: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@blaueskreuz-gr.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T08:05:18.583Z
+- **Last checked:** 2026-12-03T16:10:00Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung)
+- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung); [Blaues Kreuz Chur Graubünden — official public contact details](https://gr.blaueskreuz.ch/kontakt)
 
 ---
 
@@ -6216,13 +6216,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761964.238, 1200363.516
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** RE/MAX Immobilien in Zizers — agency
+- **Public contacts:** phone: +41 81 300 07 54: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: zizers@remax.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T08:05:13.594Z
+- **Last checked:** 2026-12-03T16:10:00Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung)
+- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [RE/MAX Immobilien in Zizers — official public contact details](https://www.remax.ch/de/immobilienbueros)
 
 ---
 
@@ -6312,13 +6312,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 36 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761964.238, 1200363.516
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** RE/MAX Immobilien in Zizers — agency
+- **Public contacts:** phone: +41 81 300 07 54: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: zizers@remax.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T08:05:13.594Z
+- **Last checked:** 2026-12-03T16:10:00Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung)
+- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [RE/MAX Immobilien in Zizers — official public contact details](https://www.remax.ch/de/immobilienbueros)
 
 ---
 

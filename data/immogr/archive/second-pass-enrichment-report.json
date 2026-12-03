@@ -1,6 +1,6 @@
 {
   "pass": 2,
-  "generatedAt": "2026-12-03T16:08:28Z",
+  "generatedAt": "2026-12-03T16:09:57Z",
   "engine": "second-pass-2.7",
   "localities": 45,
   "cards": 401,
@@ -12,17 +12,17 @@
   "gwrExact": 138,
   "gwrReviewMatches": 0,
   "cardsStillSparse": 169,
-  "fieldSuggestions": 784,
+  "fieldSuggestions": 882,
   "errors": [],
-  "cardsWithReviewFlag": 141,
-  "cardsWithFieldEvidence": 141,
-  "fieldsMarkedForConfirmation": 784,
+  "cardsWithReviewFlag": 151,
+  "cardsWithFieldEvidence": 151,
+  "fieldsMarkedForConfirmation": 882,
   "cardsWithGwr": 138,
   "cardsWithExactGwr": 125,
   "cardsWithApproximateGwr": 13,
-  "cardsMissingAddress": 217,
+  "cardsMissingAddress": 215,
   "cardsMissingRooms": 207,
   "cardsMissingArea": 225,
-  "cardsMissingRoles": 368,
-  "cardsMissingContacts": 364
+  "cardsMissingRoles": 320,
+  "cardsMissingContacts": 316
 }\n
