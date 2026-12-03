@@ -35,10 +35,12 @@ test('does not merge separate apartments at the same building address',()=>{
 test('filters non-residential objects',()=>{
  const rows=canonicalizeResidentialProperties([
   property('flat'),
+  property('inferred',{unitType:'unknown',displayName:'Wohnung Bahnhofstrasse 2'}),
   property('lift',{displayName:'Liftzugang zum Studio',unitType:'other',address:null,rooms:null,areaSqm:392}),
   property('hotel',{displayName:'Hotelzimmer mit Balkon',unitType:'other',address:null})
  ]);
- assert.deepEqual(rows.map(x=>x.propertyId),['flat']);
+ assert.deepEqual(rows.map(x=>x.propertyId),['flat','inferred']);
+ assert.equal(rows.find(x=>x.propertyId==='inferred').unitType,'apartment');
 });
 
 test('imports legacy cards only when a residential unit is identifiable and extracts public contacts',()=>{
