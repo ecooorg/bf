@@ -16986,19 +16986,6 @@
       "capturedAt": "2026-12-03T11:58:03.009Z"
     },
     {
-      "recordId": "src-2f641838d69b5fb5",
-      "sourceId": "src-2f641838d69b5fb5",
-      "locality": "pratval",
-      "family": "rental_portals",
-      "title": "Gstaad",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/gstaad",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Pratval | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/pratval/"
-    },
-    {
       "recordId": "src-7964286930eea422",
       "sourceId": "src-7964286930eea422",
       "locality": "pratval",
@@ -17414,8 +17401,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "parpan",
-  "lastCollectionAt": "2026-12-03T17:43:57.647Z",
+  "collectionCursorLocality": "pratval",
+  "lastCollectionAt": "2026-12-03T17:44:03.748Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
