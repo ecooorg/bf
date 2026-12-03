@@ -5,3 +5,8 @@
 The per-locality archives under `../archive/<locality>/properties.jsonl` are retained as ingestion staging and provenance inputs. `../saved-cards.json` is read only during the legacy migration/build and is not served to users or tools as a parallel register.
 
 Do not hand-edit generated `properties.jsonl`. Change source records or canonicalization rules, run the registry builder, inspect `manifest.json`, and commit both generated files.
+
+
+## Excluded records
+
+`excluded-properties.jsonl` preserves records removed from the runtime residential registry when the available evidence identifies a whole accommodation complex, hotel, or non-residential collective building rather than an independent dwelling. These records remain available for audit and are not served as property cards.
