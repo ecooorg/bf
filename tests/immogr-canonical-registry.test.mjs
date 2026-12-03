@@ -40,6 +40,14 @@ test('does not merge separate dwellings based on agency pages, building EGID or 
  ]);
  assert.equal(rows.length,2);
 });
+test('does not treat a locality rental search page as one property listing',()=>{
+ const searchUrl='https://realadvisor.example/de/mieten/7206-igis/wohnung';
+ const rows=canonicalizeResidentialProperties([
+  property('a',{address:'Stationsstrasse 12, 7206 Igis',evidence:[{url:searchUrl}]}),
+  property('b',{address:'Bahnhofstrasse 3, 7206 Igis',evidence:[{url:searchUrl}]})
+ ]);
+ assert.equal(rows.length,2);
+});
 test('does not merge same-address same-size apartments without a unit identifier',()=>{
  const rows=canonicalizeResidentialProperties([
   property('a',{displayName:'4.5 Zimmer Wohnung Stationsstrasse 12'}),
