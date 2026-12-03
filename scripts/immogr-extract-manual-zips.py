@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Extract each supplied ImmoGR ZIP into a persistent subdirectory of manual_uploads."""
+# The workflow commits these expanded files back into the repository.
 from pathlib import Path, PurePosixPath
 import json, zipfile
 
