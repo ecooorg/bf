@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Second-pass ImmoGR enrichment. Adds explicit evidence-derived suggestions and review flags."""
 from __future__ import annotations
-import json, re, unicodedata
+import csv, json, re, unicodedata
 from pathlib import Path
 from difflib import SequenceMatcher
 from datetime import datetime, timezone
@@ -10,6 +10,15 @@ ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "data/immogr/archive"
 INDEX = json.loads((ARCHIVE / "locality-index.json").read_text(encoding="utf-8"))
 NOW = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+CODE_LABELS = {}
+code_file = ARCHIVE/"manual_uploads"/"other"/"kodes_codes_codici.csv"
+if code_file.exists():
+    with code_file.open("r",encoding="utf-8-sig",newline="") as handle:
+        for row in csv.DictReader(handle,delimiter="\t"):
+            key=(str(row.get("CMERKM") or ""),str(row.get("CECODID") or ""))
+            label=str(row.get("CODTXTLD") or "").strip()
+            if all(key) and label: CODE_LABELS[key]=label
+
 REPORT = {"pass": 2, "generatedAt": NOW, "engine": "second-pass-2.4", "localities": 0, "cards": 0, "cardsChanged": 0,
           "addressSuggestions": 0, "roomsFilled": 0, "areaFilled": 0,
           "rentSuggestions": 0, "gwrExact": 0, "gwrReviewMatches": 0,
@@ -173,10 +182,30 @@ for target in INDEX.get("targets",[]):
             card.setdefault("reviewFlags",[])
             if "требует подтверждение" not in card["reviewFlags"]: card["reviewFlags"].append("требует подтверждение")
             REPORT["gwrReviewMatches"] += 1
-        if card.get("officialGwr") and card["officialGwr"].get("reviewStatus")=="requires_confirmation":
-            b=card["officialGwr"].get("building") or {}
+        if card.get("officialGwr"):
+            gwr_card=card["officialGwr"]
+            b=gwr_card.get("building") or {}
+            src=gwr_card.get("source") or {}
+            # Translate official GWR code values using the supplied BFS multilingual code table.
+            for field, code_field in [("buildingCategoryText","category"),("buildingClassText","class")]:
+                raw=b.get(code_field)
+                label=CODE_LABELS.get((("GKAT" if code_field=="category" else "GKLAS"),str(raw or "")))
+                set_suggestion(card,field,label,src,"high","Официальная расшифровка кода GWR из приложенной таблицы кодов; относится к зданию.")
             for key,value in [("buildingYear",b.get("yearOfConstruction")),("buildingAreaSqm",b.get("areaM2")),("buildingFloors",b.get("floors"))]:
-                set_suggestion(card,key,value,card["officialGwr"].get("source"),"medium","Характеристика здания из GWR; не считать характеристикой отдельной квартиры.")
+                set_suggestion(card,key,value,src,"medium","Характеристика здания из GWR; не считать характеристикой отдельной квартиры.")
+            # Dwelling facts are transferred only when GWR provides one unambiguous dwelling.
+            dw=gwr_card.get("dwelling") or {}
+            if int(gwr_card.get("dwellingCount") or 0)==1:
+                if card.get("rooms") in (None,""):
+                    set_suggestion(card,"rooms",dw.get("rooms"),src,"medium","Единственная квартира в записи GWR для данного входа; подтвердить соответствие арендуемому объекту.")
+                if card.get("areaSqm") in (None,""):
+                    set_suggestion(card,"areaSqm",dw.get("areaM2"),src,"medium","Площадь единственной квартиры из GWR; подтвердить соответствие арендуемому объекту.")
+                floor_code=dw.get("floor")
+                floor_label=CODE_LABELS.get(("WSTWK",str(floor_code or "")))
+                set_suggestion(card,"dwellingFloorText",floor_label,src,"medium","Этаж по коду GWR; подтвердить соответствие арендуемой квартире.")
+                status_code=dw.get("status")
+                status_label=CODE_LABELS.get(("WSTAT",str(status_code or "")))
+                set_suggestion(card,"dwellingStatusText",status_label,src,"medium","Статус квартиры по реестру GWR; проверить актуальность.")
         if not card.get("address") and not card.get("rooms") and not card.get("areaSqm") and not card.get("roles") and not card.get("contacts"):
             REPORT["cardsStillSparse"] += 1
         after=json.dumps(card,ensure_ascii=False,sort_keys=True)
