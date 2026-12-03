@@ -74,6 +74,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
   <p style={rowStyle}><strong>Property address:</strong> {model.address?<Value>{model.address}</Value>:<Missing>Not recorded</Missing>}</p>
   <p style={rowStyle}><strong>Property type and characteristics:</strong> {model.characteristics.length?<Value>{model.characteristics.join(' · ')}</Value>:<Missing>Not recorded</Missing>}</p>
   <p style={rowStyle}><strong>Owner / landlord:</strong> {model.ownerOrLandlord.length?<Value>{model.ownerOrLandlord.join('; ')}</Value>:<Missing>Not established by the available evidence</Missing>}</p>
+  <p style={rowStyle}><strong>Owner / landlord postal address:</strong> {model.ownerPostalAddresses.length?<Value>{model.ownerPostalAddresses.map(item=>item.name+': '+item.address).join('; ')}</Value>:<Missing>Not recorded</Missing>}</p>
   <p style={rowStyle}><strong>Other parties:</strong> {model.otherParties.length?<Value>{model.otherParties.map((item,index)=><span key={item.name+item.role}>{index?'; ':''}{item.name} ({item.role}){item.postalAddress?' — postal address: '+item.postalAddress:''}</span>)}</Value>:<Missing>Not recorded</Missing>}</p>
   <p style={rowStyle}><strong>Public contact details:</strong> {renderContacts('phone','Phone')}; {renderContacts('email','Email')}; {renderContacts('website','Website')}; {renderContacts('form','Contact form')}</p>
   <p style={rowStyle}><strong>Price / rate:</strong> {model.price?<Value>{model.price}</Value>:<Missing>Not recorded</Missing>}</p>
