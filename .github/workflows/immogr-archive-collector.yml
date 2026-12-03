@@ -6,6 +6,8 @@ on:
     paths:
       - 'scripts/immogr-archive-collect.mjs'
       - 'server/immogr/archive-collector.ts'
+      - 'scripts/immogr-contact-audit.mjs'
+      - 'tests/immogr-archive-collector.test.mjs'
   schedule:
     - cron: '*/5 * * * *'
 
