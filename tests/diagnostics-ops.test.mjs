@@ -143,6 +143,20 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.ok(source.includes("'server/immogr/**'"));
       assert.ok(source.includes("'tests/immogr-archive-collector.test.mjs'"));
       assert.doesNotMatch(source, /SERPER_API_KEY|GEMINI_API_KEY|\/api\/immogr\/search/);
+    } else if (name === 'immogr-self-test.yml') {
+      assert.deepEqual(events, ['workflow_dispatch', 'push', 'schedule']);
+      assert.ok(source.includes("'server/immogr/**'"));
+      assert.ok(source.includes("'tests/immogr-archive-collector.test.mjs'"));
+    } else if (name === 'immogr-archive-collector.yml') {
+      assert.deepEqual(events, ['workflow_dispatch', 'schedule']);
+      assert.ok(source.includes("'*/5 * * * *'"));
+      assert.match(source, /contents: write/);
+      assert.match(source, /github\.token/);
+    } else if (name === 'immogr-archive-processing.yml') {
+      assert.deepEqual(events, ['workflow_dispatch', 'schedule']);
+      assert.ok(source.includes("'*/10 * * * *'"));
+      assert.match(source, /contents: write/);
+      assert.match(source, /github\.token/);
     } else assert.deepEqual(events, ['workflow_dispatch'], name + ' must remain manual-only');
   }
 });

@@ -6,6 +6,10 @@ on:
     paths:
       - 'server/immogr/**'
       - 'tests/immogr-archive-collector.test.mjs'
+      - 'scripts/immogr-archive-collect.mjs'
+      - 'scripts/immogr-archive-process.mjs'
+      - '.github/workflows/immogr-archive-collector.yml'
+      - '.github/workflows/immogr-archive-processing.yml'
       - 'src/ImmoGR.tsx'
       - 'package.json'
       - 'package-lock.json'

@@ -1,0 +1,33 @@
+name: ImmoGR scheduled archive collection
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: immogr-archive-collection
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Capture up to two pending public archive sources
+        env:
+          IMMOGR_GITHUB_TOKEN: ${{ github.token }}
+          IMMOGR_GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node --import tsx scripts/immogr-archive-collect.mjs
