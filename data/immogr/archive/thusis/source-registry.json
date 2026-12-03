@@ -131,6 +131,18 @@
       "lastCheckedAt": "2026-12-02T23:41:20.547Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a084c6ad7a643779",
+      "localityId": "thusis",
+      "name": "Ferienwohnungen in Thusis | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/thusis/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:01:11.828Z",
+      "lastCheckedAt": "2026-12-03T08:01:11.828Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
