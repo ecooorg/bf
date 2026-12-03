@@ -525,7 +525,7 @@ export function isAccommodationCatalogueRecordTitle(title:string):boolean {
 
 const PUBLIC_PROPERTY_PORTAL_DOMAINS=[
   'homegate.ch','immoscout24.ch','comparis.ch','home.ch','newhome.ch','flatfox.ch',
-  'immomax.ch','realadvisor.ch','graubuenden.ch','churtourismus.ch','myswitzerland.com',
+  'immomax.ch','realadvisor.ch','graubuenden.ch','churtourismus.ch','myswitzerland.com','flimslaax.com','flimslaaxfalera.com','lenzerheide.swiss','lenzerheide.com',
   'ferienwohnung-valbella.ch','casa-valbella.ch','ferienwohnungen-parpan.ch'
 ];
 function decodePublicPropertySearchText(value:string):string {
@@ -570,14 +570,39 @@ export function parsePublicPropertySearchResults(html:string,queryUrl:string,loc
 async function fetchPublicPropertySearchBatch(locality:any,knownUrls:Set<string>):Promise<{leads:Lead[];status:string;queryUrl:string}> {
   const query=locality.canonicalName+' Graubünden Wohnung mieten Ferienwohnung Unterkunft';
   const queryUrl='https://html.duckduckgo.com/html/?q='+encodeURIComponent(query);
+  const leads:Lead[]=[];const seen=new Set(knownUrls);
+  // Deterministic Switzerland Tourism catalogue URL: do not depend on a search engine
+  // returning a result for every small municipality. This is the same live rental feed
+  // that already yielded 32 individually named Lenzerheide property records.
+  const portalUrl='https://chalet.myswitzerland.com/ferienwohnung/'+locality.id+'/';
+  if(!seen.has(portalUrl)){
+    leads.push({recordId:stableArchiveId(locality.id+'|'+portalUrl),locality:locality.id,family:'rental_portals',
+      title:'Ferienwohnungen in '+locality.canonicalName+' | Schweiz Tourismus',url:portalUrl,
+      period:'Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.',
+      discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',
+      discoveredFrom:'deterministic_switzerland_tourism_locality_catalogue',sourceType:'public_property_portal_seed'} as Lead);
+    seen.add(portalUrl);
+  }
+  if(locality.id==='flims'){
+    const flimsUrl='https://shop.flimslaax.com/FlimsLaax/ukv?lang=de';
+    if(!seen.has(flimsUrl)){
+      leads.push({recordId:stableArchiveId(locality.id+'|'+flimsUrl),locality:locality.id,family:'rental_portals',
+        title:'Flims Laax Falera — offizielles Unterkunftsverzeichnis',url:flimsUrl,
+        period:'Official Flims Laax Falera accommodation catalogue; only entries explicitly associated with Flims are retained.',
+        discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',
+        discoveredFrom:'deterministic_official_flims_tourism_catalogue',sourceType:'official_tourism_catalogue_seed'} as Lead);
+      seen.add(flimsUrl);
+    }
+  }
   try{
     const response=await fetch(queryUrl,{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public property listing discovery)','Accept':'text/html,application/xhtml+xml','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'},signal:AbortSignal.timeout(10000),redirect:'follow'});
-    if(!response.ok)return {leads:[],status:'http_'+response.status,queryUrl};
-    if(new URL(response.url).hostname!=='html.duckduckgo.com')return {leads:[],status:'redirect_outside_search',queryUrl};
-    const html=await response.text();if(Buffer.byteLength(html,'utf8')>5_000_000)return {leads:[],status:'response_too_large',queryUrl};
-    const leads=parsePublicPropertySearchResults(html,queryUrl,locality.id,[...knownUrls]);
+    if(!response.ok)return {leads,status:'search_http_'+response.status,queryUrl};
+    if(new URL(response.url).hostname!=='html.duckduckgo.com')return {leads,status:'search_redirect_outside_search',queryUrl};
+    const html=await response.text();if(Buffer.byteLength(html,'utf8')>5_000_000)return {leads,status:'search_response_too_large',queryUrl};
+    const discovered=parsePublicPropertySearchResults(html,queryUrl,locality.id,[...seen]);
+    leads.push(...discovered);
     return {leads,status:leads.length?'leads_added':'no_results',queryUrl};
-  }catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100),queryUrl};}
+  }catch(error){return {leads,status:'seed_only:'+String((error as Error)?.message||error).slice(0,80),queryUrl};}
 }
 
 async function fetchCatalogueLeadBatch(locality:any,provider:'e_periodica'|'swisscollections',page:number,known:Set<string>):Promise<{leads:any[];status:string;nextPage:number;queryUrl:string}>{
@@ -719,7 +744,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 21;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 22;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
