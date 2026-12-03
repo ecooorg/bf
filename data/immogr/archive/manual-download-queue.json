@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:48:13.423Z",
-  "totalManualReview": 100,
+  "generatedAt": "2026-12-03T11:48:17.642Z",
+  "totalManualReview": 101,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 43,
-  "manualActionRequiredCandidates": 8,
+  "manualActionRequiredCandidates": 9,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -573,6 +573,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
       "attempts": 1,
       "lastAttemptAt": "2026-12-03T10:52:13.717Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "domleschg",
+      "title": "Ferienwohnung im Domleschg, Paspels",
+      "url": "https://chalet.myswitzerland.com/holiday-rentals/paspels/ferienwohnung-im-domleschg-1ad51e1d08ce4ec98d6f98418de791d4/",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T11:48:17.642Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
