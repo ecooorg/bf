@@ -227,6 +227,18 @@
       "lastCheckedAt": "2026-12-03T11:57:26.294Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-73857fa7997c28fe",
+      "localityId": "laax",
+      "name": "Locarno",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/locarno",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:32.354Z",
+      "lastCheckedAt": "2026-12-03T11:57:32.354Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
