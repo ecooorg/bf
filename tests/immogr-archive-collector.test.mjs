@@ -676,3 +676,10 @@ test('generated archive candidates require locality-linked residential evidence 
  const valid={displayName:'Ferienwohnung Steinbachhaus',unitType:'apartment',address:'Steinbach 1, Praden',extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:'current_tourism_catalogues'},evidence:[{title:'Tschiertschen Unterkünfte',url:'https://shop.churtourismus.ch/Tschiertschen/ukv',quote:'Ferienwohnung Steinbachhaus — Praden — Steinbach 1'}]};
  assert.equal(isValidCurrentTourismPropertyRecord(valid,'praden'),true);
 });
+
+
+test('new in-memory candidates are validated as parser-generated before insertion',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.match(collector,/isValidCurrentTourismPropertyRecord\(\{\.\.\.candidate,extraction:\{\.\.\.\(candidate\.extraction\|\|\{\}\),method:'scheduled_archive_catalogue_parser'\}\},locality\.id\)\)continue/);
+});
