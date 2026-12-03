@@ -133,8 +133,14 @@ test('manual-download queue exposes actionable URLs without mislabeling unavaila
   {locality:'chur',title:'Missing page',url:'https://example.org/missing',family:'public_documents_and_maps',fullCaptureStatus:'manual_review',lastError:'SOURCE_HTTP_404'}
  ],'2026-12-03T00:00:00.000Z'));
  assert.equal(queue.totalManualReview,3);
- assert.equal(queue.manualDownloadCandidates,2);
- assert.deepEqual(queue.manualReviewItems.filter(row=>row.manualDownloadRequired).map(row=>row.url),['https://example.org/blocked','https://example.org/ocr.pdf']);
+ assert.equal(queue.manualDownloadCandidates,1);
+ assert.equal(queue.manualAccessCheckCandidates,1);
+ const blocked=queue.manualReviewItems.find(row=>row.url==='https://example.org/blocked');
+ const ocr=queue.manualReviewItems.find(row=>row.url==='https://example.org/ocr.pdf');
+ assert.equal(blocked.manualDownloadRequired,false);
+ assert.equal(blocked.manualAccessCheckRequired,true);
+ assert.equal(ocr.manualDownloadRequired,true);
+ assert.equal(ocr.manualAccessCheckRequired,false);
 });
 
 test('archive collector prioritizes localities according to the locality profile',()=>{
