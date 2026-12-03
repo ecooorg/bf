@@ -785,7 +785,8 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       // A regional catalogue title may mention several villages (e.g. Flims-Laax-Falera).
       // Accept a listing only when its own nearby block names this locality, unless the
       // source URL itself is a locality-specific page such as /ferienwohnung/flims/.
-      if(!hasLocalitySignal(locality.id,contextLines.join(' '))&&!hasLocalitySignal(locality.id,String(doc.url||'')))continue;
+      const localityContext=lines.slice(contextStart,lineIndex+1).join(' ');
+      if(!hasLocalitySignal(locality.id,localityContext)&&!hasLocalitySignal(locality.id,String(doc.url||'')))continue;
       const postalMatches=[...contextLines.join(' ').matchAll(/\b\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß/-]+/g)];
       const localPostalMatch=postalMatches.find((match:any)=>{
         const town=String(match[0]||'');const inferred=inferLocalityFromText(town);
