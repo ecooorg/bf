@@ -16175,15 +16175,15 @@
       "url": "https://www.flimslaax.com/uebernachten",
       "period": "Current rental/accommodation listing result for laax; verify the exact unit from captured page text.",
       "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Laax%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
       "sourceType": "public_property_portal_search_result",
-      "attempts": 2,
-      "lastAttemptAt": "2026-12-03T09:32:30.939Z",
+      "attempts": 3,
+      "lastAttemptAt": "2026-12-03T11:56:52.359Z",
       "lastError": "SOURCE_HTTP_429",
-      "nextAttemptAt": "2026-12-03T09:42:31.088Z",
-      "failureClass": "transient"
+      "failureClass": "transient",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_429"
     },
     {
       "recordId": "src-ee733878eff59115",
@@ -17089,7 +17089,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-03T11:56:45.441Z",
+  "lastCollectionAt": "2026-12-03T11:56:52.359Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
