@@ -16552,11 +16552,17 @@
       "title": "Internet Archive record for Says: 'BradCast' 3/22/2019 (Guest: Kim Zetter of MotherBoard and New York Times)",
       "url": "https://archive.org/details/g3stajrxpmmhudx3lu1of8ghregbp8nwnyafp6kw",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-a7144b82e9fa5bbf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T10:22:56.614Z",
+      "finalUrl": "https://archive.org/details/g3stajrxpmmhudx3lu1of8ghregbp8nwnyafp6kw",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T10:22:56.614Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -16585,7 +16591,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T10:22:32.463Z",
+  "lastCollectionAt": "2026-12-03T10:22:56.614Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
