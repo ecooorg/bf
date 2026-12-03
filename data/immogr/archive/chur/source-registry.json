@@ -2639,6 +2639,18 @@
       "lastCheckedAt": "2026-12-03T18:22:46.533Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-671a8ed5a6ab648a",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: lomegvisual # 065 \"histoire d\"",
+      "canonicalUrl": "https://archive.org/details/Moiandbk-lomegvisual065536-7",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T18:22:54.833Z",
+      "lastCheckedAt": "2026-12-03T18:22:54.833Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
