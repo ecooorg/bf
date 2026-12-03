@@ -167,6 +167,18 @@
       "lastCheckedAt": "2026-12-03T11:53:37.287Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-74abb3351b1435e8",
+      "localityId": "flims",
+      "name": "Luzern",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/luzern",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:42.507Z",
+      "lastCheckedAt": "2026-12-03T11:53:42.507Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
