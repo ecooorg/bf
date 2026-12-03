@@ -1,3 +1,19 @@
+## 2026-12-03 — P133.3 — ImmoGR data quality remediation
+
+### Change record
+
+Correct source-backed ImmoGR address, room-count and listing-title errors; remove building-footprint values incorrectly represented as dwelling area; and exclude four records that identify hotels, collective accommodation or resort complexes rather than independent dwellings. Preserve all excluded records and the pre-remediation 549-card registry. The 96-candidate contact audit found one already-recorded public phone and no additional archive-backed owner or landlord contacts.
+
+### Technical record
+
+- **BACKUP:** `data/immogr/backups/properties-2026-12-03-pre-remediation-549.jsonl`, 549 records; commit `a647c30e1a48727d269dabce2807b7f03341f793`.
+- **DATA:** Runtime registry reduced from 549 to 545; four excluded records preserved in `data/immogr/registry/excluded-properties.jsonl`. Normalized 40 addresses, cleared 25 building-area misreads, cleared 2 price-as-address fields, and corrected 8 source-backed field mismatches.
+- **CONTACTS:** 96 candidates checked across 15 localities and 420 archived documents; one existing public phone retained, 95 cards still lack contact data, zero additional contacts added, zero confirmed owners.
+- **DUPLICATES:** 16 exact card-field-match groups reproduced versus 18 claimed in the supplied audit; no merges performed because the required dwelling-identity evidence was not established. All 16 groups flagged for review.
+- **REPORT / EXPORT:** Contact and remediation report saved at `data/immogr/reports/remediation-2026-12-03.md`; canonical Markdown export regenerated from the updated registry (545 cards).
+- **VERSION:** version 133, patch 133.3; package lock metadata synchronized.
+- **VERIFICATION:** JSONL parsing, unique record IDs and registry/export count verified. CI and Render deployment verification pending.
+
 ## 2026-12-03 — P133.2 — import owner-supplied rental candidates
 
 ### Change record
