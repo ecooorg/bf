@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:44:53.812Z",
-  "totalManualReview": 111,
+  "generatedAt": "2026-12-03T17:45:17.917Z",
+  "totalManualReview": 112,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 43,
-  "manualActionRequiredCandidates": 19,
+  "manualActionRequiredCandidates": 20,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1096,6 +1096,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "pratval",
+      "title": "Aletsch Arena",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/aletsch-arena",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T17:45:17.917Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
