@@ -14757,19 +14757,6 @@
       "capturedAt": "2026-12-03T06:56:35.919Z"
     },
     {
-      "recordId": "src-e1e0a8b64b577398",
-      "locality": "flasch",
-      "family": "rental_portals",
-      "title": "- Wohnung mieten in Fläsch - newhome.ch",
-      "url": "https://www.newhome.ch/de/mieten/suchen/wohnung/ort-flaesch/liste",
-      "period": "Current rental/accommodation listing result for flasch; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Fl%C3%A4sch%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
-    },
-    {
       "recordId": "src-4c61f8a9e150a3c2",
       "locality": "flasch",
       "family": "rental_portals",
@@ -14860,8 +14847,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-03T07:05:03.585Z",
+  "collectionCursorLocality": "flasch",
+  "lastCollectionAt": "2026-12-03T07:18:55.137Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
