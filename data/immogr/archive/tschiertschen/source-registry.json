@@ -1136,6 +1136,18 @@
       "lastCheckedAt": "2026-12-03T06:50:27.415Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f64e614e7082550f",
+      "localityId": "tschiertschen",
+      "name": "Ferienwohnungen in Tschiertschen | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/tschiertschen/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:01:24.824Z",
+      "lastCheckedAt": "2026-12-03T08:01:24.824Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:01:18.183Z",
+  "generatedAt": "2026-12-03T08:01:24.824Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -13,8 +13,8 @@
     "tschiertschen": {
       "queue": {
         "total": 127,
-        "pending": 1,
-        "captured": 109,
+        "pending": 0,
+        "captured": 110,
         "metadata_only": 7,
         "manual_review": 10,
         "error": 0,
@@ -166,8 +166,8 @@
           "total": 14
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 0,
+          "pending": 0,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -175,7 +175,7 @@
           "total": 1
         }
       },
-      "documents": 88,
+      "documents": 89,
       "manualDocuments": 2,
       "propertyCandidates": 33,
       "yearCoverage": {

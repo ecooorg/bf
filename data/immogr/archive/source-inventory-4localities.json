@@ -16028,11 +16028,17 @@
       "title": "Ferienwohnungen in Tschiertschen | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/tschiertschen/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-f64e614e7082550f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T08:01:24.824Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/tschiertschen/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T08:01:24.824Z"
     },
     {
       "recordId": "src-51659bef69f15f4f",
@@ -16234,8 +16240,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "valbella",
-  "lastCollectionAt": "2026-12-03T08:01:18.183Z",
+  "collectionCursorLocality": "tschiertschen",
+  "lastCollectionAt": "2026-12-03T08:01:24.824Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
