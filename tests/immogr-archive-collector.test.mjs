@@ -871,3 +871,38 @@ test('locality rental discovery seeds Switzerland Tourism and Flims official cat
  assert.match(collector,/shop\.flimslaax\.com\/FlimsLaax\/ukv\?lang=de/);
  assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 22/);
 });
+
+
+test('real Swiss rental portal captures produce separate locality-scoped cards for each advertised unit',()=>{
+ const text=[
+  'Wohnung mieten in Trimmis - 4 Angebote',
+  'Wohnung mieten in Trimmis',
+  'Kanton Graubünden',
+  'Trimmis',
+  '4 Wohnungen stehen am 3. Dezember 2026 in Trimmis zur Miete.',
+  'Trimmis - 4 Wohnungen zur Miete',
+  '4.5 Zimmer • 100 m² • Wohnung',
+  'Montalinstrass 31, 7203 Trimmis',
+  'Heller offener Wohnbereich',
+  "CHF 2'250",
+  'CHF 270 m² / Jahr',
+  'homegate.ch',
+  '1 Zimmer • 25 m² • Wohnung',
+  'Galbutz 13, 7203 Trimmis',
+  'Frisch renoviert',
+  "CHF 850",
+  'CHF 408 m² / Jahr',
+  'newhome.ch',
+  '4.5 Zimmer • Wohnung',
+  'Rüfiwisweg 4A, 7203 Trimmis',
+  'Geräumiger Wohnbereich',
+  "CHF 2'275",
+  'newhome.ch'
+ ].join('\n');
+ const doc={documentId:'realadvisor-trimmis',sourceId:'realadvisor-trimmis',localityId:'trimmis',sourceFamily:'rental_portals',title:'Wohnung mieten in Trimmis - 4 Angebote',url:'https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung',publishedAt:'2026-12-03'};
+ const candidates=extractArchivedRentalCandidates(doc,{id:'trimmis',name:'Trimmis'},text,'2026-12-03T00:00:00.000Z');
+ assert.ok(candidates.length>=2,'expected separate cards for multiple Trimmis listings');
+ assert.ok(candidates.some(item=>String(item.displayName).includes('Montalinstrass 31')));
+ assert.ok(candidates.some(item=>String(item.displayName).includes('Galbutz 13')));
+ for(const item of candidates)assert.equal(isValidCurrentTourismPropertyRecord(item,'trimmis'),true);
+});
