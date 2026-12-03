@@ -381,7 +381,9 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
   }
 
   const phonePattern = /(?:\+|00)\s*\d{1,3}\s*(?:\(0\)\s*)?\d[\d\s()./-]{5,}\d|(?<!\d)0\d{1,3}[\d\s()./-]{5,}\d/g;
+  const phoneLinePattern = /(?:\+|00)\s*\d{1,3}\s*(?:\(0\)\s*)?\d[\d\s()./-]{5,}\d|(?<!\d)0\d{1,3}[\d\s()./-]{5,}\d/i;
   const emailPattern = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi;
+  const scannerDirectness = new Set(['intermediary_contact','direct_host_contact','direct_owner_contact','public_contact_role_unverified']);
   for (const property of properties) {
     const docs = documentsByLocality.get(property.localityId) || [];
     const anchors = [...new Set([
@@ -390,7 +392,6 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
     ].map(value => String(value || '').trim()).filter(value => value.length >= 8))];
     if (!anchors.length || !docs.length) continue;
     const contacts = property.contacts || (property.contacts = []);
-    const existing = new Set(contacts.map(contact => [String(contact.type || '').toLowerCase(), String(contact.value || '').toLowerCase()].join('|')));
     const evidence = property.evidence || (property.evidence = []);
     for (const doc of docs) {
       let fullText = String(doc.extractedText || doc.text || '');
@@ -398,19 +399,31 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
         try { fullText = await readFile(path.join(root, String(doc.textPath)), 'utf8'); } catch {}
       }
       if (!fullText) continue;
+      const validKeys = new Set<string>();
       let matchedContexts = 0;
       for (const anchor of anchors) {
         let pos = 0;
-        while (matchedContexts < 5) {
+        while (matchedContexts < 8) {
           const at = fullText.toLocaleLowerCase('de-CH').indexOf(anchor.toLocaleLowerCase('de-CH'), pos);
           if (at < 0) break;
           const lineStart = fullText.lastIndexOf('\n', Math.max(0, at - 1)) + 1;
-          const previousLineStart = lineStart > 0 ? fullText.lastIndexOf('\n', Math.max(0, lineStart - 2)) + 1 : 0;
-          const previousLine = fullText.slice(previousLineStart, lineStart).trim();
-          const labelledPrefix = /telefon|tel\.?|phone|e-?mail|email|kontakt|ansprechpartner|hausverwaltung|verwaltung|agentur/i.test(previousLine)
-            ? previousLine + '\n' : '';
-          const following = fullText.slice(at + anchor.length, at + anchor.length + 700).split(/\r?\n/).slice(0, 5).join('\n');
-          const context = labelledPrefix + fullText.slice(lineStart, at + anchor.length) + following;
+          const lineEndRaw = fullText.indexOf('\n', at);
+          const lineEnd = lineEndRaw < 0 ? fullText.length : lineEndRaw;
+          const currentLine = fullText.slice(lineStart, lineEnd);
+          const afterLines = fullText.slice(lineEnd + 1).split(/\r?\n/);
+          const nextLine = afterLines[0] || '';
+          const roleLine = /hausverwaltung|liegenschaftsverwaltung|verwaltung|agentur|immobilien|makler|gastgeber|host|vermieter|eigentümer/i.test(nextLine);
+          const isContactLine = (line: string) => /@|https?:\/\/|www\.|telefon|tel\.?|phone|e-?mail|email|kontakt|ansprechpartner/i.test(line) || phoneLinePattern.test(line);
+          let context = currentLine;
+          if (roleLine) {
+            context += '\n' + nextLine;
+            for (const line of afterLines.slice(1,4)) {
+              if (!isContactLine(line)) break;
+              context += '\n' + line;
+            }
+          } else if (isContactLine(nextLine)) {
+            context += '\n' + nextLine;
+          }
           const phones = [...new Set(context.match(phonePattern) || [])];
           const emails = [...new Set(context.match(emailPattern) || [])];
           if (phones.length || emails.length) {
@@ -427,18 +440,20 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
             const source = { url: doc.url || null, title: doc.title || 'Archived locality document', documentId: doc.documentId };
             let added = false;
             for (const value of phones) {
-              const key = ['phone', value.replace(/\s+/g, ' ').trim().toLowerCase()].join('|');
-              if (existing.has(key)) continue;
-              contacts.push({ type:'phone', value:value.replace(/\s+/g, ' ').trim().replace(/[.,;:]+$/, ''),
-                role, directness, source, confidence:'medium', reviewStatus:'requires_confirmation' });
-              existing.add(key); added = true;
+              const normalized = value.replace(/\s+/g, ' ').trim().replace(/[.,;:]+$/, '');
+              const key = ['phone', normalized.toLowerCase()].join('|');
+              validKeys.add(key);
+              if (contacts.some(contact => String(contact.type || '').toLowerCase() === 'phone' && String(contact.value || '').replace(/\s+/g, ' ').trim().replace(/[.,;:]+$/, '').toLowerCase() === normalized.toLowerCase())) continue;
+              contacts.push({ type:'phone', value:normalized, role, directness, source, confidence:'medium', reviewStatus:'requires_confirmation' });
+              added = true;
             }
             for (const value of emails) {
-              const key = ['email', value.toLowerCase()].join('|');
-              if (existing.has(key)) continue;
-              contacts.push({ type:'email', value:value.toLowerCase(), role, directness, source,
-                confidence:'medium', reviewStatus:'requires_confirmation' });
-              existing.add(key); added = true;
+              const normalized = value.toLowerCase();
+              const key = ['email', normalized].join('|');
+              validKeys.add(key);
+              if (contacts.some(contact => String(contact.type || '').toLowerCase() === 'email' && String(contact.value || '').toLowerCase() === normalized)) continue;
+              contacts.push({ type:'email', value:normalized, role, directness, source, confidence:'medium', reviewStatus:'requires_confirmation' });
+              added = true;
             }
             if (added) {
               const alreadyEvidenced = evidence.some(item => item.documentId === doc.documentId || (doc.url && item.url === doc.url));
@@ -454,7 +469,16 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
           }
           pos = at + anchor.length;
         }
-        if (matchedContexts >= 5) break;
+        if (matchedContexts >= 8) break;
+      }
+      // Remove contacts added by the earlier broad-window scanner if the exact entry
+      // context does not support them. Other imported/source-specific contacts stay intact.
+      for (let i=contacts.length-1;i>=0;i--) {
+        const contact=contacts[i];
+        if (contact.source?.documentId !== doc.documentId || contact.confidence !== 'medium' || !scannerDirectness.has(contact.directness)) continue;
+        const type=String(contact.type || '').toLowerCase();
+        const value=String(contact.value || '').replace(/\s+/g,' ').trim().replace(/[.,;:]+$/,'').toLowerCase();
+        if (!validKeys.has([type,value].join('|'))) contacts.splice(i,1);
       }
     }
   }
