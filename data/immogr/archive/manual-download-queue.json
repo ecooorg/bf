@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:46:29.921Z",
-  "totalManualReview": 115,
+  "generatedAt": "2026-12-03T17:46:53.686Z",
+  "totalManualReview": 116,
   "manualDownloadCandidates": 1,
-  "manualAccessCheckCandidates": 43,
-  "manualActionRequiredCandidates": 23,
+  "manualAccessCheckCandidates": 44,
+  "manualActionRequiredCandidates": 24,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1121,6 +1121,19 @@
       "lastAttemptAt": "2026-12-03T17:44:53.812Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "pratval",
+      "title": "Maisonette- und Duplex-Wohnungen mieten in Pratval | ImmoScout24",
+      "url": "https://www.immoscout24.ch/de/wohnung/mieten/ort-pratval?pty=24",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_403",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T17:46:53.686Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": true,
       "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
