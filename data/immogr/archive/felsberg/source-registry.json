@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-03T07:41:04.821Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1088d983723a306e",
+      "localityId": "felsberg",
+      "name": "Ferienwohnungen in Felsberg | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/felsberg/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:05:02.396Z",
+      "lastCheckedAt": "2026-12-03T08:05:02.396Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
