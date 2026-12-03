@@ -37,8 +37,8 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
   for (const label of ['Property address:', 'Owner / landlord:', 'Public contact details:', 'Property type and characteristics:', 'Price / rate:', 'Sources:']) assert.ok(ui.includes(label));
   assert.ok(ui.includes('#0b5394'));
   assert.ok(ui.includes('#cc0000'));
-  assert.ok(ui.includes('card.address'));
-  assert.ok(ui.includes('card.contacts'));
+  assert.ok(ui.includes('model.address'));
+  assert.ok(ui.includes('model.contacts'));
   assert.ok(ui.includes('card.supportingDocuments?.length'));
   assert.ok(!ui.includes('immogr-archive-status') && !ui.includes('immogr-archive-coverage') && !ui.includes('immogr-archive-documents'));
   assert.ok(!ui.includes('source-first-benchmark') && !ui.includes('source-first-diagnostics'));
