@@ -25,6 +25,23 @@ test('merges same residential unit and retains all distinct evidence and contact
  assert.equal(rows[0].aliases.includes('Loft TOP A301 mieten Stationsstrasse 12'),true);
 });
 
+test('unions source provenance for the same public contact across duplicate cards',()=>{
+ const rows=canonicalizeResidentialProperties([
+  property('one',{
+   displayName:'4.5 Zimmer Wohnung TOP A301 Stationsstrasse 12',
+   contacts:[{type:'email',value:'office@agency.test',role:'agency',directness:'listing_contact'}]
+  }),
+  property('two',{
+   displayName:'Wohnung TOP A301 Stationsstrasse 12',
+   evidence:[{sourceId:'two',url:'https://another.test/flat',quote:'TOP A301'}],
+   contacts:[{type:'email',value:'office@agency.test',role:'agency',directness:'listing_contact',source:{url:'https://another.test/flat',title:'Listing'}}]
+  })
+ ]);
+ assert.equal(rows.length,1);
+ assert.equal(rows[0].contacts.length,1);
+ assert.equal(rows[0].contacts[0].sources.length,2);
+ assert.ok(rows[0].contacts[0].sources.some(source=>source.url==='https://another.test/flat'));
+});
 test('does not merge separate apartments at the same building address',()=>{
  const rows=canonicalizeResidentialProperties([
   property('one'),
