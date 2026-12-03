@@ -131,6 +131,18 @@
       "lastCheckedAt": "2026-12-03T11:53:20.193Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4446d00237ed6210",
+      "localityId": "flims",
+      "name": "Wildhaus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/wildhaus",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:25.380Z",
+      "lastCheckedAt": "2026-12-03T11:53:25.380Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
