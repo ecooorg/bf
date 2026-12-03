@@ -62,3 +62,8 @@ Each locality folder under `data/immogr/archive/<locality-id>/` contains a manif
 PropertyDisplayModel is the shared read-only projection for the application card and Markdown export. It is not a replacement for the archive schema and must never mutate or discard provenance. It groups property facts, confirmed owner/landlord attribution, other parties, public contacts, rental history, status, last-check date and source links into one stable presentation contract.
 
 Internal identifiers, aliases, map references, raw role payloads, source/document IDs, parser/extraction metadata, confidence internals, checksums and deduplication keys remain in archive records but are excluded from user-facing exports. Property postal address and party postal address remain separate fields. Owner/landlord display requires explicit role semantics and strong attribution confidence.
+
+
+## Implemented canonical registry projection (2026-12-03)
+
+The runtime property-card store is `data/immogr/registry/properties.jsonl`. It contains one record per evidenced residential unit and is rebuilt by `buildCanonicalRegistryFromCheckout` after scheduled extraction and contact enrichment. Locality archive files are ingestion staging, not runtime query sources. The canonicalizer merges unique evidence, aliases, rental episodes, roles and contact points without losing provenance. It does not merge apartments merely because they share a building address or EGID/EGAID. Legacy saved cards are migration-only input and are included only when a residential unit can be identified; extracted legacy contacts retain source attribution and require confirmation.
