@@ -203,6 +203,18 @@
       "lastCheckedAt": "2026-12-03T11:57:14.505Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-23a25d161d6b4894",
+      "localityId": "laax",
+      "name": "Lenk i.S.",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:20.226Z",
+      "lastCheckedAt": "2026-12-03T11:57:20.226Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
