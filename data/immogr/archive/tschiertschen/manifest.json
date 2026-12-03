@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-02T23:44:32.251Z",
+  "updatedAt": "2026-12-03T06:50:27.415Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -132,8 +132,8 @@
       "label": "swisscollections_bibliographic_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 24,
-      "documentCount": 24
+      "sourceCount": 25,
+      "documentCount": 25
     },
     {
       "id": "openalex_discovery",
@@ -378,8 +378,8 @@
     }
   ],
   "totals": {
-    "sources": 94,
-    "documents": 87,
+    "sources": 95,
+    "documents": 88,
     "pages": 47,
     "entries": 237,
     "propertyRecords": 34
