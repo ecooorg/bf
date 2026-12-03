@@ -3367,3 +3367,1448 @@
 - **Map reference:** None recorded
 - **Updated:** 2026-12-03T11:51:48.250Z
 - **Sources:** Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer — Wohnung Vilanstrasse 13, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 430 m² / Jahr — 27 Nov. 2026 — Pensionskasse Graubünden — 4.5 Zimmer • 110 m² • Wohnung — Vilanstrasse 13, 7302 Landquart — Moderne Infrastruktur — Nah am Nahverkehr — Bequemer Liftzugang — CHF 1&#x27;945 — CHF 212 m² / Jahr — newhome.ch — Pensionskasse Graubünden; Wohnung mieten in Landquart - 8 Angebote — https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung — 4.5 Zimmer · 110 m² — Wohnung Vilanstrasse 13, 7302 Landquart — Wohnung mieten in Landquart - 8 Angebote — CHF 430 m² / Jahr — 27 Nov. 2026 — Pensionskasse Graubünden — 4.5 Zimmer • 110 m² • Wohnung — Vilanstrasse 13, 7302 Landquart — Moderne Infrastruktur — Nah am Nahverkehr — Bequemer Liftzugang — CHF 1&#x27;945 — CHF 212 m² / Jahr — newhome.ch — Pensionskasse Graubünden
+
+## A301
+- **Locality:** lenzerheide
+- **Property ID:** rental-cecc92d9ea5f194c18
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — A301 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Nr.63 Haus Ladina — A301 — Lenzerheide — 1 Woche — ab CHF 1378.– — Mehr erfahren über: A301 — Haus Montana 3/7 — Lenzerheide
+
+## A302
+- **Locality:** lenzerheide
+- **Property ID:** rental-b24985af00bec5d877
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:27:13.113Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — A302 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — A302 — Lenzerheide — 1 Woche — ab CHF 1376.– — Mehr erfahren über: A302
+
+## Chalet Appartement Luchs
+- **Locality:** lenzerheide
+- **Property ID:** rental-f2f80486ea3428845c
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Chalet Appartement Luchs — Lenzerheide — 1 Woche — ab CHF 1496.–
+
+## Chalet Crestas
+- **Locality:** lenzerheide
+- **Property ID:** rental-b7d02cfbfaba274358
+- **Type:** chalet
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Chalet Crestas — Lenzerheide — 1 Woche — ab CHF 3362.–
+
+## Chesa Clois 24/Gerber 003
+- **Locality:** lenzerheide
+- **Property ID:** rental-8661a7d21a5a9bc7a8
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Chesa Clois 24/Gerber 003 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Nr.78 Haus Ladina — Chesa Clois 24/Gerber 003 — Lenzerheide — 1 Woche — ab CHF 1239.– — Mehr erfahren über: Chesa Clois 24/Gerber 003 — Seegarten Grangia Forrer — Lenzerheide
+
+## Chesa Clois 24/Gerber 214
+- **Locality:** lenzerheide
+- **Property ID:** rental-6deb36ae19a7d0cac1
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Chesa Clois 24/Gerber 214 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Seegarten Grangia Forrer — Chesa Clois 24/Gerber 214 — Lenzerheide — 1 Woche — ab CHF 1148.– — Mehr erfahren über: Chesa Clois 24/Gerber 214 — Suchergebnisseiten — Seite
+
+## Ferienwohnung Astoria Conrad
+- **Locality:** lenzerheide
+- **Property ID:** rental-bc1a1444c6a0021151
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Ferienwohnung Astoria Conrad — Lenzerheide — 1 Woche — ab CHF 2203.–
+
+## Ferienwohnung Fanos
+- **Locality:** lenzerheide
+- **Property ID:** rental-4bd2f8d04fa5504f89
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Ferienwohnung Fanos — Lenzerheide/Lai — 1 Woche — ab CHF 2183.–
+
+## Haus Leveloh
+- **Locality:** lenzerheide
+- **Property ID:** rental-0b61a8c42730263bdd
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Haus Leveloh — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Studio 406 — Haus Leveloh — Lenzerheide — 1 Woche — ab CHF 1440.– — Mehr erfahren über: Haus Leveloh — Nr.55 Haus Sotmirana — Lenzerheide
+
+## Haus Montana 1/1
+- **Locality:** lenzerheide
+- **Property ID:** rental-58df1e0bab37471e3d
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Haus Montana 1/1 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Haus Montana 1/9 — Haus Montana 1/1 — Lenzerheide — 1 Woche — ab CHF 1439.– — Mehr erfahren über: Haus Montana 1/1 — A302 — Lenzerheide
+
+## Haus Montana 1/6
+- **Locality:** lenzerheide
+- **Property ID:** rental-5a3edee52aac743965
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Haus Montana 1/6 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Nr.55 Haus Sotmirana — Haus Montana 1/6 — Lenzerheide — 1 Woche — ab CHF 1461.– — Mehr erfahren über: Haus Montana 1/6 — Nr.58 Haus Ladina — Lenzerheide
+
+## Haus Montana 1/9
+- **Locality:** lenzerheide
+- **Property ID:** rental-5b7459265565cbc5be
+- **Type:** apartment
+- **Address:** Tgesa La Roiva 30, Lenzerheide
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Haus Montana 1/9 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Haus Montana 1/9 — Lenzerheide — 1 Woche — ab CHF 1526.– — Mehr erfahren über: Haus Montana 1/9 — Haus Montana 1/1 — Lenzerheide — 1 Woche — ab CHF 1439.– — Mehr erfahren über: Haus Montana 1/1 — A302 — Lenzerheide
+
+## Haus Montana 2/4
+- **Locality:** lenzerheide
+- **Property ID:** rental-42a0689a91d4704999
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:27:13.113Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Haus Montana 2/4 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Haus Montana 2/4 — Lenzerheide — 1 Woche — ab CHF 1439.– — Mehr erfahren über: Haus Montana 2/4 — Haus Montana 3/3 — Lenzerheide — 1 Woche — ab CHF 1140.– — Mehr erfahren über: Haus Montana 3/3 — Nr.08 Haus Sursilvana — Lenzerheide
+
+## Haus Montana 3/3
+- **Locality:** lenzerheide
+- **Property ID:** rental-5a1d531ae0a8c7c39c
+- **Type:** apartment
+- **Address:** Studio 406, Lenzerheide
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Haus Montana 3/3 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Haus Montana 2/4 — Haus Montana 3/3 — Lenzerheide — 1 Woche — ab CHF 1140.– — Mehr erfahren über: Haus Montana 3/3 — Nr.08 Haus Sursilvana — Lenzerheide
+
+## Haus Montana 3/5
+- **Locality:** lenzerheide
+- **Property ID:** rental-f03aa460a8af0b64a4
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Haus Montana 3/5 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Chalet Crestas — Haus Montana 3/5 — Lenzerheide — 1 Woche — ab CHF 1218.– — Mehr erfahren über: Haus Montana 3/5 — Nr.43 Haus Sotmirana — Lenzerheide
+
+## Haus Montana 3/7
+- **Locality:** lenzerheide
+- **Property ID:** rental-4946df227b3f528cfb
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:27:13.113Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Haus Montana 3/7 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Haus Montana 3/7 — Lenzerheide — 1 Woche — ab CHF 1341.– — Mehr erfahren über: Haus Montana 3/7
+
+## Nr.05 Haus Sursilvana
+- **Locality:** lenzerheide
+- **Property ID:** rental-02ba4500075b59fe2d
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:27:13.113Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Nr.05 Haus Sursilvana — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Nr.05 Haus Sursilvana — Lenzerheide — 1 Woche — ab CHF 2144.– — Mehr erfahren über: Nr.05 Haus Sursilvana
+
+## Nr.08 Haus Sursilvana
+- **Locality:** lenzerheide
+- **Property ID:** rental-9c1db4769408fa89c8
+- **Type:** apartment
+- **Address:** Studio 406, Lenzerheide
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Nr.08 Haus Sursilvana — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Haus Montana 3/3 — Nr.08 Haus Sursilvana — Lenzerheide — 1 Woche — ab CHF 1284.– — Mehr erfahren über: Nr.08 Haus Sursilvana — Studio 406 — Lenzerheide
+
+## Nr.14 Haus Astoria
+- **Locality:** lenzerheide
+- **Property ID:** rental-e2c94b8c2419538115
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:27:13.113Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Nr.14 Haus Astoria — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Nr.14 Haus Astoria — Lenzerheide — 1 Woche — ab CHF 1734.– — Mehr erfahren über: Nr.14 Haus Astoria
+
+## Nr.43 Haus Sotmirana
+- **Locality:** lenzerheide
+- **Property ID:** rental-489d44c5bb59e84b2d
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Nr.43 Haus Sotmirana — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Haus Montana 3/5 — Nr.43 Haus Sotmirana — Lenzerheide — 1 Woche — ab CHF 1284.– — Mehr erfahren über: Nr.43 Haus Sotmirana — Steil Alva Studios Smit — Lenzerheide
+
+## Nr.55 Haus Sotmirana
+- **Locality:** lenzerheide
+- **Property ID:** rental-83b5afa9985556b7c2
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Nr.55 Haus Sotmirana — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Haus Leveloh — Nr.55 Haus Sotmirana — Lenzerheide — 1 Woche — ab CHF 1196.– — Mehr erfahren über: Nr.55 Haus Sotmirana — Haus Montana 1/6 — Lenzerheide
+
+## Nr.58 Haus Ladina
+- **Locality:** lenzerheide
+- **Property ID:** rental-6dd1e4ba04a1296538
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Nr.58 Haus Ladina — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Haus Montana 1/6 — Nr.58 Haus Ladina — Lenzerheide — 1 Woche — ab CHF 1284.– — Mehr erfahren über: Nr.58 Haus Ladina — Nr.78 Haus Ladina — Lenzerheide
+
+## Nr.63 Haus Ladina
+- **Locality:** lenzerheide
+- **Property ID:** rental-c5003dcf6aa7d4df64
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Nr.63 Haus Ladina — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Ferienwohnung Fanos — Nr.63 Haus Ladina — Lenzerheide — 1 Woche — ab CHF 1313.– — Mehr erfahren über: Nr.63 Haus Ladina — A301 — Lenzerheide
+
+## Nr.78 Haus Ladina
+- **Locality:** lenzerheide
+- **Property ID:** rental-92f0d47f693618e6d4
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Nr.78 Haus Ladina — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Nr.58 Haus Ladina — Nr.78 Haus Ladina — Lenzerheide — 1 Woche — ab CHF 1313.– — Mehr erfahren über: Nr.78 Haus Ladina — Chesa Clois 24/Gerber 003 — Lenzerheide
+
+## Rustica
+- **Locality:** lenzerheide
+- **Property ID:** rental-f9f04a8050e68dc631
+- **Type:** apartment
+- **Address:** Tgesa La Roiva 27, Lenzerheide
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Rustica — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Soleval Tavanera 174 Hongler — Rustica — Lenzerheide — 1 Woche — ab CHF 872.– — Mehr erfahren über: Rustica — Tgesa La Roiva 27 — Lenzerheide
+
+## Schweizerhof 501 Mü
+- **Locality:** lenzerheide
+- **Property ID:** rental-373885b330670ed916
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:27:13.113Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Schweizerhof 501 Mü — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Schweizerhof 501 Mü — Lenzerheide — 1 Woche — ab CHF 1185.– — Mehr erfahren über: Schweizerhof 501 Mü — Soleval Tavanera 174 Hongler — Lenzerheide — 1 Woche — ab CHF 1302.– — Mehr erfahren über: Soleval Tavanera 174 Hongler — Rustica — Lenzerheide
+
+## Seegarten Grangia Forrer
+- **Locality:** lenzerheide
+- **Property ID:** rental-4933f99095dd5049c5
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Seegarten Grangia Forrer — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Chesa Clois 24/Gerber 003 — Seegarten Grangia Forrer — Lenzerheide — 1 Woche — ab CHF 673.– — Mehr erfahren über: Seegarten Grangia Forrer — Chesa Clois 24/Gerber 214 — Lenzerheide
+
+## Soleval Tavanera 174 Hongler
+- **Locality:** lenzerheide
+- **Property ID:** rental-19dbbaaa1e08301dca
+- **Type:** apartment
+- **Address:** Tgesa La Roiva 27, Lenzerheide
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Soleval Tavanera 174 Hongler — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Schweizerhof 501 Mü — Soleval Tavanera 174 Hongler — Lenzerheide — 1 Woche — ab CHF 1302.– — Mehr erfahren über: Soleval Tavanera 174 Hongler — Rustica — Lenzerheide
+
+## Steil Alva Studios Smit
+- **Locality:** lenzerheide
+- **Property ID:** rental-698fee5c338712a581
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Steil Alva Studios Smit — Lenzerheide — 1 Woche — ab CHF 2244.–
+
+## Studio 406
+- **Locality:** lenzerheide
+- **Property ID:** rental-a61b0d6b3f78cb8e92
+- **Type:** apartment
+- **Address:** Studio 406, Lenzerheide
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:32:28.153Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Studio 406 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Mehr erfahren über: Nr.08 Haus Sursilvana — Studio 406 — Lenzerheide — 1 Woche — ab CHF 473.– — Mehr erfahren über: Studio 406 — Haus Leveloh — Lenzerheide
+
+## Studio Bossihang
+- **Locality:** lenzerheide
+- **Property ID:** rental-e86e49cdd63257fc31
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:27:13.113Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Studio Bossihang — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus
+
+## Tgesa La Roiva 30
+- **Locality:** lenzerheide
+- **Property ID:** rental-ecdc5e2141a17c0dc1
+- **Type:** apartment
+- **Address:** Tgesa La Roiva 30, Lenzerheide
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:27:13.113Z
+- **Sources:** Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/ — Tgesa La Roiva 30 — Ferienwohnungen in Lenzerheide \| Schweiz Tourismus — Lenzerheide — Mehr erfahren über: Tgesa La Roiva 23 — Tgesa La Roiva 30 — Lenzerheide — Mehr erfahren über: Tgesa La Roiva 30 — Haus Montana 1/9 — Lenzerheide — 1 Woche — ab CHF 1526.– — Mehr erfahren über: Haus Montana 1/9 — Haus Montana 1/1 — Lenzerheide
+
+## CASA CASPARIS
+- **Locality:** maienfeld
+- **Property ID:** rental-76d99da83b22f2156f
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Maienfeld \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/maienfeld/ — CASA CASPARIS — Ferienwohnungen in Maienfeld \| Schweiz Tourismus — Liste Schliessen Karte — 4 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Maienfeld — Tag maienfeld löschen — CASA CASPARIS — Maienfeld — 1 Woche — ab CHF 2090.– — Mehr erfahren über: CASA CASPARIS
+
+## Elfihuus
+- **Locality:** maienfeld
+- **Property ID:** rental-5bec470fee12c9692a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Maienfeld \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/maienfeld/ — Elfihuus — Ferienwohnungen in Maienfeld \| Schweiz Tourismus — Mehr erfahren über: Heidihuus — Elfihuus — Maienfeld — 1 Woche — ab CHF 1045.– — Mehr erfahren über: Elfihuus — Anzeige — Transport & Aufenthalt
+
+## Ferienhaus Heidihuus
+- **Locality:** maienfeld
+- **Property ID:** rental-2ad723943cd6b40a7f
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Maienfeld \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/maienfeld/ — Ferienhaus Heidihuus — Ferienwohnungen in Maienfeld \| Schweiz Tourismus — Mehr erfahren über: CASA CASPARIS
+
+## Heidihuus
+- **Locality:** maienfeld
+- **Property ID:** rental-bc589d8eb67929e980
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Maienfeld \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/maienfeld/ — Heidihuus — Ferienwohnungen in Maienfeld \| Schweiz Tourismus — Mehr erfahren über: Ferienhaus Heidihuus — Heidihuus — Maienfeld — 1 Woche — ab CHF 1161.– — Mehr erfahren über: Heidihuus — Elfihuus — Maienfeld
+
+## 2 Zimmer — Wohnung mieten Wingertweg 18, 7026 Maladers
+- **Locality:** maladers
+- **Property ID:** rental-f4366628edcbbfd827
+- **Type:** apartment
+- **Address:** Wingertweg 18, Ähnliche Inserate von Wohnungen in der Nähe von Maladers (7026)
+- **Rooms:** 2
+- **Area:** 65 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-51414664748ae778
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Maladers (7026) — https://realadvisor.ch/de/mieten/7026-maladers/wohnung — 2 Zimmer — Wohnung mieten Wingertweg 18, 7026 Maladers — Wohnung mieten in Maladers (7026) — Wohnung mieten — Wingertweg 18, 7026 Maladers — newhome.ch — 2-Zimmerwohnung — 2 Zimmer • 65 m² • Wohnung — Ruhige Lage — Südsitzplatz — Helle und sonnige Räume — CHF 1&#x27;100 — CHF 203 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Maladers (7026); Wohnung mieten in Maladers (7026) — https://realadvisor.ch/de/mieten/7026-maladers/wohnung — 2 Zimmer · 65 m² — Wohnung mieten Wingertweg 18, 7026 Maladers — Wohnung mieten in Maladers (7026) — Wohnung mieten — Wingertweg 18, 7026 Maladers — newhome.ch — 2-Zimmerwohnung — 2 Zimmer • 65 m² • Wohnung — Ruhige Lage — Südsitzplatz — Helle und sonnige Räume — CHF 1&#x27;100 — CHF 203 m² / Jahr — Weitere Angebote suchen — Ähnliche Inserate von Wohnungen in der Nähe von Maladers (7026)
+
+## 2 Zimmer — Wohnung Wingertweg 18, 7026 Maladers
+- **Locality:** maladers
+- **Property ID:** rental-9ff3e7b8c53288ec7e
+- **Type:** apartment
+- **Address:** Wingertweg 18, 7026 Maladers
+- **Rooms:** 2
+- **Area:** 65 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-51414664748ae778
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Maladers (7026) — https://realadvisor.ch/de/mieten/7026-maladers/wohnung — 2 Zimmer — Wohnung Wingertweg 18, 7026 Maladers — Wohnung mieten in Maladers (7026) — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 2 Zimmer • 65 m² • Wohnung — Wingertweg 18, 7026 Maladers — Ruhige Lage — Südsitzplatz — Helle und sonnige Räume — CHF 1&#x27;100 — CHF 203 m² / Jahr — newhome.ch — Wohnung mieten; Wohnung mieten in Maladers (7026) — https://realadvisor.ch/de/mieten/7026-maladers/wohnung — 2 Zimmer · 65 m² — Wohnung Wingertweg 18, 7026 Maladers — Wohnung mieten in Maladers (7026) — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 2 Zimmer • 65 m² • Wohnung — Wingertweg 18, 7026 Maladers — Ruhige Lage — Südsitzplatz — Helle und sonnige Räume — CHF 1&#x27;100 — CHF 203 m² / Jahr — newhome.ch — Wohnung mieten
+
+## 2 Zimmer — Löwengasse 1, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-2b75d48f66ac6ed607
+- **Type:** apartment
+- **Address:** Löwengasse 1, 7208 Malans GR
+- **Rooms:** 2
+- **Area:** 50 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 2 Zimmer — Löwengasse 1, 7208 Malans — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 2 Zimmer • 50 m² • Wohnung — Löwengasse 1, 7208 Malans GR — Historischer Charme und Komfort — Ideal für Naturliebhaber — Exzellente Verkehrsanbindung — CHF 1&#x27;200 — CHF 288 m² / Jahr — homegate.ch — Wohnung mieten
+
+## 2 Zimmer — Wohnung Löwengasse 1, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-2a2b60715659d9d628
+- **Type:** apartment
+- **Address:** Löwengasse 1, 7208 Malans GR
+- **Rooms:** 2
+- **Area:** 50 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 2 Zimmer — Wohnung Löwengasse 1, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 2 Zimmer • 50 m² • Wohnung — Löwengasse 1, 7208 Malans GR — Historischer Charme und Komfort — Ideal für Naturliebhaber — Exzellente Verkehrsanbindung — CHF 1&#x27;200 — CHF 288 m² / Jahr — homegate.ch — Wohnung mieten; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 2 Zimmer · 50 m² — Wohnung Löwengasse 1, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 2 Zimmer • 50 m² • Wohnung — Löwengasse 1, 7208 Malans GR — Historischer Charme und Komfort — Ideal für Naturliebhaber — Exzellente Verkehrsanbindung — CHF 1&#x27;200 — CHF 288 m² / Jahr — homegate.ch — Wohnung mieten
+
+## 2 Zimmer — Wohnung mieten Löwengasse 1, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-cbb201b18d1598e796
+- **Type:** apartment
+- **Address:** Löwengasse 1, Charmante 2-Zimmer-Altbauwohnung im Herzen des Weinbaudorfs Malans
+- **Rooms:** 2
+- **Area:** 50 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 2 Zimmer — Wohnung mieten Löwengasse 1, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — Wohnung mieten — Löwengasse 1, 7208 Malans GR — homegate.ch — Charmante 2-Zimmer-Altbauwohnung im Herzen des Weinbaudorfs Malans — 2 Zimmer • 50 m² • Wohnung — Historischer Charme und Komfort — Ideal für Naturliebhaber — Exzellente Verkehrsanbindung — CHF 1&#x27;200 — CHF 288 m² / Jahr — 27 Nov. 2026 — 4.5 Zimmer • 146 m² • Penthouse; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 2 Zimmer · 50 m² — Wohnung mieten Löwengasse 1, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — Wohnung mieten — Löwengasse 1, 7208 Malans GR — homegate.ch — Charmante 2-Zimmer-Altbauwohnung im Herzen des Weinbaudorfs Malans — 2 Zimmer • 50 m² • Wohnung — Historischer Charme und Komfort — Ideal für Naturliebhaber — Exzellente Verkehrsanbindung — CHF 1&#x27;200 — CHF 288 m² / Jahr — 27 Nov. 2026 — 4.5 Zimmer • 146 m² • Penthouse
+
+## 3.5 Zimmer — Unterdorfstrasse 19, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-7eb53548ef7e52acfe
+- **Type:** apartment
+- **Address:** Unterdorfstrasse 19, 7208 Malans GR
+- **Rooms:** 3.5
+- **Area:** 74.8 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 3.5 Zimmer — Unterdorfstrasse 19, 7208 Malans — CHF 224 m² / Jahr — 27 Nov. 2026 — Thöny-Treuhand — 3.5 Zimmer • 74.8 m² • Wohnung — Unterdorfstrasse 19, 7208 Malans GR — Heizung mit Erdwärme-Pumpe — Eigene Waschmaschine in jeder Einheit — Carport-Parkplatz inklusive — CHF 2&#x27;450 — CHF 393 m² / Jahr — newhome.ch — Thöny-Treuhand
+
+## 3.5 Zimmer — Wohnung mieten Unterdorfstrasse 19, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-9c30bd3db210686b0c
+- **Type:** apartment
+- **Address:** Unterdorfstrasse 19, Ähnliche Inserate von Wohnungen in der Nähe von Malans GR (7208)
+- **Rooms:** 3.5
+- **Area:** 74.8 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 3.5 Zimmer — Wohnung mieten Unterdorfstrasse 19, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — Wohnung mieten — Unterdorfstrasse 19, 7208 Malans GR — newhome.ch — Erstvermietung in Malans — 3.5 Zimmer • 74.8 m² • Wohnung — Heizung mit Erdwärme-Pumpe — Eigene Waschmaschine in jeder Einheit — Carport-Parkplatz inklusive — CHF 2&#x27;450 — CHF 393 m² / Jahr — 5 Immobilien anzeigen — Ähnliche Inserate von Wohnungen in der Nähe von Malans GR (7208); Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 3.5 Zimmer · 74.8 m² — Wohnung mieten Unterdorfstrasse 19, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — Wohnung mieten — Unterdorfstrasse 19, 7208 Malans GR — newhome.ch — Erstvermietung in Malans — 3.5 Zimmer • 74.8 m² • Wohnung — Heizung mit Erdwärme-Pumpe — Eigene Waschmaschine in jeder Einheit — Carport-Parkplatz inklusive — CHF 2&#x27;450 — CHF 393 m² / Jahr — 5 Immobilien anzeigen — Ähnliche Inserate von Wohnungen in der Nähe von Malans GR (7208)
+
+## 3.5 Zimmer — Wohnung Unterdorfstrasse 19, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-85e273a3e5e6f9d6d7
+- **Type:** apartment
+- **Address:** Unterdorfstrasse 19, 7208 Malans GR
+- **Rooms:** 3.5
+- **Area:** 74.8 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 3.5 Zimmer — Wohnung Unterdorfstrasse 19, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — CHF 224 m² / Jahr — 27 Nov. 2026 — Thöny-Treuhand — 3.5 Zimmer • 74.8 m² • Wohnung — Unterdorfstrasse 19, 7208 Malans GR — Heizung mit Erdwärme-Pumpe — Eigene Waschmaschine in jeder Einheit — Carport-Parkplatz inklusive — CHF 2&#x27;450 — CHF 393 m² / Jahr — newhome.ch — Thöny-Treuhand; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 3.5 Zimmer · 74.8 m² — Wohnung Unterdorfstrasse 19, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — CHF 224 m² / Jahr — 27 Nov. 2026 — Thöny-Treuhand — 3.5 Zimmer • 74.8 m² • Wohnung — Unterdorfstrasse 19, 7208 Malans GR — Heizung mit Erdwärme-Pumpe — Eigene Waschmaschine in jeder Einheit — Carport-Parkplatz inklusive — CHF 2&#x27;450 — CHF 393 m² / Jahr — newhome.ch — Thöny-Treuhand
+
+## 4.5 Zimmer — Broggerweg 1, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-c857fcdb57a93651ec
+- **Type:** apartment
+- **Address:** Broggerweg 1, 7208 Malans GR
+- **Rooms:** 4.5
+- **Area:** 90 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer — Broggerweg 1, 7208 Malans — CHF 2&#x27;440 — CHF 201 m² / Jahr — 19 Nov. 2026 — 4.5 Zimmer • 90 m² • Wohnung — Broggerweg 1, 7208 Malans GR — Schöne Aussicht von der Terrasse — Zugang zum Gemeinschaftsgarten — Viel Stauraum vorhanden — CHF 1&#x27;920 — CHF 256 m² / Jahr — flatfox.ch — Wohnung mieten
+
+## 4.5 Zimmer — Jeninserstrasse 41, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-54ad0294140ed6126b
+- **Type:** house
+- **Address:** Jeninserstrasse 41, 7208 Malans GR
+- **Rooms:** 4.5
+- **Area:** 146 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:26:21.700Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer — Jeninserstrasse 41, 7208 Malans — CHF 1&#x27;200 — CHF 288 m² / Jahr — 27 Nov. 2026 — 4.5 Zimmer • 146 m² • Penthouse — Jeninserstrasse 41, 7208 Malans GR — Atemberaubende Balkonansicht — Gemütliche Galerie oben — Einbauschränke vorhanden — CHF 2&#x27;440 — CHF 201 m² / Jahr — newhome.ch — Penthouse mieten
+
+## 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-cb3c8f5cb3d910fe05
+- **Type:** apartment
+- **Address:** Jeninserstrasse 41, 7208 Malans GR
+- **Rooms:** 4.5
+- **Area:** 146 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — CHF 288 m² / Jahr — 27 Nov. 2026 — 4.5 Zimmer • 146 m² • Penthouse — Jeninserstrasse 41, 7208 Malans GR — Atemberaubende Balkonansicht — Gemütliche Galerie oben — Einbauschränke vorhanden — CHF 2&#x27;440 — CHF 201 m² / Jahr — newhome.ch — Penthouse mieten; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer — Penthouse mieten Jeninserstrasse 41, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — Penthouse mieten — Jeninserstrasse 41, 7208 Malans GR — newhome.ch — 4.5-Zimmer-Wohnung — 4.5 Zimmer • 146 m² • Penthouse — Atemberaubende Balkonansicht — Gemütliche Galerie oben — Einbauschränke vorhanden — CHF 2&#x27;440 — CHF 201 m² / Jahr — 19 Nov. 2026 — 4.5 Zimmer • 90 m² • Wohnung; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer · 146 m² — Penthouse Jeninserstrasse 41, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — CHF 288 m² / Jahr — 27 Nov. 2026 — 4.5 Zimmer • 146 m² • Penthouse — Jeninserstrasse 41, 7208 Malans GR — Atemberaubende Balkonansicht — Gemütliche Galerie oben — Einbauschränke vorhanden — CHF 2&#x27;440 — CHF 201 m² / Jahr — newhome.ch — Penthouse mieten; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer · 146 m² — Penthouse mieten Jeninserstrasse 41, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — Penthouse mieten — Jeninserstrasse 41, 7208 Malans GR — newhome.ch — 4.5-Zimmer-Wohnung — 4.5 Zimmer • 146 m² • Penthouse — Atemberaubende Balkonansicht — Gemütliche Galerie oben — Einbauschränke vorhanden — CHF 2&#x27;440 — CHF 201 m² / Jahr — 19 Nov. 2026 — 4.5 Zimmer • 90 m² • Wohnung
+
+## 4.5 Zimmer — Wohnung Broggerweg 1, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-1f0b7f5f50a00e3068
+- **Type:** apartment
+- **Address:** Broggerweg 1, 7208 Malans GR
+- **Rooms:** 4.5
+- **Area:** 90 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer — Wohnung Broggerweg 1, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — CHF 201 m² / Jahr — 19 Nov. 2026 — 4.5 Zimmer • 90 m² • Wohnung — Broggerweg 1, 7208 Malans GR — Schöne Aussicht von der Terrasse — Zugang zum Gemeinschaftsgarten — Viel Stauraum vorhanden — CHF 1&#x27;920 — CHF 256 m² / Jahr — flatfox.ch — Wohnung mieten; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer · 90 m² — Wohnung Broggerweg 1, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — CHF 201 m² / Jahr — 19 Nov. 2026 — 4.5 Zimmer • 90 m² • Wohnung — Broggerweg 1, 7208 Malans GR — Schöne Aussicht von der Terrasse — Zugang zum Gemeinschaftsgarten — Viel Stauraum vorhanden — CHF 1&#x27;920 — CHF 256 m² / Jahr — flatfox.ch — Wohnung mieten
+
+## 4.5 Zimmer — Wohnung mieten Broggerweg 1, 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-a6702ead697953c9f6
+- **Type:** apartment
+- **Address:** Broggerweg 1, 4.5-Zimmer-Wohnung in Malans GR
+- **Rooms:** 4.5
+- **Area:** 90 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer — Wohnung mieten Broggerweg 1, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — Wohnung mieten — Broggerweg 1, 7208 Malans GR — flatfox.ch — 4.5-Zimmer-Wohnung in Malans GR — 4.5 Zimmer • 90 m² • Wohnung — Schöne Aussicht von der Terrasse — Zugang zum Gemeinschaftsgarten — Viel Stauraum vorhanden — CHF 1&#x27;920 — CHF 256 m² / Jahr — 4 Nov. 2026 — Nobilis-Estate AG; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 4.5 Zimmer · 90 m² — Wohnung mieten Broggerweg 1, 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — Wohnung mieten — Broggerweg 1, 7208 Malans GR — flatfox.ch — 4.5-Zimmer-Wohnung in Malans GR — 4.5 Zimmer • 90 m² • Wohnung — Schöne Aussicht von der Terrasse — Zugang zum Gemeinschaftsgarten — Viel Stauraum vorhanden — CHF 1&#x27;920 — CHF 256 m² / Jahr — 4 Nov. 2026 — Nobilis-Estate AG
+
+## 5.5 Zimmer — 7208 Malans
+- **Locality:** malans
+- **Property ID:** rental-f65054388de9be800b
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 5.5
+- **Area:** 204 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-73db62998f0975a0
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 5.5 Zimmer — 7208 Malans — CHF 256 m² / Jahr — 4 Nov. 2026 — Nobilis-Estate AG — 5.5 Zimmer • 204 m² • Wohnung — 7208 Malans GR — Historischer Charme mit modernem Ausbau — Geräumige Terrasse zum Entspannen — Ruhiges Dorf nahe Annehmlichkeiten — CHF 3&#x27;800 — CHF 224 m² / Jahr — homegate.ch — Nobilis-Estate AG; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 5.5 Zimmer — 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — Wohnung mieten — 7208 Malans GR — homegate.ch — Exklusive 5.5-Zimmer-Wohnung in historischem Gebäude in Malans GR — 5.5 Zimmer • 204 m² • Wohnung — Historischer Charme mit modernem Ausbau — Geräumige Terrasse zum Entspannen — Ruhiges Dorf nahe Annehmlichkeiten — CHF 3&#x27;800 — CHF 224 m² / Jahr — 27 Nov. 2026 — Thöny-Treuhand; Wohnung mieten in Malans GR (7208) - 5 Angebote — https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung — 5.5 Zimmer · 204 m² — 7208 Malans — Wohnung mieten in Malans GR (7208) - 5 Angebote — CHF 256 m² / Jahr — 4 Nov. 2026 — Nobilis-Estate AG — 5.5 Zimmer • 204 m² • Wohnung — 7208 Malans GR — Historischer Charme mit modernem Ausbau — Geräumige Terrasse zum Entspannen — Ruhiges Dorf nahe Annehmlichkeiten — CHF 3&#x27;800 — CHF 224 m² / Jahr — homegate.ch — Nobilis-Estate AG
+
+## 1 Zimmer — Möblierte Wohnung Hauptstrasse 4, 7074 Malix
+- **Locality:** malix
+- **Property ID:** rental-f2f4bcae217c8f9aeb
+- **Type:** apartment
+- **Address:** Hauptstrasse 4, 7074 Malix
+- **Rooms:** 1
+- **Area:** 17 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-db49c2cb71ca6322
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 1 Zimmer — Möblierte Wohnung Hauptstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — CHF 336 m² / Jahr — 27 Nov. 2026 — DMV — 1 Zimmer • 17 m² • Möblierte Wohnung — Hauptstrasse 4, 7074 Malix — Mit privatem Badezimmer ausgestattet — Voll möbliert für Komfort — Ideal für Kurzaufenthalte — CHF 680 — CHF 480 m² / Jahr — newhome.ch — DMV; Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 1 Zimmer · 17 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — CHF 336 m² / Jahr — 27 Nov. 2026 — DMV — 1 Zimmer • 17 m² • Möblierte Wohnung — Hauptstrasse 4, 7074 Malix — Mit privatem Badezimmer ausgestattet — Voll möbliert für Komfort — Ideal für Kurzaufenthalte — CHF 680 — CHF 480 m² / Jahr — newhome.ch — DMV
+
+## 1 Zimmer — Wohnung mieten Hauptstrasse 4, 7074 Malix
+- **Locality:** malix
+- **Property ID:** rental-cfb3feb6d6b38f5833
+- **Type:** apartment
+- **Address:** Hauptstrasse 4, 7074 Malix
+- **Rooms:** 1
+- **Area:** 17 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-db49c2cb71ca6322
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 1 Zimmer — Wohnung mieten Hauptstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — Möblierte Wohnung mieten — Hauptstrasse 4, 7074 Malix — newhome.ch — möbliertes Zimmer 17 — 1 Zimmer • 17 m² • Möblierte Wohnung — Mit privatem Badezimmer ausgestattet — Voll möbliert für Komfort — Ideal für Kurzaufenthalte — CHF 680 — CHF 480 m² / Jahr — 27 Nov. 2026 — DMV; Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 1 Zimmer · 17 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — Möblierte Wohnung mieten — Hauptstrasse 4, 7074 Malix — newhome.ch — möbliertes Zimmer 17 — 1 Zimmer • 17 m² • Möblierte Wohnung — Mit privatem Badezimmer ausgestattet — Voll möbliert für Komfort — Ideal für Kurzaufenthalte — CHF 680 — CHF 480 m² / Jahr — 27 Nov. 2026 — DMV
+
+## 1 Zimmer · 23 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix
+- **Locality:** malix
+- **Property ID:** rental-ee3868dce0eaf6f7d9
+- **Type:** apartment
+- **Address:** Hauptstrasse 4, 7074 Malix
+- **Rooms:** 1
+- **Area:** 23 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-db49c2cb71ca6322
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 1 Zimmer · 23 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — CHF 480 m² / Jahr — 27 Nov. 2026 — DMV — 1 Zimmer • 23 m² • Möblierte Wohnung — Hauptstrasse 4, 7074 Malix — Mit privatem Badezimmer ausgestattet — Voll möbliert für Komfort — Ideal für Kurzaufenthalte — CHF 660 — CHF 344 m² / Jahr — newhome.ch — DMV
+
+## 1 Zimmer · 23 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix
+- **Locality:** malix
+- **Property ID:** rental-9ab190077406ff03cd
+- **Type:** apartment
+- **Address:** Hauptstrasse 4, 7074 Malix
+- **Rooms:** 1
+- **Area:** 23 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-db49c2cb71ca6322
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 1 Zimmer · 23 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — Möblierte Wohnung mieten — Hauptstrasse 4, 7074 Malix — newhome.ch — möbliertes Zimmer 10 — 1 Zimmer • 23 m² • Möblierte Wohnung — Mit privatem Badezimmer ausgestattet — Voll möbliert für Komfort — Ideal für Kurzaufenthalte — CHF 660 — CHF 344 m² / Jahr — 27 Nov. 2026 — DMV
+
+## 1 Zimmer · 29 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix
+- **Locality:** malix
+- **Property ID:** rental-a2f587cba0a323dce2
+- **Type:** apartment
+- **Address:** Hauptstrasse 4, 7074 Malix
+- **Rooms:** 1
+- **Area:** 29 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-db49c2cb71ca6322
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 1 Zimmer · 29 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — CHF 344 m² / Jahr — 27 Nov. 2026 — DMV — 1 Zimmer • 29 m² • Möblierte Wohnung — Hauptstrasse 4, 7074 Malix — Mit Dusche ausgestattet — Gemütlicher Wohnraum — Ideal für Kurzaufenthalte — CHF 690 — CHF 286 m² / Jahr — newhome.ch — DMV
+
+## 1 Zimmer · 29 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix
+- **Locality:** malix
+- **Property ID:** rental-14323dae79779aa3dc
+- **Type:** apartment
+- **Address:** mögbliertes Zimmer 12, Ähnliche Inserate von Wohnungen in der Nähe von Malix (7074)
+- **Rooms:** 1
+- **Area:** 29 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-db49c2cb71ca6322
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 1 Zimmer · 29 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — Möblierte Wohnung mieten — Hauptstrasse 4, 7074 Malix — newhome.ch — mögbliertes Zimmer 12 — 1 Zimmer • 29 m² • Möblierte Wohnung — Mit Dusche ausgestattet — Gemütlicher Wohnraum — Ideal für Kurzaufenthalte — CHF 690 — CHF 286 m² / Jahr — 5 Immobilien anzeigen — Ähnliche Inserate von Wohnungen in der Nähe von Malix (7074)
+
+## 2.5 Zimmer — 7074 Malix
+- **Locality:** malix
+- **Property ID:** rental-e0dcc3297506611c28
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 2.5
+- **Area:** 52 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-db49c2cb71ca6322
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 2.5 Zimmer — 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 2.5 Zimmer • 52 m² • Wohnung — 7074 Malix — Neue Küche installiert — Zwei geräumige Balkone — Wohnzimmer mit Ofen — CHF 1&#x27;350 — CHF 312 m² / Jahr — newhome.ch — Wohnung mieten; Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 2.5 Zimmer · 52 m² — 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 2.5 Zimmer • 52 m² • Wohnung — 7074 Malix — Neue Küche installiert — Zwei geräumige Balkone — Wohnzimmer mit Ofen — CHF 1&#x27;350 — CHF 312 m² / Jahr — newhome.ch — Wohnung mieten
+
+## 2.5 Zimmer — Wohnung Dorfstrasse 4, 7074 Malix
+- **Locality:** malix
+- **Property ID:** rental-f0f24f7d9a4ce37d4a
+- **Type:** apartment
+- **Address:** Dorfstrasse 4, 7074 Malix
+- **Rooms:** 2.5
+- **Area:** 59 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-db49c2cb71ca6322
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 2.5 Zimmer — Wohnung Dorfstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — CHF 312 m² / Jahr — 24 Nov. 2026 — 2.5 Zimmer • 59 m² • Wohnung — Dorfstrasse 4, 7074 Malix — Stilvolle Steinböden — Gemütlicher Gartensitzplatz — Grosse Küche zum Kochen — CHF 1&#x27;650 — CHF 336 m² / Jahr — flatfox.ch — Wohnung mieten; Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 2.5 Zimmer · 59 m² — Wohnung Dorfstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — CHF 312 m² / Jahr — 24 Nov. 2026 — 2.5 Zimmer • 59 m² • Wohnung — Dorfstrasse 4, 7074 Malix — Stilvolle Steinböden — Gemütlicher Gartensitzplatz — Grosse Küche zum Kochen — CHF 1&#x27;650 — CHF 336 m² / Jahr — flatfox.ch — Wohnung mieten
+
+## 2.5 Zimmer — Wohnung mieten Dorfstrasse 4, 7074 Malix
+- **Locality:** malix
+- **Property ID:** rental-df926acbbcac460cc3
+- **Type:** apartment
+- **Address:** Dorfstrasse 4, Möblierte Gartensitzplatz Wohnung im EG in Malix
+- **Rooms:** 2.5
+- **Area:** 59 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-db49c2cb71ca6322
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 2.5 Zimmer — Wohnung mieten Dorfstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — Wohnung mieten — Dorfstrasse 4, 7074 Malix — flatfox.ch — Möblierte Gartensitzplatz Wohnung im EG in Malix — 2.5 Zimmer • 59 m² • Wohnung — Stilvolle Steinböden — Gemütlicher Gartensitzplatz — Grosse Küche zum Kochen — CHF 1&#x27;650 — CHF 336 m² / Jahr — 27 Nov. 2026 — DMV; Wohnung mieten in Malix (7074) - 5 Angebote — https://realadvisor.ch/de/mieten/7074-malix/wohnung — 2.5 Zimmer · 59 m² — Wohnung mieten Dorfstrasse 4, 7074 Malix — Wohnung mieten in Malix (7074) - 5 Angebote — Wohnung mieten — Dorfstrasse 4, 7074 Malix — flatfox.ch — Möblierte Gartensitzplatz Wohnung im EG in Malix — 2.5 Zimmer • 59 m² • Wohnung — Stilvolle Steinböden — Gemütlicher Gartensitzplatz — Grosse Küche zum Kochen — CHF 1&#x27;650 — CHF 336 m² / Jahr — 27 Nov. 2026 — DMV
+
+## Bergesrueh
+- **Locality:** malix
+- **Property ID:** rental-27d16d98bd56a45f19
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:50:25.334Z
+- **Sources:** Ferienwohnungen in Malix \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/malix/ — Bergesrueh — Ferienwohnungen in Malix \| Schweiz Tourismus — Liste Schliessen Karte — 3 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Malix — Tag malix löschen — Bergesrueh — Malix — 1 Woche — ab CHF 868.– — Mehr erfahren über: Bergesrueh — Freude am Berg — Malix
+
+## Bergsicht Malix
+- **Locality:** malix
+- **Property ID:** rental-e922ef3ee3d87662e1
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:50:25.334Z
+- **Sources:** Ferienwohnungen in Malix \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/malix/ — Bergsicht Malix — Ferienwohnungen in Malix \| Schweiz Tourismus — Mehr erfahren über: Freude am Berg — Bergsicht Malix — Malix — 1 Woche — ab CHF 777.– — Mehr erfahren über: Bergsicht Malix — Anzeige — Transport & Aufenthalt
+
+## Freude am Berg
+- **Locality:** malix
+- **Property ID:** rental-7dc5a7ce5e1f522f54
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:50:25.334Z
+- **Sources:** Ferienwohnungen in Malix \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/malix/ — Freude am Berg — Ferienwohnungen in Malix \| Schweiz Tourismus — Mehr erfahren über: Bergesrueh — Freude am Berg — Malix — 1 Woche — ab CHF 1620.– — Mehr erfahren über: Freude am Berg — Bergsicht Malix — Malix
+
+## Auf den Böden Haus B
+- **Locality:** parpan
+- **Property ID:** rental-b2088619fff0936250
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Auf den Böden Haus B — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Im Stützli Seifermann — Auf den Böden Haus B — Parpan — 1 Woche — ab CHF 1249.– — Mehr erfahren über: Auf den Böden Haus B — Suchergebnisseiten — Seite
+
+## Bellavista 4
+- **Locality:** parpan
+- **Property ID:** rental-88d265dd6069896f40
+- **Type:** apartment
+- **Address:** Bellavista 4, Parpan
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Bellavista 4 — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel B Rezia — Bellavista 4 — Parpan — 1 Woche — ab CHF 1616.– — Mehr erfahren über: Bellavista 4 — Turrabuel — Parpan
+
+## Bellavista 6
+- **Locality:** parpan
+- **Property ID:** rental-6e04735b1fe3646fc1
+- **Type:** apartment
+- **Address:** Bellavista 6, Parpan
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Bellavista 6 — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel Raber — Bellavista 6 — Parpan — 1 Woche — ab CHF 1748.– — Mehr erfahren über: Bellavista 6 — Triangel D Paijmans — Parpan
+
+## Domo Faber (296 Gu)
+- **Locality:** parpan
+- **Property ID:** rental-3582758503043162c6
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Domo Faber (296 Gu) — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel C Rautenberg — Domo Faber (296 Gu) — Parpan — 1 Woche — ab CHF 1089.– — Mehr erfahren über: Domo Faber (296 Gu) — Triangel D Petersen — Parpan
+
+## Haus Sunneschy Whg. 202
+- **Locality:** parpan
+- **Property ID:** rental-17ce65f080d4323d50
+- **Type:** apartment
+- **Address:** Haus Sunneschy Whg. 202, Parpan
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Haus Sunneschy Whg. 202 — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel A Mohr — Haus Sunneschy Whg. 202 — Parpan — 1 Woche — ab CHF 1480.– — Mehr erfahren über: Haus Sunneschy Whg. 202 — Anzeige — Triangel D Sieben
+
+## Im Stützli Seifermann
+- **Locality:** parpan
+- **Property ID:** rental-130c2e0601cdf5b271
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Im Stützli Seifermann — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel C Ronida — Sommerdestinationen — Finde die passende Sommerdestination — Transport & Aufenthalt — Reisen in der Schweiz — Im Stützli Seifermann — Parpan — 1 Woche — ab CHF 1017.– — Mehr erfahren über: Im Stützli Seifermann — Auf den Böden Haus B — Parpan
+
+## Stüva Curuna
+- **Locality:** parpan
+- **Property ID:** rental-e801cf46b1425a84a7
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Stüva Curuna — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel C Horbach — Stüva Curuna — Parpan — 1 Woche — ab CHF 1936.– — Mehr erfahren über: Stüva Curuna — Triangel D Grossenberger — Parpan
+
+## Triangel A Freund
+- **Locality:** parpan
+- **Property ID:** rental-5276153ef8b348976e
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel A Freund — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: von Capeller — Triangel A Freund — Parpan — 1 Woche — ab CHF 1406.– — Mehr erfahren über: Triangel A Freund — Triangel A Leppin — Parpan
+
+## Triangel A Leppin
+- **Locality:** parpan
+- **Property ID:** rental-0c70cfb4e9043c5b5d
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel A Leppin — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel A Freund — Triangel A Leppin — Parpan — 1 Woche — ab CHF 2194.– — Mehr erfahren über: Triangel A Leppin — Turrabuel — Parpan
+
+## Triangel A Mall
+- **Locality:** parpan
+- **Property ID:** rental-edcf75a6ec08ad45d6
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel A Mall — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Turrabuel — Triangel A Mall — Parpan — 1 Woche — ab CHF 825.– — Mehr erfahren über: Triangel A Mall — Triangel A Mohr — Parpan
+
+## Triangel A Mohr
+- **Locality:** parpan
+- **Property ID:** rental-99d255692e4aca6d68
+- **Type:** apartment
+- **Address:** Haus Sunneschy Whg. 202, Parpan
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel A Mohr — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel A Mall — Triangel A Mohr — Parpan — 1 Woche — ab CHF 851.– — Mehr erfahren über: Triangel A Mohr — Haus Sunneschy Whg. 202 — Parpan
+
+## Triangel B Rezia
+- **Locality:** parpan
+- **Property ID:** rental-0b60e9eeac118aae4a
+- **Type:** apartment
+- **Address:** Bellavista 4, Parpan
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel B Rezia — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Turrabuel — Triangel B Rezia — Parpan — 1 Woche — ab CHF 1199.– — Mehr erfahren über: Triangel B Rezia — Bellavista 4 — Parpan
+
+## Triangel C Horbach
+- **Locality:** parpan
+- **Property ID:** rental-d3c337fe8ffda0ae6b
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel C Horbach — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel D Sieben — Triangel C Horbach — Parpan — 1 Woche — ab CHF 816.– — Mehr erfahren über: Triangel C Horbach — Stüva Curuna — Parpan
+
+## Triangel C Kiefer
+- **Locality:** parpan
+- **Property ID:** rental-7f7ff092ff7f82145b
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel C Kiefer — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel D Paijmans — Triangel C Kiefer — Parpan — 1 Woche — ab CHF 1028.– — Mehr erfahren über: Triangel C Kiefer — Triangel C Rautenberg — Parpan
+
+## Triangel C Rautenberg
+- **Locality:** parpan
+- **Property ID:** rental-95a167d878bacd5366
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel C Rautenberg — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel C Kiefer — Triangel C Rautenberg — Parpan — 1 Woche — ab CHF 877.– — Mehr erfahren über: Triangel C Rautenberg — Domo Faber (296 Gu) — Parpan
+
+## Triangel C Ronida
+- **Locality:** parpan
+- **Property ID:** rental-2a731c58855020bb2e
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel C Ronida — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel D Petersen — Triangel C Ronida — Parpan — 1 Woche — ab CHF 700.– — Mehr erfahren über: Triangel C Ronida — Sommerdestinationen — Finde die passende Sommerdestination
+
+## Triangel D Grossenberger
+- **Locality:** parpan
+- **Property ID:** rental-0862c5c4df54bab9f8
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel D Grossenberger — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Stüva Curuna — Triangel D Grossenberger — Parpan — 1 Woche — ab CHF 1113.– — Mehr erfahren über: Triangel D Grossenberger — Triangel Raber — Parpan
+
+## Triangel D Paijmans
+- **Locality:** parpan
+- **Property ID:** rental-e3b343d8f357ae8bda
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel D Paijmans — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Bellavista 6 — Triangel D Paijmans — Parpan — 1 Woche — ab CHF 1623.– — Mehr erfahren über: Triangel D Paijmans — Triangel C Kiefer — Parpan
+
+## Triangel D Petersen
+- **Locality:** parpan
+- **Property ID:** rental-9c1c10fe5da6f9fc7a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel D Petersen — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Domo Faber (296 Gu) — Triangel D Petersen — Parpan — 1 Woche — ab CHF 939.– — Mehr erfahren über: Triangel D Petersen — Triangel C Ronida — Parpan
+
+## Triangel D Sieben
+- **Locality:** parpan
+- **Property ID:** rental-adae85ee0a8565634c
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel D Sieben — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Haus Sunneschy Whg. 202 — Anzeige — Triangel D Sieben — Parpan — 1 Woche — ab CHF 1541.– — Mehr erfahren über: Triangel D Sieben — Triangel C Horbach — Parpan
+
+## Triangel Raber
+- **Locality:** parpan
+- **Property ID:** rental-84c820cd8ff60bbc75
+- **Type:** apartment
+- **Address:** Bellavista 6, Parpan
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Triangel Raber — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel D Grossenberger — Triangel Raber — Parpan — 1 Woche — ab CHF 3302.– — Mehr erfahren über: Triangel Raber — Bellavista 6 — Parpan
+
+## Turrabuel
+- **Locality:** parpan
+- **Property ID:** rental-d6d53e0471bdb4cbc1
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2014 — catalogue publication; exact rental dates unverified — doc-923f33d0ed6aedaf
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — Turrabuel — Ferienwohnungen in Parpan \| Schweiz Tourismus — Mehr erfahren über: Triangel A Leppin — Turrabuel — Parpan — 1 Woche — ab CHF 2014.– — Mehr erfahren über: Turrabuel — Triangel B Rezia — Parpan
+
+## von Capeller
+- **Locality:** parpan
+- **Property ID:** rental-1165a1207419c81f91
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Parpan \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/parpan/ — von Capeller — Ferienwohnungen in Parpan \| Schweiz Tourismus — Liste Schliessen Karte — 26 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Parpan — Tag parpan löschen — von Capeller — Lenzerheide — 1 Woche — ab CHF 4080.– — Mehr erfahren über: von Capeller — Triangel A Freund — Parpan
