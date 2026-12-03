@@ -16272,11 +16272,15 @@
       "title": "2 Wohnung mieten in Jenins - comparis.ch",
       "url": "https://www.comparis.ch/immobilien/marktplatz/jenins/wohnung/mieten",
       "period": "Current rental/accommodation listing result for jenins; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Jenins%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T08:05:38.846Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-c1955e85e93d882a",
@@ -16356,8 +16360,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-03T08:05:33.013Z",
+  "collectionCursorLocality": "jenins",
+  "lastCollectionAt": "2026-12-03T08:05:38.846Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
