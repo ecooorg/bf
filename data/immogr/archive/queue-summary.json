@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:28:38.988Z",
+  "generatedAt": "2026-12-03T17:29:38.569Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5247,8 +5247,8 @@
     },
     "maienfeld": {
       "queue": {
-        "total": 8,
-        "pending": 0,
+        "total": 11,
+        "pending": 3,
         "captured": 6,
         "metadata_only": 1,
         "manual_review": 1,
@@ -5284,13 +5284,13 @@
           "total": 4
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 1
+          "total": 4
         },
         "rental_portals": {
           "pending": 0,
@@ -6315,15 +6315,25 @@
     },
     "says": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "rental_portals": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
