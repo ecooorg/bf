@@ -15833,11 +15833,17 @@
       "title": "Ferienwohnungen in Parpan | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/parpan/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-923f33d0ed6aedaf",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:57:55.308Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/parpan/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:57:55.308Z"
     },
     {
       "recordId": "src-42fd50348b3b17f1",
@@ -16128,8 +16134,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "mastrils",
-  "lastCollectionAt": "2026-12-03T07:57:49.231Z",
+  "collectionCursorLocality": "parpan",
+  "lastCollectionAt": "2026-12-03T07:57:55.308Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
