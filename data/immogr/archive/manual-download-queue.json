@@ -1,9 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T10:17:37.720Z",
+  "generatedAt": "2026-12-03T10:20:45.300Z",
   "totalManualReview": 137,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 87,
+  "manualActionRequiredCandidates": 0,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -15,6 +16,7 @@
       "lastAttemptAt": "2026-12-03T08:41:45.169Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -27,6 +29,7 @@
       "lastAttemptAt": "2026-12-02T16:05:29.906Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -39,6 +42,7 @@
       "lastAttemptAt": "2026-12-03T09:37:54.409Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -51,6 +55,7 @@
       "lastAttemptAt": "2026-12-02T16:53:50.657Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -63,6 +68,7 @@
       "lastAttemptAt": "2026-12-03T08:05:51.995Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -75,6 +81,7 @@
       "lastAttemptAt": "2026-12-02T17:04:25.161Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -87,6 +94,7 @@
       "lastAttemptAt": "2026-12-01T23:42:45.977Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -99,6 +107,7 @@
       "lastAttemptAt": "2026-12-01T21:27:50.946Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -111,6 +120,7 @@
       "lastAttemptAt": "2026-12-02T11:08:06.929Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -123,6 +133,7 @@
       "lastAttemptAt": "2026-12-02T11:10:40.626Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -135,6 +146,7 @@
       "lastAttemptAt": "2026-12-01T21:24:03.711Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -147,6 +159,7 @@
       "lastAttemptAt": "2026-12-02T11:09:29.420Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -159,6 +172,7 @@
       "lastAttemptAt": "2026-12-02T11:11:29.224Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -171,6 +185,7 @@
       "lastAttemptAt": "2026-12-02T01:05:30.976Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -183,6 +198,7 @@
       "lastAttemptAt": "2026-12-01T22:28:51.284Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -195,6 +211,7 @@
       "lastAttemptAt": "2026-12-01T22:27:46.082Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -207,6 +224,7 @@
       "lastAttemptAt": "2026-12-01T22:23:17.978Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -219,6 +237,7 @@
       "lastAttemptAt": "2026-12-01T23:38:49.471Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -231,6 +250,7 @@
       "lastAttemptAt": "2026-12-01T23:45:02.277Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -243,6 +263,7 @@
       "lastAttemptAt": "2026-12-01T23:47:56.378Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -255,6 +276,7 @@
       "lastAttemptAt": "2026-12-01T22:18:15.679Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -267,6 +289,7 @@
       "lastAttemptAt": "2026-12-01T23:43:28.776Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -279,6 +302,7 @@
       "lastAttemptAt": "2026-12-01T23:41:20.371Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -291,6 +315,7 @@
       "lastAttemptAt": "2026-12-01T23:14:30.377Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -303,6 +328,7 @@
       "lastAttemptAt": "2026-12-02T00:49:09.071Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -315,6 +341,7 @@
       "lastAttemptAt": "2026-12-01T23:50:14.678Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -327,6 +354,7 @@
       "lastAttemptAt": "2026-12-01T23:38:05.475Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -339,6 +367,7 @@
       "lastAttemptAt": "2026-12-01T23:40:17.081Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -351,6 +380,7 @@
       "lastAttemptAt": "2026-12-01T21:31:16.227Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -363,6 +393,7 @@
       "lastAttemptAt": "2026-12-02T00:08:18.771Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -375,6 +406,7 @@
       "lastAttemptAt": "2026-12-01T21:38:24.520Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -387,6 +419,7 @@
       "lastAttemptAt": "2026-12-02T00:55:23.378Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -399,6 +432,7 @@
       "lastAttemptAt": "2026-12-01T22:16:41.883Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -411,6 +445,7 @@
       "lastAttemptAt": "2026-12-01T22:17:13.882Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -423,6 +458,7 @@
       "lastAttemptAt": "2026-12-01T22:15:18.676Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -435,6 +471,7 @@
       "lastAttemptAt": "2026-12-01T22:10:53.673Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -447,6 +484,7 @@
       "lastAttemptAt": "2026-12-01T22:11:24.176Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -459,6 +497,7 @@
       "lastAttemptAt": "2026-12-01T22:16:10.371Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -471,6 +510,7 @@
       "lastAttemptAt": "2026-12-01T22:14:43.082Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -483,6 +523,7 @@
       "lastAttemptAt": "2026-12-01T22:13:32.171Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -495,6 +536,7 @@
       "lastAttemptAt": "2026-12-01T22:17:43.178Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -507,6 +549,7 @@
       "lastAttemptAt": "2026-12-01T22:14:10.974Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -519,6 +562,7 @@
       "lastAttemptAt": "2026-12-01T22:11:52.875Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -531,6 +575,7 @@
       "lastAttemptAt": "2026-12-02T18:35:49.236Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -543,6 +588,7 @@
       "lastAttemptAt": "2026-12-02T18:42:29.533Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -555,6 +601,7 @@
       "lastAttemptAt": "2026-12-02T16:53:55.661Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -567,6 +614,7 @@
       "lastAttemptAt": "2026-12-02T16:54:00.160Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -579,6 +627,7 @@
       "lastAttemptAt": "2026-12-02T17:47:16.155Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -591,6 +640,7 @@
       "lastAttemptAt": "2026-12-02T18:35:42.641Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -603,6 +653,7 @@
       "lastAttemptAt": "2026-12-03T07:56:12.590Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -615,6 +666,7 @@
       "lastAttemptAt": "2026-12-02T17:04:29.759Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -627,6 +679,7 @@
       "lastAttemptAt": "2026-12-02T16:54:04.765Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -639,6 +692,7 @@
       "lastAttemptAt": "2026-12-03T07:56:18.734Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -651,6 +705,7 @@
       "lastAttemptAt": "2026-12-02T17:04:33.860Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -663,6 +718,7 @@
       "lastAttemptAt": "2026-12-03T07:19:12.648Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -675,6 +731,7 @@
       "lastAttemptAt": "2026-12-02T17:04:38.259Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -687,6 +744,7 @@
       "lastAttemptAt": "2026-12-03T07:56:39.438Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -699,6 +757,7 @@
       "lastAttemptAt": "2026-12-02T17:04:42.358Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -711,6 +770,7 @@
       "lastAttemptAt": "2026-12-02T21:41:10.350Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -723,6 +783,7 @@
       "lastAttemptAt": "2026-12-02T16:38:40.797Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -735,6 +796,7 @@
       "lastAttemptAt": "2026-12-02T16:38:45.507Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -747,6 +809,7 @@
       "lastAttemptAt": "2026-12-03T08:05:38.846Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -759,6 +822,7 @@
       "lastAttemptAt": "2026-12-02T17:07:57.363Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -771,6 +835,7 @@
       "lastAttemptAt": "2026-12-03T07:19:20.628Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -783,6 +848,7 @@
       "lastAttemptAt": "2026-12-03T07:19:16.642Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -795,6 +861,7 @@
       "lastAttemptAt": "2026-12-02T17:08:01.566Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -807,6 +874,7 @@
       "lastAttemptAt": "2026-12-02T16:54:19.562Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -819,6 +887,7 @@
       "lastAttemptAt": "2026-12-02T16:45:52.301Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -831,6 +900,7 @@
       "lastAttemptAt": "2026-12-02T17:08:10.470Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -843,6 +913,7 @@
       "lastAttemptAt": "2026-12-02T16:38:55.398Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -855,6 +926,7 @@
       "lastAttemptAt": "2026-12-03T07:21:55.278Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -867,6 +939,7 @@
       "lastAttemptAt": "2026-12-03T07:57:33.708Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -879,6 +952,7 @@
       "lastAttemptAt": "2026-12-02T17:08:14.758Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -891,6 +965,7 @@
       "lastAttemptAt": "2026-12-02T16:38:59.698Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -903,6 +978,7 @@
       "lastAttemptAt": "2026-12-02T16:49:05.401Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -915,6 +991,7 @@
       "lastAttemptAt": "2026-12-02T16:49:10.006Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -927,6 +1004,7 @@
       "lastAttemptAt": "2026-12-01T22:17:06.979Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -939,6 +1017,7 @@
       "lastAttemptAt": "2026-12-01T22:17:36.491Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -951,6 +1030,7 @@
       "lastAttemptAt": "2026-12-01T22:03:41.596Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -963,6 +1043,7 @@
       "lastAttemptAt": "2026-12-01T21:26:12.419Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -975,6 +1056,7 @@
       "lastAttemptAt": "2026-12-01T21:59:55.077Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -987,6 +1069,7 @@
       "lastAttemptAt": "2026-12-03T08:41:39.406Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -999,6 +1082,7 @@
       "lastAttemptAt": "2026-12-01T21:12:04.782Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1011,6 +1095,7 @@
       "lastAttemptAt": "2026-12-01T21:58:04.719Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1023,6 +1108,7 @@
       "lastAttemptAt": "2026-12-01T22:16:34.878Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1035,6 +1121,7 @@
       "lastAttemptAt": "2026-12-01T21:23:58.118Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1047,6 +1134,7 @@
       "lastAttemptAt": "2026-12-01T21:22:57.724Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1059,6 +1147,7 @@
       "lastAttemptAt": "2026-12-01T21:33:24.794Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1071,6 +1160,7 @@
       "lastAttemptAt": "2026-12-01T22:21:07.681Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1083,6 +1173,7 @@
       "lastAttemptAt": "2026-12-01T22:11:37.972Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1095,6 +1186,7 @@
       "lastAttemptAt": "2026-12-01T21:54:14.476Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1107,6 +1199,7 @@
       "lastAttemptAt": "2026-12-01T22:17:28.985Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1119,6 +1212,7 @@
       "lastAttemptAt": "2026-12-02T00:56:23.174Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1131,6 +1225,7 @@
       "lastAttemptAt": "2026-12-01T21:13:12.298Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1143,6 +1238,7 @@
       "lastAttemptAt": "2026-12-01T21:27:39.358Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1155,6 +1251,7 @@
       "lastAttemptAt": "2026-12-01T21:37:11.092Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1167,6 +1264,7 @@
       "lastAttemptAt": "2026-12-01T21:33:20.189Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1179,6 +1277,7 @@
       "lastAttemptAt": "2026-12-01T22:48:46.374Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1191,6 +1290,7 @@
       "lastAttemptAt": "2026-12-02T16:49:14.508Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1203,6 +1303,7 @@
       "lastAttemptAt": "2026-12-03T09:36:53.912Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1215,6 +1316,7 @@
       "lastAttemptAt": "2026-12-03T07:49:37.933Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1227,6 +1329,7 @@
       "lastAttemptAt": "2026-12-02T16:39:04.001Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1239,6 +1342,7 @@
       "lastAttemptAt": "2026-12-03T07:52:58.792Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1251,6 +1355,7 @@
       "lastAttemptAt": "2026-12-02T16:57:14.060Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1263,6 +1368,7 @@
       "lastAttemptAt": "2026-12-02T16:49:20.009Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1275,6 +1381,7 @@
       "lastAttemptAt": "2026-12-02T16:49:40.811Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1287,6 +1394,7 @@
       "lastAttemptAt": "2026-12-02T16:49:49.002Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1299,6 +1407,7 @@
       "lastAttemptAt": "2026-12-02T17:08:24.863Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1311,6 +1420,7 @@
       "lastAttemptAt": "2026-12-02T17:08:29.272Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1323,6 +1433,7 @@
       "lastAttemptAt": "2026-12-03T06:58:41.292Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1335,6 +1446,7 @@
       "lastAttemptAt": "2026-12-02T16:52:02.145Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1347,6 +1459,7 @@
       "lastAttemptAt": "2026-12-02T16:52:07.540Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1359,6 +1472,7 @@
       "lastAttemptAt": "2026-12-03T07:53:03.774Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1371,6 +1485,7 @@
       "lastAttemptAt": "2026-12-02T16:57:18.964Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1383,6 +1498,7 @@
       "lastAttemptAt": "2026-12-02T17:11:46.963Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1395,6 +1511,7 @@
       "lastAttemptAt": "2026-12-03T07:53:39.764Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1407,6 +1524,7 @@
       "lastAttemptAt": "2026-12-03T07:53:31.167Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1419,6 +1537,7 @@
       "lastAttemptAt": "2026-12-02T16:57:23.972Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1431,6 +1550,7 @@
       "lastAttemptAt": "2026-12-02T16:41:49.208Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1443,6 +1563,7 @@
       "lastAttemptAt": "2026-12-02T16:57:28.358Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1455,6 +1576,7 @@
       "lastAttemptAt": "2026-12-03T07:53:17.987Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1467,6 +1589,7 @@
       "lastAttemptAt": "2026-12-02T16:41:55.000Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1479,6 +1602,7 @@
       "lastAttemptAt": "2026-12-03T07:55:39.652Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1491,6 +1615,7 @@
       "lastAttemptAt": "2026-12-02T16:41:59.200Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1503,6 +1628,7 @@
       "lastAttemptAt": "2026-12-01T21:39:26.436Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1515,6 +1641,7 @@
       "lastAttemptAt": "2026-12-01T21:33:33.618Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1527,6 +1654,7 @@
       "lastAttemptAt": "2026-12-01T17:28:41.369Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1539,6 +1667,7 @@
       "lastAttemptAt": "2026-12-01T22:23:24.675Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1551,6 +1680,7 @@
       "lastAttemptAt": "2026-12-01T22:24:43.183Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1563,6 +1693,7 @@
       "lastAttemptAt": "2026-12-01T22:21:18.481Z",
       "manualDownloadRequired": true,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1575,6 +1706,7 @@
       "lastAttemptAt": "2026-12-01T17:53:27.242Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1587,6 +1719,7 @@
       "lastAttemptAt": "2026-12-01T21:47:35.646Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1599,6 +1732,7 @@
       "lastAttemptAt": "2026-12-01T22:48:40.972Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1611,6 +1745,7 @@
       "lastAttemptAt": "2026-12-01T22:27:51.772Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1623,6 +1758,7 @@
       "lastAttemptAt": "2026-12-02T17:04:16.467Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1635,6 +1771,7 @@
       "lastAttemptAt": "2026-12-02T16:52:21.135Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     },
     {
@@ -1647,7 +1784,8 @@
       "lastAttemptAt": "2026-12-02T17:04:20.466Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": false,
       "originalAlreadyArchived": false
     }
   ]
-}
+}\n
