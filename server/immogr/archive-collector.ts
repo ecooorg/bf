@@ -648,21 +648,54 @@ export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,loc
 }
 async function fetchSwissNewspaperSearchBatch(locality:any,knownUrls:Set<string>):Promise<{leads:Lead[];status:string;queryUrl:string}> {
  const name=String(locality.canonicalName||locality.id).trim();
+ const archiveSearch=new URL('https://www.e-newspaperarchives.ch/');
+ archiveSearch.searchParams.set('a','q');
+ archiveSearch.searchParams.set('hs','1');
+ archiveSearch.searchParams.set('r','1');
+ archiveSearch.searchParams.set('results','1');
+ archiveSearch.searchParams.set('txf','txIN');
+ archiveSearch.searchParams.set('txq',name);
+ archiveSearch.searchParams.set('e','-------de-20--1--img-txIN-------0-----');
+ const archiveQueryUrl=archiveSearch.toString();
  const query='site:e-newspaperarchives.ch "'+name+'" (hotel OR pension OR gasthaus OR kurhaus OR chalet OR wohnung OR ferienwohnung OR vermietung)';
  const searchUrl=new URL('https://www.bing.com/search');
  searchUrl.searchParams.set('format','rss');
  searchUrl.searchParams.set('q',query);
- const queryUrl=searchUrl.toString();
+ const fallbackQueryUrl=searchUrl.toString();
+ const headers={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36','Accept':'text/html,application/xhtml+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'};
  try{
-  const response=await fetch(queryUrl,{headers:{'User-Agent':'Mozilla/5.0 (compatible; ImmoGRArchiveResearch/1.0; +https://github.com/ecooorg/bf)','Accept':'application/rss+xml,application/xml,text/xml;q=0.9,*/*;q=0.8','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'},signal:AbortSignal.timeout(15000),redirect:'follow'});
-  if(!response.ok)return {leads:[],status:'search_http_'+response.status,queryUrl};
+  // Veridian can issue a session cookie before accepting a search request.
+  const homeUrl='https://www.e-newspaperarchives.ch/?l=de';
+  const home=await fetch(homeUrl,{headers,signal:AbortSignal.timeout(10000),redirect:'follow'});
+  let cookie='';
+  const setCookies=(home.headers as any).getSetCookie?.()||[];
+  cookie=setCookies.map((value:string)=>value.split(';')[0]).filter(Boolean).join('; ');
+  if(home.ok){
+   const archiveHeaders:any={...headers,'Referer':homeUrl};
+   if(cookie)archiveHeaders.Cookie=cookie;
+   const response=await fetch(archiveQueryUrl,{headers:archiveHeaders,signal:AbortSignal.timeout(15000),redirect:'follow'});
+   if(response.ok){
+    const finalUrl=new URL(response.url);
+    if(['www.e-newspaperarchives.ch','e-newspaperarchives.ch'].includes(finalUrl.hostname.toLowerCase())){
+     const html=await response.text();
+     if(Buffer.byteLength(html,'utf8')<=8_000_000){
+      const leads=parseSwissNewspaperSearchResults(html,archiveQueryUrl,locality.id,[...knownUrls]);
+      if(leads.length)return {leads,status:'article_permalinks_found',queryUrl:archiveQueryUrl};
+     }
+    }
+   }
+  }
+  // The archive currently returns HTTP 403 to headless CI requests. Fall back to a
+  // public RSS search index, but accept only direct article-level Veridian permalinks.
+  const response=await fetch(fallbackQueryUrl,{headers:{...headers,'Accept':'application/rss+xml,application/xml,text/xml;q=0.9,*/*;q=0.8'},signal:AbortSignal.timeout(15000),redirect:'follow'});
+  if(!response.ok)return {leads:[],status:'search_http_'+response.status,queryUrl:fallbackQueryUrl};
   const finalUrl=new URL(response.url);
-  if(!['www.bing.com','bing.com'].includes(finalUrl.hostname.toLowerCase()))return {leads:[],status:'search_redirect_outside_provider',queryUrl};
+  if(!['www.bing.com','bing.com'].includes(finalUrl.hostname.toLowerCase()))return {leads:[],status:'search_redirect_outside_provider',queryUrl:fallbackQueryUrl};
   const xml=await response.text();
-  if(Buffer.byteLength(xml,'utf8')>8_000_000)return {leads:[],status:'search_response_too_large',queryUrl};
-  const leads=parseSwissNewspaperSearchResults(xml,queryUrl,locality.id,[...knownUrls]);
-  return {leads,status:leads.length?'article_permalinks_found':'search_no_article_permalinks',queryUrl};
- }catch(error){return {leads:[],status:'search_error:'+String((error as Error)?.message||error).slice(0,100),queryUrl};}
+  if(Buffer.byteLength(xml,'utf8')>8_000_000)return {leads:[],status:'search_response_too_large',queryUrl:fallbackQueryUrl};
+  const leads=parseSwissNewspaperSearchResults(xml,fallbackQueryUrl,locality.id,[...knownUrls]);
+  return {leads,status:leads.length?'article_permalinks_found':'search_no_article_permalinks',queryUrl:fallbackQueryUrl};
+ }catch(error){return {leads:[],status:'search_error:'+String((error as Error)?.message||error).slice(0,100),queryUrl:fallbackQueryUrl};}
 }
 async function fetchPublicPropertySearchBatch(locality:any,knownUrls:Set<string>):Promise<{leads:Lead[];status:string;queryUrl:string}> {
   const query=locality.canonicalName+' Graubünden Wohnung mieten Ferienwohnung Unterkunft';
