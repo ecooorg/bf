@@ -16905,7 +16905,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T07:52:51.389Z",
+      "lastProbedAt": "2026-12-03T08:54:35.084Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
@@ -16914,13 +16914,13 @@
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "openalex": "no_local_matches",
-        "public_property_search": "leads_added"
+        "public_property_search": "seed_only:fetch failed"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T19:18:35.729Z"
@@ -17864,7 +17864,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "domleschg",
-  "lastDiscoveryAt": "2026-12-03T08:44:55.065Z",
+  "discoveryCursorLocality": "tamins",
+  "lastDiscoveryAt": "2026-12-03T08:54:35.084Z",
   "propertyProcessingCursorLocality": "malans"
 }
