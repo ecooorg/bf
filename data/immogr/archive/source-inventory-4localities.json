@@ -15380,11 +15380,15 @@
       "title": "Ferienwohnungen in Rhäzüns | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/rhazuns/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T07:52:58.792Z",
+      "lastError": "SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-f468428a47d4aa31",
@@ -15542,8 +15546,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malix",
-  "lastCollectionAt": "2026-12-03T07:49:52.373Z",
+  "collectionCursorLocality": "rhazuns",
+  "lastCollectionAt": "2026-12-03T07:52:58.792Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
