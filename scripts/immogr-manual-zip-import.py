@@ -34,14 +34,22 @@ def table_rows(db, table):
         return []
 
 def identify_locality(record):
-    text = " ".join(str(record.get(k,"")) for k in ("locality","postcode","address","street","placeName","DPLZNAME","GGDENAME"))
+    # Search all text attributes, since the official GeoJSON export uses
+    # different language-dependent property names across layers.
+    text = " ".join(str(v) for v in record.values() if isinstance(v, (str, int, float)))
     n = norm(text)
     matches = []
     for lid, meta in TARGETS.items():
         names = [lid, meta.get("canonicalName","")] + meta.get("aliases",[])
         if any(norm(x) and norm(x) in n for x in names):
             matches.append(lid)
-    return matches[0] if len(matches) == 1 else None
+    if len(matches) == 1:
+        return matches[0]
+    # Postal-code-only fallback is safe only when a postcode belongs to one target.
+    digits = re.findall(r"(?<!\\d)(\\d{4})(?!\\d)", text)
+    postcode_hits = [lid for lid, meta in TARGETS.items()
+                     if any(code in digits for code in meta.get("postcodes", []))]
+    return postcode_hits[0] if len(postcode_hits) == 1 else None
 
 def main():
     if not UPLOADS.exists(): raise SystemExit("manual_uploads directory missing")
@@ -55,18 +63,27 @@ def main():
             dest = temp / zp.stem
             dest.mkdir()
             try:
-                with zipfile.ZipFile(zp) as zf:
-                    for info in zf.infolist():
-                        if info.is_dir(): continue
-                        # Guard against zip-slip and pathological members.
-                        member = Path(info.filename)
-                        if member.is_absolute() or ".." in member.parts or info.file_size > 250_000_000: continue
-                        target = dest / member
-                        target.parent.mkdir(parents=True, exist_ok=True)
-                        with zf.open(info) as src, target.open("wb") as dst: shutil.copyfileobj(src,dst)
+                # Expand nested ZIPs too (some supplied bundles wrap the actual SQLite/GeoJSON).
+                pending = [zp]
+                extracted_roots = []
+                while pending:
+                    archive = pending.pop(0)
+                    root = dest if archive == zp else archive.with_suffix("")
+                    root.mkdir(parents=True, exist_ok=True)
+                    extracted_roots.append(root)
+                    with zipfile.ZipFile(archive) as zf:
+                        for info in zf.infolist():
+                            if info.is_dir(): continue
+                            member = Path(info.filename)
+                            if member.is_absolute() or ".." in member.parts or info.file_size > 500_000_000: continue
+                            target = root / member
+                            target.parent.mkdir(parents=True, exist_ok=True)
+                            with zf.open(info) as src, target.open("wb") as dst: shutil.copyfileobj(src,dst)
+                    # Nested archive extraction stays in temp; do not alter source ZIPs.
+                    pending.extend(x for x in root.rglob("*.zip") if x != archive)
                 # Preserve extracted PDFs in manual_uploads so the existing PDF extractor indexes them.
                 for pdf in dest.rglob("*.pdf"):
-                    lid = identify_locality({"address":str(pdf.relative_to(dest))})
+                    lid = identify_locality({"address":str(pdf.relative_to(dest)), "filename":pdf.name})
                     if not lid:
                         # A locality directory in the ZIP path is an explicit assignment.
                         parts = [norm(p) for p in pdf.relative_to(dest).parts]
@@ -109,9 +126,11 @@ def main():
                         # GeoJSON is handled below using streaming text parsing only if small enough.
                     finally: db.close()
                 # Import GeoJSON feature properties; keep locality-scoped source facts.
-                for gj in dest.rglob("*.geojson"):
-                    if gj.stat().st_size > 500_000_000: continue
-                    data = json.loads(gj.read_text(encoding="utf-8"))
+                for gj in list(dest.rglob("*.geojson")) + list(dest.rglob("*.json")):
+                    if gj.name.lower() in ("manifest.json","metadata.json") or gj.stat().st_size > 500_000_000: continue
+                    try: data = json.loads(gj.read_text(encoding="utf-8"))
+                    except (UnicodeDecodeError, json.JSONDecodeError): continue
+                    if not isinstance(data, dict) or not isinstance(data.get("features"), list): continue
                     for feature in data.get("features",[]):
                         props = feature.get("properties") or {}
                         lid = identify_locality(props)
