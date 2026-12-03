@@ -41,7 +41,8 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
   assert.ok(ui.includes('card.contacts'));
   assert.ok(ui.includes('card.supportingDocuments?.length'));
   assert.ok(!ui.includes('immogr-archive-status') && !ui.includes('immogr-archive-coverage') && !ui.includes('immogr-archive-documents'));
-  assert.ok(!ui.includes('source-first-benchmark') && !ui.includes('saved-cards') && !ui.includes('source-first-diagnostics'));
+  assert.ok(!ui.includes('source-first-benchmark') && !ui.includes('source-first-diagnostics'));
+  assert.ok(ui.includes('immogr-saved-cards-loading'), 'the locality archive loading state remains visible');
   assert.ok(routes.includes('searchLocalityArchive(localityId, query)'));
   assert.ok(routes.includes('externalSearchProvidersInvoked: false'));
   assert.ok(routes.includes('RETIRED_EXTERNAL_DISCOVERY'));
