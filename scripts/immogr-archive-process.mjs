@@ -1,4 +1,4 @@
-// Scheduled and capture-triggered worker; processes all 45 localities after new rental-portal documents arrive.
+// Reprocess all 45 localities after each expanded public rental-portal capture batch.
 import { runArchivePropertyProcessingCycle } from '../server/immogr/archive-collector.ts';
 
 const result = await runArchivePropertyProcessingCycle();
