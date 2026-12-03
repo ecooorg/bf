@@ -719,7 +719,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 19;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 20;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -901,6 +901,35 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
 }
 export function reconcileUnitType(existing:string,candidate:string):string { return existing&&existing!=='unknown'?existing:(candidate||existing||'unknown'); }
 
+
+export function dedupeRentalPortalPropertyRecords(records:any[]):any[] {
+ const output:any[]=[];const byIdentity=new Map<string,any>();
+ const mergeUnique=(left:any[],right:any[],keyOf:(value:any)=>string)=>{const map=new Map<string,any>();for(const value of [...(Array.isArray(left)?left:[]),...(Array.isArray(right)?right:[])]){const key=keyOf(value);if(!map.has(key))map.set(key,value);}return [...map.values()];};
+ const statusRank=(status:string)=>status==='verified'?0:status==='cross_checked_historical_current'?1:status==='provisional_historical_candidate'?2:status==='needs_review'?3:4;
+ for(const property of records||[]){
+  if(String(property?.extraction?.sourceFamily||'')!=='rental_portals'){output.push(property);continue;}
+  const identity=normalizePropertyIdentity([property.displayName||'',property.unitType||'',property.rooms??'',property.areaSqm??''].join(' '));
+  if(!identity){output.push(property);continue;}
+  const existing=byIdentity.get(identity);
+  if(!existing){
+   const copy={...property,evidence:[...(property.evidence||[])],rentalEpisodes:[...(property.rentalEpisodes||[])],contacts:[...(property.contacts||[])],roles:[...(property.roles||[])],aliases:[...(property.aliases||[])]};
+   byIdentity.set(identity,copy);output.push(copy);continue;
+  }
+  existing.evidence=mergeUnique(existing.evidence,property.evidence,(item:any)=>[item.sourceId,item.url,item.page,item.entry,normalizePropertyIdentity(item.quote||'')].join('|'));
+  existing.rentalEpisodes=mergeUnique(existing.rentalEpisodes,property.rentalEpisodes,(item:any)=>[item.from,item.to,item.amount,item.currency,item.period,item.format,item.sourceId].join('|'));
+  existing.contacts=mergeUnique(existing.contacts,property.contacts,(item:any)=>[item.value,item.role,item.directness,item.sourceId].join('|'));
+  existing.roles=mergeUnique(existing.roles,property.roles,(item:any)=>[item.name,item.role,item.sourceId].join('|'));
+  existing.aliases=[...new Map([...(existing.aliases||[]),...(property.aliases||[])].map((value:any)=>[normalizePropertyIdentity(value),value])).values()];
+  if(!existing.address&&property.address)existing.address=property.address;
+  if(!existing.description&&property.description)existing.description=property.description;
+  if(existing.rooms==null&&property.rooms!=null)existing.rooms=property.rooms;
+  if(existing.areaSqm==null&&property.areaSqm!=null)existing.areaSqm=property.areaSqm;
+  if(statusRank(String(property.status||''))<statusRank(String(existing.status||'')))existing.status=property.status;
+  if(String(property.updatedAt||'')>String(existing.updatedAt||''))existing.updatedAt=property.updatedAt;
+ }
+ return output;
+}
+
 export function isValidCurrentTourismPropertyRecord(property:any,localityId:string):boolean {
   const sourceFamily=String(property?.extraction?.sourceFamily||'');
   const generated=String(property?.extraction?.method||'')==='scheduled_archive_catalogue_parser';
@@ -909,7 +938,7 @@ export function isValidCurrentTourismPropertyRecord(property:any,localityId:stri
   const evidence=Array.isArray(property.evidence)?property.evidence:[];
   const explicitTitle=/^(?:ferienwohnung|ferienhaus|ferienstudio|holiday apartment|holiday home|apartment|appartement|chalet|studio)\s+\S/i.test(title)||/\b(?:walserhaus|chalet|appartement|apartments?|apartment)\s*\d*$/i.test(title);
   const explicitSelfContained=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus)\s+(?!in\b|im\b|am\b|auf\b|an\b|der\b|die\b|das\b|den\b|dem\b|zur\b|zum\b)[A-ZÄÖÜ][A-Za-zÄÖÜäöüß0-9'’_-]{2,}/iu.test(String(item.quote||''))||/self[- ]contained\s+(?:ferienwohnung|apartment|appartement|studio)/i.test(String(item.quote||'')));
-  const generic=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:hotels?|ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus|anzeige|fertig|liste schliessen karte|transport\s*&\s*aufenthalt|navigationsmenü anzeigen|wg-zimmer zur miete|mehr erfahren(?: über)?|\d+\s+kinder|mietobjekt in .+|wohnung mieten(?: in .+)?|wohnungen? zur miete(?: in .+)?|immobilien auf der karte anzeigen.*|durchstöbern sie alle mietangebote.*|der mittlere mietpreis.*|(?:malans|grüsch) gr?\s*\(\d{4}\).*|grüsch\s*[-–—]\s*wohnungen zur miete)$/i.test(title)||/\b20\d{2}\b/i.test(title);
+  const generic=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:hotels?|ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus|anzeige|fertig|liste schliessen karte|transport\s*&\s*aufenthalt|navigationsmenü anzeigen|wg-zimmer zur miete|mehr erfahren(?: über)?|\d+\s+kinder|mietobjekt in .+|wohnung mieten(?: in .+)?|wohnung\s*[—-]\s*\d{4}.*|wohnungen? zur miete(?: in .+)?|immobilien auf der karte anzeigen.*|durchstöbern sie alle mietangebote.*|der mittlere mietpreis.*|(?:malans|grüsch) gr?\s*\(\d{4}\).*|grüsch\s*[-–—]\s*wohnungen zur miete|[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+(?:\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+)?\s*\(\d{4}\)(?:\s*[-–—].*)?)$/i.test(title)||/\b20\d{2}\b/i.test(title);
   const groupTitle=/hotel|guest\s*house|guesthouse|pension|gasthof|gasthaus|hostel|camping|café|restaurant|bar/i.test(title);
   const localityEvidence=evidence.some((item:any)=>hasLocalitySignal(localityId,[item.title,item.url,item.quote].filter(Boolean).join(' ')));
   const residentialEvidence=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|ferienstudio|holiday apartment|holiday home|apartment|appartement|wohnung|wohnhaus|chalet|walserhaus|mietwohnung|mietobjekt|zu vermieten|vermietung|rental|unterkunft|gastgeberverzeichnis|accommodation directory|studio apartment)/i.test(String(item.quote||'')+' '+String(item.title||'')));
@@ -980,7 +1009,7 @@ async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:st
     const manualDocs=await readManualUploadDocuments(locality.id);
     const allDocs=[...docs,...manualDocs];
     console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_archive_loaded',runId,localityId:locality.id,sourceDocuments:storedDocs.length,retainedDocuments:docs.length,removedDocuments:removedDocs.length,manualDocuments:manualDocs.length,properties:storedProperties.length,documentTextChars:docs.reduce((sum:number,doc:any)=>sum+String(doc.extractedText||'').length,0),memory:memory()}));
-    const properties=storedProperties.filter((item:any)=>isValidCurrentTourismPropertyRecord(item,locality.id));
+    const properties=dedupeRentalPortalPropertyRecords(storedProperties.filter((item:any)=>isValidCurrentTourismPropertyRecord(item,locality.id)));
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
     let extracted=0,added=0,updated=0,deduplicated=0;
     for(const doc of allDocs){
@@ -1085,7 +1114,7 @@ async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:st
       if(removedDocs.length||removedSearchSourcesAfter||!entries.some((item:any)=>item.path===base+'/source-registry.json'))updates[base+'/source-registry.json']=JSON.stringify({sources:nextRows},null,2)+'\n';
       const retainedPaths=new Set(docs.map((doc:any)=>String(doc.textPath||'')).filter(Boolean));
       for(const doc of removedDocs){const path=String(doc.textPath||'');if(path&&!retainedPaths.has(path))updates[path]=null;}
-      const finalProperties=[...byId.values()].sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
+      const finalProperties=dedupeRentalPortalPropertyRecords([...byId.values()]).sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));
       updates[base+'/properties.jsonl']=jsonl(finalProperties);
       const defaults=emptyManifest(locality.id,locality.name,now);const manifest={...defaults,...manifestBefore};
       manifest.schemaVersion=1;manifest.archiveType='immogr-locality-historical-archive';manifest.localityId=locality.id;manifest.localityName=locality.name;manifest.canton='GR';manifest.researchPeriod=archivePeriodForLocality(locality.id);manifest.status='collecting';manifest.createdAt=manifestBefore.createdAt||now;
@@ -1101,21 +1130,21 @@ async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:st
     }
     const manifestPath=base+'/manifest.json';
     const coverageManifest=JSON.parse(String(updates[manifestPath]||await readExistingBlobFromTree(entries,manifestPath)||'{}'));
-    const yearCoverage=buildArchiveYearCoverage(allDocs,[...byId.values()]);
+    const yearCoverage=buildArchiveYearCoverage(allDocs,finalProperties);
     const candidateNote='Dated residential accommodation entries are extracted into needs_review candidates; hotel/group accommodation and pre-period records are not residential property cards.';
     const currentNotes=Array.isArray(coverageManifest.completeness?.notes)?coverageManifest.completeness.notes:[];
     const nextNotes=currentNotes.filter((note:any)=>!String(note).toLowerCase().includes('property extraction is disabled'));
     if(!nextNotes.includes(candidateNote))nextNotes.push(candidateNote);
     const notesChanged=JSON.stringify(currentNotes)!==JSON.stringify(nextNotes);
-    const totalsChanged=Number(coverageManifest.totals?.documents||0)!==docs.length||Number(coverageManifest.totals?.propertyRecords||0)!==byId.size;
+    const totalsChanged=Number(coverageManifest.totals?.documents||0)!==docs.length||Number(coverageManifest.totals?.propertyRecords||0)!==finalProperties.length;
     if(JSON.stringify(coverageManifest.yearCoverage||{})!==JSON.stringify(yearCoverage)||Number(coverageManifest.processing?.manualDocuments||0)!==manualDocs.length||notesChanged||totalsChanged){
       coverageManifest.yearCoverage=yearCoverage;
       coverageManifest.completeness={...(coverageManifest.completeness||{}),complete:false,notes:nextNotes};
-      coverageManifest.totals={...(coverageManifest.totals||{}),documents:docs.length,propertyRecords:byId.size};
+      coverageManifest.totals={...(coverageManifest.totals||{}),documents:docs.length,propertyRecords:finalProperties.length};
       coverageManifest.processing={...(coverageManifest.processing||{}),manualDocuments:manualDocs.length,documentsScanned:allDocs.length};
       coverageManifest.updatedAt=now;updates[manifestPath]=JSON.stringify(coverageManifest,null,2)+'\n';
     }
-    byLocality[locality.id]={documents:docs.length+manualDocs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:byId.size};
+    byLocality[locality.id]={documents:docs.length+manualDocs.length,existingCards:properties.length,candidates:extracted,newCards:added,updatedCards:updated,deduplicatedCards:deduplicated,totalCards:finalProperties.length};
     if(!requestedLocalityId){
       propertyProcessingCursorLocality=locality.id;
       inventory.propertyProcessingCursorLocality=locality.id;
