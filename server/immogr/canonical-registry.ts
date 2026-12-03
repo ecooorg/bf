@@ -17,7 +17,7 @@ const canonicalUrl = (value: unknown) => {
   try { const u = new URL(String(value)); u.hash = ''; for (const k of [...u.searchParams.keys()]) if (/^(utm_|ref$|source$|campaign)/i.test(k)) u.searchParams.delete(k); return u.toString().replace(/\/$/, ''); }
   catch { return ''; }
 };
-const residentialWords = /\b(wohnung|apartment|appartement|flat|maisonette|studio|wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|chalet|ferienwohnung|ferienhaus|residential|dwelling|logement|abitazione)\b/i;
+const residentialWords = /\b(wohnung|apartment|appartement|flat|maisonette|studio|wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|chalet|ferienwohnung|ferienhaus|unterkunft|unterkuenfte|gaestehaus|guesthouse|residential|dwelling|logement|abitazione)\b/i;
 const nonResidentialWords = /\b(hotelzimmer|hotel room|hotel|hostel|zimmer im hotel|parking|parkplatz|garage|liftzugang|lift access|aufzug|einstellplatz|lagerraum|office|büro|restaurant|shop|laden|gewerbe|commercial|reception|rezeption|bett\s*\d)\b/i;
 export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
   const text = [p.displayName, p.address, p.description, ...(p.aliases || []), ...(p.evidence || []).map(e => [e.title, e.entry, e.quote].join(' '))].join(' ');
