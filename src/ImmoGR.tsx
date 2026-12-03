@@ -78,7 +78,8 @@ function PropertyCard({card}:{card:ArchiveCard}) {
   <p style={rowStyle}><strong>Public contact details:</strong> {renderContacts('phone','Phone')}; {renderContacts('email','Email')}; {renderContacts('website','Website')}; {renderContacts('form','Contact form')}</p>
   <p style={rowStyle}><strong>Price / rate:</strong> {model.price?<Value>{model.price}</Value>:<Missing>Not recorded</Missing>}</p>
   <p style={rowStyle}><strong>Rental history:</strong> {model.rentalHistory.length?<Value>{model.rentalHistory.join('; ')}</Value>:<Missing>Not recorded</Missing>}</p>
-  <p style={rowStyle}><strong>Marketing status:</strong> {model.marketingStatus}</p>
+  <p style={rowStyle}><strong>Current marketing status:</strong> {model.marketingStatus}</p>
+  <p style={rowStyle}><strong>Research review status:</strong> {model.reviewStatus}</p>
   <p style={rowStyle}><strong>Last checked:</strong> {model.lastChecked||'Not recorded'}</p>
   <p style={{...rowStyle,marginBottom:0}}><strong>Sources:</strong> {model.sources.length?<Value>{model.sources.map((source,index)=><span key={source.url}>{index?'; ':''}<a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:blue}}>{source.title}</a></span>)}</Value>:<Missing>Not recorded</Missing>} {card.supportingDocuments?.length ? <details data-testid="immogr-manual-supporting-documents"><summary>Supporting documents</summary>{card.supportingDocuments.map(doc=><p key={doc.id}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:blue}}>{doc.title}</a></p>)}</details> : null}</p>
  </article>;
