@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:27:13.113Z",
+  "generatedAt": "2026-12-03T07:27:51.394Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5718,8 +5718,8 @@
     },
     "rodels": {
       "queue": {
-        "total": 5,
-        "pending": 0,
+        "total": 7,
+        "pending": 2,
         "captured": 4,
         "metadata_only": 0,
         "manual_review": 1,
@@ -5744,6 +5744,15 @@
           "error": 0,
           "other": 0,
           "total": 4
+        },
+        "rental_portals": {
+          "pending": 2,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 2
         }
       },
       "documents": 4,
@@ -5859,8 +5868,8 @@
     },
     "rothenbrunnen": {
       "queue": {
-        "total": 14,
-        "pending": 0,
+        "total": 15,
+        "pending": 1,
         "captured": 13,
         "metadata_only": 0,
         "manual_review": 1,
@@ -5894,6 +5903,15 @@
           "error": 0,
           "other": 0,
           "total": 12
+        },
+        "rental_portals": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
         }
       },
       "documents": 5,
@@ -6009,8 +6027,8 @@
     },
     "says": {
       "queue": {
-        "total": 5,
-        "pending": 0,
+        "total": 8,
+        "pending": 3,
         "captured": 4,
         "metadata_only": 0,
         "manual_review": 1,
@@ -6028,13 +6046,13 @@
           "total": 1
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 4,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 4
+          "total": 7
         }
       },
       "documents": 4,
@@ -6150,8 +6168,8 @@
     },
     "scharans": {
       "queue": {
-        "total": 10,
-        "pending": 0,
+        "total": 12,
+        "pending": 2,
         "captured": 9,
         "metadata_only": 0,
         "manual_review": 1,
@@ -6185,6 +6203,15 @@
           "error": 0,
           "other": 0,
           "total": 8
+        },
+        "rental_portals": {
+          "pending": 2,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 2
         }
       },
       "documents": 9,

@@ -14899,6 +14899,110 @@
       "finalUrl": "https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung",
       "captureReason": null,
       "capturedAt": "2026-12-03T07:21:59.000Z"
+    },
+    {
+      "recordId": "src-5611f3115d14e54a",
+      "locality": "rodels",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Rodels - Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/rodels/",
+      "period": "Current rental/accommodation listing result for rodels; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Rodels%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-91f799034c5ac2e0",
+      "locality": "rodels",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Rodels (7415) - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7415-rodels/wohnung",
+      "period": "Current rental/accommodation listing result for rodels; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Rodels%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-04778c664e0a69b2",
+      "locality": "rothenbrunnen",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Rothenbrunnen (7405) - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung",
+      "period": "Current rental/accommodation listing result for rothenbrunnen; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Rothenbrunnen%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-97b3167ba1f1e897",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Says: Ensiferum - Winter Storm (Full Album)",
+      "url": "https://archive.org/details/ensiferum-winter-storm-full-album",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-3a45b179bb7b812b",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Says: CIA Reading Room cia-rdp93t00837r000400060002-2: MILITARY ROLES FOR THE MEDITERRANEAN",
+      "url": "https://archive.org/details/cia-readingroom-document-cia-rdp93t00837r000400060002-2",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-a9ff4cc4df4368f2",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Says: IUMA: Joe Stanton",
+      "url": "https://archive.org/details/iuma-joe_stanton",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-d5a91acec69cb44f",
+      "locality": "scharans",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Scharans - Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/scharans/",
+      "period": "Current rental/accommodation listing result for scharans; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Scharans%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-1c0828e9ab8722f9",
+      "locality": "scharans",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Scharans (7412) - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7412-scharans/wohnung",
+      "period": "Current rental/accommodation listing result for scharans; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Scharans%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -16117,26 +16221,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T23:06:09.032Z",
+      "lastProbedAt": "2026-12-03T07:27:51.394Z",
       "leadsAdded": 20,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "no_results"
       },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "probed_no_candidates",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:25:39.050Z"
@@ -16153,26 +16253,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T23:09:52.203Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:27:51.394Z",
+      "leadsAdded": 26,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:29:01.523Z"
@@ -16189,26 +16285,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T23:13:41.896Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:27:51.394Z",
+      "leadsAdded": 25,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:35:54.423Z"
@@ -16225,28 +16317,24 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T23:17:24.400Z",
-      "leadsAdded": 28,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:27:51.394Z",
+      "leadsAdded": 31,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "leads_added",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "no_results"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
+      "openAlexCursor": "IlsxMy4yMzQxNjMsIDE2NzU2NDE2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDMyMTQ1MzMyNCddIg==",
+      "openAlexPages": 1,
       "lastWaybackProbedAt": "2026-12-02T20:39:05.094Z"
     },
     {
@@ -16261,26 +16349,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T23:20:32.578Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:27:51.394Z",
+      "leadsAdded": 26,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:42:54.215Z"
@@ -16466,7 +16550,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "parpan",
-  "lastDiscoveryAt": "2026-12-03T07:21:41.383Z",
+  "discoveryCursorLocality": "scharans",
+  "lastDiscoveryAt": "2026-12-03T07:27:51.394Z",
   "propertyProcessingCursorLocality": "malans"
 }
