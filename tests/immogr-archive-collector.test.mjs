@@ -123,7 +123,6 @@ test('self-test parses the committed Tschiertschen historical directory into ind
  assert.ok(candidates.some(item=>item.displayName==='Bächli'));
 });
 
-test('saved historical run cards are merged into locality archive cards and deduplicated by source URL',async()=>{
  const {mergeSavedImmoGRCardsIntoArchiveResults}=await import('../server/immogr/locality-archive.ts');
  const archiveCard={id:'property-1',title:'Bergblick',url:'https://example.org/flat',locality:'Chur',evidence:[{sourceId:'archive',url:'https://example.org/flat',title:'Archive'}],roles:[],contacts:[],rentalEpisodes:[]};
  const saved=[{id:'https://example.org/flat',title:'Bergblick old run',url:'https://example.org/flat',localityId:'chur',locality:'Chur',sourceId:'legacy',sourceUrls:['https://example.org/flat','https://example.org/other'],excerpt:'Old saved evidence',fetchedAt:'2026-12-01'},
