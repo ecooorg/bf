@@ -16478,19 +16478,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-4cade45575e6ec2f",
-      "locality": "says",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Says: VOA1 [Voice of America] - The Hits : December 08, 2019 01:00PM-02:00PM EST",
-      "url": "https://archive.org/details/VOA1_The_Hits_20191208_180000",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
       "recordId": "src-4c45cc8688e4660d",
       "locality": "says",
       "family": "internet_archive_discovery",
@@ -17050,7 +17037,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T09:59:44.188Z",
+  "lastCollectionAt": "2026-12-03T09:59:48.306Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
