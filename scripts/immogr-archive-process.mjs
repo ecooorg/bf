@@ -1,4 +1,4 @@
-// Reprocess all 45 localities after each expanded public rental-portal capture batch.
+// Reprocess all 45 localities after archive captures; parser v25 also normalizes tariff/area evidence and title-variant deduplication.
 import { runArchivePropertyProcessingCycle } from '../server/immogr/archive-collector.ts';
 
 const result = await runArchivePropertyProcessingCycle();
