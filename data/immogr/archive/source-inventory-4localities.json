@@ -15135,11 +15135,17 @@
       "title": "Internet Archive record for Chur: Mein Herz ruft immer nach Dir, oh Marita - Max Mensing & Egon Kaiser Tanzorchester",
       "url": "https://archive.org/details/mein-herz-ruft-immer-nach-dir-oh-marita-max-mensing-egon-kaiser-tanzorchester",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-57f13972083dd04f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:34:54.415Z",
+      "finalUrl": "https://archive.org/details/mein-herz-ruft-immer-nach-dir-oh-marita-max-mensing-egon-kaiser-tanzorchester",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:34:54.415Z"
     },
     {
       "recordId": "src-7325e76a64860e77",
@@ -15181,7 +15187,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-03T07:34:49.292Z",
+  "lastCollectionAt": "2026-12-03T07:34:54.415Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

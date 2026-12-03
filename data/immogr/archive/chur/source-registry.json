@@ -2591,6 +2591,18 @@
       "lastCheckedAt": "2026-12-03T07:34:49.292Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-57f13972083dd04f",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Mein Herz ruft immer nach Dir, oh Marita - Max Mensing & Egon Kaiser Tanzorchester",
+      "canonicalUrl": "https://archive.org/details/mein-herz-ruft-immer-nach-dir-oh-marita-max-mensing-egon-kaiser-tanzorchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T07:34:54.415Z",
+      "lastCheckedAt": "2026-12-03T07:34:54.415Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
