@@ -167,6 +167,18 @@
       "lastCheckedAt": "2026-12-03T07:49:27.231Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-51414664748ae778",
+      "localityId": "maladers",
+      "name": "Wohnung mieten in Maladers (7026) - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7026-maladers/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:49:46.816Z",
+      "lastCheckedAt": "2026-12-03T07:49:46.816Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

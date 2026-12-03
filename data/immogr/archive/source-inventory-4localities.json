@@ -15306,11 +15306,17 @@
       "title": "Wohnung mieten in Maladers (7026) - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7026-maladers/wohnung",
       "period": "Current rental/accommodation listing result for maladers; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Maladers%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-51414664748ae778",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:49:46.816Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7026-maladers/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:49:46.816Z"
     },
     {
       "recordId": "src-89f64beb71f8a6a0",
@@ -15387,8 +15393,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "landquart",
-  "lastCollectionAt": "2026-12-03T07:49:42.636Z",
+  "collectionCursorLocality": "maladers",
+  "lastCollectionAt": "2026-12-03T07:49:46.816Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

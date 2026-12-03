@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:49:42.636Z",
+  "generatedAt": "2026-12-03T07:49:46.816Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -2200,8 +2200,8 @@
     "maladers": {
       "queue": {
         "total": 11,
-        "pending": 1,
-        "captured": 9,
+        "pending": 0,
+        "captured": 10,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -2227,8 +2227,8 @@
           "total": 8
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 1,
+          "pending": 0,
+          "captured": 2,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -2236,7 +2236,7 @@
           "total": 2
         }
       },
-      "documents": 14,
+      "documents": 15,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
