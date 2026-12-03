@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-03T17:54:24.662Z",
+  "generatedAt": "2026-12-03T18:02:41.029Z",
   "localities": 45,
   "stagedPropertyRecords": 42,
   "legacyCardsRead": 28,
   "legacyResidentialRecordsImported": 20,
-  "canonicalResidentialUnits": 55,
+  "canonicalResidentialUnits": 71,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
-  "deduplication": "source URL or verified unit identity; address alone never merges separate dwellings",
-  "contactPolicy": "union of unique public contacts, preserving role, source and review status"
+  "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
+  "contactPolicy": "union unique public contacts with source, role, directness and review provenance"
 }
