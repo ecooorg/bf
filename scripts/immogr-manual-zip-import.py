@@ -44,6 +44,16 @@ def query_many(db, table, columns, key, value):
 def phrase(s):
     return re.sub(r"[^a-z0-9]+", " ", str(s or "").casefold().replace("ä","ae").replace("ö","oe").replace("ü","ue").replace("ß","ss")).strip()
 
+LOCALITY_NAME_LOOKUP = {}
+for _lid, _meta in TARGETS.items():
+    for _name in [_lid, _meta.get("canonicalName", "")] + _meta.get("aliases", []):
+        _key = phrase(_name)
+        if _key:
+            if _key in LOCALITY_NAME_LOOKUP and LOCALITY_NAME_LOOKUP[_key] != _lid:
+                LOCALITY_NAME_LOOKUP[_key] = None
+            else:
+                LOCALITY_NAME_LOOKUP[_key] = _lid
+
 def identify_locality(record):
     def match_text(text):
         normalized = " " + phrase(text) + " "
@@ -62,6 +72,10 @@ def identify_locality(record):
 
     preferred_keys = {"dplzname","placename","locality","localityname","ort","plzname"}
     preferred = [str(v) for k,v in record.items() if str(k).casefold() in preferred_keys and v not in (None,"")]
+    for value in preferred:
+        direct = LOCALITY_NAME_LOOKUP.get(phrase(value))
+        if direct:
+            return direct
     if preferred:
         found = match_text(" ".join(preferred))
         if found:
@@ -233,8 +247,10 @@ def main():
                                 stats["register_records"] += 1
                                 stats["csv_join_records"] += 1
                 # Import GeoJSON feature properties; keep locality-scoped source facts.
-                for gj in list(dest.rglob("*.geojson")) + list(dest.rglob("*.json")):
-                    if gj.name.lower() in ("manifest.json","metadata.json") or gj.stat().st_size > 500_000_000: continue
+                for gj in list(dest.rglob("*.json")):
+                    # The joined GWR TSVs already contain addresses, EGIDs and LV95 coordinates;
+                    # avoid loading the redundant national GeoJSON dumps into memory.
+                    if gj.name.lower() in ("manifest.json","metadata.json") or gj.stat().st_size > 50_000_000: continue
                     if gj.stat().st_size > 50_000_000: continue
                     try: data = json.loads(gj.read_text(encoding="utf-8"))
                     except (UnicodeDecodeError, json.JSONDecodeError): continue
