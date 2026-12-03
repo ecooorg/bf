@@ -191,6 +191,18 @@
       "lastCheckedAt": "2026-12-03T11:57:08.501Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cbaf1b03e45ee7b3",
+      "localityId": "laax",
+      "name": "Neuchâtel",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/neuchatel",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:57:14.505Z",
+      "lastCheckedAt": "2026-12-03T11:57:14.505Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
