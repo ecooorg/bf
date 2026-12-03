@@ -232,19 +232,28 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
     const lastChecked = fields['Last checked'] || null;
     const contactText = String(fields['Public contacts'] || '');
     const contactSourceUrl = sourceUrls[0] || '';
-    const contactRole = /historic_public_listing/i.test(contactText) ? 'historic_public_listing'
-      : /listing_agency|agency|verwaltung|verwaltungsgesellschaft/i.test(contactText) ? 'listing_agency'
+    const contactRole = /hausverwaltung|liegenschaftsverwaltung|property.?management|verwaltung/i.test(contactText) ? 'property_manager'
+      : /listing_agency|agency|agentur|makler|broker/i.test(contactText) ? 'agency'
+      : /tourismusbüro|tourist.?office|guest.?information|verkehrsverein/i.test(contactText) ? 'tourism_office'
+      : /gastgeber|host/i.test(contactText) ? 'host'
+      : /eigentümer|owner|landlord|vermieter/i.test(contactText) ? 'owner_landlord'
+      : 'public_contact_role_unverified';
+    const contactDirectness = ['property_manager','agency','tourism_office'].includes(contactRole) ? 'intermediary_contact'
+      : contactRole === 'host' ? 'direct_host_contact'
+      : contactRole === 'owner_landlord' ? 'direct_owner_contact'
+      : /historic_public_listing/i.test(contactText) ? 'historical_public_contact'
       : 'public_contact_role_unverified';
     const contacts: Contact[] = [];
-    const emails = contactText.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi) || [];
+    const emails = contactText.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/gi) || [];
     for (const value of emails) contacts.push({
-      type: 'email', value, role: contactRole, directness: 'source_contact',
+      type: 'email', value, role: contactRole, directness: contactDirectness,
       source: { url: contactSourceUrl || null, title: sourceTitle },
       confidence: 'unassessed', reviewStatus: 'requires_confirmation'
     });
-    const phones = contactText.match(/(?:\+41|0041|0)\s*[0-9][0-9\s()./-]{6,}/g) || [];
+    // Swiss and nearby international formats, including +41 (0)xx and +49 numbers.
+    const phones = contactText.match(/(?:\\+|00)\\s*\\d{1,3}\\s*(?:\\(0\\)\\s*)?\\d[\\d\\s()./-]{5,}\\d|(?<!\\d)0\\d{1,3}[\\d\\s()./-]{5,}\\d/g) || [];
     for (const value of phones) contacts.push({
-      type: 'phone', value: value.replace(/\s+/g, ' ').trim(), role: contactRole, directness: 'source_contact',
+      type: 'phone', value: value.replace(/\\s+/g, ' ').trim().replace(/[.,;:]+$/, ''), role: contactRole, directness: contactDirectness,
       source: { url: contactSourceUrl || null, title: sourceTitle },
       confidence: 'unassessed', reviewStatus: 'requires_confirmation'
     });
@@ -254,7 +263,10 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
       const name = (parts[0] || '').trim();
       const descriptionText = parts.slice(1,2).join(' — ');
       const contactAddress = parts.length > 2 ? parts.slice(2).join(' — ').trim() : null;
-      const role = /agency|agentur|verwaltung/i.test(descriptionText) ? 'agency'
+      const role = /hausverwaltung|liegenschaftsverwaltung|verwaltung|property.?management|manager/i.test(descriptionText) ? 'property_manager'
+        : /agency|agentur|immobilienmakler|broker|makler/i.test(descriptionText) ? 'agency'
+        : /tourismus|tourist.?office|guest.?information/i.test(descriptionText) ? 'tourism_office'
+        : /host|gastgeber/i.test(descriptionText) ? 'host'
         : /proprietor|owner|eigentümer|eigentumer|vermieter/i.test(descriptionText) ? 'historical_proprietor_label_unverified'
         : 'historical_contact_or_party_unverified';
       return { name, role, confidence: 'unassessed', sourceUrl: contactSourceUrl || null, contactAddress, note: descriptionText || 'Recovered from the 401-card backup; role not independently verified.' };

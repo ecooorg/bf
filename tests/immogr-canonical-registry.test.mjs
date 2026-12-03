@@ -97,6 +97,29 @@ test('recovers all residential cards from the committed 401-card backup', async 
  assert.ok(result.properties.some(item => item.displayName === 'Montana' && item.contacts.some(contact => contact.value.includes('+41 55 243 13 55'))));
  assert.ok(result.properties.some(item => item.displayName === 'Montana' && item.contacts.some(contact => contact.value.includes('+41 71 411 74 89'))));
 });
+
+test('recovers +41 (0) and international phone formats and keeps manager contacts distinct from owners',()=>{
+ const markdown = [
+  '# ImmoGR property cards',
+  '## Ferienwohnung Steinbachhaus',
+  '- **Locality:** Tschiertschen',
+  '- **Property address:** Dorfstrasse 4, 7064 Tschiertschen',
+  '- **Property type:** apartment',
+  '- **Characteristics:** apartment · 3.5 rooms · 75 m²',
+  '- **Public contacts:** phone: +41 (0)76 380 06 58: public listing contact; phone: +49 228 48 11 11: historical public contact',
+  '- **Other parties:** Steinbach Verwaltung AG — property manager',
+  '- **Description:** Historical residential listing.',
+  '- **Sources:** [Property archive](https://example.test/steinbachhaus)'
+ ].join('\\n');
+ const result=propertyCardsArchiveMarkdownToResidentialProperties(markdown,new Map([['tschiertschen','Tschiertschen']]));
+ assert.equal(result.properties.length,1);
+ const row=result.properties[0];
+ assert.ok(row.contacts.some(contact=>contact.value.includes('+41 (0)76 380 06 58')));
+ assert.ok(row.contacts.some(contact=>contact.value.includes('+49 228 48 11 11')));
+ assert.ok(row.contacts.every(contact=>contact.role==='public_contact_role_unverified'));
+ assert.ok(row.roles.some(role=>role.name==='Steinbach Verwaltung AG' && role.role==='property_manager'));
+});
+
 test('restores backup cards without collapsing separate units sharing a catalogue URL',()=>{
  const markdown = [
   '# ImmoGR property cards',
