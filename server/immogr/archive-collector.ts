@@ -499,10 +499,13 @@ export function selectNextDiscoveryLocality<T extends {id:string}>(targets:T[],c
 export function selectPriorityArchiveLocalities<T extends {id:string}>(targets:T[],cursor:string,emptyCardIds:string[],limit=5):T[] {
   if(!targets.length)return [];
   const start=targets.findIndex(item=>item.id===cursor);
-  const ordered=Array.from({length:targets.length},(_,offset)=>targets[(Math.max(-1,start)+1+offset)%targets.length]);
+  const nextIndex=Math.max(-1,start)+1;
+  const forward=targets.slice(nextIndex);
+  const ordered=[...forward,...targets.slice(0,nextIndex)];
   const count=Math.max(1,Math.min(targets.length,Math.floor(Number(limit)||1)));
   const empty=new Set(emptyCardIds);
-  const selected=ordered.filter(item=>empty.has(item.id)).slice(0,count);
+  const priorityPool=forward.some(item=>empty.has(item.id))?forward.filter(item=>empty.has(item.id)):ordered.filter(item=>empty.has(item.id));
+  const selected=priorityPool.slice(0,count);
   if(selected.length<count){const selectedIds=new Set(selected.map(item=>item.id));selected.push(...ordered.filter(item=>!selectedIds.has(item.id)).slice(0,count-selected.length));}
   return selected;
 }

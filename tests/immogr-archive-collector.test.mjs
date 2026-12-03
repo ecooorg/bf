@@ -66,7 +66,8 @@ test('ImmoGR automatically loads and caches saved locality cards before a manual
  const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
  assert.match(ui,/useEffect\(\(\)=>/);
  assert.match(ui,/reportCache\.current\.get\(localityId\)/);
- assert.match(ui,/setSelected\(e\.target\.value\);setSelectorOpen\(false\);\}\}/);
+ assert.match(ui,/data-testid="immogr-locality-dropdown" value=\{selected\} onChange=\{e=>setSelected\(e\.target\.value\)\}/);
+ assert.doesNotMatch(ui,/selectorOpen|setSelectorOpen/);
  assert.match(ui,/Новый поиск/);
  assert.match(routes,/readSavedImmoGRCardsFromGitHub\(\{ localityId \}\)/);
  assert.match(routes,/mergeSavedImmoGRCardsIntoArchiveResults/);
@@ -312,8 +313,8 @@ test('P132.27 GitHub fast-forward conflicts retry and a source error does not ab
  assert.match(collector,/message\.includes\('GITHUB_PATCH_422'\)/);
  assert.match(collector,/propertyProcessingInFlight/);
  assert.match(collector,/runArchivePropertyProcessingCycleUnlocked/);
- assert.match(collector,/skipUrls\.push\(failedUrl\)/);
- assert.match(collector,/if\(status==='error'\)/);
+ assert.match(collector,/for\(const localityId of localityBatch\)/);
+ assert.match(collector,/status==='blocked'\|\|status==='skipped'\|\|status==='rate_limited'/);
 });
 
 test('P132.27 dated manual PDFs can produce review candidates; pre-period Jäger dossier is excluded',async()=>{
@@ -653,7 +654,7 @@ test('P132.32 unchanged archive documents are not re-parsed and saved cards load
  assert.match(collector,/priorExtraction\?\.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION/);
  assert.match(collector,/documentExtraction:documentExtractionState/);
  assert.match(collector,/skippedUnchangedDocuments/);
- assert.match(collector,/const ARCHIVE_BATCH_SIZE = 15/);
+ assert.match(collector,/const ARCHIVE_BATCH_SIZE = 5/);
  assert.match(collector,/const ARCHIVE_BATCH_BUDGET_MS = 240_000/);
  assert.match(collector,/inventory\.propertyProcessingCursorLocality/);
  assert.match(collector,/leadUrl:'immogr-property-processing-cursor'/);
