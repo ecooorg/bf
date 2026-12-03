@@ -150,10 +150,11 @@ async function documentText(localityId: string, document: ArchiveDocument): Prom
   if (typeof document.extractedText === 'string' && document.extractedText) return document.extractedText;
   if (!document.textPath) return '';
   const localityRoot = path.resolve(ARCHIVE_ROOT, safeLocality(localityId).id);
-  const resolved = path.resolve(localityRoot, document.textPath);
-  if (!resolved.startsWith(localityRoot + path.sep)) return '';
-  const repositoryPath=document.textPath.startsWith('data/immogr/archive/')?document.textPath:'data/immogr/archive/'+safeLocality(localityId).id+'/'+document.textPath.replace(/^\/+/, '');
-  if(!repositoryPath.startsWith('data/immogr/archive/'+safeLocality(localityId).id+'/'))return '';
+  const repositoryPrefix='data/immogr/archive/'+safeLocality(localityId).id+'/';
+  const repositoryPath=document.textPath.startsWith('data/immogr/archive/')?document.textPath:repositoryPrefix+document.textPath.replace(/^\\/+/, '');
+  if(!repositoryPath.startsWith(repositoryPrefix))return '';
+  const resolved=path.resolve(localityRoot,repositoryPath.slice(repositoryPrefix.length));
+  if(!resolved.startsWith(localityRoot+path.sep))return '';
   try { return await readArchiveRepositoryText(repositoryPath)||''; } catch { return ''; }
 }
 function documentExcerpt(content: string, terms: string[]) {
