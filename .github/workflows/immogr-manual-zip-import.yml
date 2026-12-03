@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: immogr-manual-zip-import
+  group: immogr-manual-zip-extract-only
   cancel-in-progress: false
 
 jobs:
