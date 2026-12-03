@@ -198,6 +198,56 @@ export function mergeSavedImmoGRCardsIntoArchiveResults(archiveCards:any[],saved
  return merged;
 }
 
+/** Build the single-page register from every locality archive plus the durable legacy card register. */
+export function buildAllLocalityArchiveCards(
+ localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>,
+ savedCards:any[]=[]
+):any[] {
+ const result:any[]=[];
+ for(const localityArchive of localityArchives){
+  const archiveCards=localityArchive.properties.map(property=>{
+   const evidence=property.evidence.filter(item=>item&&typeof item.url==='string'&&typeof item.sourceId==='string');
+   const first=evidence[0];
+   return {
+    id:property.propertyId,title:property.displayName,url:first?.url||'',
+    host:(()=>{try{return new URL(first?.url||'').hostname;}catch{return '';}})(),
+    locality:localityArchive.localityName,address:property.address||null,unitType:property.unitType||'unknown',
+    priceText:null,priceAmount:null,currency:null,pricePeriod:null,rooms:property.rooms??null,
+    areaSqm:property.areaSqm??null,mapReference:property.mapReference||null,
+    bedsText:(property as ArchiveProperty&{bedsText?:string|null}).bedsText||null,
+    excerpt:[property.address,property.description,first?.quote].filter(Boolean).join(' · ').slice(0,1200),
+    sourceId:first?.sourceId||'',httpStatus:0,fetchedAt:first?.retrievedAt||property.updatedAt||'',
+    evidence,rentalEpisodes:property.rentalEpisodes||[],roles:property.roles||[],contacts:property.contacts||[],
+    supportingDocuments:[],status:property.status||'unverified'
+   };
+  });
+  const localitySaved=savedCards.filter(card=>String(card?.localityId||'')===localityArchive.localityId);
+  const merged=mergeSavedImmoGRCardsIntoArchiveResults(archiveCards,localitySaved,localityArchive.localityName);
+  for(const card of merged)result.push({...card,id:localityArchive.localityId+':'+String(card.id),localityId:localityArchive.localityId,locality:localityArchive.localityName});
+ }
+ result.sort((a,b)=>String(a.locality).localeCompare(String(b.locality),'de-CH')||String(a.title).localeCompare(String(b.title),'de-CH'));
+ return result;
+}
+export async function searchAllLocalitiesArchive(savedCards:any[]=[]):Promise<{localityId:string;localityName:string;cards:any[];summary:Record<string,number>}> {
+ const localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>=[];
+ // Keep GitHub reads bounded: one compact properties.jsonl read per locality, no OCR/text fetches.
+ for(let offset=0;offset<IMMOGR_LOCALITIES.length;offset+=9){
+  const batch=IMMOGR_LOCALITIES.slice(offset,offset+9);
+  const rows=await Promise.all(batch.map(async locality=>{
+   const text=await readArchiveRepositoryText('data/immogr/archive/'+locality.id+'/properties.jsonl');
+   const properties=parseJsonlContent<ArchiveProperty>(text||'').filter(item=>item&&item.localityId===locality.id&&typeof item.propertyId==='string'&&typeof item.displayName==='string'&&Array.isArray(item.evidence));
+   return {localityId:locality.id,localityName:locality.name,properties};
+  }));
+  localityArchives.push(...rows);
+ }
+ const cards=buildAllLocalityArchiveCards(localityArchives,savedCards);
+ return {localityId:'all',localityName:'Все 45 населённых пунктов',cards,summary:{
+  localitiesTotal:IMMOGR_LOCALITIES.length,
+  localitiesWithCards:new Set(cards.map(card=>card.localityId)).size,
+  archivePropertyRecords:localityArchives.reduce((sum,item)=>sum+item.properties.length,0),
+  legacySavedCards:savedCards.length,totalCards:cards.length
+ }};
+}
 export async function searchLocalityArchive(localityId: string, query = '', limit = 100) {
  const locality = safeLocality(localityId), archive = await readLocalityArchive(localityId), terms = normalize(query).split(/\s+/).filter(Boolean);
  // Read and normalize each document exactly once. The previous implementation normalized
