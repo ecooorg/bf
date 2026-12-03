@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T09:10:30.642Z",
+  "updatedAt": "2026-12-03T09:13:10.390Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -282,7 +282,7 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-03T09:10:30.642Z",
+    "lastProcessedAt": "2026-12-03T09:13:10.390Z",
     "documentsScanned": 11,
     "extractedCandidates": 2,
     "newCards": 0,
@@ -293,70 +293,70 @@
     "reviewRequired": 2,
     "documentExtraction": {
       "doc-161fbde310228196": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "5321f9085d91bfb18e38895d9b9f5b5c683784ca6819986bb76ab0bb78771e44",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-33ff71f821c04cd4": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "435088d15a482014965a212a7a8ba459114972897c86ba888926c8038ced9cc6",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-5ef345b3e6b5d679": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "84422871bd335c4c7a81d20655fa9b040c9cd90feaa2e94e8ad757decc0ed67b",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-a4486a6330cb1807": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "435088d15a482014965a212a7a8ba459114972897c86ba888926c8038ced9cc6",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-f7a0f2d195c09c9a": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "84422871bd335c4c7a81d20655fa9b040c9cd90feaa2e94e8ad757decc0ed67b",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-da2f5e5adb2f32c0": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "435088d15a482014965a212a7a8ba459114972897c86ba888926c8038ced9cc6",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-41d30a5477f563f7": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "84422871bd335c4c7a81d20655fa9b040c9cd90feaa2e94e8ad757decc0ed67b",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-456163d10ae3d301": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "435088d15a482014965a212a7a8ba459114972897c86ba888926c8038ced9cc6",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-9807734b08a6cca5": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "84422871bd335c4c7a81d20655fa9b040c9cd90feaa2e94e8ad757decc0ed67b",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-5137d7d07cb8c227": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "f639ee2d4443d61e2e29708015d37fe0d5576bbd4f597ed8f7cd61fcd636584e",
         "candidateCount": 4,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       },
       "doc-769d66053ed77f3f": {
-        "parserVersion": 23,
+        "parserVersion": 24,
         "textSha256": "51432c84ae290927e1511f457473d5757092e8a9c736b2fdb7bafa35f01cb571",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T09:10:30.642Z"
+        "processedAt": "2026-12-03T09:13:10.390Z"
       }
     }
   },
