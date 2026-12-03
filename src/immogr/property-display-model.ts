@@ -12,6 +12,12 @@ export type PropertyCardInput = {
   areaSqm?: number | null;
   bedsText?: string | null;
   priceText?: string | null;
+  askingRentCHF?: number | null;
+  askingRentPeriod?: string | null;
+  buildingYear?: string | number | null;
+  buildingAreaSqm?: string | number | null;
+  buildingFloors?: string | number | null;
+  reviewFlags?: string[];
   excerpt?: string | null;
   status?: string | null;
   evidence?: Array<{ url?: string; title?: string; entry?: string | null; retrievedAt?: string | null; publishedAt?: string | null }>;
@@ -68,7 +74,10 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     clean(card.unitType)?.replace(/_/g, ' '),
     card.rooms != null ? String(card.rooms) + ' rooms' : null,
     card.areaSqm != null ? String(card.areaSqm) + ' m²' : null,
-    clean(card.bedsText)
+    clean(card.bedsText),
+    card.buildingYear != null ? 'Building year: ' + String(card.buildingYear) : null,
+    card.buildingAreaSqm != null ? 'Building area: ' + String(card.buildingAreaSqm) + ' m² (not dwelling area)' : null,
+    card.buildingFloors != null ? 'Building floors: ' + String(card.buildingFloors) : null
   ].filter((value): value is string => Boolean(value));
   const rentalHistory = (card.rentalEpisodes || []).map(item => {
     const period = [clean(item.from), clean(item.to)].filter(Boolean).join('–');
@@ -84,7 +93,13 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     if (url && /^https?:\/\//i.test(url)) sourceMap.set(url, { title: clean(source.title) || 'Supporting document', url });
   }
   const lastCheckedValues = (card.evidence || []).map(item => clean(item.retrievedAt)).filter((value): value is string => Boolean(value)).sort();
-  const reviewStatus = clean(card.status) || 'unknown';
+  const baseReviewStatus = clean(card.status) || 'unknown';
+  const reviewStatus = (card.reviewFlags || []).includes('требует подтверждение')
+    ? baseReviewStatus + ' · требует подтверждение'
+    : baseReviewStatus;
+  const price = clean(card.priceText) || (card.askingRentCHF != null
+    ? String(card.askingRentCHF) + ' CHF (' + (clean(card.askingRentPeriod) || 'period unknown') + '; требует подтверждение)'
+    : null);
   const knownMarketingStatuses = new Set(['CURRENT_PUBLIC_OFFER_FOUND', 'HISTORICAL_ONLY_IN_SEARCHED_SOURCES', 'CURRENT_STATUS_UNKNOWN']);
   const marketingStatus = knownMarketingStatuses.has(reviewStatus) ? reviewStatus : 'Not assessed in the available source set';
   return {
@@ -93,7 +108,7 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     address: clean(card.address),
     propertyType: clean(card.unitType),
     characteristics,
-    price: clean(card.priceText),
+    price,
     ownerOrLandlord,
     ownerPostalAddresses: roles.filter(confirmedOwner).map(item => ({ name: clean(item.name) as string, address: clean(item.contactAddress) })).filter(item => Boolean(item.address)) as Array<{ name: string; address: string }>,
     otherParties,
