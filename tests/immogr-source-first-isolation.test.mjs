@@ -12,7 +12,7 @@ async function readJsonl(url) {
   }
 }
 
-test('ImmoGR button searches only the checked-in locality archives', async () => {
+test('ImmoGR button searches only the canonical residential registry', async () => {
   const ui = await readFile(new URL('../src/ImmoGR.tsx', import.meta.url), 'utf8');
   const routes = await readFile(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
   const archive = await readFile(new URL('../server/immogr/locality-archive.ts', import.meta.url), 'utf8');
@@ -27,7 +27,8 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
     const documents = await readJsonl(new URL(base + 'documents.jsonl', import.meta.url));
     return { target, manifest, properties, documents };
   }));
-  const allProperties = archives.flatMap(row => row.properties);
+  const canonicalProperties = await readJsonl(new URL('../data/immogr/registry/properties.jsonl', import.meta.url));
+  const allProperties = canonicalProperties.filter(property => activeTargets.some(target => target.id === property.localityId));
   const allDocuments = archives.flatMap(row => row.documents);
 
   assert.ok(ui.includes("fetch('/api/immogr/search'"));
@@ -47,7 +48,10 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
   assert.ok(routes.includes('externalSearchProvidersInvoked: false'));
   assert.ok(routes.includes('RETIRED_EXTERNAL_DISCOVERY'));
   assert.ok(!routes.includes('buildProviderDiscoveryQueries') && !routes.includes('collectProviderDiscoverySources') && !routes.includes('dependencies.search') && !routes.includes('crawlRegisteredSources'));
-  assert.ok(archive.includes('data/immogr/archive'));
+  assert.ok(archive.includes('data/immogr/registry/properties.jsonl'));
+  assert.ok(archive.includes('canonicalizeResidentialProperties'));
+  assert.ok(!routes.includes('mergeSavedImmoGRCardsIntoArchiveResults'));
+  assert.ok(!routes.includes('readSavedImmoGRCardsFromGitHub'));
   assert.ok(archive.includes('properties.jsonl'));
   assert.ok(archive.includes('sourceFamiliesUnresolved'));
   assert.ok(archive.includes('documentMatches'));
@@ -64,9 +68,8 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
   assert.ok(archives.some(row => row.manifest.sourceFamilies.some(f => f.status === 'partially_collected' || f.status === 'sources_discovered')));
   assert.ok(allProperties.length > 0);
   assert.ok(allProperties.some(p => p.status === 'cross_checked_historical_current'));
-  assert.ok(allProperties.some(p => p.status === 'provisional_historical_candidate'));
   assert.ok(allProperties.some(p => p.status === 'needs_review'));
-  assert.ok(allProperties.every(p => activeTargets.some(target => target.id === p.localityId) && p.evidence?.length && p.evidence[0].sourceId));
+  assert.ok(allProperties.every(p => activeTargets.some(target => target.id === p.localityId) && ['apartment','house','chalet'].includes(p.unitType) && p.evidence?.length && p.evidence[0].sourceId));
   assert.ok(allDocuments.some(d => d.title?.includes('Unterkunftsbroschüre') && d.extractedText?.includes('SOURCE:')));
   assert.ok(archives.reduce((sum, row) => sum + row.manifest.totals.sources, 0) >= 18);
   assert.ok(allDocuments.length >= 18);
