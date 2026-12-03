@@ -136,7 +136,7 @@ test('saved historical run cards are merged into locality archive cards and dedu
  assert.equal(merged[1].title,'Second saved property');
 });
 
-test('ImmoGR automatically loads and caches saved locality cards before a manual archive search',async()=>{
+test('ImmoGR loads cards exclusively from the canonical registry before manual search',async()=>{
  const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
@@ -145,8 +145,9 @@ test('ImmoGR automatically loads and caches saved locality cards before a manual
  assert.match(ui,/data-testid="immogr-locality-dropdown" value=\{selected\} onChange=\{e=>setSelected\(e\.target\.value\)\}/);
  assert.doesNotMatch(ui,/selectorOpen|setSelectorOpen/);
  assert.match(ui,/New search/);
- assert.match(routes,/readSavedImmoGRCardsFromGitHub\(\{ localityId \}\)/);
- assert.match(routes,/mergeSavedImmoGRCardsIntoArchiveResults/);
+ assert.match(routes,/canonical_residential_property_registry/);
+ assert.doesNotMatch(routes,/readSavedImmoGRCardsFromGitHub\(\{ localityId \}\)/);
+ assert.doesNotMatch(routes,/mergeSavedImmoGRCardsIntoArchiveResults/);
 });
 
 
@@ -903,7 +904,7 @@ test('locality archive reads current GitHub files instead of relying on stale Re
   ['properties.jsonl',JSON.stringify(property)]
  ]);
  global.fetch=async(input,init)=>{
-  assert.ok(String(input).includes('api.github.com/repos/ecooorg/bf/contents/data/immogr/archive/chur/'));
+  assert.ok(String(input).includes('api.github.com/repos/ecooorg/bf/contents/data/immogr/archive/chur/') || String(input).includes('api.github.com/repos/ecooorg/bf/contents/data/immogr/registry/'));
   assert.equal(init.headers.Authorization,'Bearer unit-test-token');
   const file=String(input).split('/').pop().split('?')[0];
   return new Response(files.get(file)||'',{status:200,headers:{'content-type':'application/vnd.github.raw; charset=utf-8'}});
@@ -998,7 +999,7 @@ test('rental portal extraction keeps the selected locality and rejects portal UI
 
 
 test('rental portal duplicates merge evidence when titles differ only by room/area formatting',()=>{
- const base={unitType:'apartment',address:'Dorfstrasse 34, 7402 Bonaduz',rooms:1.5,areaSqm:31,
+ const base={localityId:'bonaduz',unitType:'apartment',address:'Dorfstrasse 34, 7402 Bonaduz',rooms:1.5,areaSqm:31,
   extraction:{sourceFamily:'rental_portals',method:'scheduled_archive_catalogue_parser'},rentalEpisodes:[],contacts:[],roles:[],aliases:[]};
  const merged=dedupeRentalPortalPropertyRecords([
   {...base,propertyId:'portal-a',displayName:'1.5 Zimmer — Wohnung Dorfstrasse 34, 7402 Bonaduz',evidence:[{sourceId:'s1',url:'https://a.example/listing',quote:'1.5 Zimmer • 31 m² • Wohnung'}]},
@@ -1103,16 +1104,17 @@ test('regional Flims-Laax rental catalogue does not assign Laax listings to Flim
 });
 
 
-test('locality archive search returns saved cards for Flims and Lenzerheide',async()=>{
+test('locality archive search returns only canonical residential cards for Flims and Lenzerheide',async()=>{
  const {searchLocalityArchive}=await import('../server/immogr/locality-archive.ts');
  const [flims,lenzerheide]=await Promise.all([
   searchLocalityArchive('flims'),
   searchLocalityArchive('lenzerheide')
  ]);
- assert.ok(flims.summary.propertyRecords>=36);
- assert.ok(flims.cards.length>=36);
- assert.ok(lenzerheide.summary.propertyRecords>=32);
- assert.ok(lenzerheide.cards.length>=32);
+ assert.ok(flims.summary.propertyRecords>=1);
+ assert.ok(flims.cards.length>=1);
+ assert.ok(lenzerheide.summary.propertyRecords>=1);
+ assert.ok(lenzerheide.cards.length>=1);
+ assert.ok([...flims.cards,...lenzerheide.cards].every(card=>['apartment','house','chalet'].includes(card.unitType)));
  assert.ok(flims.cards.every(card=>card.locality==='Flims'));
  assert.ok(lenzerheide.cards.every(card=>card.locality==='Lenzerheide'));
 });
