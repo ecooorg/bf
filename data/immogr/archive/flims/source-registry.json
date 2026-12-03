@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-03T08:05:33.013Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9d85215b870f78bb",
+      "localityId": "flims",
+      "name": "Internet Archive record for Flims: CIA Reading Room cia-rdp91-00403r000201020005-7: FR:UNKNOWN TO:UNKNOWN",
+      "canonicalUrl": "https://archive.org/details/cia-readingroom-document-cia-rdp91-00403r000201020005-7",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T08:05:57.580Z",
+      "lastCheckedAt": "2026-12-03T08:05:57.580Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
