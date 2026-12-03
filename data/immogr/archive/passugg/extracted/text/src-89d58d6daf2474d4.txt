@@ -1,0 +1,501 @@
+Die Heilquellen von Passugg bei Chur 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Die Heilquellen von Passugg be... 
+
+ Die Heilquellen von Passugg bei Chur
+
+ Planta-Reichenau, Adolf von 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Die Heilquellen von Passugg bei Chur / von Dr. Ad. v. Planta-Reichenau - Chur , 1867 
+
+ 47 Seiten : 21 cm (4&#039;) 
+
+ Zürich, ZB, Alte Drucke und Rara , Md L 493 
+
+ Zürich, ZB, Alte Drucke und Rara , Md U 218: a , _ 
+
+ LEADER 
+ 00000nam a2200000 c 4500 
+
+ 001 
+ 991114874039705501 
+
+ 005 
+ 20250829142804.0 
+
+ 008 
+ 071123s1867 sz 00| | ger 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 035 
+
+ |a  (swissbib)16550255X-41slsp_network 
+
+ 035 
+
+ |a  16550255X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005478829EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991114874039705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990054788290205508 
+ |9  (41SLSP_UZB)990054788290205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-ERD 
+ |d  CH-ZuSLS ETH 
+ |e  rda 
+
+ 100 
+ 1 
+
+ |a  Planta-Reichenau, Adolf <<von>> 
+ |d  1820-1895 
+ |0  (DE-588)116205504 
+ |4  aut 
+
+ 245 
+ 1 
+ 0 
+
+ |a  <<Die>> Heilquellen von Passugg bei Chur 
+ |c  von Dr. Ad. v. Planta-Reichenau 
+
+ 264 
+
+ 1 
+
+ |a  Chur 
+ |b  Druck der Offizin von J.A. Pradella 
+ |c  1867 
+
+ 300 
+
+ |a  47 Seiten 
+ |c  21 cm (4') 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 561 
+
+ |a  Geschenkexlibris-Stempel: "Geolog. Institut der Eidg. techn. Hochschule Bibliothek Schenkung Heim" 
+ |u  http://doi.org/10.24439/ethz-a-000000574 
+ |5  Exemplar der ETH-BIB 
+
+ 650 
+
+ 7 
+
+ |a  CHURWALDEN, ORT UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000052990 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  HEILQUELLEN (MINERALQUELLEN) 
+ |9  ger 
+ |0  (ETHUDK)000048739 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  SCHANFIGG, TAL UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000041949 
+ |2  ethudk 
+
+ 700 
+ 1 
+
+ |a  Heim, Albert 
+ |d  1849-1937 
+ |0  (DE-588)118773658 
+ |4  fmo 
+ |e  Früherer Eigentümer 
+ |5  Exemplar der ETH-BIB 
+
+ 710 
+ 1 
+
+ |a  J. A. Pradella 
+ |4  pbl 
+
+ 710 
+ 2 
+
+ |a  Geologisches Institut der ETH und der Universität Zürich 
+ |4  fmo 
+ |e  Früherer Eigentümer 
+ |0  (DE-588)1037522-3 
+ |5  Exemplar der ETH-BIB 
+
+ 751 
+
+ |a  Chur 
+ |0  (DE-588)4010189-7 
+ |4  pup 
+
+ 852 
+ 4 
+
+ |b  Z06 
+ |c  RAM 
+ |j  Md L 493 
+ |9  (41SLSP_UZB)990054788290205508 
+
+ 852 
+ 4 
+
+ |b  Z06 
+ |c  RAM 
+ |j  Md U 218: a 
+ |9  (41SLSP_UZB)990054788290205508 
+
+ 900 
+
+ |a  IDSZRMedeaZBZ 
+ |b  IDSZRSWK 
+
+ 900 
+
+ |a  IDSZDEOD 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 949 
+
+ |c  RAM 
+ |p  12 
+ |j  Md L 493 
+ |b  Z06 
+ |9  (41SLSP_UZB)990054788290205508 
+
+ 949 
+
+ |c  RAM 
+ |q  _ 
+ |p  12 
+ |j  Md U 218: a 
+ |b  Z06 
+ |9  (41SLSP_UZB)990054788290205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990054788290205508 
+ |9  (41SLSP_UZB)990054788290205508 
+
+ 990 
+
+ |a  076 
+ |2  E01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990054788290205508 
+
+ 990 
+
+ |a  078 
+ |2  E01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990054788290205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Geschichte 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Alte Drucke und Rara , Md L 493 
+
+ Zürich, ZB, Alte Drucke und Rara , Md U 218: a , _ 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Alte Drucke und Rara 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Die Heilquellen von Passugg bei Chur / von Dr. Ad. v. Planta-Reichenau 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Chur , Druck der Offizin von J.A. Pradella , 1867 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 47 Seiten ; 21 cm (4&#039;) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ VerfasserIn 
+
+ Planta-Reichenau, Adolf von (1820-1895) GND 
+
+ VorbesitzerIn, Exemplar der ETH-BIB 
+
+ Heim, Albert (1849-1937) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Körperschaft: 
+
+ VerlegerIn / Verlag 
+
+ J. A. Pradella 
+
+ VorbesitzerIn, Exemplar der ETH-BIB 
+
+ Geologisches Institut der ETH und der Universität Zürich GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort (normiert): 
+
+ Chur , pup GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Chur 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ CHURWALDEN, ORT UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+
+ HEILQUELLEN (MINERALQUELLEN) 
+
+ SCHANFIGG, TAL UND EHEMALIGER KREIS (KANTON GRAUBÜNDEN) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Geschichte
+
+ Entstehungs-, Besitz- und Sammlungsgeschichte: 
+
+ Exemplar der ETH-BIB 
+
+ Geschenkexlibris-Stempel: "Geolog. Institut der Eidg. techn. Hochschule Bibliothek Schenkung Heim" , http://doi.org/10.24439/ethz-a-000000574 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991114874039705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)16550255X-41slsp_network 
+
+ 16550255X 
+
+ (NEBIS)005478829EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991114874039705501 
+
+ (41SLSP_UZB)990054788290205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Geschichte 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
