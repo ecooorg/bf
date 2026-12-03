@@ -2651,6 +2651,18 @@
       "lastCheckedAt": "2026-12-03T18:22:54.833Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8ff9d56deb414109",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: SPLITTER > Live at Soundhund Concerts for experimental Music Chur 2011",
+      "canonicalUrl": "https://archive.org/details/splitter-live-at-soundhund-theater-chur-2011",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T18:23:02.839Z",
+      "lastCheckedAt": "2026-12-03T18:23:02.839Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
