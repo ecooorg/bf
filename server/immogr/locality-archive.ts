@@ -77,6 +77,8 @@ export function invalidateLocalityArchiveCache(localityId:string):void {
  const branch=process.env.IMMOGR_GITHUB_BRANCH||'main';
  const prefix=repository+'@'+branch+':data/immogr/archive/'+id+'/';
  for(const key of REMOTE_ARCHIVE_CACHE.keys())if(key.startsWith(prefix))REMOTE_ARCHIVE_CACHE.delete(key);
+ REMOTE_ARCHIVE_CACHE.delete(repository+'@'+branch+':data/immogr/registry/properties.jsonl');
+ REMOTE_ARCHIVE_CACHE.delete(repository+'@'+branch+':data/immogr/registry/manifest.json');
 }
 export async function readArchiveRepositoryText(repositoryPath:string):Promise<string|null> {
  const normalized=String(repositoryPath||'').replace(/\\/g,'/').replace(/^\/+/,'');
