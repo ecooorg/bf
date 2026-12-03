@@ -1124,13 +1124,13 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
       const registryPath=Object.keys(updates).find(path=>path.endsWith('/source-registry.json'));
       const manifestPath=Object.keys(updates).find(path=>path.endsWith('/manifest.json'));
       if(docsPath)updates[docsPath]=jsonl(parseJsonl(mergeJsonlAfterConflict(await readExistingBlobFromTree(entries,docsPath),String(updates[docsPath]||''))).filter((doc:any)=>!isArchiveJunkDocument(doc)));
-      if(registryPath){const mergedRegistry=JSON.parse(mergeRegistryAfterConflict(await readExistingBlobFromTree(entries,registryPath),String(updates[registryPath]||'')));const rows=Array.isArray(mergedRegistry)?mergedRegistry:(mergedRegistry.sources||[]);updates[registryPath]=JSON.stringify({sources:rows.filter((row:any)=>!isArchiveJunkTitle(String(row.name||'')))},null,2)+'\\n';}
+      if(registryPath){const mergedRegistry=JSON.parse(mergeRegistryAfterConflict(await readExistingBlobFromTree(entries,registryPath),String(updates[registryPath]||'')));const rows=Array.isArray(mergedRegistry)?mergedRegistry:(mergedRegistry.sources||[]);updates[registryPath]=JSON.stringify({sources:rows.filter((row:any)=>!isArchiveJunkTitle(String(row.name||'')))},null,2)+'\n';}
       if(manifestPath&&docsPath&&registryPath)updates[manifestPath]=mergeManifestAfterConflict(await readExistingBlobFromTree(entries,manifestPath),String(updates[manifestPath]||''),String(updates[docsPath]||''),String(updates[registryPath]||''),now);
       for(const propertyPath of Object.keys(updates).filter(path=>path.endsWith('/properties.jsonl'))){
         const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
         updates[propertyPath]=jsonl(mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId']));
-        const propertyManifestPath=propertyPath.replace(/properties\\.jsonl$/,'manifest.json');
-        if(updates[propertyManifestPath]){const manifest=JSON.parse(String(updates[propertyManifestPath]));manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\\n';}
+        const propertyManifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
+        if(updates[propertyManifestPath]){const manifest=JSON.parse(String(updates[propertyManifestPath]));manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\n';}
       }
       continue;
     }
