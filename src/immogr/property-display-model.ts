@@ -18,7 +18,7 @@ export type PropertyCardInput = {
   rentalEpisodes?: Array<{ from?: string | null; to?: string | null; format?: string | null }>;
   roles?: Array<{ name?: string | null; role: string; confidence?: string | null; contactAddress?: string | null }>;
   contacts?: Array<{ type: string; value: string; role?: string | null; directness?: string | null }>;
-  supportingDocuments?: Array<{ title: string; url: string }>;
+  supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt?: string; sourceFamily?: string; pageCount?: number; sha256?: string }>;
 };
 
 export type DisplayContact = { type: string; value: string; role: string; directness: string };
@@ -131,6 +131,6 @@ export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string 
 
 export function renderPropertyCardsMarkdown(cards: PropertyCardInput[]): string {
   return '# ImmoGR property cards\n\n' +
-    'User-facing export generated from the same display model as the application. Internal IDs, aliases, raw role payloads, map references and extraction metadata are intentionally omitted.\n\n' +
+    'User-facing export generated from the same display model as the application. Technical metadata and internal archive fields are intentionally omitted.\n\n' +
     cards.map(card => renderPropertyCardMarkdown(toPropertyDisplayModel(card))).join('\n\n---\n\n') + '\n';
 }
