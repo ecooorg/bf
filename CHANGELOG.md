@@ -6,7 +6,7 @@ The screen and Markdown card export now share one English presentation model. Ow
 
 ### Technical record
 
-- **CHANGE:** Add shared display projection, archive-to-Markdown exporter, English UI labels, and user-facing field contract; retain technical provenance in archive data.
+- **CHANGE:** Add shared display projection, archive-to-Markdown exporter, English UI labels, and user-facing field contract; translate the historical ImmoGR audit documents to English; retain technical provenance in archive data.
 - **EXPORT:** Regenerated the 401-card Markdown file from 37 locality archives through the shared presentation contract; temporary staging data was removed.
 - **CI:** Extend the ImmoGR self-test workflow to regenerate-and-diff the 401-card export, check the script allowlist, run archive regressions, type-check, and build.
 - **TEST:** GREEN. ImmoGR archive suite: 98/98 passed; canonical export regeneration/diff, scripts allowlist, TypeScript type-check and production build passed in run 47106943909. Core CI tests, source-first smoke, type-check and production build passed in run 47107470790.
