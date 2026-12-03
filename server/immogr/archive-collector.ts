@@ -813,7 +813,7 @@ export function isValidCurrentTourismPropertyRecord(property:any,localityId:stri
   if(!generated&&sourceFamily!=='current_tourism_catalogues')return true;
   const title=String(property.displayName||'');
   const evidence=Array.isArray(property.evidence)?property.evidence:[];
-  const explicitTitle=/^(?:ferienwohnung|ferienhaus|ferienstudio|holiday apartment|holiday home|apartment|appartement|chalet|studio)\\s+\\S/i.test(title)||/\\b(?:walserhaus|chalet|appartement|apartments?|apartment)\\s*\\d*$/i.test(title);
+  const explicitTitle=/^(?:ferienwohnung|ferienhaus|ferienstudio|holiday apartment|holiday home|apartment|appartement|chalet|studio)\s+\S/i.test(title)||/\b(?:walserhaus|chalet|appartement|apartments?|apartment)\s*\d*$/i.test(title);
   const explicitSelfContained=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus)\s+(?!in\b|im\b|am\b|auf\b|an\b|der\b|die\b|das\b|den\b|dem\b|zur\b|zum\b)[A-ZÄÖÜ][A-Za-zÄÖÜäöüß0-9'’_-]{2,}/iu.test(String(item.quote||''))||/self[- ]contained\s+(?:ferienwohnung|apartment|appartement|studio)/i.test(String(item.quote||'')));
   const generic=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:hotels?|ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title);
   const groupTitle=/hotel|guest\s*house|guesthouse|pension|gasthof|gasthaus|hostel|camping|café|restaurant|bar/i.test(title);
