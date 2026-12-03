@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 type ArchiveEvidence = { sourceId: string; documentId?: string; url: string; title?: string; page?: number | null; entry?: string | null; quote?: string; publishedAt?: string | null; retrievedAt?: string | null; confidence?: string };
-type ArchiveCard = { id: string; title: string; url: string; host: string; locality: string; address?: string | null; unitType?: string; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; bedsText?: string | null; priceText?: string | null; excerpt: string; sourceId: string; status?: string; evidence: ArchiveEvidence[]; rentalEpisodes: Array<{ from?: string | null; to?: string | null; format?: string }>; roles: Array<{ name: string; role: string; confidence?: string }>; contacts: Array<{ type: string; value: string; role: string; directness?: string }>; supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt: string; sourceFamily: string; pageCount?: number; sha256?: string }> };
+type ArchiveCard = { id: string; title: string; url: string; host: string; locality: string; address?: string | null; unitType?: string; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; bedsText?: string | null; priceText?: string | null; excerpt: string; sourceId: string; status?: string; evidence: ArchiveEvidence[]; rentalEpisodes: Array<{ from?: string | null; to?: string | null; format?: string }>; roles: Array<{ name?: string | null; role: string; confidence?: string; contactAddress?: string | null }>; contacts: Array<{ type: string; value: string; role: string; directness?: string }>; supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt: string; sourceFamily: string; pageCount?: number; sha256?: string }> };
 type DocumentMatch = { id: string; title: string; url: string; archiveUrl?: string | null; publisher?: string | null; sourceFamily: string; publishedAt?: string | null; retrievedAt: string; excerpt: string; score: number };
 type ArchiveReport = { success: boolean; mode: string; localityId: string; localityName: string; summary: Record<string, number>; cards: ArchiveCard[]; documentMatches: DocumentMatch[]; coverage: unknown[]; completeness: unknown; disclaimer: string };
 const LOCALITIES = [
@@ -57,6 +57,7 @@ function Missing({children}:{children:string}) { return <span style={{color:red}
 function Value({children}:{children:ReactNode}) { return <span style={{color:blue}}>{children}</span>; }
 function PropertyCard({card}:{card:ArchiveCard}) {
  const ownerNames=[...new Set(card.roles.map(role=>role.name).filter(Boolean))];
+ const contactAddresses=[...new Map(card.roles.filter(role=>role.contactAddress).map(role=>[String(role.contactAddress).toLowerCase(),{name:role.name,address:String(role.contactAddress)}])).values()];
  const phone=card.contacts.filter(item=>item.type==='phone');
  const emails=card.contacts.filter(item=>item.type==='email');
  const websites=card.contacts.filter(item=>item.type==='website');
@@ -66,6 +67,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
   <h3 style={{fontSize:18,fontWeight:700,margin:'0 0 11px',lineHeight:1.3}}>{card.title}</h3>
   <p style={rowStyle}><strong>Адрес:</strong> {card.address?<Value>{card.address}</Value>:<Missing>не указан</Missing>}</p>
   <p style={rowStyle}><strong>Владелец:</strong> {ownerNames.length?<Value>{ownerNames.join('; ')}</Value>:<Missing>имя владельца/контактного лица не указано</Missing>}</p>
+  <p style={rowStyle}><strong>Почтовый адрес контактного лица:</strong> {contactAddresses.length?<Value>{contactAddresses.map((item,i)=><span key={item.address}>{i?'; ':''}{item.name?item.name+': ':''}{item.address}</span>)}</Value>:<Missing>не указан в источнике</Missing>}</p>
   <p style={rowStyle}><strong>Контакты:</strong> {phone.length?<Value>{phone.map((x,i)=><span key={x.value}>{i?'; ':''}<a href={'tel:'+x.value.replace(/[^+\\d]/g,'')} style={{color:blue}}>{x.value}</a></span>)}</Value>:<Missing>телефон не указан</Missing>}; {emails.length?<Value>{emails.map(x=><a key={x.value} href={'mailto:'+x.value} style={{color:blue}}>{x.value}</a>)}</Value>:<Missing>e-mail не указан</Missing>}; {websites.length?<Value>{websites.map(x=><a key={x.value} href={x.value} target="_blank" rel="noopener noreferrer" style={{color:blue}}>сайт владельца</a>)}</Value>:<Missing>личный сайт не указан</Missing>}</p>
   <p style={rowStyle}><strong>Характеристики:</strong> {characteristics?<Value>{characteristics}</Value>:<Missing>тип объекта, комнаты и площадь не указаны</Missing>}</p>
   <p style={rowStyle}><strong>Цена / тариф:</strong> {card.priceText?<Value>{card.priceText}</Value>:<Missing>цена / тариф не указан</Missing>}</p>

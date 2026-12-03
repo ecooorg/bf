@@ -394,6 +394,13 @@ test('historical catalogue parser preserves named contact and off-locality posta
  assert.ok(candidates[0].evidence[0].quote.includes('contact address Bahnhofstrasse 2, 7000 Chur'));
 });
 
+test('ImmoGR property cards display contact postal addresses separately from property addresses',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ assert.match(ui,/contactAddress\?: string \| null/);
+ assert.match(ui,/Почтовый адрес контактного лица/);
+ assert.match(ui,/contactAddresses\.map/);
+});
 test('catalogue parser does not borrow a following hotel address or contact',()=>{
  const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
  const doc={documentId:'chur-guide-2023',sourceId:'chur-guide-2023',localityId:'chur',sourceFamily:'current_tourism_catalogues',title:'Chur_Summer_Guide_2023',url:'https://example.org/chur-guide.pdf',publishedAt:'2023-01-01',retrievedAt:'2026-12-02T00:00:00.000Z'};
