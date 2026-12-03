@@ -16986,19 +16986,6 @@
       "capturedAt": "2026-12-03T11:58:03.009Z"
     },
     {
-      "recordId": "src-927acf456468e373",
-      "sourceId": "src-927acf456468e373",
-      "locality": "parpan",
-      "family": "rental_portals",
-      "title": "Minusio",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/minusio",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Parpan | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/parpan/"
-    },
-    {
       "recordId": "src-6309eccf75e12ab0",
       "sourceId": "src-6309eccf75e12ab0",
       "locality": "parpan",
@@ -17453,8 +17440,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-03T17:30:03.895Z",
+  "collectionCursorLocality": "parpan",
+  "lastCollectionAt": "2026-12-03T17:43:46.856Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
