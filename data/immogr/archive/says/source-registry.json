@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-03T07:28:08.330Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-3a45b179bb7b812b",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: CIA Reading Room cia-rdp93t00837r000400060002-2: MILITARY ROLES FOR THE MEDITERRANEAN",
+      "canonicalUrl": "https://archive.org/details/cia-readingroom-document-cia-rdp93t00837r000400060002-2",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T07:28:21.695Z",
+      "lastCheckedAt": "2026-12-03T07:28:21.695Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

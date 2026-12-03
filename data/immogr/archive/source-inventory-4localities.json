@@ -14983,11 +14983,17 @@
       "title": "Internet Archive record for Says: CIA Reading Room cia-rdp93t00837r000400060002-2: MILITARY ROLES FOR THE MEDITERRANEAN",
       "url": "https://archive.org/details/cia-readingroom-document-cia-rdp93t00837r000400060002-2",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-3a45b179bb7b812b",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:28:21.695Z",
+      "finalUrl": "https://archive.org/details/cia-readingroom-document-cia-rdp93t00837r000400060002-2",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:28:21.695Z"
     },
     {
       "recordId": "src-a9ff4cc4df4368f2",
@@ -15060,8 +15066,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-03T07:28:17.636Z",
+  "collectionCursorLocality": "says",
+  "lastCollectionAt": "2026-12-03T07:28:21.695Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
