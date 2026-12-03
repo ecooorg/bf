@@ -15167,19 +15167,6 @@
       "capturedAt": "2026-12-03T07:35:07.444Z"
     },
     {
-      "recordId": "src-06faa071f9025bc5",
-      "sourceId": "src-06faa071f9025bc5",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Graphic Violence",
-      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2Fmein-herz-ruft-immer-nur-nach-dir-oh-marita-jan-kiepura-robert-stolz-tonfilm-orchester-2",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Mein Herz ruft immer nur nach dir, oh Marita - Jan Kiepura & Robert Stolz Tonfilm-Orchester [2]",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/mein-herz-ruft-immer-nur-nach-dir-oh-marita-jan-kiepura-robert-stolz-tonfilm-orchester-2"
-    },
-    {
       "recordId": "src-3c10b9fa944f57ff",
       "sourceId": "src-3c10b9fa944f57ff",
       "locality": "chur",
@@ -15232,7 +15219,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-03T07:35:07.444Z",
+  "lastCollectionAt": "2026-12-03T07:35:13.462Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
