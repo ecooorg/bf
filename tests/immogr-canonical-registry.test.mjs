@@ -68,7 +68,7 @@ test('filters non-residential objects',()=>{
 });
 
 test('recovers all residential cards from the committed 401-card backup', async () => {
- const markdown = await readFile(new URL('../data/PROPERTY_CARDS_ARCHIVE_401.md', import.meta.url), 'utf8');
+ const markdown = await readFile(new URL('../data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md', import.meta.url), 'utf8');
  const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
  const result = propertyCardsArchiveMarkdownToResidentialProperties(markdown, localityNames);
  assert.equal(result.totalCards, 401);
@@ -139,7 +139,8 @@ test('canonical registry builder writes parseable JSONL with one record per line
  try {
   await mkdir(path.join(root, 'data/immogr/archive/chur'), { recursive: true });
   await writeFile(path.join(root, 'data/immogr/archive/chur/properties.jsonl'), JSON.stringify(property('staged', { localityId:'chur', address:'Bahnhofstrasse 1, 7000 Chur' })) + '\n');
-  await writeFile(path.join(root, 'data/PROPERTY_CARDS_ARCHIVE_401.md'), [
+  await mkdir(path.join(root, 'data/immogr/recovery'), { recursive:true });
+  await writeFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), [
    '# ImmoGR property cards',
    '## 2.5 Zimmer Wohnung Bahnhofstrasse 9, 7000 Chur',
    '- **Locality:** Chur',
