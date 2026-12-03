@@ -53,3 +53,9 @@ The six excluded records are preserved, with their full evidence, in `data/immog
 
 
 Two additional records named `Excerpt` were excluded because their only source was a general business-model PDF and they did not identify residential units. Both records are preserved in the excluded-record JSONL.
+
+## Delivery verification
+
+- Core CI run 1824 passed (tests, type-check and production build) on commit `3936ef24afbd48572f6d80205c8c1d070b674555`; this run preceded the final two data-only excerpt exclusions.
+- Render service `forge` deployed commit `0e13c80dbd8122454b21fe563ad14eef4628a067`; build succeeded and deployment status is `live`.
+- Dedicated ImmoGR self-test workflow: `NOT_RUN` (no workflow-dispatch action available). Final registry and export were independently checked for valid JSONL, unique IDs, 96 retained new candidates, 543 registry cards and 543 export cards.
