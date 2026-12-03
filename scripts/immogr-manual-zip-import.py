@@ -79,7 +79,7 @@ def main():
     if not UPLOADS.exists(): raise SystemExit("manual_uploads directory missing")
     zips = sorted(UPLOADS.glob("*.zip"))
     if not zips: raise SystemExit("No ZIP archives found in manual_uploads")
-    stats = {"archives":[p.name for p in zips], "pdfs_extracted":0, "register_records":0, "matched_cards":0, "errors":[]}
+    stats = {"archives":[p.name for p in zips], "pdfs_extracted":0, "register_records":0, "matched_cards":0, "csv_join_records":0, "errors":[]}
     out = {lid:[] for lid in TARGETS}
     with tempfile.TemporaryDirectory(prefix="immogr-zip-") as td:
         temp = Path(td)
