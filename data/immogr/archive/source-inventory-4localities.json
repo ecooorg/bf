@@ -17428,7 +17428,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-03T12:26:20.270Z",
+  "lastCollectionAt": "2026-12-03T12:26:26.258Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
