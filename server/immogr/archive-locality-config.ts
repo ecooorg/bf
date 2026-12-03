@@ -64,9 +64,9 @@ export function hasLocalitySignal(localityId: string, value: string): boolean {
   // "Says" is also a common English verb. Only accept explicit place-name context.
   if (localityId === 'says') {
     const raw = String(value || '');
-    return /\\bSays(?:\\s*,\\s*|\\s+)(?:GR|Graubünden|Graubunden|Grisons|Schweiz|Gemeinde|Ortsteil|Dorf|bei\\s+Trimmis)\\b/.test(raw)
-      || /\\b(?:Gemeinde|Ortsteil|Dorf)\\s+Says\\b/.test(raw)
-      || /\\bvillage of Says\\b/i.test(raw);
+    return /\bSays(?:\s*,\s*|\s+)(?:GR|Graubünden|Graubunden|Grisons|Schweiz|Gemeinde|Ortsteil|Dorf|bei\s+Trimmis)\b/.test(raw)
+      || /\b(?:Gemeinde|Ortsteil|Dorf)\s+Says\b/.test(raw)
+      || /\bvillage of Says\b/i.test(raw);
   }
   const signals = [profile.id, profile.canonicalName, ...profile.aliases, ...profile.postcodes];
   return signals.some(signal => includesWholePhrase(value, signal));
