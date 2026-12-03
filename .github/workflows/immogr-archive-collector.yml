@@ -1,6 +1,11 @@
 name: ImmoGR scheduled archive collection
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/immogr-archive-collect.mjs'
+      - 'server/immogr/archive-collector.ts'
   schedule:
     - cron: '*/5 * * * *'
 
@@ -8,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: immogr-archive-collection
+  group: immogr-archive-main-writer
   cancel-in-progress: false
 
 jobs:

@@ -1,3 +1,4 @@
+// Scheduled and rollout-triggered worker; persistence stays on GitHub main.
 import { runArchiveCollectionCycle } from '../server/immogr/archive-collector.ts';
 
 const result = await runArchiveCollectionCycle();

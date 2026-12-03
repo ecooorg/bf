@@ -1,6 +1,11 @@
 name: ImmoGR scheduled property extraction
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/immogr-archive-process.mjs'
+      - 'server/immogr/archive-collector.ts'
   schedule:
     - cron: '*/10 * * * *'
 
@@ -8,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: immogr-archive-property-processing
+  group: immogr-archive-main-writer
   cancel-in-progress: false
 
 jobs:
