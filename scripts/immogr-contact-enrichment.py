@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Third-pass ImmoGR contact enrichment v1.1 from property-specific evidence and verified agency contacts."""
+"""Third-pass ImmoGR contact enrichment v1.2 from property-specific evidence and verified agency contacts."""
 from __future__ import annotations
 import json, re, unicodedata
 from pathlib import Path
@@ -30,6 +30,10 @@ AGENCIES = {
     "City Tower GmbH": {"phone":"+41 43 234 91 61","email":"info@c-tower.ch","url":"https://c-tower.ch/contact/"},
     "BHP Immobilien AG": {"phone":"+41 81 552 80 80","email":"info@bhp-immo.ch","url":"https://bhp-immo.ch/kontakt/"},
     "Nocasa Partner AG": {"phone":"+41 81 252 90 62","email":"info@nocasa.ch","url":"https://www.nocasa.ch/kontakt"},
+    "Hagenbuch Immobilien & Treuhand GmbH": {"phone":"+41 81 286 67 67","email":"info@hagenbuch-immobilien.ch","url":"https://hagenbuch-immobilien-treuhand.digitalone.site/"},
+    "Properti AG": {"phone":"+41 44 244 32 00","email":"info@properti.com","url":"https://properti.com/ch/de/unternehmen/kontakt"},
+    "RE/MAX Immobilien in Zizers": {"phone":"+41 81 300 07 54","email":"zizers@remax.ch","url":"https://www.remax.ch/de/immobilienbueros"},
+    "Blaues Kreuz Chur Graubünden": {"phone":"+41 81 252 43 41","email":"info@blaueskreuz-gr.ch","url":"https://gr.blaueskreuz.ch/kontakt"},
     "Auwiesen Immobilien AG": {"phone":"+41 52 260 33 00","email":"info@auwiesen.ch","url":"https://www.auwiesen.ch/Impressum"},
     "Nobilis-Estate AG": {"phone":"+41 81 632 30 20","email":"desk@nobilis-estate.com","url":"https://nobilis-estate.com/de/ueber-uns/kontakt"},
     "RIVAG Immobilien AG": {"phone":"+41 71 595 11 00","email":"vermietung@rivag.ch","url":"https://www.rivag.ch/kontakt"},
@@ -177,6 +181,12 @@ for target in INDEX.get("targets",[]):
                 REPORT["agencyEmailsAdded"]+=1; changed=True; added=True
             if added:
                 REPORT["agencyCompaniesApplied"][company]=REPORT["agencyCompaniesApplied"].get(company,0)+1
+                card.setdefault("evidence",[])
+                if not any(str(x.get("url") or "")==details["url"] for x in card["evidence"]):
+                    card["evidence"].append({"sourceId":"agency-contact-"+re.sub(r"[^a-z0-9]+","-",company.casefold()).strip("-"),
+                        "documentId":None,"url":details["url"],"title":company+" — official public contact details",
+                        "entry":company+" public contact","quote":"Official public contact details for the listing agency; intermediary only, not proof of property ownership.",
+                        "publishedAt":None,"retrievedAt":NOW,"confidence":"high"})
                 roles=card.setdefault("roles",[])
                 if not any(str(x.get("name","")).casefold()==company.casefold() and x.get("role")=="agency" for x in roles):
                     roles.append({"name":company,"role":"agency","confidence":"high","sourceUrl":details["url"],
