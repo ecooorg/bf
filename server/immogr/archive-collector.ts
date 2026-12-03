@@ -3,6 +3,8 @@ import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
+import { IMMOGR_LOCALITIES } from './localities.ts';
+import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from './canonical-registry.ts';
 import { canonicalizeResidentialProperties } from './canonical-registry.ts';
 import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
@@ -1448,6 +1450,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
         const propertyManifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
         if(updates[propertyManifestPath]){const manifest=JSON.parse(String(updates[propertyManifestPath]));manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\n';}
       }
+      if(Object.keys(updates).some(path=>path.endsWith('/properties.jsonl')))await refreshCanonicalRegistry(entries,updates);
       continue;
     }
     const newCommit=await apiRequest('/git/commits','POST',{message:'[skip render] [skip ci] ImmoGR archive capture '+now,tree:newTree.sha,parents:[parentSha]});
@@ -1481,11 +1484,34 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
           updates[manifestPath]=JSON.stringify(manifest,null,2)+'\n';
         }
       }
+      if(propertyPaths.length)await refreshCanonicalRegistry(entries,updates);
     }
   }
   throw new Error('ARCHIVE_COMMIT_RETRY_EXHAUSTED');
 }
 async function getBaseTreeSha(parentSha:string):Promise<string>{const c=await apiRequest('/git/commits/'+parentSha);return String(c.tree.sha);}
+async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>):Promise<void>{
+ const staged:any[]=[];
+ for(const locality of IMMOGR_LOCALITIES){
+  const propertyPath='data/immogr/archive/'+locality.id+'/properties.jsonl';
+  const text=Object.prototype.hasOwnProperty.call(updates,propertyPath)?String(updates[propertyPath]||''):await readExistingBlobFromTree(entries,propertyPath);
+  staged.push(...parseJsonl(text).filter((row:any)=>row&&row.localityId===locality.id&&typeof row.propertyId==='string'&&Array.isArray(row.evidence)));
+ }
+ let legacy:any[]=[];
+ const legacyText=await readExistingBlobFromTree(entries,'data/immogr/saved-cards.json');
+ try{const payload=JSON.parse(legacyText||'{}');legacy=Array.isArray(payload.cards)?payload.cards:[];}catch{}
+ const names=new Map(IMMOGR_LOCALITIES.map(item=>[item.id,item.name]));
+ const canonical=canonicalizeResidentialProperties([...staged,...legacyCardsToResidentialProperties(legacy,names)]);
+ updates['data/immogr/registry/properties.jsonl']=jsonl(canonical);
+ updates['data/immogr/registry/manifest.json']=JSON.stringify({
+  schemaVersion:1,registryType:'immogr-canonical-residential-property-registry',generatedAt:new Date().toISOString(),
+  localities:IMMOGR_LOCALITIES.length,stagedPropertyRecords:staged.length,legacyCardsRead:legacy.length,
+  legacyResidentialRecordsImported:legacyCardsToResidentialProperties(legacy,names).length,
+  canonicalResidentialUnits:canonical.length,
+  deduplication:'source URL or evidenced dwelling identity; address and EGID/EGAID alone never merge',
+  contactPolicy:'union unique public contacts with source, role, directness and review provenance'
+ },null,2)+'\\n';
+}
 async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{
   const item=entries.find((x:any)=>x.path===path);if(!item)return '';
   const sha=String(item.sha||'');
