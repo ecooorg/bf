@@ -16809,19 +16809,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/"
     },
     {
-      "recordId": "src-f8b9694a5fb708bd",
-      "sourceId": "src-f8b9694a5fb708bd",
-      "locality": "says",
-      "family": "rental_portals",
-      "title": "Samnaun",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/samnaun",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Says | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/says/"
-    },
-    {
       "recordId": "src-60a6dccdcbf19728",
       "sourceId": "src-60a6dccdcbf19728",
       "locality": "says",
@@ -16874,7 +16861,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T10:00:57.478Z",
+  "lastCollectionAt": "2026-12-03T10:01:03.234Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
