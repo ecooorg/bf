@@ -16497,19 +16497,6 @@
       "capturedAt": "2026-12-03T09:59:52.592Z"
     },
     {
-      "recordId": "src-1bbd747d20eabf1f",
-      "locality": "says",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Says: 360 F 663301173 A 0 X 6x Z 9 Nn VMCAKYYhb 2vnb 7bjm RCb 1 Ez",
-      "url": "https://archive.org/details/360-f-663301173-a-0-x-6x-z-9-nn-vmcakyyhb-2vnb-7bjm-rcb-1-ez",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
       "recordId": "src-0b25db8257038b0d",
       "sourceId": "src-0b25db8257038b0d",
       "locality": "bonaduz",
@@ -17043,7 +17030,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T09:59:52.592Z",
+  "lastCollectionAt": "2026-12-03T09:59:57.610Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
