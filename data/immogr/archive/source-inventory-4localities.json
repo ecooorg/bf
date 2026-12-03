@@ -15740,11 +15740,17 @@
       "title": "Ferienwohnungen in Jenins | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/jenins/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-d75c6fa6ea9b9430",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:56:55.481Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/jenins/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:56:55.481Z"
     },
     {
       "recordId": "src-7b8c70d97d31790a",
@@ -16100,8 +16106,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "grusch",
-  "lastCollectionAt": "2026-12-03T07:56:39.438Z",
+  "collectionCursorLocality": "jenins",
+  "lastCollectionAt": "2026-12-03T07:56:55.481Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

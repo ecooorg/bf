@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-03T07:19:04.595Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d75c6fa6ea9b9430",
+      "localityId": "jenins",
+      "name": "Ferienwohnungen in Jenins | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/jenins/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:56:55.481Z",
+      "lastCheckedAt": "2026-12-03T07:56:55.481Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
