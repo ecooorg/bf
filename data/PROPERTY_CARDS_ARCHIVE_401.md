@@ -9,7 +9,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749344.959, 1186336.695
 - **Price / rate:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency
-- **Public contacts:** email: info@cmimmo.ch: listing_agency: source_contact; phone: +41 81 533 05 05: listing_agency: source_contact
+- **Public contacts:** email: info@cmimmo.ch: listing_agency: source_contact; phone: +41 81 533 05 05: listing_agency: source_contact; email: info@cmimmo.ch: agency: intermediary_contact; phone: +41 81 533 05 05: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -57,7 +57,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Wohngebäude für Gemeinschaften · LV95 entrance coordinates: 2749298.363, 1186260.096
 - **Price / rate:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency
-- **Public contacts:** email: info@cmimmo.ch: listing_agency: source_contact; phone: +41 81 533 05 05: listing_agency: source_contact
+- **Public contacts:** email: info@cmimmo.ch: listing_agency: source_contact; phone: +41 81 533 05 05: listing_agency: source_contact; email: info@cmimmo.ch: agency: intermediary_contact; phone: +41 81 533 05 05: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -137,7 +137,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building area: 227 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749187.776, 1186335.307
 - **Price / rate:** Not recorded
 - **Other parties:** ADDISSA AG — agency
-- **Public contacts:** email: info@addissa.ch: listing_agency: source_contact; phone: +41 81 925 33 55: listing_agency: source_contact
+- **Public contacts:** email: info@addissa.ch: listing_agency: source_contact; phone: +41 81 925 33 55: listing_agency: source_contact; email: info@addissa.ch: agency: intermediary_contact; phone: +41 81 925 33 55: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -169,7 +169,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749573.638, 1185925.018
 - **Price / rate:** Not recorded
 - **Other parties:** ADDISSA AG — agency
-- **Public contacts:** email: info@addissa.ch: listing_agency: source_contact; phone: +41 81 925 33 55: listing_agency: source_contact
+- **Public contacts:** email: info@addissa.ch: listing_agency: source_contact; phone: +41 81 925 33 55: listing_agency: source_contact; email: info@addissa.ch: agency: intermediary_contact; phone: +41 81 925 33 55: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -185,7 +185,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1 rooms · 30 m² · Building area: 574 m² (not dwelling area) · Building category: Gebäude ohne Wohnnutzung · Building class: Landwirtschaftliche Betriebsgebäude · LV95 entrance coordinates: 2752245.984, 1176387.281
 - **Price / rate:** Not recorded
 - **Other parties:** Blaues Kreuz Chur Graubünden — agency
-- **Public contacts:** email: info@blaueskreuz-gr.ch: listing_agency: source_contact; phone: +41 81 252 43 41: listing_agency: source_contact
+- **Public contacts:** email: info@blaueskreuz-gr.ch: listing_agency: source_contact; phone: +41 81 252 43 41: listing_agency: source_contact; email: info@blaueskreuz-gr.ch: agency: intermediary_contact; phone: +41 81 252 43 41: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:10:00Z
@@ -265,7 +265,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 287 m² · Building year: 2025 · Building area: 287 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752411.212, 1176195.742
 - **Price / rate:** Not recorded
 - **Other parties:** DEFLORIN AG — agency
-- **Public contacts:** email: info@deflorin-ag.ch: listing_agency: source_contact; phone: +41 81 377 70 12: listing_agency: source_contact
+- **Public contacts:** email: info@deflorin-ag.ch: listing_agency: source_contact; phone: +41 81 377 70 12: listing_agency: source_contact; email: info@deflorin-ag.ch: agency: intermediary_contact; phone: +41 81 377 70 12: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -281,7 +281,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 131 m² · Building year: 2025 · Building area: 396 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752048.644, 1176513.037
 - **Price / rate:** Not recorded
 - **Other parties:** Berger Immobilien Treuhand AG — agency
-- **Public contacts:** email: info@bergerimmo.ch: listing_agency: source_contact; phone: +41 81 257 00 00: listing_agency: source_contact
+- **Public contacts:** email: info@bergerimmo.ch: listing_agency: source_contact; phone: +41 81 257 00 00: listing_agency: source_contact; email: info@bergerimmo.ch: agency: intermediary_contact; phone: +41 81 257 00 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -969,7 +969,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 130 m² · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2760610.313, 1192029.413
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: atelier@david-barandun.ch: historic_public_listing: source_contact; phone: +41 81 353 11 44: historic_public_listing: source_contact
+- **Public contacts:** email: atelier@david-barandun.ch: historic_public_listing: source_contact; phone: +41 81 353 11 44: historic_public_listing: source_contact; email: atelier@david-barandun.ch: owner_landlord: direct_owner_contact; phone: +41 81 353 11 44: owner_landlord: direct_owner_contact
 - **Rental history:** 2023 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:45.109Z
@@ -985,7 +985,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 145 m² · Building area: 145 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759517.411, 1190747.007
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** phone: +41 76 385 00 77: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 76 385 00 77: historic_public_listing: source_contact; phone: +41 76 385 00 77: owner_landlord: direct_owner_contact
 - **Rental history:** 2023 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:45.109Z
@@ -1001,7 +1001,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 127 m² · Building year: 1979 · Building area: 127 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2758792.532, 1190339.833
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: fam-caluori@bluewin.ch: historic_public_listing: source_contact; phone: +41 81 250 70 48: historic_public_listing: source_contact
+- **Public contacts:** email: fam-caluori@bluewin.ch: historic_public_listing: source_contact; phone: +41 81 250 70 48: historic_public_listing: source_contact; email: fam-caluori@bluewin.ch: owner_landlord: direct_owner_contact; phone: +41 81 250 70 48: owner_landlord: direct_owner_contact
 - **Rental history:** 2023 — catalogue publication; exact rental dates unverified; 2024 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:50:22.315Z
@@ -1593,7 +1593,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 2.5 rooms · 105 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752884.137, 1189142.606
 - **Price / rate:** Not recorded
 - **Other parties:** Privera AG — agency
-- **Public contacts:** email: chur@privera.ch: listing_agency: source_contact; phone: +41 81 258 30 80: listing_agency: source_contact
+- **Public contacts:** email: chur@privera.ch: listing_agency: source_contact; phone: +41 81 258 30 80: listing_agency: source_contact; email: chur@privera.ch: agency: intermediary_contact; phone: +41 81 258 30 80: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -1657,7 +1657,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753730.549, 1189292.069
 - **Price / rate:** Not recorded
 - **Other parties:** Wincasa AG — agency
-- **Public contacts:** email: info@wincasa.ch: listing_agency: source_contact; phone: +41 58 455 77 77: listing_agency: source_contact
+- **Public contacts:** email: info@wincasa.ch: listing_agency: source_contact; phone: +41 58 455 77 77: listing_agency: source_contact; email: info@wincasa.ch: agency: intermediary_contact; phone: +41 58 455 77 77: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -1673,7 +1673,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752738.086, 1189018.084
 - **Price / rate:** Not recorded
 - **Other parties:** Montana AG Liegenschaften — agency
-- **Public contacts:** email: info@montana.ag: listing_agency: source_contact; phone: +41 81 255 16 77: listing_agency: source_contact
+- **Public contacts:** email: info@montana.ag: listing_agency: source_contact; phone: +41 81 255 16 77: listing_agency: source_contact; email: info@montana.ag: agency: intermediary_contact; phone: +41 81 255 16 77: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -1769,7 +1769,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753730.549, 1189292.069
 - **Price / rate:** Not recorded
 - **Other parties:** H.I.T. Untervaz GmbH — agency
-- **Public contacts:** email: info@hit-untervaz.ch: listing_agency: source_contact; phone: +41 79 953 51 75: listing_agency: source_contact
+- **Public contacts:** email: info@hit-untervaz.ch: listing_agency: source_contact; phone: +41 79 953 51 75: listing_agency: source_contact; email: info@hit-untervaz.ch: agency: intermediary_contact; phone: +41 79 953 51 75: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -1785,7 +1785,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752738.086, 1189018.084
 - **Price / rate:** Not recorded
 - **Other parties:** Wincasa AG — agency
-- **Public contacts:** email: info@wincasa.ch: listing_agency: source_contact; phone: +41 58 455 77 77: listing_agency: source_contact
+- **Public contacts:** email: info@wincasa.ch: listing_agency: source_contact; phone: +41 58 455 77 77: listing_agency: source_contact; email: info@wincasa.ch: agency: intermediary_contact; phone: +41 58 455 77 77: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -1833,7 +1833,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 105 m² · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Privera AG — agency
-- **Public contacts:** email: chur@privera.ch: listing_agency: source_contact; phone: +41 81 258 30 80: listing_agency: source_contact
+- **Public contacts:** email: chur@privera.ch: listing_agency: source_contact; phone: +41 81 258 30 80: listing_agency: source_contact; email: chur@privera.ch: agency: intermediary_contact; phone: +41 81 258 30 80: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -1849,7 +1849,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 118 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Vontobel Rageth Immobilien — agency
-- **Public contacts:** email: info@vr-immobilien.ch: listing_agency: source_contact; phone: +41 81 633 40 00: listing_agency: source_contact
+- **Public contacts:** email: info@vr-immobilien.ch: listing_agency: source_contact; phone: +41 81 633 40 00: listing_agency: source_contact; email: info@vr-immobilien.ch: agency: intermediary_contact; phone: +41 81 633 40 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -1897,7 +1897,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 105 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Berger Immobilien Treuhand AG — agency
-- **Public contacts:** email: info@bergerimmo.ch: listing_agency: source_contact; phone: +41 81 257 00 00: listing_agency: source_contact
+- **Public contacts:** email: info@bergerimmo.ch: listing_agency: source_contact; phone: +41 81 257 00 00: listing_agency: source_contact; email: info@bergerimmo.ch: agency: intermediary_contact; phone: +41 81 257 00 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2009,7 +2009,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 105 m² · Building year: 1996 · Building area: 300 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753410.535, 1189126.963
 - **Price / rate:** Not recorded
 - **Other parties:** Montana AG Liegenschaften — agency
-- **Public contacts:** email: info@montana.ag: listing_agency: source_contact; phone: +41 81 255 16 77: listing_agency: source_contact
+- **Public contacts:** email: info@montana.ag: listing_agency: source_contact; phone: +41 81 255 16 77: listing_agency: source_contact; email: info@montana.ag: agency: intermediary_contact; phone: +41 81 255 16 77: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2041,7 +2041,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 278 m² · Building year: 1974 · Building area: 225 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753385.903, 1188916.771
 - **Price / rate:** Not recorded
 - **Other parties:** Vontobel Rageth Immobilien — agency
-- **Public contacts:** email: info@vr-immobilien.ch: listing_agency: source_contact; phone: +41 81 633 40 00: listing_agency: source_contact
+- **Public contacts:** email: info@vr-immobilien.ch: listing_agency: source_contact; phone: +41 81 633 40 00: listing_agency: source_contact; email: info@vr-immobilien.ch: agency: intermediary_contact; phone: +41 81 633 40 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2057,7 +2057,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753461.319, 1189003.073
 - **Price / rate:** Not recorded
 - **Other parties:** Berger Immobilien Treuhand AG — agency
-- **Public contacts:** email: info@bergerimmo.ch: listing_agency: source_contact; phone: +41 81 257 00 00: listing_agency: source_contact
+- **Public contacts:** email: info@bergerimmo.ch: listing_agency: source_contact; phone: +41 81 257 00 00: listing_agency: source_contact; email: info@bergerimmo.ch: agency: intermediary_contact; phone: +41 81 257 00 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2073,7 +2073,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 5.5 rooms · 162 m² · Building year: 1962 · Building area: 153 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2752777.542, 1188779.262
 - **Price / rate:** Not recorded
 - **Other parties:** DEFLORIN AG — agency
-- **Public contacts:** email: info@deflorin-ag.ch: listing_agency: source_contact; phone: +41 81 377 70 12: listing_agency: source_contact
+- **Public contacts:** email: info@deflorin-ag.ch: listing_agency: source_contact; phone: +41 81 377 70 12: listing_agency: source_contact; email: info@deflorin-ag.ch: agency: intermediary_contact; phone: +41 81 377 70 12: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2089,7 +2089,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2753477.159, 1189144.277
 - **Price / rate:** Not recorded
 - **Other parties:** H.I.T. Untervaz GmbH — agency
-- **Public contacts:** email: info@hit-untervaz.ch: listing_agency: source_contact; phone: +41 79 953 51 75: listing_agency: source_contact
+- **Public contacts:** email: info@hit-untervaz.ch: listing_agency: source_contact; phone: +41 79 953 51 75: listing_agency: source_contact; email: info@hit-untervaz.ch: agency: intermediary_contact; phone: +41 79 953 51 75: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2281,7 +2281,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1 rooms · 234 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757559.335, 1210283.258
 - **Price / rate:** Not recorded
 - **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency
-- **Public contacts:** email: info@hagenbuch-immobilien.ch: listing_agency: source_contact; phone: +41 81 286 67 67: listing_agency: source_contact
+- **Public contacts:** email: info@hagenbuch-immobilien.ch: listing_agency: source_contact; phone: +41 81 286 67 67: listing_agency: source_contact; email: info@hagenbuch-immobilien.ch: agency: intermediary_contact; phone: +41 81 286 67 67: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2297,7 +2297,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1 rooms · 149 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757559.335, 1210283.258
 - **Price / rate:** Not recorded
 - **Other parties:** BHP Immobilien AG — agency
-- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact
+- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact; email: info@bhp-immo.ch: agency: intermediary_contact; phone: +41 81 552 80 80: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2329,7 +2329,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1.5 rooms · 307 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757559.335, 1210283.258
 - **Price / rate:** Not recorded
 - **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency
-- **Public contacts:** email: info@hagenbuch-immobilien.ch: listing_agency: source_contact; phone: +41 81 286 67 67: listing_agency: source_contact
+- **Public contacts:** email: info@hagenbuch-immobilien.ch: listing_agency: source_contact; phone: +41 81 286 67 67: listing_agency: source_contact; email: info@hagenbuch-immobilien.ch: agency: intermediary_contact; phone: +41 81 286 67 67: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2345,7 +2345,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1.5 rooms · 271 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757559.335, 1210283.258
 - **Price / rate:** Not recorded
 - **Other parties:** Properti AG — agency
-- **Public contacts:** email: info@properti.com: listing_agency: source_contact; phone: +41 44 244 32 00: listing_agency: source_contact
+- **Public contacts:** email: info@properti.com: listing_agency: source_contact; phone: +41 44 244 32 00: listing_agency: source_contact; email: info@properti.com: agency: intermediary_contact; phone: +41 44 244 32 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2361,7 +2361,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
 - **Other parties:** BHP Immobilien AG — agency
-- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact
+- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact; email: info@bhp-immo.ch: agency: intermediary_contact; phone: +41 81 552 80 80: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2377,7 +2377,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
 - **Other parties:** BHP Immobilien AG — agency
-- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact
+- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact; email: info@bhp-immo.ch: agency: intermediary_contact; phone: +41 81 552 80 80: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2393,7 +2393,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 96 m² · Building area: 211 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2757681.778, 1210535.663
 - **Price / rate:** Not recorded
 - **Other parties:** BHP Immobilien AG — agency
-- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact
+- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact; email: info@bhp-immo.ch: agency: intermediary_contact; phone: +41 81 552 80 80: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2409,7 +2409,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
 - **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency
-- **Public contacts:** email: info@hagenbuch-immobilien.ch: listing_agency: source_contact; phone: +41 81 286 67 67: listing_agency: source_contact
+- **Public contacts:** email: info@hagenbuch-immobilien.ch: listing_agency: source_contact; phone: +41 81 286 67 67: listing_agency: source_contact; email: info@hagenbuch-immobilien.ch: agency: intermediary_contact; phone: +41 81 286 67 67: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2425,7 +2425,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
 - **Other parties:** BHP Immobilien AG — agency
-- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact
+- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact; email: info@bhp-immo.ch: agency: intermediary_contact; phone: +41 81 552 80 80: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2457,7 +2457,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757968.274, 1210235.31
 - **Price / rate:** Not recorded
 - **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency
-- **Public contacts:** email: info@hagenbuch-immobilien.ch: listing_agency: source_contact; phone: +41 81 286 67 67: listing_agency: source_contact
+- **Public contacts:** email: info@hagenbuch-immobilien.ch: listing_agency: source_contact; phone: +41 81 286 67 67: listing_agency: source_contact; email: info@hagenbuch-immobilien.ch: agency: intermediary_contact; phone: +41 81 286 67 67: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2473,7 +2473,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757968.274, 1210235.31
 - **Price / rate:** Not recorded
 - **Other parties:** RIVAG Immobilien AG — agency
-- **Public contacts:** email: vermietung@rivag.ch: listing_agency: source_contact; phone: +41 71 595 11 00: listing_agency: source_contact
+- **Public contacts:** email: vermietung@rivag.ch: listing_agency: source_contact; phone: +41 71 595 11 00: listing_agency: source_contact; email: vermietung@rivag.ch: agency: intermediary_contact; phone: +41 71 595 11 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2489,7 +2489,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 5.5 rooms · 133 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Properti AG — agency
-- **Public contacts:** email: info@properti.com: listing_agency: source_contact; phone: +41 44 244 32 00: listing_agency: source_contact
+- **Public contacts:** email: info@properti.com: listing_agency: source_contact; phone: +41 44 244 32 00: listing_agency: source_contact; email: info@properti.com: agency: intermediary_contact; phone: +41 44 244 32 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2521,7 +2521,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
 - **Other parties:** BHP Immobilien AG — agency
-- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact
+- **Public contacts:** email: info@bhp-immo.ch: listing_agency: source_contact; phone: +41 81 552 80 80: listing_agency: source_contact; email: info@bhp-immo.ch: agency: intermediary_contact; phone: +41 81 552 80 80: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -2745,7 +2745,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 281 m² · Building area: 281 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2740970.829, 1188826.68
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:14:49Z
@@ -2793,7 +2793,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: casa.admisa@gmail.com: public_contact_role_unverified: source_contact; phone: +41 79 337 07 23: public_contact_role_unverified: source_contact
+- **Public contacts:** email: casa.admisa@gmail.com: public_contact_role_unverified: source_contact; phone: +41 79 337 07 23: public_contact_role_unverified: source_contact; email: casa.admisa@gmail.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 337 07 23: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:12:59Z
@@ -2809,7 +2809,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 149 m² · Building year: 1966 · Building area: 149 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2741578.079, 1188945.996
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:14:49Z
@@ -2841,7 +2841,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 130 m² · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2740659.966, 1188937.508
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:14:49Z
@@ -3081,7 +3081,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: flims@hapimag.com: public_contact_role_unverified: source_contact; phone: +41 81 928 11 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: flims@hapimag.com: public_contact_role_unverified: source_contact; phone: +41 81 928 11 11: public_contact_role_unverified: source_contact; email: flims@hapimag.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 928 11 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:12:59Z
@@ -3129,7 +3129,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: casty@conn.ch: public_contact_role_unverified: source_contact; phone: +41 79 433 67 49: public_contact_role_unverified: source_contact
+- **Public contacts:** email: casty@conn.ch: public_contact_role_unverified: source_contact; phone: +41 79 433 67 49: public_contact_role_unverified: source_contact; email: casty@conn.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 433 67 49: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:14:49Z
@@ -3161,7 +3161,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:14:49Z
@@ -3481,7 +3481,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761928.52, 1202051.517
 - **Price / rate:** Not recorded
 - **Other parties:** Livit AG — agency
-- **Public contacts:** email: info@livit.ch: listing_agency: source_contact; phone: +41 58 360 33 33: listing_agency: source_contact
+- **Public contacts:** email: info@livit.ch: listing_agency: source_contact; phone: +41 58 360 33 33: listing_agency: source_contact; email: info@livit.ch: agency: intermediary_contact; phone: +41 58 360 33 33: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -3529,7 +3529,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761928.52, 1202051.517
 - **Price / rate:** Not recorded
 - **Other parties:** Livit AG — agency
-- **Public contacts:** email: info@livit.ch: listing_agency: source_contact; phone: +41 58 360 33 33: listing_agency: source_contact
+- **Public contacts:** email: info@livit.ch: listing_agency: source_contact; phone: +41 58 360 33 33: listing_agency: source_contact; email: info@livit.ch: agency: intermediary_contact; phone: +41 58 360 33 33: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -3545,7 +3545,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761928.52, 1202051.517
 - **Price / rate:** Not recorded
 - **Other parties:** Livit AG — agency
-- **Public contacts:** email: info@livit.ch: listing_agency: source_contact; phone: +41 58 360 33 33: listing_agency: source_contact
+- **Public contacts:** email: info@livit.ch: listing_agency: source_contact; phone: +41 58 360 33 33: listing_agency: source_contact; email: info@livit.ch: agency: intermediary_contact; phone: +41 58 360 33 33: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -3865,7 +3865,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 832 m² · Building area: 832 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738856.986, 1185533.977
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:16:45Z
@@ -3897,7 +3897,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 383 m² · Building area: 383 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2739268.967, 1186272.352
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:16:45Z
@@ -3913,7 +3913,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:18:30Z
@@ -3945,7 +3945,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 177 m² · Building area: 177 m² (not dwelling area) · Building floors: 2 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738600.622, 1185874.8
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:16:45Z
@@ -3961,7 +3961,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 103 m² · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738844.725, 1186042.168
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:16:45Z
@@ -4057,7 +4057,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1303 m² · Building area: 1303 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude ohne Wohnnutzung · Building class: Andere Gebäude für die kollektive Unterkunft · LV95 entrance coordinates: 2739366.43, 1186939.312
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact; email: reservation@flimslaax.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:16:45Z
@@ -4185,7 +4185,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1528 m² · Building year: 2016 · Building area: 1528 m² (not dwelling area) · Building floors: 1 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · LV95 entrance coordinates: 2739569.02, 1186696.934
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: reception@peaks-place.com: public_contact_role_unverified: source_contact; phone: +41 81 927 14 14: public_contact_role_unverified: source_contact
+- **Public contacts:** email: reception@peaks-place.com: public_contact_role_unverified: source_contact; phone: +41 81 927 14 14: public_contact_role_unverified: source_contact; email: reception@peaks-place.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 927 14 14: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:16:45Z
@@ -4377,7 +4377,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761392.314, 1204000.324
 - **Price / rate:** Not recorded
 - **Other parties:** Pensionskasse Graubünden — agency
-- **Public contacts:** email: immo@pkgr.ch: listing_agency: source_contact; phone: +41 81 257 35 75: listing_agency: source_contact
+- **Public contacts:** email: immo@pkgr.ch: listing_agency: source_contact; phone: +41 81 257 35 75: listing_agency: source_contact; email: immo@pkgr.ch: agency: intermediary_contact; phone: +41 81 257 35 75: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -4521,7 +4521,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 105 m² · Building area: 375 m² (not dwelling area) · Building floors: 6 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761107.119, 1204107.371
 - **Price / rate:** Not recorded
 - **Other parties:** Th. Coray AG — agency
-- **Public contacts:** email: info@thcoray.ch: listing_agency: source_contact; phone: +41 81 925 22 22: listing_agency: source_contact
+- **Public contacts:** email: info@thcoray.ch: listing_agency: source_contact; phone: +41 81 925 22 22: listing_agency: source_contact; email: info@thcoray.ch: agency: intermediary_contact; phone: +41 81 925 22 22: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -4537,7 +4537,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 110 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Th. Coray AG — agency
-- **Public contacts:** email: info@thcoray.ch: listing_agency: source_contact; phone: +41 81 925 22 22: listing_agency: source_contact
+- **Public contacts:** email: info@thcoray.ch: listing_agency: source_contact; phone: +41 81 925 22 22: listing_agency: source_contact; email: info@thcoray.ch: agency: intermediary_contact; phone: +41 81 925 22 22: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -4553,7 +4553,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 110 m² · Building year: 1996 · Building area: 482 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761433.296, 1203795.557
 - **Price / rate:** Not recorded
 - **Other parties:** Pensionskasse Graubünden — agency
-- **Public contacts:** email: immo@pkgr.ch: listing_agency: source_contact; phone: +41 81 257 35 75: listing_agency: source_contact
+- **Public contacts:** email: immo@pkgr.ch: listing_agency: source_contact; phone: +41 81 257 35 75: listing_agency: source_contact; email: immo@pkgr.ch: agency: intermediary_contact; phone: +41 81 257 35 75: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -4601,7 +4601,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: ferien@bosshard-fewo.ch: public_contact_role_unverified: source_contact; phone: +41 81 356 29 92: public_contact_role_unverified: source_contact
+- **Public contacts:** email: ferien@bosshard-fewo.ch: public_contact_role_unverified: source_contact; phone: +41 81 356 29 92: public_contact_role_unverified: source_contact; email: ferien@bosshard-fewo.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 356 29 92: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:18:30Z
@@ -4617,7 +4617,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: ferien@bosshard-fewo.ch: public_contact_role_unverified: source_contact; phone: +41 81 356 29 92: public_contact_role_unverified: source_contact
+- **Public contacts:** email: ferien@bosshard-fewo.ch: public_contact_role_unverified: source_contact; phone: +41 81 356 29 92: public_contact_role_unverified: source_contact; email: ferien@bosshard-fewo.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 356 29 92: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:18:30Z
@@ -4761,7 +4761,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: haus-montana@bluewin.ch: public_contact_role_unverified: source_contact
+- **Public contacts:** email: haus-montana@bluewin.ch: public_contact_role_unverified: source_contact; email: haus-montana@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:14:49Z
@@ -4793,7 +4793,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: haus-montana@bluewin.ch: public_contact_role_unverified: source_contact; phone: +41 77 466 93 60: public_contact_role_unverified: source_contact
+- **Public contacts:** email: haus-montana@bluewin.ch: public_contact_role_unverified: source_contact; phone: +41 77 466 93 60: public_contact_role_unverified: source_contact; email: haus-montana@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 77 466 93 60: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:12:59Z
@@ -4857,7 +4857,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: haus-montana@bluewin.ch: public_contact_role_unverified: source_contact
+- **Public contacts:** email: haus-montana@bluewin.ch: public_contact_role_unverified: source_contact; email: haus-montana@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:14:49Z
@@ -5049,7 +5049,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: soleval174@gmail.com: public_contact_role_unverified: source_contact; phone: +41 79 473 91 49: public_contact_role_unverified: source_contact
+- **Public contacts:** email: soleval174@gmail.com: public_contact_role_unverified: source_contact; phone: +41 79 473 91 49: public_contact_role_unverified: source_contact; email: soleval174@gmail.com: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 473 91 49: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:14:49Z
@@ -5113,7 +5113,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: info@tgesalaroiva.ch: public_contact_role_unverified: source_contact; phone: +41 81 385 01 01: public_contact_role_unverified: source_contact
+- **Public contacts:** email: info@tgesalaroiva.ch: public_contact_role_unverified: source_contact; phone: +41 81 385 01 01: public_contact_role_unverified: source_contact; email: info@tgesalaroiva.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 385 01 01: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:12:59Z
@@ -5369,7 +5369,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762380.577, 1205547.998
 - **Price / rate:** Not recorded
 - **Other parties:** Thöny-Treuhand — agency
-- **Public contacts:** email: thoeny.treuhand@bluewin.ch: listing_agency: source_contact; phone: +41 81 330 64 91: listing_agency: source_contact
+- **Public contacts:** email: thoeny.treuhand@bluewin.ch: listing_agency: source_contact; phone: +41 81 330 64 91: listing_agency: source_contact; email: thoeny.treuhand@bluewin.ch: agency: intermediary_contact; phone: +41 81 330 64 91: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -5401,7 +5401,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762380.577, 1205547.998
 - **Price / rate:** Not recorded
 - **Other parties:** Thöny-Treuhand — agency
-- **Public contacts:** email: thoeny.treuhand@bluewin.ch: listing_agency: source_contact; phone: +41 81 330 64 91: listing_agency: source_contact
+- **Public contacts:** email: thoeny.treuhand@bluewin.ch: listing_agency: source_contact; phone: +41 81 330 64 91: listing_agency: source_contact; email: thoeny.treuhand@bluewin.ch: agency: intermediary_contact; phone: +41 81 330 64 91: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -5497,7 +5497,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 90 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Nobilis-Estate AG — agency
-- **Public contacts:** email: desk@nobilis-estate.com: listing_agency: source_contact; phone: +41 81 632 30 20: listing_agency: source_contact
+- **Public contacts:** email: desk@nobilis-estate.com: listing_agency: source_contact; phone: +41 81 632 30 20: listing_agency: source_contact; email: desk@nobilis-estate.com: agency: intermediary_contact; phone: +41 81 632 30 20: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -5513,7 +5513,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 5.5 rooms · 204 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Nobilis-Estate AG — agency; Thöny-Treuhand — agency
-- **Public contacts:** email: desk@nobilis-estate.com: listing_agency: source_contact; email: thoeny.treuhand@bluewin.ch: listing_agency: source_contact; phone: +41 81 632 30 20: listing_agency: source_contact; phone: +41 81 330 64 91: listing_agency: source_contact
+- **Public contacts:** email: desk@nobilis-estate.com: listing_agency: source_contact; email: thoeny.treuhand@bluewin.ch: listing_agency: source_contact; phone: +41 81 632 30 20: listing_agency: source_contact; phone: +41 81 330 64 91: listing_agency: source_contact; email: desk@nobilis-estate.com: agency: intermediary_contact; email: thoeny.treuhand@bluewin.ch: agency: intermediary_contact; phone: +41 81 632 30 20: agency: intermediary_contact; phone: +41 81 330 64 91: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -6169,7 +6169,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 (0)76 380 06 58: owner_landlord: direct_owner_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:35.217Z
@@ -6185,7 +6185,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 (0)79 411 47 28: owner_landlord: direct_owner_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:35.217Z
@@ -6201,7 +6201,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** house · 6 rooms · 120 m² · Building area: 93 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2763517.841, 1188143.454
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** phone: +41 78 794 42 81: public_contact_role_unverified: source_contact
+- **Public contacts:** phone: +41 78 794 42 81: public_contact_role_unverified: source_contact; phone: +41 78 794 42 81: owner_landlord: direct_owner_contact; phone: +41 (0)78 794 42 81: owner_landlord: direct_owner_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:35.217Z
@@ -6329,7 +6329,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753222.938, 1178253.433
 - **Price / rate:** Not recorded
 - **Other parties:** Nocasa Partner AG — agency
-- **Public contacts:** email: info@nocasa.ch: listing_agency: source_contact; phone: +41 81 252 90 62: listing_agency: source_contact
+- **Public contacts:** email: info@nocasa.ch: listing_agency: source_contact; phone: +41 81 252 90 62: listing_agency: source_contact; email: info@nocasa.ch: agency: intermediary_contact; phone: +41 81 252 90 62: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -6345,7 +6345,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753222.938, 1178253.433
 - **Price / rate:** Not recorded
 - **Other parties:** Nocasa Partner AG — agency
-- **Public contacts:** email: info@nocasa.ch: listing_agency: source_contact; phone: +41 81 252 90 62: listing_agency: source_contact
+- **Public contacts:** email: info@nocasa.ch: listing_agency: source_contact; phone: +41 81 252 90 62: listing_agency: source_contact; email: info@nocasa.ch: agency: intermediary_contact; phone: +41 81 252 90 62: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -6665,7 +6665,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2750118.688, 1188370.923
 - **Price / rate:** Not recorded
 - **Other parties:** City Tower GmbH — agency
-- **Public contacts:** email: info@c-tower.ch: listing_agency: source_contact; phone: +41 43 234 91 61: listing_agency: source_contact
+- **Public contacts:** email: info@c-tower.ch: listing_agency: source_contact; phone: +41 43 234 91 61: listing_agency: source_contact; email: info@c-tower.ch: agency: intermediary_contact; phone: +41 43 234 91 61: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -6697,7 +6697,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2750118.688, 1188370.923
 - **Price / rate:** Not recorded
 - **Other parties:** UMS AG — agency
-- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact
+- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact; email: service@ums.ch: agency: intermediary_contact; phone: +41 31 381 00 01: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -6713,7 +6713,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 120 m²
 - **Price / rate:** Not recorded
 - **Other parties:** UMS AG — agency
-- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact
+- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact; email: service@ums.ch: agency: intermediary_contact; phone: +41 31 381 00 01: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -7096,8 +7096,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** house
 - **Characteristics:** house · 109 m² · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
-- **Other parties:** Elfrieda Stucki — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Elfrieda Stucki — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 79 398 53 72: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact
+- **Other parties:** Elfrieda Stucki — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Elfrieda Stucki — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Elfrieda Stucki — host
+- **Public contacts:** phone: +41 79 398 53 72: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact; phone: +41 79 398 53 72: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7128,8 +7128,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4 rooms · 120 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Simon Held-Fili — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Rosa Held — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Simon Held-Fili — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 12 56: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact
+- **Other parties:** Simon Held-Fili — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Rosa Held — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Simon Held-Fili — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Rosa Held — host
+- **Public contacts:** phone: +41 81 373 12 56: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact; phone: +41 81 373 12 56: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7145,7 +7145,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3 rooms · 65 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Anna Willi — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Anna Willi — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 11 06: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 81 373 11 06: historic_public_listing: source_contact; phone: +41 81 373 11 06: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7161,7 +7161,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 77 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Kathrin & Silvio Brüesch — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 356 10 36: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 81 356 10 36: historic_public_listing: source_contact; phone: +41 81 356 10 36: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7177,7 +7177,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Fam. Bergmann-Beck — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 52 364 10 96: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 52 364 10 96: historic_public_listing: source_contact; phone: +41 52 364 10 96: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7192,8 +7192,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** house
 - **Characteristics:** house · 4.5 rooms · 100 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Franziska und Roland Högger — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Roland Högger — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 55 211 91 21: historic_public_listing: source_contact; phone: +41 79 400 49 75: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
+- **Other parties:** Franziska und Roland Högger — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Roland Högger — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Roland Högger — host
+- **Public contacts:** phone: +41 55 211 91 21: historic_public_listing: source_contact; phone: +41 79 400 49 75: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 55 211 91 21: public_contact_role_unverified: historical_public_contact; phone: +41 79 400 49 75: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7209,7 +7209,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Georg Christoffel — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 353 40 66: historic_public_listing: source_contact; phone: +41 81 373 11 72: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 81 353 40 66: historic_public_listing: source_contact; phone: +41 81 373 11 72: historic_public_listing: source_contact; phone: +41 81 353 40 66: public_contact_role_unverified: historical_public_contact; phone: +41 81 373 11 72: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7224,8 +7224,8 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** house
 - **Characteristics:** house · 3.5 rooms · 40 m² · Building area: 52 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung
 - **Price / rate:** Not recorded
-- **Other parties:** Ruth und Jürg Zinsli — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Jürg & Ruth Zinsli — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 284 33 18: historic_public_listing: source_contact; phone: +41 79 319 01 70: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
+- **Other parties:** Ruth und Jürg Zinsli — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Jürg & Ruth Zinsli — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Jürg & Ruth Zinsli — host
+- **Public contacts:** phone: +41 81 284 33 18: historic_public_listing: source_contact; phone: +41 79 319 01 70: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 81 284 33 18: public_contact_role_unverified: historical_public_contact; phone: +41 79 319 01 70: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7241,7 +7241,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Jürg und Marianne Kohler — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 330 71 24: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 81 330 71 24: historic_public_listing: source_contact; phone: +41 81 330 71 24: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7257,7 +7257,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 2 rooms · 65 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Graziella Engi / Jörg Schönfelder — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 11 55: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 81 373 11 55: historic_public_listing: source_contact; phone: +41 81 373 11 55: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7979,7 +7979,7 @@ Ferienwohnung Steinbachhau
 - **Characteristics:** house
 - **Price / rate:** Not recorded
 - **Other parties:** Christian Suter — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 79 824 06 17: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 79 824 06 17: historic_public_listing: source_contact; phone: +41 79 824 06 17: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8119,7 +8119,7 @@ Eingebettet im historischen Bergdorf Tschiertschen verbindet unsere Wohnung trad
 - **Characteristics:** house · 3.5 rooms · 60 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Otto Geiger — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 41 741 42 49: historic_public_listing: source_contact; phone: +41 79 211 62 61: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 41 741 42 49: historic_public_listing: source_contact; phone: +41 79 211 62 61: historic_public_listing: source_contact; phone: +41 41 741 42 49: public_contact_role_unverified: historical_public_contact; phone: +41 79 211 62 61: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** provisional_historical_candidate
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8211,7 +8211,7 @@ Praden
 - **Characteristics:** apartment · 3 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Luzi Sprecher — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 11 62: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 81 373 11 62: historic_public_listing: source_contact; phone: +41 81 373 11 62: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8303,7 +8303,7 @@ Tsch
 - **Characteristics:** apartment · 2 rooms · 44 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Peter Grundlehner — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 71 744 72 34: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 71 744 72 34: historic_public_listing: source_contact; phone: +41 71 744 72 34: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** provisional_historical_candidate
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8319,7 +8319,7 @@ Tsch
 - **Characteristics:** house · 4.5 rooms · 80 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Marion Meiler — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 250 69 86: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 81 250 69 86: historic_public_listing: source_contact; phone: +41 81 250 69 86: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** provisional_historical_candidate
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8334,8 +8334,8 @@ Tsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 41 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Georg Wüest — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** email: georg.wuest@amantes.ch: historic_public_listing: source_contact; phone: +41 44 680 35 46: historic_public_listing: source_contact; phone: +41 78 654 12 11: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
+- **Other parties:** Georg Wüest — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — host
+- **Public contacts:** email: georg.wuest@amantes.ch: historic_public_listing: source_contact; phone: +41 44 680 35 46: historic_public_listing: source_contact; phone: +41 78 654 12 11: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; email: georg.wuest@amantes.ch: public_contact_role_unverified: historical_public_contact; phone: +41 44 680 35 46: public_contact_role_unverified: historical_public_contact; phone: +41 78 654 12 11: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established; 2026 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8350,8 +8350,8 @@ Tsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 65 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Georg Wüest — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** email: georg.wuest@amantes.ch: historic_public_listing: source_contact; phone: +41 44 680 35 46: historic_public_listing: source_contact; phone: +41 78 654 12 11: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
+- **Other parties:** Georg Wüest — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — host
+- **Public contacts:** email: georg.wuest@amantes.ch: historic_public_listing: source_contact; phone: +41 44 680 35 46: historic_public_listing: source_contact; phone: +41 78 654 12 11: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; email: georg.wuest@amantes.ch: public_contact_role_unverified: historical_public_contact; phone: +41 44 680 35 46: public_contact_role_unverified: historical_public_contact; phone: +41 78 654 12 11: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established; 2026 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8367,7 +8367,7 @@ Tsch
 - **Characteristics:** apartment · 1.5 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Hans Vetsch — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 55 243 13 55: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 55 243 13 55: historic_public_listing: source_contact; phone: +41 55 243 13 55: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8383,7 +8383,7 @@ Tsch
 - **Characteristics:** apartment · 4.5 rooms · 77 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Karl-Heinz Nufer — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 71 411 74 89: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 71 411 74 89: historic_public_listing: source_contact; phone: +41 71 411 74 89: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** provisional_historical_candidate
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8399,7 +8399,7 @@ Tsch
 - **Characteristics:** house · 5 rooms · 140 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Michael Hiepler — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +49 228 48 11 11: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** provisional_historical_candidate
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8415,7 +8415,7 @@ Tsch
 - **Characteristics:** apartment · 4 rooms · 90 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Lu Engi-Willi — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Lu Engi-Willi — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 13 09: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 81 373 13 09: historic_public_listing: source_contact; phone: +41 81 373 13 09: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8430,8 +8430,8 @@ Tsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 70 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Marija Engi — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Herbert & Michaela Miebach — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Marija Engi — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 13 64: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
+- **Other parties:** Marija Engi — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Herbert & Michaela Miebach — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Marija Engi — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Herbert & Michaela Miebach — host
+- **Public contacts:** phone: +41 81 373 13 64: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 81 373 13 64: public_contact_role_unverified: historical_public_contact; phone: +49 177 7700113: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8447,7 +8447,7 @@ Tsch
 - **Characteristics:** apartment · 2 rooms · 45 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Peter & Sylvia Rufer — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 44 725 33 48: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 44 725 33 48: historic_public_listing: source_contact; phone: +41 44 725 33 48: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** provisional_historical_candidate
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8462,8 +8462,8 @@ Tsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 100 m² · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
-- **Other parties:** Urs Weber — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
+- **Other parties:** Urs Weber — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — host
+- **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 44 740 41 53: public_contact_role_unverified: historical_public_contact; phone: +41 79 352 69 01: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8478,8 +8478,8 @@ Tsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 4 rooms · 100 m² · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
-- **Other parties:** Urs Weber — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
+- **Other parties:** Urs Weber — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — host
+- **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 44 740 41 53: public_contact_role_unverified: historical_public_contact; phone: +41 79 352 69 01: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8495,7 +8495,7 @@ Tsch
 - **Characteristics:** house · 4 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** M. Frischknecht — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 52 319 15 52: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 52 319 15 52: historic_public_listing: source_contact; phone: +41 52 319 15 52: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8584,8 +8584,8 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms
 - **Price / rate:** Not recorded
-- **Other parties:** Antoinette Haldi — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Antoinette Haldi — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 71 744 24 48: historic_public_listing: source_contact; phone: +41 79 465 51 34: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
+- **Other parties:** Antoinette Haldi — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Antoinette Haldi — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Antoinette Haldi — host
+- **Public contacts:** phone: +41 71 744 24 48: historic_public_listing: source_contact; phone: +41 79 465 51 34: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 71 744 24 48: public_contact_role_unverified: historical_public_contact; phone: +41 79 465 51 34: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8600,8 +8600,8 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 109 m² · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
-- **Other parties:** Janine Gisler — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 11 24: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact
+- **Other parties:** Janine Gisler — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — host
+- **Public contacts:** phone: +41 81 373 11 24: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8616,8 +8616,8 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms
 - **Price / rate:** Not recorded
-- **Other parties:** Peter Vinzens — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Peter Vinzens — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 31 961 03 89: historic_public_listing: source_contact; phone: +41 78 627 06 99: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
+- **Other parties:** Peter Vinzens — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Peter Vinzens — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Peter Vinzens — host
+- **Public contacts:** phone: +41 31 961 03 89: historic_public_listing: source_contact; phone: +41 78 627 06 99: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 31 961 03 89: public_contact_role_unverified: historical_public_contact; phone: +41 78 627 06 99: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8633,7 +8633,7 @@ The Alpina Mountain
 - **Characteristics:** apartment · 4.5 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Annina Walser — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Annina Walser — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 13 46: historic_public_listing: source_contact; phone: +41 79 482 72 67: historic_public_listing: source_contact
+- **Public contacts:** phone: +41 81 373 13 46: historic_public_listing: source_contact; phone: +41 79 482 72 67: historic_public_listing: source_contact; phone: +41 81 373 13 46: public_contact_role_unverified: historical_public_contact; phone: +41 79 482 72 67: public_contact_role_unverified: historical_public_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8665,7 +8665,7 @@ The Alpina Mountain
 - **Characteristics:** apartment · 3.5 rooms · 104 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency
-- **Public contacts:** email: info@cmimmo.ch: listing_agency: source_contact; phone: +41 81 533 05 05: listing_agency: source_contact
+- **Public contacts:** email: info@cmimmo.ch: listing_agency: source_contact; phone: +41 81 533 05 05: listing_agency: source_contact; email: info@cmimmo.ch: agency: intermediary_contact; phone: +41 81 533 05 05: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -8745,7 +8745,7 @@ The Alpina Mountain
 - **Characteristics:** apartment · 4.5 rooms · 104 m² · Building year: 2020 · Building area: 320 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759970.972, 1199559.159
 - **Price / rate:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency
-- **Public contacts:** email: info@cmimmo.ch: listing_agency: source_contact; phone: +41 81 533 05 05: listing_agency: source_contact
+- **Public contacts:** email: info@cmimmo.ch: listing_agency: source_contact; phone: +41 81 533 05 05: listing_agency: source_contact; email: info@cmimmo.ch: agency: intermediary_contact; phone: +41 81 533 05 05: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -9273,7 +9273,7 @@ The Alpina Mountain
 - **Characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761964.238, 1200363.516
 - **Price / rate:** Not recorded
 - **Other parties:** RE/MAX Immobilien in Zizers — agency
-- **Public contacts:** email: zizers@remax.ch: listing_agency: source_contact; phone: +41 81 300 07 54: listing_agency: source_contact
+- **Public contacts:** email: zizers@remax.ch: listing_agency: source_contact; phone: +41 81 300 07 54: listing_agency: source_contact; email: zizers@remax.ch: agency: intermediary_contact; phone: +41 81 300 07 54: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:10:00Z
@@ -9305,7 +9305,7 @@ The Alpina Mountain
 - **Characteristics:** apartment · 2 rooms · 121 m²
 - **Price / rate:** 980 CHF (period unknown; требует подтверждение)
 - **Other parties:** UMS AG — agency
-- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact
+- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact; email: service@ums.ch: agency: intermediary_contact; phone: +41 31 381 00 01: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -9401,7 +9401,7 @@ The Alpina Mountain
 - **Characteristics:** apartment · 2.5 rooms · 36 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761964.238, 1200363.516
 - **Price / rate:** Not recorded
 - **Other parties:** RE/MAX Immobilien in Zizers — agency
-- **Public contacts:** email: zizers@remax.ch: listing_agency: source_contact; phone: +41 81 300 07 54: listing_agency: source_contact
+- **Public contacts:** email: zizers@remax.ch: listing_agency: source_contact; phone: +41 81 300 07 54: listing_agency: source_contact; email: zizers@remax.ch: agency: intermediary_contact; phone: +41 81 300 07 54: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:10:00Z
@@ -9417,7 +9417,7 @@ The Alpina Mountain
 - **Characteristics:** apartment · 3.5 rooms · 121 m²
 - **Price / rate:** Not recorded
 - **Other parties:** UMS AG — agency
-- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact
+- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact; email: service@ums.ch: agency: intermediary_contact; phone: +41 31 381 00 01: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -9449,7 +9449,7 @@ The Alpina Mountain
 - **Characteristics:** apartment · 3.5 rooms · 347 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762152.585, 1201073.938
 - **Price / rate:** Not recorded
 - **Other parties:** Auwiesen Immobilien AG — agency
-- **Public contacts:** email: info@auwiesen.ch: listing_agency: source_contact; phone: +41 52 260 33 00: listing_agency: source_contact
+- **Public contacts:** email: info@auwiesen.ch: listing_agency: source_contact; phone: +41 52 260 33 00: listing_agency: source_contact; email: info@auwiesen.ch: agency: intermediary_contact; phone: +41 52 260 33 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
@@ -9577,7 +9577,7 @@ The Alpina Mountain
 - **Characteristics:** apartment · 5.5 rooms · 121 m² · Building year: 2026 · Building area: 414 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761546.131, 1200165.363
 - **Price / rate:** Not recorded
 - **Other parties:** UMS AG — agency
-- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact
+- **Public contacts:** email: service@ums.ch: listing_agency: source_contact; phone: +41 31 381 00 01: listing_agency: source_contact; email: service@ums.ch: agency: intermediary_contact; phone: +41 31 381 00 01: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z

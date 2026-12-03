@@ -1,6 +1,6 @@
 {
   "pass": 2,
-  "generatedAt": "2026-12-03T19:58:45Z",
+  "generatedAt": "2026-12-03T20:03:15Z",
   "engine": "second-pass-2.7",
   "localities": 45,
   "cards": 42,
@@ -23,6 +23,6 @@
   "cardsMissingAddress": 11,
   "cardsMissingRooms": 20,
   "cardsMissingArea": 20,
-  "cardsMissingRoles": 29,
+  "cardsMissingRoles": 28,
   "cardsMissingContacts": 25
 }\n
