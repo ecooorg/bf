@@ -16809,19 +16809,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/"
     },
     {
-      "recordId": "src-c7b037cb320bd2c1",
-      "sourceId": "src-c7b037cb320bd2c1",
-      "locality": "says",
-      "family": "rental_portals",
-      "title": "Lugano",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/lugano",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Says | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/says/"
-    },
-    {
       "recordId": "src-c986314bc3df1fed",
       "sourceId": "src-c986314bc3df1fed",
       "locality": "says",
@@ -16900,7 +16887,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T10:00:48.099Z",
+  "lastCollectionAt": "2026-12-03T10:00:52.760Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
