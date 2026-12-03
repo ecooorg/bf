@@ -17083,10 +17083,15 @@
       "title": "Tessin",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/tessin",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Pratval | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/pratval/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/pratval/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T17:46:29.921Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-11d3ca7487e77e38",
@@ -17375,7 +17380,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "pratval",
-  "lastCollectionAt": "2026-12-03T17:46:05.506Z",
+  "lastCollectionAt": "2026-12-03T17:46:29.921Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
