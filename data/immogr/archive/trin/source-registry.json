@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-02T22:09:03.351Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d7a8441cb599bf91",
+      "localityId": "trin",
+      "name": "SwissCollections record for Trin: Flims, Trin, Laax, Falera, Schluein, Sagogn : Ortsplan 2007 2 Pläne auf 1 Blatt [Ca. 1:11 764 und ca. 1:12 500] ; E 9°12'-E 9°22'/N 46°50'-N 46°46' Zürich, ZB, Kartensammlung , 16 Jh 09: 28",
+      "canonicalUrl": "https://swisscollections.ch/Record/991147805959705501?sid=268753547",
+      "canonicalDomain": "swisscollections.ch",
+      "sourceFamily": "swisscollections_bibliographic_discovery",
+      "firstSeenAt": "2026-12-03T06:56:35.919Z",
+      "lastCheckedAt": "2026-12-03T06:56:35.919Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
