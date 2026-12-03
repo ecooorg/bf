@@ -154,11 +154,13 @@ export function buildManualDownloadQueue(records:Lead[],generatedAt=new Date().t
   const reason=String(row.manualReviewReason||row.lastError||row.captureReason||row.failureClass||'Manual review required');
   const manualDownloadRequired=!row.originalPath&&/PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED|EPERIODICA_FULLTEXT_OR_OCR_REQUIRED|MANUAL_DOWNLOAD_REQUIRED/i.test(reason);
   const manualAccessCheckRequired=!row.originalPath&&/SOURCE_HTTP_403|ACCESS_CHALLENGE/i.test(reason);
-  return {locality:String(row.locality||''),title:String(row.title||''),url:String(row.url||''),sourceFamily:String(row.family||''),reason,attempts:Number(row.attempts||0),lastAttemptAt:row.lastAttemptAt||null,manualDownloadRequired,manualAccessCheckRequired,originalAlreadyArchived:Boolean(row.originalPath)};
+  const manualActionRequired=!row.originalPath&&/AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED/i.test(reason);
+  return {locality:String(row.locality||''),title:String(row.title||''),url:String(row.url||''),sourceFamily:String(row.family||''),reason,attempts:Number(row.attempts||0),lastAttemptAt:row.lastAttemptAt||null,manualDownloadRequired,manualAccessCheckRequired,manualActionRequired,originalAlreadyArchived:Boolean(row.originalPath)};
  }).sort((a,b)=>a.locality.localeCompare(b.locality)||a.title.localeCompare(b.title));
  const candidates=manual.filter(row=>row.manualDownloadRequired);
  const accessChecks=manual.filter(row=>row.manualAccessCheckRequired);
- return JSON.stringify({schemaVersion:1,generatedAt,totalManualReview:manual.length,manualDownloadCandidates:candidates.length,manualAccessCheckCandidates:accessChecks.length,manualReviewItems:manual},null,2)+'\n';
+ const actionRequired=manual.filter(row=>row.manualActionRequired);
+ return JSON.stringify({schemaVersion:1,generatedAt,totalManualReview:manual.length,manualDownloadCandidates:candidates.length,manualAccessCheckCandidates:accessChecks.length,manualActionRequiredCandidates:actionRequired.length,manualReviewItems:manual},null,2)+'\\n';
 }
 
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
@@ -425,8 +427,10 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
       const attempts=Number(lead.attempts||0)+1;
       lead.attempts=attempts;lead.lastAttemptAt=now;const lastError=String((error as Error)?.message||error).slice(0,220);lead.lastError=lastError;
       const failure=classifyArchiveCaptureFailure(lastError);
-      lead.fullCaptureStatus=failure.permanent||attempts>=3?'manual_review':'pending';
-      // Skip this URL for the rest of the current run; never delay the next URL in this locality.
+      // A URL that cannot be opened or downloaded is sent to manual review
+      // after the first failure; automated cycles move on to the next source.
+      lead.fullCaptureStatus='manual_review';
+      lead.manualReviewReason='AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: '+lastError;
       delete lead.nextAttemptAt;
       lead.failureClass=failure.failureClass;
       lead.discoveryStatus='capture_attempted';
