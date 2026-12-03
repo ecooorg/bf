@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-02T22:21:44.846Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-51659bef69f15f4f",
+      "localityId": "untervaz",
+      "name": "Ferienwohnungen in Untervaz | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/untervaz/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:55:45.178Z",
+      "lastCheckedAt": "2026-12-03T07:55:45.178Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

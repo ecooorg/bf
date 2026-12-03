@@ -15941,11 +15941,17 @@
       "title": "Ferienwohnungen in Untervaz | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/untervaz/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-51659bef69f15f4f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:55:45.178Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/untervaz/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:55:45.178Z"
     },
     {
       "recordId": "src-8ec5df47ba472b1b",
@@ -16064,8 +16070,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin-mulin",
-  "lastCollectionAt": "2026-12-03T07:55:39.652Z",
+  "collectionCursorLocality": "untervaz",
+  "lastCollectionAt": "2026-12-03T07:55:45.178Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
