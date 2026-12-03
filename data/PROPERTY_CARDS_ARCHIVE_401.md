@@ -6,7 +6,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Bonaduz
 - **Property address:** Dorfstrasse 34, 7402 Bonaduz
 - **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -22,7 +22,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Bonaduz
 - **Property address:** Dorfstrasse 15, 7402 Bonaduz
 - **Property type:** apartment
-- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1909 · Building area: 106 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1909 · Building area: 106 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -54,7 +54,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Bonaduz
 - **Property address:** Via Ginellas 18, 7402 Bonaduz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Wohngebäude für Gemeinschaften
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -86,7 +86,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Bonaduz
 - **Property address:** Via Crusch 5, Helle 4.5-Zimmer-Wohnung mit Bergblick in Bonaduz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -102,7 +102,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Bonaduz
 - **Property address:** Via Ginellas 18, 7402 Bonaduz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Wohngebäude für Gemeinschaften
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -118,7 +118,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Bonaduz
 - **Property address:** Sculmserstrasse 14, 7402 Bonaduz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building area: 227 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building area: 227 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -134,7 +134,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Bonaduz
 - **Property address:** Untere Bahnhofstrasse 1, 7402 Bonaduz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 72 m² · Building area: 214 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 72 m² · Building area: 214 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -150,7 +150,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Bonaduz
 - **Property address:** Via Crusch 5, 7402 Bonaduz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -166,7 +166,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Cazis
 - **Property address:** Bahnhofstrasse 3, 7408 Cazis
 - **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 30 m² · Building area: 574 m² (not dwelling area)
+- **Characteristics:** apartment · 1 rooms · 30 m² · Building area: 574 m² (not dwelling area) · Building category: Gebäude ohne Wohnnutzung · Building class: Landwirtschaftliche Betriebsgebäude
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -230,7 +230,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Cazis
 - **Property address:** Bahnhofstrasse 14b, 7408 Cazis
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · Building year: 2025 · Building area: 287 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · Building year: 2025 · Building area: 287 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -246,7 +246,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Cazis
 - **Property address:** Kirchenstutz 4a, 7408 Cazis
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 131 m² · Building year: 2025 · Building area: 396 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 131 m² · Building year: 2025 · Building area: 396 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -278,7 +278,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Cazis
 - **Property address:** Bahnhofstrasse 3, 7408 Cazis
 - **Property type:** apartment
-- **Characteristics:** apartment · 392 m² · Building area: 574 m² (not dwelling area)
+- **Characteristics:** apartment · 392 m² · Building area: 574 m² (not dwelling area) · Building category: Gebäude ohne Wohnnutzung · Building class: Landwirtschaftliche Betriebsgebäude
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -310,7 +310,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Chur
 - **Property address:** Brändligasse 36, Chur
 - **Property type:** apartment
-- **Characteristics:** apartment · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 353 11 44: Historical public tourism-guide contact (2023/24); current status and ownership unverified: historic_public_listing; email: atelier@david-barandun.ch: Historical public tourism-guide contact (2023/24); current status and ownership unverified: historic_public_listing; website: https://david-barandun.ch: Website named in the 2023/24 tourism guide; owner relationship not verified: historic_public_listing
@@ -326,7 +326,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Chur
 - **Property address:** Goldgasse 6, Chur
 - **Property type:** apartment
-- **Characteristics:** apartment · Building area: 145 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · Building area: 145 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 76 385 00 77: Historical public tourism-guide contact (2023/24); current status and ownership unverified: historic_public_listing
@@ -342,7 +342,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Chur
 - **Property address:** Kornquaderweg 23, Chur
 - **Property type:** apartment
-- **Characteristics:** apartment · Building year: 1979 · Building area: 127 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · Building year: 1979 · Building area: 127 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 81 250 70 48: Historical public tourism-guide contact (2023/24); current status and ownership unverified: historic_public_listing; email: fam-caluori@bluewin.ch: Historical public tourism-guide contact (2023/24); current status and ownership unverified: historic_public_listing
@@ -470,7 +470,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Churwalden
 - **Property address:** Ferienwohnung Grasch 14, Ferienwohnungen in Churwalden
 - **Property type:** apartment
-- **Characteristics:** apartment · Building year: 1973 · Building area: 218 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · Building year: 1973 · Building area: 218 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -838,7 +838,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Frassen 14, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 440 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 2.5 rooms · 440 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -854,7 +854,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Frassen 14, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 105 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 2.5 rooms · 105 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -870,7 +870,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 22, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 80 m² · Building year: 1900 · Building area: 223 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 2.5 rooms · 80 m² · Building year: 1900 · Building area: 223 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -886,7 +886,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Fravi 5, Dachwohnung in Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -902,7 +902,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 102, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -918,7 +918,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Padrusa 36, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -934,7 +934,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Reichenauerstrasse 32, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 68 m² · Building area: 104 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 68 m² · Building area: 104 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit teilweiser Wohnnutzung
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -950,7 +950,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Reichenauerstrasse 32, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 73 m² · Building area: 104 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 73 m² · Building area: 104 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit teilweiser Wohnnutzung
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -966,7 +966,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Fravi 5, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -982,7 +982,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 102, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -998,7 +998,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Padrusa 36, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1030,7 +1030,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 95, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 105 m² · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 105 m² · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1062,7 +1062,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Concordia 2, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 148 m² · Building year: 1946 · Building area: 139 m² (not dwelling area) · Building floors: 2
+- **Characteristics:** apartment · 4.5 rooms · 148 m² · Building year: 1946 · Building area: 139 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1078,7 +1078,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 44, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1110,7 +1110,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Fravi 5, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1126,7 +1126,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Tircal 1, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1142,7 +1142,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Concordia 2, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 148 m² · Building year: 1946 · Building area: 139 m² (not dwelling area) · Building floors: 2
+- **Characteristics:** apartment · 4.5 rooms · 148 m² · Building year: 1946 · Building area: 139 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1158,7 +1158,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Sogn Pieder 10, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 105 m² · Building year: 1996 · Building area: 300 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 105 m² · Building year: 1996 · Building area: 300 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1174,7 +1174,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Tircal 1, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1190,7 +1190,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Scherrat 20, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 278 m² · Building year: 1974 · Building area: 225 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 278 m² · Building year: 1974 · Building area: 225 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1206,7 +1206,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 44, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1222,12 +1222,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Padrusa 7, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 5.5 rooms · 162 m²
+- **Characteristics:** apartment · 5.5 rooms · 162 m² · Building year: 1962 · Building area: 153 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit einer Wohnung · Dwelling floor: Parterre inkl. Hochparterre · Dwelling register status: Wohnung bestehend
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
@@ -1238,7 +1238,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 63, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1254,12 +1254,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Padrusa 7, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 5.5 rooms · 162 m²
+- **Characteristics:** apartment · 5.5 rooms · 162 m² · Building year: 1962 · Building area: 153 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit einer Wohnung · Dwelling floor: Parterre inkl. Hochparterre · Dwelling register status: Wohnung bestehend
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
@@ -1270,7 +1270,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 63, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1318,7 +1318,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Felsberg
 - **Property address:** Bahnhofstrasse 4, 7012 Felsberg
 - **Property type:** apartment
-- **Characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1334,7 +1334,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Felsberg
 - **Property address:** Bahnhofstrasse 4, 7012 Felsberg
 - **Property type:** apartment
-- **Characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1350,7 +1350,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Felsberg
 - **Property address:** Vordere Gasse 49, 7012 Felsberg
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 280 m² · Building area: 95 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 280 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1366,7 +1366,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Felsberg
 - **Property address:** Vordere Gasse 49, Ähnliche Inserate von Wohnungen in der Nähe von Felsberg (7012)
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · Building area: 95 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1382,7 +1382,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Felsberg
 - **Property address:** Vordere Gasse 49, 7012 Felsberg
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 280 m² · Building area: 95 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 280 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1414,7 +1414,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 234 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 1 rooms · 234 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1430,7 +1430,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 149 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 1 rooms · 149 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1446,7 +1446,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 307 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 1.5 rooms · 307 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1462,7 +1462,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 1.5 rooms · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1478,7 +1478,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, Erstvermietung in Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1494,7 +1494,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1510,7 +1510,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Krüzgass 9, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 96 m² · Building area: 211 m² (not dwelling area) · Building floors: 2
+- **Characteristics:** apartment · 3.5 rooms · 96 m² · Building area: 211 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1526,7 +1526,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, Erstvermietung in Fläsch - natürlich zuhause im idyllischen Weindorf
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1542,7 +1542,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1574,7 +1574,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Steigstrasse 46, Helle Dachwohnung mit wunderschöner Aussicht über Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1590,7 +1590,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Steigstrasse 46, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1622,7 +1622,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, Erstvermietung in Fläsch - natürlich zuhause im idyllischen Weindorf
 - **Property type:** apartment
-- **Characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1638,7 +1638,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2278,7 +2278,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Haldenstein
 - **Property address:** Postgass 3, Neben Schloss Haldenstein
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2294,7 +2294,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Haldenstein
 - **Property address:** Postgass 3, Ähnliche Inserate von Wohnungen in der Nähe von Haldenstein (7023)
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2310,7 +2310,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Haldenstein
 - **Property address:** Postgass 3, Neben Schloss Haldenstein
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2326,7 +2326,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Igis
 - **Property address:** Stationsstrasse 12, 7206 Igis
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7
+- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2342,7 +2342,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Igis
 - **Property address:** Stationsstrasse 12, Ähnliche Inserate von Wohnungen in der Nähe von Igis (7206)
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7
+- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2358,7 +2358,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Igis
 - **Property address:** Stationsstrasse 12, 7206 Igis
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7
+- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2374,7 +2374,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Igis
 - **Property address:** Stationsstrasse 12, 7206 Igis
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7
+- **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2390,7 +2390,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Jenins
 - **Property address:** Oberdorf 6, 7307 Jenins
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2
+- **Characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2422,7 +2422,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Jenins
 - **Property address:** Oberdorf 6, 7307 Jenins
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2
+- **Characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2438,7 +2438,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Jenins
 - **Property address:** Mühleweg 4, 7307 Jenins
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 174 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2470,7 +2470,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Jenins
 - **Property address:** Mühleweg 4, Ähnliche Inserate von Wohnungen in der Nähe von Jenins (7307)
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2486,7 +2486,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Jenins
 - **Property address:** Mühleweg 4, 7307 Jenins
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2502,7 +2502,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Jenins
 - **Property address:** Mühleweg 4, 7307 Jenins
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2694,7 +2694,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Darschalè 11, Laax
 - **Property type:** apartment
-- **Characteristics:** apartment · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2806,7 +2806,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Darschalè 11, Laax
 - **Property type:** apartment
-- **Characteristics:** apartment · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3030,7 +3030,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Landquart
 - **Property address:** Bahnhofstrasse 3, 7302 Landquart
 - **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 24 m² · Building year: 1976 · Building area: 376 m² (not dwelling area) · Building floors: 17
+- **Characteristics:** apartment · 1.5 rooms · 24 m² · Building year: 1976 · Building area: 376 m² (not dwelling area) · Building floors: 17 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3062,7 +3062,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Landquart
 - **Property address:** Sonnenheimstrasse 3, Dachwohnung in Landquart
 - **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3078,7 +3078,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Landquart
 - **Property address:** Sonnenheimstrasse 3, 7302 Landquart
 - **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3094,7 +3094,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Landquart
 - **Property address:** Schulstrasse 53, 7302 Landquart
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 75 m² · Building area: 176 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 75 m² · Building area: 176 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3110,7 +3110,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Landquart
 - **Property address:** Schulstrasse 53, Möbliertes Wohnobjekt in Landquart
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 75 m² · Building area: 176 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 75 m² · Building area: 176 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3126,7 +3126,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Landquart
 - **Property address:** Bahnhofstrasse 7, 7302 Landquart
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 105 m² · Building area: 375 m² (not dwelling area) · Building floors: 6
+- **Characteristics:** apartment · 4.5 rooms · 105 m² · Building area: 375 m² (not dwelling area) · Building floors: 6 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3158,7 +3158,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Landquart
 - **Property address:** Vilanstrasse 13, 7302 Landquart
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 110 m² · Building year: 1996 · Building area: 482 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 110 m² · Building year: 1996 · Building area: 482 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3750,7 +3750,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Maladers
 - **Property address:** Wingertweg 18, Ähnliche Inserate von Wohnungen in der Nähe von Maladers (7026)
 - **Property type:** apartment
-- **Characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3766,7 +3766,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Maladers
 - **Property address:** Wingertweg 18, 7026 Maladers
 - **Property type:** apartment
-- **Characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3782,7 +3782,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Löwengasse 1, 7208 Malans GR
 - **Property type:** apartment
-- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3798,7 +3798,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Löwengasse 1, 7208 Malans GR
 - **Property type:** apartment
-- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3814,7 +3814,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Löwengasse 1, Charmante 2-Zimmer-Altbauwohnung im Herzen des Weinbaudorfs Malans
 - **Property type:** apartment
-- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3830,7 +3830,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Unterdorfstrasse 19, 7208 Malans GR
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3846,7 +3846,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Unterdorfstrasse 19, Ähnliche Inserate von Wohnungen in der Nähe von Malans GR (7208)
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3862,7 +3862,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Unterdorfstrasse 19, 7208 Malans GR
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3878,7 +3878,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Broggerweg 1, 7208 Malans GR
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 90 m² · Building year: 1995 · Building area: 281 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 90 m² · Building year: 1995 · Building area: 281 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3894,7 +3894,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Jeninserstrasse 41, 7208 Malans GR
 - **Property type:** house
-- **Characteristics:** house · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** house · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3910,7 +3910,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Jeninserstrasse 41, 7208 Malans GR
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3926,7 +3926,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malans
 - **Property address:** Broggerweg 1, 7208 Malans GR
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 90 m² · Building year: 1995 · Building area: 281 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 90 m² · Building year: 1995 · Building area: 281 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -3974,12 +3974,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
 - **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 17 m²
+- **Characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · Dwelling floor: 3. Stock · Dwelling register status: Wohnung bestehend
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
@@ -3990,12 +3990,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
 - **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 17 m²
+- **Characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · Dwelling floor: 3. Stock · Dwelling register status: Wohnung bestehend
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
@@ -4006,12 +4006,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
 - **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 23 m²
+- **Characteristics:** apartment · 1 rooms · 23 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · Dwelling floor: 3. Stock · Dwelling register status: Wohnung bestehend
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
@@ -4022,12 +4022,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
 - **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 23 m²
+- **Characteristics:** apartment · 1 rooms · 23 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · Dwelling floor: 3. Stock · Dwelling register status: Wohnung bestehend
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
@@ -4038,12 +4038,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
 - **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 29 m²
+- **Characteristics:** apartment · 1 rooms · 29 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · Dwelling floor: 3. Stock · Dwelling register status: Wohnung bestehend
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
@@ -4086,7 +4086,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malix
 - **Property address:** Dorfstrasse 4, 7074 Malix
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4102,7 +4102,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Malix
 - **Property address:** Dorfstrasse 4, Möblierte Gartensitzplatz Wohnung im EG in Malix
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4566,12 +4566,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Praden
 - **Property address:** Inner Praden 30, Praden
 - **Property type:** house
-- **Characteristics:** house · 6 rooms · 120 m²
+- **Characteristics:** house · 6 rooms · 120 m² · Building area: 93 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · Dwelling floor: Parterre inkl. Hochparterre · Dwelling register status: Wohnung bestehend
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 78 794 42 81: Public tourism-directory contact; legal ownership and current status unverified: public_listing; phone: +41 (0)78 794 42 81: Public listing contact; legal ownership unverified: public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-02T11:45:35.217Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Tschiertschen Unterkünfte](https://shop.churtourismus.ch/Tschiertschen/ukv)
@@ -4598,7 +4598,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Rhäzüns
 - **Property address:** Via Nova 2, Ähnliche Inserate von Wohnungen in der Nähe von Rhäzüns (7403)
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4614,7 +4614,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Rhäzüns
 - **Property address:** Via Nova 2, 7403 Rhäzüns
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 191 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3.5 rooms · 191 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4662,7 +4662,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Rodels
 - **Property address:** Domleschgerstrasse 59, 7415 Rodels
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4678,7 +4678,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Rodels
 - **Property address:** Domleschgerstrasse 59, 7415 Rodels
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4694,7 +4694,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Rodels
 - **Property address:** Domleschgerstrasse 59, Ähnliche Inserate von Wohnungen in der Nähe von Rodels (7415)
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4726,7 +4726,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Rothenbrunnen
 - **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4742,7 +4742,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Rothenbrunnen
 - **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4758,7 +4758,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Rothenbrunnen
 - **Property address:** Dorfstrasse 15, Ähnliche Inserate von Wohnungen in der Nähe von Rothenbrunnen (7405)
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4838,7 +4838,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Summaprada
 - **Property address:** Heinzenbergstrasse 22, Ruhige Lage in Summaprada
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4854,7 +4854,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Summaprada
 - **Property address:** Heinzenbergstrasse 22, Ruhige Lage in Summaprada
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4870,7 +4870,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Summaprada
 - **Property address:** Heinzenbergstrasse 22, Ähnliche Inserate von Wohnungen in der Nähe von Summaprada (7421)
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4886,7 +4886,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Tamins
 - **Property address:** Aussergasse 6, 7015 Tamins
 - **Property type:** apartment
-- **Characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4902,7 +4902,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Tamins
 - **Property address:** Aussergasse 6, 3-Zimmer-Dachwohnung mit Balkon in Tamins
 - **Property type:** apartment
-- **Characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4998,7 +4998,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Trimmis
 - **Property address:** Galbutz 13, 7203 Trimmis
 - **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -5030,7 +5030,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Trimmis
 - **Property address:** Montalinstrass 31, Wohnung in Trimmis
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 100 m² · Building year: 1991 · Building area: 233 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 100 m² · Building year: 1991 · Building area: 233 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -5046,7 +5046,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Trimmis
 - **Property address:** Rüfiwisweg 4A, 7203 Trimmis
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 408 m² · Building area: 265 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 4.5 rooms · 408 m² · Building area: 265 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -5062,7 +5062,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Trimmis
 - **Property address:** Montalinstrass 31, 7203 Trimmis
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 100 m² · Building year: 1991 · Building area: 233 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 100 m² · Building year: 1991 · Building area: 233 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -5142,7 +5142,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Tschiertschen
 - **Property address:** Aegerta 18, 7064 Tschiertschen
 - **Property type:** house
-- **Characteristics:** house · Building area: 109 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** house · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Elfrieda Stucki — historical catalogue contact/proprietor label; legal ownership unverified; Elfrieda Stucki — current tourism directory host/contact; legal ownership unverified — Aegerta 18, 7064 Tschiertschen
 - **Public contacts:** phone: +41 79 398 53 72: current public tourism-directory contact (retrieved 2026-12-01): public_listing
@@ -5254,12 +5254,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Tschiertschen
 - **Property address:** Clüsstrasse 26, 7064 Tschiertschen
 - **Property type:** house
-- **Characteristics:** house · 3.5 rooms · 40 m² · 4–6
+- **Characteristics:** house · 3.5 rooms · 40 m² · 4–6 · Building area: 52 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · Dwelling floor: Parterre inkl. Hochparterre · Dwelling register status: Wohnung bestehend
 - **Price / rate:** Not recorded
 - **Other parties:** Ruth und Jürg Zinsli — historical catalogue contact/proprietor label; legal ownership unverified — Austrasse 26, 7000 Chur; Jürg & Ruth Zinsli — current tourism directory host/contact; legal ownership unverified — Clüsstrasse 26, 7064 Tschiertschen
 - **Public contacts:** phone: +41 81 284 33 18: historical brochure contact (current status unverified): historic_public_listing; phone: +41 79 319 01 70: current public tourism-directory contact (retrieved 2026-12-01): public_listing
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
-- **Research review status:** cross_checked_historical_current
+- **Research review status:** cross_checked_historical_current · требует подтверждение
 - **Last checked:** 2026-12-01T15:35:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
 - **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Ferienhaus Clüsbuel](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256)
@@ -5558,7 +5558,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Tschiertschen
 - **Property address:** Tumabüelstrasse 18, 7064 Tschiertschen
 - **Property type:** apartment
-- **Characteristics:** apartment · 3 rooms · 100 m² · 5 · Building area: 100 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3 rooms · 100 m² · 5 · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Urs Weber — historical catalogue contact/proprietor label; legal ownership unverified — Im Langsamstig 5, 8953 Dietikon; Urs Weber-Scheffer — current tourism directory host/contact; legal ownership unverified — Tumabüelstrasse 18, 7064 Tschiertschen
 - **Public contacts:** phone: +41 44 740 41 53: historical brochure contact (current status unverified): historic_public_listing; phone: +41 79 352 69 01: current public tourism-directory contact (retrieved 2026-12-01): public_listing
@@ -5574,7 +5574,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Tschiertschen
 - **Property address:** Tumabüelstrasse 18, 7064 Tschiertschen
 - **Property type:** apartment
-- **Characteristics:** apartment · 4 rooms · 100 m² · 6 · Building area: 100 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4 rooms · 100 m² · 6 · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Urs Weber — historical catalogue contact/proprietor label; legal ownership unverified — Im Langsamstig 5, 8953 Dietikon; Urs Weber-Scheffer — current tourism directory host/contact; legal ownership unverified — Tumabüelstrasse 18, 7064 Tschiertschen
 - **Public contacts:** phone: +41 44 740 41 53: historical brochure contact (current status unverified): historic_public_listing; phone: +41 79 352 69 01: current public tourism-directory contact (retrieved 2026-12-01): public_listing
@@ -5622,7 +5622,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Tschiertschen
 - **Property address:** Ägerta 18, 7064 Tschiertschen
 - **Property type:** apartment
-- **Characteristics:** apartment · 3 rooms · 3 (OCR sequence) · Building area: 109 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 3 rooms · 3 (OCR sequence) · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Janine Gisler — historical catalogue contact/proprietor label; legal ownership unverified — Uf Ägerta, 7064 Tschiertschen; Janine Gisler — current tourism directory host/contact; legal ownership unverified — Ägerta 18, 7064 Tschiertschen; Janine Gisler — historical catalogue contact; legal ownership unverified — Uf Ägerta, 7064 Tschiertschen
 - **Public contacts:** phone: +41 81 373 11 24: current public tourism-directory contact (retrieved 2026-12-01): public_listing
@@ -5670,7 +5670,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Untervaz
 - **Property address:** Hintergasse 3, 7204 Untervaz
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · 3.5 rooms · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -5718,7 +5718,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Untervaz
 - **Property address:** Cosenzstrasse 2, 7204 Untervaz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 207 m² · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 207 m² · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -5734,7 +5734,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Untervaz
 - **Property address:** Cosenzstrasse 2, Ähnliche Inserate von Wohnungen in der Nähe von Untervaz (7204)
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -5750,7 +5750,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Untervaz
 - **Property address:** Quadergasse 26, 7204 Untervaz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 104 m² · Building year: 2020 · Building area: 320 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 104 m² · Building year: 2020 · Building area: 320 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -5766,7 +5766,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Untervaz
 - **Property address:** Hintergasse 27, 7204 Untervaz
 - **Property type:** apartment
-- **Characteristics:** apartment · 5.5 rooms · 110 m² · Building year: 1900 · Building area: 84 m² (not dwelling area) · Building floors: 3
+- **Characteristics:** apartment · 5.5 rooms · 110 m² · Building year: 1900 · Building area: 84 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6214,7 +6214,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Vialstrasse 15, RE/MAX Immobilien in Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6230,7 +6230,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 31, 7205 Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 2 rooms · 260 m² · Building area: 324 m² (not dwelling area) · Building floors: 5
+- **Characteristics:** apartment · 2 rooms · 260 m² · Building area: 324 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6262,7 +6262,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 21, 7205 Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 63 m² · Building area: 210 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 2.5 rooms · 63 m² · Building area: 210 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6278,7 +6278,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 38, 7205 Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 49 m² · Building area: 203 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 2.5 rooms · 49 m² · Building area: 203 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6310,7 +6310,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Vialstrasse 15, RE/MAX Immobilien in Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 2.5 rooms · 36 m² · Building area: 204 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 2.5 rooms · 36 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6342,7 +6342,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Bildgasse 2, 7205 Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 347 m² · Building area: 113 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 347 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6358,7 +6358,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 21, 7205 Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 84.5 m² · Building area: 210 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 84.5 m² · Building area: 210 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6374,7 +6374,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Bildgasse 2, 7205 Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 63 m² · Building area: 113 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 3.5 rooms · 63 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6390,7 +6390,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 21, 7205 Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 121.5 m² · Building area: 210 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 4.5 rooms · 121.5 m² · Building area: 210 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit zwei  Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6406,7 +6406,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Zizers
 - **Property address:** Plätzlistrasse 12, 7205 Zizers
 - **Property type:** apartment
-- **Characteristics:** apartment · 5.5 rooms · 121 m² · Building year: 2026 · Building area: 414 m² (not dwelling area) · Building floors: 4
+- **Characteristics:** apartment · 5.5 rooms · 121 m² · Building year: 2026 · Building area: 414 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
