@@ -17107,19 +17107,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
     },
     {
-      "recordId": "src-722dab2e68470613",
-      "sourceId": "src-722dab2e68470613",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Basel Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/basel-region",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
       "recordId": "src-14e7605d43d998ca",
       "sourceId": "src-14e7605d43d998ca",
       "locality": "rothenbrunnen",
@@ -17332,8 +17319,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-03T17:51:27.343Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-03T17:51:33.140Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
