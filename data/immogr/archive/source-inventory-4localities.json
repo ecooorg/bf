@@ -16345,19 +16345,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/untervaz/"
     },
     {
-      "recordId": "src-8a8bf109d0809efb",
-      "sourceId": "src-8a8bf109d0809efb",
-      "locality": "untervaz",
-      "family": "rental_portals",
-      "title": "Brissago / Isole di Brissago",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/brissago-isole-di-brissago",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Untervaz | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/untervaz/"
-    },
-    {
       "recordId": "src-7ca458d6232e8c2f",
       "sourceId": "src-7ca458d6232e8c2f",
       "locality": "untervaz",
@@ -16488,7 +16475,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "untervaz",
-  "lastCollectionAt": "2026-12-03T11:44:24.646Z",
+  "lastCollectionAt": "2026-12-03T11:44:29.665Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
