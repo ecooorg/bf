@@ -719,7 +719,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 17;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 18;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -746,9 +746,13 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
   if(family==='rental_portals'){
     const seenRentalRows=new Set(rows.map((match:any)=>normalizePropertyIdentity(String(match[2]||''))));
     const lines=text.split(/\r?\n/).map(value=>value.trim()).filter(Boolean);
+    let previousRentPriceIndex=-1;
     for(let lineIndex=0;lineIndex<lines.length;lineIndex++){
       if(!/(?:CHF\s*[\d'’.,]+|zu vermieten|mietpreis|miete\s+(?:pro|per)|per\s+week|pro\s+woche|per\s+month|pro\s+monat)/i.test(lines[lineIndex]))continue;
-      const contextLines=lines.slice(Math.max(0,lineIndex-8),Math.min(lines.length,lineIndex+4));
+      if(/m²\s*\/\s*jahr|per\s*m²/i.test(lines[lineIndex]))continue;
+      const contextStart=Math.max(previousRentPriceIndex+1,lineIndex-8);
+      const contextLines=lines.slice(contextStart,Math.min(lines.length,lineIndex+4));
+      previousRentPriceIndex=lineIndex;
       const quote=documentTitle+' — '+contextLines.join(' — ');
       if(quote.length>1800||!/(?:wohnung|zimmer|apartment|appartement|haus|chalet|ferienwohnung|ferienhaus|mietobjekt|studio|holiday rentals|ferienwohnungen)/i.test(quote))continue;
       if(!hasLocalitySignal(locality.id,quote))continue;
@@ -763,7 +767,7 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       const address=street?.[0]||localPostalMatch?.[0]||'';
       const room=quote.match(/\b\d+(?:[.,]\d+)?\s*(?:zimmer|rooms?)\b/i);
       const area=quote.match(/\b\d+(?:[.,]\d+)?\s*m²\b/i);
-      const detailLine=contextLines.find((line:string)=>/^mehr erfahren über:/i.test(line));
+      const detailLine=[...contextLines].reverse().find((line:string)=>/^mehr erfahren über:/i.test(line));
       const detailName=detailLine?detailLine.replace(/^mehr erfahren über:\s*/i,'').trim():'';
       if(!detailName&&!street&&!(localPostalMatch&&room))continue;
       const title=detailName&&!address?detailName:address?(room?.[0]||'Wohnung')+(area?' · '+area[0]:'')+' — '+address:detailName;
