@@ -15633,11 +15633,16 @@
       "title": "Ferienwohnungen in Churwalden | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/churwalden/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
+      "discoveryStatus": "capture_attempted",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T08:03:39.773Z",
+      "lastError": "fetch failed",
+      "nextAttemptAt": "2026-12-03T08:08:59.740Z",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-a373890d543dd758",
@@ -16265,8 +16270,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "bonaduz",
-  "lastCollectionAt": "2026-12-03T08:03:15.157Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-03T08:03:39.773Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
