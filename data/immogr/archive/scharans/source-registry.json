@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-03T07:28:12.972Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-769d66053ed77f3f",
+      "localityId": "scharans",
+      "name": "Wohnung mieten in Scharans (7412) - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7412-scharans/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:28:25.777Z",
+      "lastCheckedAt": "2026-12-03T07:28:25.777Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
