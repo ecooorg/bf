@@ -819,3 +819,21 @@ test('rental portal extraction keeps the selected locality and rejects portal UI
   assert.equal(isValidCurrentTourismPropertyRecord(noise,'lenzerheide'),false,displayName);
  }
 });
+
+
+test('rental portal duplicates merge evidence without duplicating property cards',()=>{
+ const base={displayName:'5.5 Zimmer — 7208 Malans',unitType:'apartment',rooms:5.5,areaSqm:204,extraction:{sourceFamily:'rental_portals',method:'scheduled_archive_catalogue_parser'},rentalEpisodes:[],contacts:[],roles:[],aliases:[]};
+ const merged=dedupeRentalPortalPropertyRecords([
+  {...base,propertyId:'portal-a',evidence:[{sourceId:'s1',url:'https://a.example/listing',quote:'Malans 5.5 Zimmer'}]},
+  {...base,propertyId:'portal-b',evidence:[{sourceId:'s2',url:'https://b.example/listing',quote:'Malans 5.5 Zimmer'}]}
+ ]);
+ assert.equal(merged.length,1);
+ assert.equal(merged[0].propertyId,'portal-a');
+ assert.equal(merged[0].evidence.length,2);
+});
+test('generic locality search-result headings are not property cards',()=>{
+ for(const displayName of ['Jenins (7307)','Jenins (7307) - 3 Wohnungen zur Miete','Wohnung — 7214 Grüsch']){
+  const property={displayName,unitType:'apartment',address:null,extraction:{method:'scheduled_archive_catalogue_parser',sourceFamily:'rental_portals'},evidence:[{title:'Wohnung mieten in Jenins',url:'https://example.com/jenins',quote:'Wohnung mieten in Jenins — 3 Wohnungen zur Miete ab CHF 2’000'}]};
+  assert.equal(isValidCurrentTourismPropertyRecord(property,'jenins'),false,displayName);
+ }
+});
