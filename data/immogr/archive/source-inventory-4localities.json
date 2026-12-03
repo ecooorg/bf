@@ -15053,19 +15053,6 @@
       "capturedAt": "2026-12-03T07:28:25.777Z"
     },
     {
-      "recordId": "src-23647c2b03cdeb41",
-      "sourceId": "src-23647c2b03cdeb41",
-      "locality": "says",
-      "family": "internet_archive_discovery",
-      "title": "download 2 files",
-      "url": "https://archive.org/compress/iuma-joe_stanton/formats=OGG%20VORBIS&file=/iuma-joe_stanton.zip",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for Says: IUMA: Joe Stanton",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/iuma-joe_stanton"
-    },
-    {
       "recordId": "src-bcbfa09ec4d3b6f4",
       "locality": "st-peter",
       "family": "internet_archive_discovery",
@@ -15129,8 +15116,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-03T07:31:36.239Z",
+  "collectionCursorLocality": "says",
+  "lastCollectionAt": "2026-12-03T07:31:41.014Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
