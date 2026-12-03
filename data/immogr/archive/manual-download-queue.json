@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T17:45:17.917Z",
-  "totalManualReview": 112,
+  "generatedAt": "2026-12-03T17:45:41.703Z",
+  "totalManualReview": 113,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 43,
-  "manualActionRequiredCandidates": 20,
+  "manualActionRequiredCandidates": 21,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1132,6 +1132,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-03T17:44:30.189Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "pratval",
+      "title": "Toggenburg",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/toggenburg",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T17:45:41.703Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
