@@ -19,7 +19,7 @@ if code_file.exists():
             label=str(row.get("CODTXTLD") or "").strip()
             if all(key) and label: CODE_LABELS[key]=label
 
-REPORT = {"pass": 2, "generatedAt": NOW, "engine": "second-pass-2.6", "localities": 0, "cards": 0, "cardsChanged": 0,
+REPORT = {"pass": 2, "generatedAt": NOW, "engine": "second-pass-2.7", "localities": 0, "cards": 0, "cardsChanged": 0,
           "addressSuggestions": 0, "roomsFilled": 0, "areaFilled": 0,
           "rentSuggestions": 0, "gwrExact": 0, "gwrReviewMatches": 0,
           "cardsStillSparse": 0, "fieldSuggestions": 0, "errors": []}
@@ -265,6 +265,7 @@ for target in INDEX.get("targets", []):
                                              and card.get("areaSqm") in (None, "")
                                              and not card.get("roles") and not card.get("contacts"))
 REPORT.update(coverage)
+REPORT["fieldSuggestions"] = coverage["fieldsMarkedForConfirmation"]
 REPORT["cards"] = total_cards
 REPORT["localities"] = total_localities
 report_path=ARCHIVE/"second-pass-enrichment-report.json"
