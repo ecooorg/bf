@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-03T11:43:57.536Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ef1a86b203560157",
+      "localityId": "untervaz",
+      "name": "Wohnung mieten in Untervaz (7204) - 7 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7204-untervaz/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:44:03.340Z",
+      "lastCheckedAt": "2026-12-03T11:44:03.340Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -16319,11 +16319,17 @@
       "title": "Wohnung mieten in Untervaz (7204) - 7 Angebote - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7204-untervaz/wohnung",
       "period": "Current rental/accommodation listing result for untervaz; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Untervaz%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-ef1a86b203560157",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T11:44:03.340Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7204-untervaz/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T11:44:03.340Z"
     },
     {
       "recordId": "src-a4b4cc079c7f4e8d",
@@ -16508,7 +16514,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "untervaz",
-  "lastCollectionAt": "2026-12-03T11:43:57.536Z",
+  "lastCollectionAt": "2026-12-03T11:44:03.340Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
