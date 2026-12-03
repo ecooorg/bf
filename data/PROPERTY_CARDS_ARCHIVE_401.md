@@ -322,6 +322,646 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 1 Zimmer — Pulvermühlestrasse 13, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Pulvermühlestrasse 13, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 1 rooms · 22 m²
+- **Price / rate:** 1'060 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [37 Wohnung mieten in 7000 (Chur)](https://www.homegate.ch/mieten/wohnung/plz-7000/trefferliste)
+
+---
+
+## 1 Zimmer — Reichsgasse 27, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Reichsgasse 27, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 1 rooms
+- **Price / rate:** 1'130 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste)
+
+---
+
+## 2 Zimmer — Pulvermühlestrasse 15, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Pulvermühlestrasse 15, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 2 rooms · 44 m²
+- **Price / rate:** 1'405 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 2 Zimmer — Reichsgasse 14, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Reichsgasse 14, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 2 rooms · 53 m²
+- **Price / rate:** 1'790 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 2 Zimmer — Welschdörfli 9, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Welschdörfli 9, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 2 rooms · 41 m²
+- **Price / rate:** 1'500 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 2.5 Zimmer — Bahnhofplatz 7, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Bahnhofplatz 7, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 88 m²
+- **Price / rate:** 2'050 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste)
+
+---
+
+## 2.5 Zimmer — Bühlweg 13, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Bühlweg 13, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 78 m²
+- **Price / rate:** 1'880 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 2.5 Zimmer — Kasernenstrasse 25, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Kasernenstrasse 25, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 58 m²
+- **Price / rate:** 1'105 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 2.5 Zimmer — Sägenstrasse 28, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sägenstrasse 28, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 52 m²
+- **Price / rate:** 1'560 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3 Zimmer — Wiesentalstrasse 126, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Wiesentalstrasse 126, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3 rooms · 71 m²
+- **Price / rate:** 1'460 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Alexanderstrasse 25, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Alexanderstrasse 25, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 115 m²
+- **Price / rate:** 2'360 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Belmontstrasse 1, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Belmontstrasse 1, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 91 m²
+- **Price / rate:** 1'950 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Giacomettistrasse 96, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Giacomettistrasse 96, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 76 m²
+- **Price / rate:** 1'740 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment for rent in Chur — Homegate](https://www.homegate.ch/rent/apartment/city-chur/matching-list)
+
+---
+
+## 3.5 Zimmer — Kasernenstrasse 123, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Kasernenstrasse 123, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 68 m²
+- **Price / rate:** 1'850 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Kornplatz 12, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Kornplatz 12, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms
+- **Price / rate:** 1'940 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Kornquaderweg 12, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Kornquaderweg 12, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 85 m²
+- **Price / rate:** 2'350 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Kreuzgasse 63, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Kreuzgasse 63, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Loestrasse 147, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Loestrasse 147, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 115 m²
+- **Price / rate:** 3'090 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [31 Apartment for rent in Chur](https://www.homegate.ch/rent/apartment/city-chur/matching-list)
+
+---
+
+## 3.5 Zimmer — Masanserstrasse 45, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Masanserstrasse 45, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 82 m²
+- **Price / rate:** 2'150 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Rheinstrasse 133, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Rheinstrasse 133, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 99 m²
+- **Price / rate:** 2'020 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Sägenstrasse 28, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sägenstrasse 28, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 89 m²
+- **Price / rate:** 1'910 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Sankt Martinsplatz 6, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sankt Martinsplatz 6, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 147 m²
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Segantinistrasse 44, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Segantinistrasse 44, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 108 m²
+- **Price / rate:** 2'850 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Tivolistrasse 7, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Tivolistrasse 7, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms
+- **Price / rate:** 1'865 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 4 Zimmer — Alpsteinweg 7, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Alpsteinweg 7, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4 rooms · 82 m²
+- **Price / rate:** 1'840 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 4 Zimmer — Giacomettistrasse 130, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Giacomettistrasse 130, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4 rooms · 80 m²
+- **Price / rate:** 1'920 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilie mieten in Chur (7000) - 243 Angebote](https://realadvisor.ch/de/mieten/7000-chur)
+
+---
+
+## 4 Zimmer — Julierweg 14, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Julierweg 14, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4 rooms · 75 m²
+- **Price / rate:** 1'705 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 4 Zimmer — Sennhofstrasse 15A, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sennhofstrasse 15A, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4 rooms · 85 m²
+- **Price / rate:** 2'490 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 4.5 Zimmer — Alexanderstrasse 28, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Alexanderstrasse 28, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 115 m²
+- **Price / rate:** 3'200 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 4.5 Zimmer — Bahnhofstrasse 21, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Bahnhofstrasse 21, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 129 m²
+- **Price / rate:** 3'000 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste)
+
+---
+
+## 4.5 Zimmer — Belmontstrasse 9, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Belmontstrasse 9, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 83 m²
+- **Price / rate:** 1'830 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 4.5 Zimmer — Martinsplatz 4, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Martinsplatz 4, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 100 m²
+- **Price / rate:** 2'185 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 4.5 Zimmer — Pulvermühlestrasse 13, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Pulvermühlestrasse 13, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 89 m²
+- **Price / rate:** 2'100 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 4.5 Zimmer — Rheinstrasse 132, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Rheinstrasse 132, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 91 m²
+- **Price / rate:** 1'920 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 4.5 Zimmer — Sägenstrasse 30, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sägenstrasse 30, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 112 m²
+- **Price / rate:** 2'200 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 4.5 Zimmer — Scalettastrasse 131, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Scalettastrasse 131, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 100 m²
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 4.5 Zimmer — Scalettastrasse 143, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Scalettastrasse 143, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 100 m²
+- **Price / rate:** 2'990 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 4.5 Zimmer — Tivolistrasse 13, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Tivolistrasse 13, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 111 m²
+- **Price / rate:** 2'395 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 5.5 Zimmer — Aspermontstrasse 13, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Aspermontstrasse 13, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 5.5 rooms · 150 m²
+- **Price / rate:** 2'990 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 5.5 Zimmer — Maisonette Gürtelstrasse 58, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Gürtelstrasse 58, 7000 Chur
+- **Property type:** apartment
+- **Characteristics:** apartment · 5.5 rooms · 161 m²
+- **Price / rate:** 3'400 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026–2027 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [41 Property for rent in 7000 (Chur) - Homegate](https://www.homegate.ch/rent/real-estate/zip-7000/matching-list)
+
+---
+
 ## David’s Appartement
 - **Locality:** Chur
 - **Property address:** Brändligasse 36, Chur
@@ -399,6 +1039,38 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-02T11:50:22.315Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Chur begeistert 2024 — accommodation section, page 9](https://www.chur.graubuenden.ch/sites/chur/files/2024-05/chur-begeistert-web.pdf)
+
+---
+
+## 1.5 Zimmer — Chlosterhof 1, 7075 Churwalden
+- **Locality:** Churwalden
+- **Property address:** Chlosterhof 1, 7075 Churwalden
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 40 m²
+- **Price / rate:** 1'290 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Churwalden](https://www.homegate.ch/mieten/immobilien/ort-churwalden/trefferliste)
+
+---
+
+## 1.5 Zimmer — Palfreierweg 3, 7074 Churwalden
+- **Locality:** Churwalden
+- **Property address:** Palfreierweg 3, 7074 Churwalden
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 37 m²
+- **Price / rate:** 1'120 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [7 Immobilien mieten in Churwalden](https://www.comparis.ch/immobilien/marktplatz/churwalden/mieten)
 
 ---
 
@@ -850,6 +1522,22 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 2 Zimmer — Reichenauerstrasse 11, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Reichenauerstrasse 11, 7013 Domat/Ems
+- **Property type:** apartment
+- **Characteristics:** apartment · 2 rooms · 47 m²
+- **Price / rate:** 1'150 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Domat/Ems — Comparis](https://www.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten)
+
+---
+
 ## 2,5 Zimmer — 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Not recorded
@@ -927,6 +1615,22 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+
+---
+
+## 3.5 Zimmer — Frassen 6, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Frassen 6, 7013 Domat/Ems
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 65 m²
+- **Price / rate:** 1'270 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten)
 
 ---
 
@@ -1010,6 +1714,22 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 3.5 Zimmer — Via da Munt 19c, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via da Munt 19c, 7013 Domat/Ems
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [3.5 Zimmer-Wohnung an schöner Lage, Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36796470)
+
+---
+
 ## 3.5 Zimmer — Wohnung mieten Reichenauerstrasse 32, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Reichenauerstrasse 32, 7013 Domat/Ems
@@ -1071,6 +1791,22 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de)
+
+---
+
+## 4 Zimmer — Via Caguils 16 AB, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via Caguils 16 AB, 7013 Domat/Ems
+- **Property type:** apartment
+- **Characteristics:** apartment · 4 rooms
+- **Price / rate:** 1'790 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Domat/Ems — Comparis](https://www.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten)
 
 ---
 
@@ -1215,6 +1951,54 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+
+---
+
+## 4.5 Zimmer — Plaz Cumpogna 14, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Plaz Cumpogna 14, 7013 Domat/Ems
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 200 m²
+- **Price / rate:** 3'700 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Domat/Ems — Comparis](https://www.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten)
+
+---
+
+## 4.5 Zimmer — Via Burgaisa 3b, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via Burgaisa 3b, 7013 Domat/Ems
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms
+- **Price / rate:** 2'440 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Moderne 4.5 Zimmer-Wohnung in Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36614131)
+
+---
+
+## 4.5 Zimmer — Via da Munt 17, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via da Munt 17, 7013 Domat/Ems
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 86 m²
+- **Price / rate:** 1'625 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Domat/Ems — Comparis](https://www.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten)
 
 ---
 
@@ -1746,6 +2530,214 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 1 Zimmer — Studio Via Nova 54A, 7017 Flims Dorf
+- **Locality:** Flims
+- **Property address:** Via Nova 54A, 7017 Flims Dorf
+- **Property type:** apartment
+- **Characteristics:** apartment · 1 rooms · 20 m²
+- **Price / rate:** 1'110 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [6 Apartment for rent in Flims Dorf - Homegate](https://www.homegate.ch/rent/apartment/city-flims-dorf/matching-list)
+
+---
+
+## 1.5 Zimmer — Via Nova 22, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Nova 22, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 22 m²
+- **Price / rate:** 830 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten)
+
+---
+
+## 1.5 Zimmer — Via Nova 70, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Nova 70, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 20 m²
+- **Price / rate:** 860 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten)
+
+---
+
+## 1.5 Zimmer — Via Prau Giosch 1, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Prau Giosch 1, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 25 m²
+- **Price / rate:** 1'250 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten)
+
+---
+
+## 2.5 Zimmer — Via Caglims 13A, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Caglims 13A, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 48 m²
+- **Price / rate:** 2'100 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [6 Apartment for rent in Flims Dorf - Homegate](https://www.homegate.ch/rent/apartment/city-flims-dorf/matching-list)
+
+---
+
+## 2.5 Zimmer — Via Caglims 7D, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Caglims 7D, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 60 m²
+- **Price / rate:** 1'950 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten)
+
+---
+
+## 2.5 Zimmer — Via Sur Rieven 5b, 7018 Flims
+- **Locality:** Flims
+- **Property address:** Via Sur Rieven 5b, 7018 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 53 m²
+- **Price / rate:** 1'600 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Flims Waldhaus — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/flims-waldhaus/wohnung/mieten)
+
+---
+
+## 3 Zimmer — Via Nova 15, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Nova 15, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 3 rooms · 50 m²
+- **Price / rate:** 1'980 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [3 bis 3.5 Zimmer Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/3-zimmer/mieten)
+
+---
+
+## 3 Zimmer — Via Nova 39, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Nova 39, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 3 rooms · 100 m²
+- **Price / rate:** 2'100 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/mieten)
+
+---
+
+## 3.5 Zimmer — Via Fischeisch 15, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Fischeisch 15, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 70 m²
+- **Price / rate:** 2'200 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/mieten)
+
+---
+
+## 4 Zimmer — Via Sorts Sura 2e, 7018 Flims
+- **Locality:** Flims
+- **Property address:** Via Sorts Sura 2e, 7018 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 4 rooms · 120 m²
+- **Price / rate:** 3'000 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Flims Waldhaus — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/flims-waldhaus/wohnung/mieten)
+
+---
+
+## 4.5 Zimmer — Via Fischeisch 8A, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Fischeisch 8A, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 74 m²
+- **Price / rate:** 2'400 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten)
+
+---
+
+## 4.5 Zimmer — Via Prau da Monis 3, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via Prau da Monis 3, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 89 m²
+- **Price / rate:** 2'980 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/mieten)
+
+---
+
 ## Arcula
 - **Locality:** Flims
 - **Property address:** Via La Quadra 6, 7017 Flims Dorf
@@ -1983,6 +2975,22 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+
+---
+
+## Ferienwohnung Stenna Selva
+- **Locality:** Flims
+- **Property address:** Via Stenna 5, 7017 Flims
+- **Property type:** apartment
+- **Characteristics:** apartment
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2023–2026 — recurring holiday rental reviews and active directory listing
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Flims mountain apartment | Ferienwohnung Stenna Selva](https://www.booking.com/Share-N1OaPI)
 
 ---
 
@@ -2738,6 +3746,70 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 1 Zimmer — Via Cristallina 3, 7031 Laax
+- **Locality:** Laax
+- **Property address:** Via Cristallina 3, 7031 Laax
+- **Property type:** apartment
+- **Characteristics:** apartment · 1 rooms · 14 m²
+- **Price / rate:** 970 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=1)
+
+---
+
+## 1.5 Zimmer — Via Marcau 8, 7031 Laax GR
+- **Locality:** Laax
+- **Property address:** Via Marcau 8, 7031 Laax GR
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 27 m²
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Alle Inserate in Flims Dorf - Mieten - Homegate](https://www.homegate.ch/mieten/wohnobjekt/ort-flims-dorf/trefferliste)
+
+---
+
+## 2.5 Zimmer — Via Falera 7, 7031 Laax
+- **Locality:** Laax
+- **Property address:** Via Falera 7, 7031 Laax
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 35 m²
+- **Price / rate:** 1'200 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=16)
+
+---
+
+## 3.5 Zimmer — Via Principala 10, 7031 Laax GR
+- **Locality:** Laax
+- **Property address:** Via Principala 10, 7031 Laax GR
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms
+- **Price / rate:** 1'000 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Laax GR](https://www.homegate.ch/mieten/wohnung/ort-laax-gr/trefferliste)
+
+---
+
 ## Alp Resort Ski In/Ski Out
 - **Locality:** Laax
 - **Property address:** Cuolm Liung 30, 7032 Laax Murschetg
@@ -3007,6 +4079,22 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+
+---
+
+## Ferienwohnung Via Uletsch 8
+- **Locality:** Laax
+- **Property address:** Via Uletsch 8, 7031 Laax
+- **Property type:** apartment
+- **Characteristics:** apartment
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2023–2026 — recurring holiday rental reviews and active directory listing
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Ferienwohnung Laax](https://www.miriweber.ch/flims-laax/ferienwohnung-laax/)
 
 ---
 
@@ -3314,6 +4402,38 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 2 Zimmer — Kantonsstrasse 23, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Kantonsstrasse 23, 7302 Landquart
+- **Property type:** apartment
+- **Characteristics:** apartment · 2 rooms · 50 m²
+- **Price / rate:** 1'400 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten)
+
+---
+
+## 2.5 Zimmer — Bahnhofstrasse 48, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Bahnhofstrasse 48, 7302 Landquart
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 95 m²
+- **Price / rate:** 1'950 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten)
+
+---
+
 ## 3.5 Zimmer — Möblierte Wohnung Schulstrasse 53, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Schulstrasse 53, 7302 Landquart
@@ -3343,6 +4463,54 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T07:49:42.636Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung)
+
+---
+
+## 4 Zimmer — Schulstrasse 34, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Schulstrasse 34, 7302 Landquart
+- **Property type:** apartment
+- **Characteristics:** apartment · 4 rooms
+- **Price / rate:** 1'550 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten)
+
+---
+
+## 4.5 Zimmer — Montalinstrasse 1, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Montalinstrasse 1, 7302 Landquart
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 89 m²
+- **Price / rate:** 1'827 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten)
+
+---
+
+## 4.5 Zimmer — Vilanstrasse 5, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Vilanstrasse 5, 7302 Landquart
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 110 m²
+- **Price / rate:** 2'280 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten)
 
 ---
 
@@ -3391,6 +4559,38 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Wohnung mieten in Landquart - 8 Angebote](https://www.pkgr.ch/kontakt)
+
+---
+
+## 1 Zimmer — Voa Baselgia 1, 7078 Lenzerheide/Lai
+- **Locality:** Lenzerheide
+- **Property address:** Voa Baselgia 1, 7078 Lenzerheide
+- **Property type:** apartment
+- **Characteristics:** apartment · 1 rooms · 17 m²
+- **Price / rate:** 1'400 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Lenzerheide/Lai](https://www.homegate.ch/mieten/immobilien/ort-lenzerheide-lai/trefferliste)
+
+---
+
+## 4.5 Zimmer — Voa Tgantieni 7, 7078 Lenzerheide/Lai
+- **Locality:** Lenzerheide
+- **Property address:** Voa Tgantieni 7, 7078 Lenzerheide
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 140 m²
+- **Price / rate:** 1'700 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Lenzerheide/Lai](https://www.homegate.ch/mieten/immobilien/ort-lenzerheide-lai/trefferliste)
 
 ---
 
@@ -3919,6 +5119,70 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T16:12:59Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://www.graubuenden.ch/de/beherbergung/tgesa-la-roiva-30)
+
+---
+
+## 2.5 Zimmer — Aeuli 8, 7304 Maienfeld
+- **Locality:** Maienfeld
+- **Property address:** Aeuli 8, 7304 Maienfeld
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 60 m²
+- **Price / rate:** 1'250 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Maienfeld (7304) - 6 Angebote](https://realadvisor.ch/de/mieten/7304-maienfeld/wohnung)
+
+---
+
+## 3.5 Zimmer — Vorderwinkel 2, 7304 Maienfeld
+- **Locality:** Maienfeld
+- **Property address:** Vorderwinkel 2, 7304 Maienfeld
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 80 m²
+- **Price / rate:** 1'890 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Maienfeld (7304) - 6 Angebote](https://realadvisor.ch/de/mieten/7304-maienfeld/wohnung)
+
+---
+
+## 4.5 Zimmer — Balatrain 13, 7304 Maienfeld
+- **Locality:** Maienfeld
+- **Property address:** Balatrain 13, 7304 Maienfeld
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 120 m²
+- **Price / rate:** 3'550 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Maienfeld (7304) - 6 Angebote](https://realadvisor.ch/de/mieten/7304-maienfeld/wohnung)
+
+---
+
+## 5 Zimmer — Bovelgasse 2, 7304 Maienfeld
+- **Locality:** Maienfeld
+- **Property address:** Bovelgasse 2, 7304 Maienfeld
+- **Property type:** apartment
+- **Characteristics:** apartment · 5 rooms · 130 m²
+- **Price / rate:** 2'790 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Maienfeld (7304) - 6 Angebote](https://realadvisor.ch/de/mieten/7304-maienfeld/wohnung)
 
 ---
 
@@ -4479,6 +5743,22 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T07:49:32.435Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix)
+
+---
+
+## 1.5 Zimmer — Mülistrasse 2a, 7076 Parpan
+- **Locality:** Parpan
+- **Property address:** Mülistrasse 2a, 7076 Parpan
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 25 m²
+- **Price / rate:** 1'200 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Parpan (7076)](https://realadvisor.ch/de/mieten/7076-parpan/wohnung)
 
 ---
 
@@ -5442,6 +6722,70 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 2.5 Zimmer — Silserweg 12, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Silserweg 12, 7430 Thusis
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 52 m²
+- **Price / rate:** 1'080 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Thusis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-thusis/wohnung)
+
+---
+
+## 4.5 Zimmer — Altdorfstrasse 31, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Altdorfstrasse 31, 7430 Thusis
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms
+- **Price / rate:** 2'190 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Thusis | newhome.ch](https://www.newhome.ch/de/mieten/suchen/wohnung/ort-thusis/liste)
+
+---
+
+## 4.5 Zimmer — Attikawohnung Schulweg 7a, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Schulweg 7a, 7430 Thusis
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 102 m²
+- **Price / rate:** 2'105 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Thusis | newhome.ch](https://www.newhome.ch/de/mieten/suchen/wohnung/ort-thusis/liste)
+
+---
+
+## 5.5 Zimmer — Compognaparkweg 1, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Compognaparkweg 1, 7430 Thusis
+- **Property type:** apartment
+- **Characteristics:** apartment · 5.5 rooms
+- **Price / rate:** 2'300 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Thusis | newhome.ch](https://www.newhome.ch/de/mieten/suchen/wohnung/ort-thusis/liste)
+
+---
+
 ## Ferienwohnung Löserweg
 - **Locality:** Thusis
 - **Property address:** Not recorded
@@ -5554,6 +6898,22 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 4.5 Zimmer — Cholplatzweg 22, 7203 Trimmis
+- **Locality:** Trimmis
+- **Property address:** Cholplatzweg 22, 7203 Trimmis
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Property for rent in District Landquart — Homegate](https://www.homegate.ch/rent/real-estate/region-landquart/matching-list)
+
+---
+
 ## 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis
 - **Locality:** Trimmis
 - **Property address:** Galbutz 13, 7203 Trimmis
@@ -5615,6 +6975,22 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T07:53:43.758Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung)
+
+---
+
+## 1.5 Zimmer — Studio/Loft Via Zespet 4, 7014 Trin
+- **Locality:** Trin
+- **Property address:** Via Zespet 4, 7014 Trin
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 93 m²
+- **Price / rate:** 1'750 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in 7418 (Tumegl/Tomils) - Homegate](https://www.homegate.ch/mieten/wohnung/plz-7418/trefferliste)
 
 ---
 
@@ -5682,6 +7058,22 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## Ferienwohnung La Scala
+- **Locality:** Trin
+- **Property address:** Via Begl dil Pre 2, 7014 Trin
+- **Property type:** apartment
+- **Characteristics:** apartment
+- **Price / rate:** 297 CHF / night (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** phone: +41 78 636 02 63: public_contact_role_unverified: public_listing
+- **Rental history:** 2026 — current public tourism-directory listing at retrieval
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [B&B und Ferienwohnung La Scala](https://bnb.ch/bb-la-scala-3095/)
+
+---
+
 ## Panorama da muntognas
 - **Locality:** Trin
 - **Property address:** Not recorded
@@ -5711,6 +7103,22 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-01T15:35:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
 - **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012687681318)
+
+---
+
+## Aegerta Alte Schreinerei
+- **Locality:** Tschiertschen
+- **Property address:** Aegerta 17, 7064 Tschiertschen
+- **Property type:** apartment
+- **Characteristics:** apartment
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active holiday rental directory listing
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Die besten Unterkünfte in Tschiertschen - Booking.com](https://www.booking.com/accommodation/city/ch/tschiertschen.de.html)
 
 ---
 
@@ -7394,6 +8802,38 @@ The Alpina Mountain
 
 ---
 
+## 3.5 Zimmer — Voa Dils Lareschs 4, 7077 Valbella
+- **Locality:** Valbella
+- **Property address:** Voa Dils Lareschs 4, 7077 Valbella
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 80 m²
+- **Price / rate:** 3'000 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Valbella](https://www.homegate.ch/mieten/wohnung/ort-valbella/trefferliste)
+
+---
+
+## 3.5 Zimmer — Voa Principala 10, 7077 Valbella
+- **Locality:** Valbella
+- **Property address:** Voa Principala 10, 7077 Valbella
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 98 m²
+- **Price / rate:** 2'550 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten in Valbella (7077) - 6 Angebote](https://realadvisor.ch/de/mieten/7077-valbella/wohnung); [Wohnung mieten in Parpan - newhome.ch](https://www.newhome.ch/de/mieten/suchen/wohnung/wohnung/ort-parpan/liste)
+
+---
+
 ## Appartement mit Bergblick
 - **Locality:** Valbella
 - **Property address:** Not recorded
@@ -7874,6 +9314,38 @@ The Alpina Mountain
 
 ---
 
+## 2.5 Zimmer — Bildgasse 2, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Bildgasse 2, 7205 Zizers
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms
+- **Price / rate:** 1'720 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Zizers — Comparis](https://en.comparis.ch/immobilien/marktplatz/zizers/wohnung/mieten)
+
+---
+
+## 2.5 Zimmer — Calandastrasse 2a, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Calandastrasse 2a, 7205 Zizers
+- **Property type:** apartment
+- **Characteristics:** apartment · 2.5 rooms · 60 m²
+- **Price / rate:** 1'667 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Zizers — Comparis](https://en.comparis.ch/immobilien/marktplatz/zizers/wohnung/mieten)
+
+---
+
 ## 2.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 21, 7205 Zizers
@@ -7954,6 +9426,22 @@ The Alpina Mountain
 
 ---
 
+## 3.5 Zimmer — Calandastrasse 9, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Calandastrasse 9, 7205 Zizers
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 85 m²
+- **Price / rate:** 1'750 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Zizers — Comparis](https://en.comparis.ch/immobilien/marktplatz/zizers/wohnung/mieten)
+
+---
+
 ## 3.5 Zimmer — Wohnung Bildgasse 2, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Bildgasse 2, 7205 Zizers
@@ -7999,6 +9487,54 @@ The Alpina Mountain
 - **Last checked:** 2026-12-03T08:05:13.594Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung)
+
+---
+
+## 4 Zimmer — Friedaustrasse 5, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Friedaustrasse 5, 7205 Zizers
+- **Property type:** apartment
+- **Characteristics:** apartment · 4 rooms · 82 m²
+- **Price / rate:** 1'555 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Friedaustrasse 5, Zizers — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36946005)
+
+---
+
+## 4.5 Zimmer — Rangsstrasse 29, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Rangsstrasse 29, 7205 Zizers
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms · 110 m²
+- **Price / rate:** 2'040 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Rangsstrasse 29, Zizers — Comparis](https://www.comparis.ch/immobilien/marktplatz/details/show/37566784)
+
+---
+
+## 4.5 Zimmer — Rangsstrasse 31, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Rangsstrasse 31, 7205 Zizers
+- **Property type:** apartment
+- **Characteristics:** apartment · 4.5 rooms
+- **Price / rate:** 2'370 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T18:50:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Rangsstrasse 31, Zizers — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/35266728)
 
 ---
 
