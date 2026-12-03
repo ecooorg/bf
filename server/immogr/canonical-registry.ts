@@ -17,12 +17,21 @@ const canonicalUrl = (value: unknown) => {
   try { const u = new URL(String(value)); u.hash = ''; for (const k of [...u.searchParams.keys()]) if (/^(utm_|ref$|source$|campaign)/i.test(k)) u.searchParams.delete(k); return u.toString().replace(/\/$/, ''); }
   catch { return ''; }
 };
-const residentialWords = /\b(wohnung|apartment|appartement|flat|maisonette|studio|wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|chalet|ferienwohnung|ferienhaus|unterkunft|unterkuenfte|gaestehaus|guesthouse|residential|dwelling|logement|abitazione)\b/i;
+const residentialWords = /\b(wohnung|apartment|appartement|flat|maisonette|studio|wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|maiensäss|chalet|ferienwohnung|ferienhaus|gaestehaus|gästehaus|guesthouse|residential|dwelling|logement|abitazione)\b/i;
 const nonResidentialWords = /\b(hotelzimmer|hotel room|hotel|hostel|zimmer im hotel|parking|parkplatz|garage|liftzugang|lift access|aufzug|einstellplatz|lagerraum|office|büro|restaurant|shop|laden|gewerbe|commercial|reception|rezeption|bett\s*\d)\b/i;
+function normalizedUnitType(p: Partial<CanonicalProperty>): 'apartment'|'house'|'chalet'|'unknown' {
+ const current=String(p.unitType||'').toLowerCase();
+ if(current==='apartment'||current==='house'||current==='chalet')return current;
+ const text=[p.displayName,p.address,p.description,...(p.aliases||[]),...(p.evidence||[]).map(e=>[e.title,e.entry,e.quote].join(' '))].join(' ');
+ if(/\\bchalet\\b/i.test(text))return 'chalet';
+ if(/\\b(wohnung|apartment|appartement|flat|maisonette|studio|ferienwohnung)\\b/i.test(text))return 'apartment';
+ if(/\\b(wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|maiensäss|ferienhaus|gaestehaus|gästehaus|guesthouse)\\b/i.test(text))return 'house';
+ return 'unknown';
+}
 export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
   const text = [p.displayName, p.address, p.description, ...(p.aliases || []), ...(p.evidence || []).map(e => [e.title, e.entry, e.quote].join(' '))].join(' ');
   if (nonResidentialWords.test(text)) return false;
-  if (['apartment', 'house', 'chalet'].includes(String(p.unitType || '').toLowerCase())) return true;
+  if (normalizedUnitType(p) !== 'unknown') return true;
   return residentialWords.test(text);
 }
 function addressKey(p: CanonicalProperty): string {
@@ -82,7 +91,7 @@ function mergeProperty(a: CanonicalProperty, b: CanonicalProperty): CanonicalPro
   };
 }
 export function canonicalizeResidentialProperties(input: CanonicalProperty[]): CanonicalProperty[] {
-  const rows = (Array.isArray(input) ? input : []).filter(p => p && typeof p.propertyId === 'string' && p.localityId && p.displayName && Array.isArray(p.evidence) && isResidentialUnit(p));
+  const rows = (Array.isArray(input) ? input : []).filter(p => p && typeof p.propertyId === 'string' && p.localityId && p.displayName && Array.isArray(p.evidence) && isResidentialUnit(p)).map(p => ({ ...p, unitType: normalizedUnitType(p) }));
   const result: CanonicalProperty[] = [];
   for (const row of rows) {
     const match = result.find(existing => sameUnit(existing, row));
@@ -99,8 +108,11 @@ export function legacyCardsToResidentialProperties(cards: any[], localityIds: Ma
   for (const card of Array.isArray(cards) ? cards : []) {
     const url = canonicalUrl(card?.url); const localityId = String(card?.localityId || '');
     if (!url || !localityIds.has(localityId) || !String(card?.title || '').trim()) continue;
+    const host = (() => { try { return new URL(url).hostname.toLowerCase(); } catch { return ''; } })();
+    if (/(^|\\.)(duckduckgo|google|bing|yandex|ecosia)\\./i.test(host) || /at\\s+(duckduckgo|google|bing)\\b/i.test(String(card.title))) continue;
     const text = String(card.excerpt || '');
-    const unitType = /chalet|ferienhaus|house|haus/i.test(card.title+' '+text) ? 'house' : /wohnung|apartment|appartement|studio|flat|ferienwohnung/i.test(card.title+' '+text) ? 'apartment' : 'unknown';
+    const unitText = card.title+' '+text;
+    const unitType = /chalet/i.test(unitText) ? 'chalet' : /walserhaus|maiensäss|maiensaess|ferienhaus|einfamilienhaus|wohnhaus|\\bhaus\\b/i.test(unitText) ? 'house' : /wohnung|apartment|appartement|studio|flat|ferienwohnung|maisonette/i.test(unitText) ? 'apartment' : 'unknown';
     const property: CanonicalProperty = {
       propertyId: 'legacy-' + createHash('sha256').update(url).digest('hex').slice(0,18), localityId,
       displayName: String(card.title).trim(), unitType, address: null, rooms: card.rooms ?? null, areaSqm: null,
@@ -110,7 +122,7 @@ export function legacyCardsToResidentialProperties(cards: any[], localityIds: Ma
         ...(text.match(/(?:\+41|0)\s*[0-9][0-9\s./-]{7,}/g) || []).map(v => legacyContact(v.replace(/\s+/g,' ').trim(), 'phone', url))],
       roles: [], rentalEpisodes: [], aliases: [], description: text.slice(0,1200), status: 'legacy_import_requires_review', updatedAt: card.lastSeenAt || card.fetchedAt
     };
-    if (isResidentialUnit(property)) rows.push(property);
+    if (unitType !== 'unknown' && isResidentialUnit(property)) rows.push(property);
   }
   return rows;
 }
