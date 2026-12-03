@@ -151,6 +151,10 @@ export function prepareArchiveQueue(records:Lead[]):{records:Lead[];rejectedJunk
 export function mayExpandArchiveQueue(records:Lead[],currentLead:Lead):boolean {
   return !records.some(row=>row!==currentLead&&(row.fullCaptureStatus==='pending'||!row.fullCaptureStatus)&&isRelevantArchiveLead(row));
 }
+export function shouldExpandArchiveChildren(records:Lead[],currentLead:Lead):boolean {
+  if(!canExpandArchiveSourceFamily(currentLead.family))return false;
+  return currentLead.family==='rental_portals'||mayExpandArchiveQueue(records,currentLead);
+}
 export function isIrrelevantCurrentTourismSource(family:string,title:string,url=''):boolean {
   if(String(family||'')!=='current_tourism_catalogues')return false;
   const evidence=String(title||'')+' '+String(url||'');
@@ -464,7 +468,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     const canonicalLink=(value:string)=>{try{const u=new URL(decodeArchiveHtmlAttribute(value));u.hash='';return stripSlash(u.toString());}catch{return value;}};
     const knownUrls=new Set(records.map(r=>canonicalLink(r.url)));
     const normalizedLinks=normalizeArchiveDiscoveredLinks(capture.discoveredLinks||[],capture.finalUrl);
-    const childLinks=canExpandArchiveSourceFamily(lead.family)&&mayExpandArchiveQueue(records,lead)?normalizedLinks.filter(link=>{try{
+    const childLinks=shouldExpandArchiveChildren(records,lead)?normalizedLinks.filter(link=>{try{
       const u=safeUrl(link.url);
       const sameSite=isSameSiteUrl(capture.finalUrl,u.toString());
       const hint=(link.label+' '+u.pathname+' '+u.search).toLowerCase();
