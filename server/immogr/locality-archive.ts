@@ -67,7 +67,16 @@ function emptyManifest(localityId: string): LocalityArchiveManifest {
   completeness: { assessedAt: null, complete: false, unresolvedFamilies: SOURCE_FAMILIES.map(family => family.id), notes: ['No locality archive inventory has been completed.'] } };
 }
 const REMOTE_ARCHIVE_CACHE = new Map<string,{expiresAt:number;text:string|null}>();
-const REMOTE_ARCHIVE_CACHE_TTL_MS = 15_000;
+
+const REMOTE_ARCHIVE_CACHE_TTL_MS = 5_000;
+export function invalidateLocalityArchiveCache(localityId:string):void {
+ const id=String(localityId||'').trim().toLowerCase();
+ if(!/^[a-z0-9-]+$/.test(id))return;
+ const repository=process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf';
+ const branch=process.env.IMMOGR_GITHUB_BRANCH||'main';
+ const prefix=repository+'@'+branch+':data/immogr/archive/'+id+'/';
+ for(const key of REMOTE_ARCHIVE_CACHE.keys())if(key.startsWith(prefix))REMOTE_ARCHIVE_CACHE.delete(key);
+}
 export async function readArchiveRepositoryText(repositoryPath:string):Promise<string|null> {
  const normalized=String(repositoryPath||'').replace(/\\/g,'/').replace(/^\/+/,'');
  if(!normalized.startsWith('data/immogr/archive/')||normalized.split('/').includes('..'))return null;
