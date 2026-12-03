@@ -17522,11 +17522,17 @@
       "title": "Internet Archive record for Chur: Das neue Erbrecht des eidgenössischen Standes Graubünden, welches m. d. 1. Jenner 1830 ... in Rechtskraft trittst [!], nebst e. Uebers. in italien. u. 〈oberländer〉 roman. Sprache ...",
       "url": "https://archive.org/details/10564449bsb",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-c63024ee09b6b491",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T18:22:46.533Z",
+      "finalUrl": "https://archive.org/details/10564449bsb",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T18:22:46.533Z"
     },
     {
       "recordId": "src-671a8ed5a6ab648a",
@@ -17698,7 +17704,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-03T18:22:39.033Z",
+  "lastCollectionAt": "2026-12-03T18:22:46.533Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

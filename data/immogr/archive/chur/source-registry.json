@@ -2627,6 +2627,18 @@
       "lastCheckedAt": "2026-12-03T18:22:39.033Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c63024ee09b6b491",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Das neue Erbrecht des eidgenössischen Standes Graubünden, welches m. d. 1. Jenner 1830 ... in Rechtskraft trittst [!], nebst e. Uebers. in italien. u. 〈oberländer〉 roman. Sprache ...",
+      "canonicalUrl": "https://archive.org/details/10564449bsb",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T18:22:46.533Z",
+      "lastCheckedAt": "2026-12-03T18:22:46.533Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
