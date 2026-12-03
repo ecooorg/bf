@@ -705,7 +705,7 @@ test('public property search parser keeps only locality-specific trusted rental 
 });
 test('rental portal listing text becomes a locality-scoped property candidate',()=>{
  const doc={localityId:'bonaduz',sourceFamily:'rental_portals',title:'Wohnung mieten in Bonaduz'};
- const text="CHF 2'400 Month 4.5 Zimmer Wohnung 72 m² Via Crusch 5, 7402 Bonaduz — frisch renovierte Wohnung zu vermieten";
+ const text="4.5 Zimmer • 72 m² • Wohnung\nVia Crusch 5, 7402 Bonaduz\nFrisch renovierte Wohnung zu vermieten\nCHF 2'400 pro Monat\nCHF 400 m² / Jahr";
  const candidates=extractArchivedRentalCandidates(doc,{id:'bonaduz',name:'Bonaduz'},text,'2026-12-03T00:00:00.000Z');
  assert.equal(candidates.length,1);
  assert.equal(isValidCurrentTourismPropertyRecord({...candidates[0],extraction:{...(candidates[0].extraction||{}),method:'scheduled_archive_catalogue_parser'}},'bonaduz'),true);
