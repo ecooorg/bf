@@ -19,7 +19,7 @@ concurrency:
 jobs:
   process:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -31,7 +31,7 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
-      - name: Extract new evidence for the next locality
+      - name: Reprocess captured evidence across all 45 localities
         env:
           IMMOGR_GITHUB_TOKEN: ${{ github.token }}
           IMMOGR_GITHUB_REPOSITORY: ${{ github.repository }}
