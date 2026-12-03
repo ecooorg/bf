@@ -18,6 +18,22 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 1.5 Zimmer — Wohnung Dorfstrasse 34, 7402 Bonaduz
+- **Locality:** Bonaduz
+- **Property address:** Dorfstrasse 34, 7402 Bonaduz
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749344.959, 1186336.695
+- **Price / rate:** Not recorded
+- **Other parties:** Conrad + Magnin AG — agency; ADDISSA AG — agency
+- **Public contacts:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 925 33 55: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@addissa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
+- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:11:30Z
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Conrad + Magnin AG — official public contact details](https://cmimmo.ch/impressum/); [ADDISSA AG — official public contact details](https://addissa.ch/)
+
+---
+
 ## 2 Zimmer — Wohnung Dorfstrasse 15, 7402 Bonaduz
 - **Locality:** Bonaduz
 - **Property address:** Dorfstrasse 15, 7402 Bonaduz
@@ -68,7 +84,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — mieten Untere Bahnhofstrasse 1, 7402 Bonaduz
 - **Locality:** Bonaduz
-- **Property address:** mieten Untere Bahnhofstrasse 1, 7402 Bonaduz
+- **Property address:** Untere Bahnhofstrasse 1, 7402 Bonaduz
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 72 m² · Building area: 214 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749538.644, 1186406.255
 - **Price / rate:** Not recorded
@@ -84,7 +100,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — mieten Via Crusch 5, 7402 Bonaduz
 - **Locality:** Bonaduz
-- **Property address:** mieten Via Crusch 5, 7402 Bonaduz
+- **Property address:** Via Crusch 5, 7402 Bonaduz
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749573.638, 1185925.018
 - **Price / rate:** Not recorded
@@ -111,22 +127,6 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T10:55:30.394Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung)
-
----
-
-## 4.5 Zimmer — Wohnung mieten Sculmserstrasse 14, 7402 Bonaduz
-- **Locality:** Bonaduz
-- **Property address:** Dorfstrasse 34, 7402 Bonaduz
-- **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749344.959, 1186336.695
-- **Price / rate:** Not recorded
-- **Other parties:** Conrad + Magnin AG — agency; ADDISSA AG — agency
-- **Public contacts:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 925 33 55: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@addissa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Conrad + Magnin AG — official public contact details](https://cmimmo.ch/impressum/); [ADDISSA AG — official public contact details](https://addissa.ch/)
 
 ---
 
@@ -226,6 +226,22 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 3.5 Zimmer — Wohnung mieten Bahnhofstrasse 14b, 7408 Cazis
+- **Locality:** Cazis
+- **Property address:** Bahnhofstrasse 14b, 7408 Cazis
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 91 m² · LV95 entrance coordinates: 2752411.212, 1176195.742
+- **Price / rate:** Not recorded
+- **Other parties:** DEFLORIN AG — agency; Berger Immobilien Treuhand AG — agency
+- **Public contacts:** phone: +41 81 377 70 12: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@deflorin-ag.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 257 00 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bergerimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
+- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-03T16:11:30Z
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung); [DEFLORIN AG — official public contact details](https://deflorin-ag.ch/ueber-uns/); [Berger Immobilien Treuhand AG — official public contact details](https://www.bergerimmo.ch/pages/kontakt/)
+
+---
+
 ## 4.5 Zimmer — 7408 Cazis
 - **Locality:** Cazis
 - **Property address:** Not recorded
@@ -246,7 +262,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Cazis
 - **Property address:** Bahnhofstrasse 14b, 7408 Cazis
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 287 m² · Building year: 2025 · Building area: 287 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752411.212, 1176195.742
+- **Characteristics:** apartment · 4.5 rooms · Building year: 2025 · Building area: 287 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752411.212, 1176195.742
 - **Price / rate:** Not recorded
 - **Other parties:** DEFLORIN AG — agency
 - **Public contacts:** email: info@deflorin-ag.ch: listing_agency: source_contact; phone: +41 81 377 70 12: listing_agency: source_contact
@@ -277,22 +293,6 @@ User-facing export generated from the same display model as the application. Tec
 ## 4.5 Zimmer — Wohnung mieten Bahnhofstrasse 14b, 7408 Cazis
 - **Locality:** Cazis
 - **Property address:** Bahnhofstrasse 14b, 7408 Cazis
-- **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 91 m² · LV95 entrance coordinates: 2752411.212, 1176195.742
-- **Price / rate:** Not recorded
-- **Other parties:** DEFLORIN AG — agency; Berger Immobilien Treuhand AG — agency
-- **Public contacts:** phone: +41 81 377 70 12: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@deflorin-ag.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 257 00 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bergerimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung); [DEFLORIN AG — official public contact details](https://deflorin-ag.ch/ueber-uns/); [Berger Immobilien Treuhand AG — official public contact details](https://www.bergerimmo.ch/pages/kontakt/)
-
----
-
-## 4.5 Zimmer — Wohnung mieten Bahnhofstrasse 14b, 7408 Cazis
-- **Locality:** Cazis
-- **Property address:** Wohnung mieten Bahnhofstrasse 14b, 7408 Cazis
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 115 m²
 - **Price / rate:** Not recorded
@@ -966,7 +966,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Chur
 - **Property address:** Brändligasse 36, Chur
 - **Property type:** apartment
-- **Characteristics:** apartment · 130 m² · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2760610.313, 1192029.413
+- **Characteristics:** apartment · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2760610.313, 1192029.413
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** email: atelier@david-barandun.ch: historic_public_listing: source_contact; phone: +41 81 353 11 44: historic_public_listing: source_contact
@@ -982,7 +982,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Chur
 - **Property address:** Goldgasse 6, Chur
 - **Property type:** apartment
-- **Characteristics:** apartment · 145 m² · Building area: 145 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759517.411, 1190747.007
+- **Characteristics:** apartment · Building area: 145 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759517.411, 1190747.007
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** phone: +41 76 385 00 77: historic_public_listing: source_contact
@@ -998,7 +998,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Chur
 - **Property address:** Kornquaderweg 23, Chur
 - **Property type:** apartment
-- **Characteristics:** apartment · 127 m² · Building year: 1979 · Building area: 127 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2758792.532, 1190339.833
+- **Characteristics:** apartment · Building year: 1979 · Building area: 127 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2758792.532, 1190339.833
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** email: fam-caluori@bluewin.ch: historic_public_listing: source_contact; phone: +41 81 250 70 48: historic_public_listing: source_contact
@@ -1174,7 +1174,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Churwalden
 - **Property address:** Ferienwohnung Grasch 14, Ferienwohnungen in Churwalden
 - **Property type:** apartment
-- **Characteristics:** apartment · 218 m² · Building year: 1973 · Building area: 218 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2760292.396, 1183592.3
+- **Characteristics:** apartment · Building year: 1973 · Building area: 218 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2760292.396, 1183592.3
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1506,6 +1506,22 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 1.5 Zimmer — Wohnung Via Nitscholas, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via Nitscholas, 7013 Domat/Ems
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 30 m² · LV95 entrance coordinates: 2752884.137, 1189142.606
+- **Price / rate:** Not recorded
+- **Other parties:** Privera AG — agency; Wincasa AG — agency; Montana AG Liegenschaften — agency; H.I.T. Untervaz GmbH — agency; Vontobel Rageth Immobilien — agency; Berger Immobilien Treuhand AG — agency; DEFLORIN AG — agency
+- **Public contacts:** phone: +41 81 258 30 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: chur@privera.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 58 455 77 77: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@wincasa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 255 16 77: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@montana.ag: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 79 953 51 75: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@hit-untervaz.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 633 40 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@vr-immobilien.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 257 00 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bergerimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 377 70 12: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@deflorin-ag.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
+- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-03T16:11:30Z
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Privera AG — official public contact details](https://www.privera.ch/oeffnungszeiten); [Wincasa AG — official public contact details](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de); [Montana AG Liegenschaften — official public contact details](https://www.montana.ag/kontakt/); [H.I.T. Untervaz GmbH — official public contact details](https://www.hitverwaltung.ch/kontakt/); [Vontobel Rageth Immobilien — official public contact details](https://de.cdn-website.com/41ae60cac40e4f658a0ab50cb480a171/files/uploaded/Expos_NeubauMFHGinellasBonaduz_202303_16.pdf); [Berger Immobilien Treuhand AG — official public contact details](https://www.bergerimmo.ch/pages/kontakt/); [DEFLORIN AG — official public contact details](https://deflorin-ag.ch/ueber-uns/)
+
+---
+
 ## 2 Zimmer — 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Not recorded
@@ -1556,7 +1572,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 2.5 Zimmer — mieten Via Nova 22, 7013 Domat/Ems
 - **Locality:** Domat/Ems
-- **Property address:** mieten Via Nova 22, 7013 Domat/Ems
+- **Property address:** Via Nova 22, 7013 Domat/Ems
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 80 m²
 - **Price / rate:** Not recorded
@@ -1636,7 +1652,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — mieten Via Fravi 5, 7013 Domat/Ems
 - **Locality:** Domat/Ems
-- **Property address:** mieten Via Fravi 5, 7013 Domat/Ems
+- **Property address:** Via Fravi 5, 7013 Domat/Ems
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753476.374, 1189175.866
 - **Price / rate:** Not recorded
@@ -1679,22 +1695,6 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.montana.ag/kontakt)
-
----
-
-## 3.5 Zimmer — Penthouse mieten Reichenauerstrasse 32, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** mieten Via Nova 22, 7013 Domat/Ems
-- **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 30 m² · LV95 entrance coordinates: 2752884.137, 1189142.606
-- **Price / rate:** Not recorded
-- **Other parties:** Privera AG — agency; Wincasa AG — agency; Montana AG Liegenschaften — agency; H.I.T. Untervaz GmbH — agency; Vontobel Rageth Immobilien — agency; Berger Immobilien Treuhand AG — agency; DEFLORIN AG — agency
-- **Public contacts:** phone: +41 81 258 30 80: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: chur@privera.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 58 455 77 77: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@wincasa.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 255 16 77: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@montana.ag: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 79 953 51 75: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@hit-untervaz.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 633 40 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@vr-immobilien.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 257 00 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@bergerimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 377 70 12: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@deflorin-ag.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Privera AG — official public contact details](https://www.privera.ch/oeffnungszeiten); [Wincasa AG — official public contact details](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de); [Montana AG Liegenschaften — official public contact details](https://www.montana.ag/kontakt/); [H.I.T. Untervaz GmbH — official public contact details](https://www.hitverwaltung.ch/kontakt/); [Vontobel Rageth Immobilien — official public contact details](https://de.cdn-website.com/41ae60cac40e4f658a0ab50cb480a171/files/uploaded/Expos_NeubauMFHGinellasBonaduz_202303_16.pdf); [Berger Immobilien Treuhand AG — official public contact details](https://www.bergerimmo.ch/pages/kontakt/); [DEFLORIN AG — official public contact details](https://deflorin-ag.ch/ueber-uns/)
 
 ---
 
@@ -1892,7 +1892,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — mieten Via Nova 95, 7013 Domat/Ems
 - **Locality:** Domat/Ems
-- **Property address:** mieten Via Nova 95, 7013 Domat/Ems
+- **Property address:** Via Nova 95, 7013 Domat/Ems
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 105 m²
 - **Price / rate:** Not recorded
@@ -1926,7 +1926,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Tircal 1, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 111 m² · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753523.129, 1189040.954
+- **Characteristics:** apartment · 4.5 rooms · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753523.129, 1189040.954
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2022,7 +2022,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Domat/Ems
 - **Property address:** Tircal 1, 7013 Domat/Ems
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 111 m² · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753523.129, 1189040.954
+- **Characteristics:** apartment · 4.5 rooms · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753523.129, 1189040.954
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2132,7 +2132,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 1 Zimmer — 7012 Felsberg
 - **Locality:** Felsberg
-- **Property address:** CHF 915, 7012 Felsberg
+- **Property address:** Not recorded
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 285 m²
 - **Price / rate:** Not recorded
@@ -2141,6 +2141,22 @@ User-facing export generated from the same display model as the application. Tec
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:37:34.444Z
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
+
+---
+
+## 1 Zimmer — Wohnung 7012 Felsberg
+- **Locality:** Felsberg
+- **Property address:** Not recorded
+- **Property type:** apartment
+- **Characteristics:** apartment · 1 rooms · LV95 entrance coordinates: 2755787.765, 1190248.323
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T07:41:04.821Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
 
@@ -2180,22 +2196,6 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3 Zimmer — Penthouse Bahnhofstrasse 4, 7012 Felsberg
 - **Locality:** Felsberg
-- **Property address:** CHF 915, 7012 Felsberg
-- **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 120 m² · LV95 entrance coordinates: 2755787.765, 1190248.323
-- **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T07:41:04.821Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
-
----
-
-## 3 Zimmer — Penthouse Bahnhofstrasse 4, 7012 Felsberg
-- **Locality:** Felsberg
 - **Property address:** Bahnhofstrasse 4, 7012 Felsberg
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2755787.765, 1190248.323
@@ -2228,9 +2228,9 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — mieten Vordere Gasse 49, 7012 Felsberg
 - **Locality:** Felsberg
-- **Property address:** mieten Vordere Gasse 49, 7012 Felsberg
+- **Property address:** Vordere Gasse 49, 7012 Felsberg
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 95 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2755781.113, 1190428.254
+- **Characteristics:** apartment · 3.5 rooms · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2755781.113, 1190428.254
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2342,7 +2342,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
 - **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 271 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757559.335, 1210283.258
+- **Characteristics:** apartment · 1.5 rooms · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757559.335, 1210283.258
 - **Price / rate:** Not recorded
 - **Other parties:** Properti AG — agency
 - **Public contacts:** email: info@properti.com: listing_agency: source_contact; phone: +41 44 244 32 00: listing_agency: source_contact
@@ -2356,7 +2356,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 2.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
 - **Locality:** Fläsch
-- **Property address:** Wohnung mieten Unterdorf 12a, 7306 Fläsch
+- **Property address:** Unterdorf 12a, 7306 Fläsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
@@ -2404,7 +2404,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
 - **Locality:** Fläsch
-- **Property address:** Wohnung mieten Unterdorf 12a, 7306 Fläsch
+- **Property address:** Unterdorf 12a, 7306 Fläsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
@@ -2452,7 +2452,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Wohnung mieten Steigstrasse 46, 7306 Fläsch
 - **Locality:** Fläsch
-- **Property address:** Wohnung mieten Steigstrasse 46, 7306 Fläsch
+- **Property address:** Steigstrasse 46, 7306 Fläsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757968.274, 1210235.31
 - **Price / rate:** Not recorded
@@ -2500,7 +2500,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 6.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
 - **Locality:** Fläsch
-- **Property address:** Wohnung mieten Unterdorf 12a, 7306 Fläsch
+- **Property address:** Unterdorf 12a, 7306 Fläsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2757585.984, 1210506.693
 - **Price / rate:** Not recorded
@@ -2742,7 +2742,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Flims
 - **Property address:** Via La Quadra 6, 7017 Flims Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment · 281 m² · Building area: 281 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2740970.829, 1188826.68
+- **Characteristics:** apartment · Building area: 281 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2740970.829, 1188826.68
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
@@ -2806,7 +2806,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Flims
 - **Property address:** Via las Pleuncas 7, 7017 Flims Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment · 149 m² · Building year: 1966 · Building area: 149 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2741578.079, 1188945.996
+- **Characteristics:** apartment · Building year: 1966 · Building area: 149 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2741578.079, 1188945.996
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
@@ -2822,7 +2822,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Flims
 - **Property address:** Via Prau Curtgin 1, 7017 Flims Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment · 78 m² · Building area: 78 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2740775.327, 1188672.42
+- **Characteristics:** apartment · Building area: 78 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2740775.327, 1188672.42
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -2838,7 +2838,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Flims
 - **Property address:** Via Davos 14, 7017 Flims Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment · 130 m² · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2740659.966, 1188937.508
+- **Characteristics:** apartment · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2740659.966, 1188937.508
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
@@ -3071,22 +3071,6 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
-
----
-
-## Hapimag Resort Flims
-- **Locality:** Flims
-- **Property address:** Via Gutveina 8A, 7018 Flims Waldhaus
-- **Property type:** apartment
-- **Characteristics:** apartment
-- **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** email: flims@hapimag.com: public_contact_role_unverified: source_contact; phone: +41 81 928 11 11: public_contact_role_unverified: source_contact
-- **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:12:59Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://www.local.ch/en/d/flims-waldhaus/7018/hapimag-resort-flims-BbLd3pUzeFxq-3XyRlaVQw)
 
 ---
 
@@ -3348,7 +3332,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 2.5 Zimmer — Grillplatz 10
 - **Locality:** Grüsch
-- **Property address:** Grillplatz 10, Wohnung mieten in Grüsch
+- **Property address:** Grillplatz 10, Grüsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 49 m²
 - **Price / rate:** Not recorded
@@ -3364,7 +3348,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 2.5 Zimmer — Grillplatz 10
 - **Locality:** Grüsch
-- **Property address:** Grillplatz 10, Wohnung mieten in Grüsch
+- **Property address:** Grillplatz 10, Grüsch
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 49 m²
 - **Price / rate:** Not recorded
@@ -3444,7 +3428,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — Penthouse mieten Postgass 3, 7023 Haldenstein
 - **Locality:** Haldenstein
-- **Property address:** Penthouse mieten Postgass 3, 7023 Haldenstein
+- **Property address:** Postgass 3, 7023 Haldenstein
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759194.15, 1194103.172
 - **Price / rate:** Not recorded
@@ -3492,7 +3476,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Penthouse mieten Stationsstrasse 12, 7206 Igis
 - **Locality:** Igis
-- **Property address:** Penthouse mieten Stationsstrasse 12, 7206 Igis
+- **Property address:** Stationsstrasse 12, 7206 Igis
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761928.52, 1202051.517
 - **Price / rate:** Not recorded
@@ -3508,7 +3492,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Penthouse mieten Stationsstrasse 12, 7206 Igis
 - **Locality:** Igis
-- **Property address:** Penthouse mieten Stationsstrasse 12, 7206 Igis
+- **Property address:** Stationsstrasse 12, 7206 Igis
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761928.52, 1202051.517
 - **Price / rate:** Not recorded
@@ -3810,22 +3794,6 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
-## Alp Resort Ski In/Ski Out
-- **Locality:** Laax
-- **Property address:** Cuolm Liung 30, 7032 Laax Murschetg
-- **Property type:** apartment
-- **Characteristics:** apartment
-- **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
-- **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:16:45Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Ferienwohnungen in Laax | Schweiz Tourismus](https://www.graubuenden.ch/en/lodging/alp-resort-ski-inski-out)
-
----
-
 ## Alpenbijou "CASA BIALA"
 - **Locality:** Laax
 - **Property address:** Not recorded
@@ -3862,7 +3830,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Via Principala 67, 7031 Laax GR
 - **Property type:** apartment
-- **Characteristics:** apartment · 832 m² · Building area: 832 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738856.986, 1185533.977
+- **Characteristics:** apartment · Building area: 832 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738856.986, 1185533.977
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
@@ -3894,7 +3862,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Via Cons 2-6, 7031 Laax
 - **Property type:** apartment
-- **Characteristics:** apartment · 383 m² · Building area: 383 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2739268.967, 1186272.352
+- **Characteristics:** apartment · Building area: 383 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2739268.967, 1186272.352
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
@@ -3942,7 +3910,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Via Fraissen 2a, 7031 Laax Dorf
 - **Property type:** apartment
-- **Characteristics:** apartment · 177 m² · Building area: 177 m² (not dwelling area) · Building floors: 2 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738600.622, 1185874.8
+- **Characteristics:** apartment · Building area: 177 m² (not dwelling area) · Building floors: 2 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738600.622, 1185874.8
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
@@ -3958,7 +3926,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Laax
 - **Property address:** Via Maghers 13, 7032 Laax Murschetg
 - **Property type:** apartment
-- **Characteristics:** apartment · 103 m² · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738844.725, 1186042.168
+- **Characteristics:** apartment · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738844.725, 1186042.168
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
@@ -4050,27 +4018,11 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
-## Curnera I/6
-- **Locality:** Laax
-- **Property address:** Via Prada 15, 7032 Laax Murschetg
-- **Property type:** apartment
-- **Characteristics:** apartment · 1303 m² · Building area: 1303 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude ohne Wohnnutzung · Building class: Andere Gebäude für die kollektive Unterkunft · LV95 entrance coordinates: 2739366.43, 1186939.312
-- **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** email: reservation@flimslaax.com: public_contact_role_unverified: source_contact; phone: +41 81 927 77 11: public_contact_role_unverified: source_contact
-- **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:16:45Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax/curnera-i6-8f7fd6ecc98b465b99c50eefc2fae80d)
-
----
-
 ## Darschalè 11
 - **Locality:** Laax
 - **Property address:** Darschalè 11, Laax
 - **Property type:** apartment
-- **Characteristics:** apartment · 103 m² · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738844.725, 1186042.168
+- **Characteristics:** apartment · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2738844.725, 1186042.168
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -4175,22 +4127,6 @@ User-facing export generated from the same display model as the application. Tec
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
-
----
-
-## Peaks Place
-- **Locality:** Laax
-- **Property address:** Via Uletsch 1, 7031 Laax
-- **Property type:** apartment
-- **Characteristics:** apartment · 1528 m² · Building year: 2016 · Building area: 1528 m² (not dwelling area) · Building floors: 1 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · LV95 entrance coordinates: 2739569.02, 1186696.934
-- **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** email: reception@peaks-place.com: public_contact_role_unverified: source_contact; phone: +41 81 927 14 14: public_contact_role_unverified: source_contact
-- **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:16:45Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Ferienwohnungen in Laax | Schweiz Tourismus](https://www.peaks-place.com/kontakt)
 
 ---
 
@@ -4340,7 +4276,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 1.5 Zimmer — Wohnung mieten Bahnhofstrasse 3, 7302 Landquart
 - **Locality:** Landquart
-- **Property address:** Wohnung mieten Bahnhofstrasse 3, 7302 Landquart
+- **Property address:** Bahnhofstrasse 3, 7302 Landquart
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 24 m²
 - **Price / rate:** Not recorded
@@ -4372,7 +4308,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 1.5 Zimmer — Wohnung mieten Sonnenheimstrasse 3, 7302 Landquart
 - **Locality:** Landquart
-- **Property address:** Wohnung mieten Sonnenheimstrasse 3, 7302 Landquart
+- **Property address:** Sonnenheimstrasse 3, 7302 Landquart
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761392.314, 1204000.324
 - **Price / rate:** Not recorded
@@ -4452,7 +4388,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — Wohnung mieten Schulstrasse 53, 7302 Landquart
 - **Locality:** Landquart
-- **Property address:** Wohnung mieten Schulstrasse 53, 7302 Landquart
+- **Property address:** Schulstrasse 53, 7302 Landquart
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 75 m² · Building area: 176 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761458.159, 1203371.562
 - **Price / rate:** Not recorded
@@ -4532,7 +4468,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Wohnung mieten Vilanstrasse 13, 7302 Landquart
 - **Locality:** Landquart
-- **Property address:** Wohnung mieten Vilanstrasse 13, 7302 Landquart
+- **Property address:** Vilanstrasse 13, 7302 Landquart
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 110 m²
 - **Price / rate:** Not recorded
@@ -5268,7 +5204,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 2 Zimmer — Wohnung mieten Wingertweg 18, 7026 Maladers
 - **Locality:** Maladers
-- **Property address:** Wohnung mieten Wingertweg 18, 7026 Maladers
+- **Property address:** Wingertweg 18, 7026 Maladers
 - **Property type:** apartment
 - **Characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761810.428, 1189349.523
 - **Price / rate:** Not recorded
@@ -5284,7 +5220,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 2 Zimmer — Wohnung mieten Wingertweg 18, 7026 Maladers
 - **Locality:** Maladers
-- **Property address:** Wohnung mieten Wingertweg 18, 7026 Maladers
+- **Property address:** Wingertweg 18, 7026 Maladers
 - **Property type:** apartment
 - **Characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761810.428, 1189349.523
 - **Price / rate:** Not recorded
@@ -5346,9 +5282,25 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 2 Zimmer — Wohnung Löwengasse 1, 7208 Malans
+- **Locality:** Malans
+- **Property address:** Löwengasse 1, 7208 Malans GR
+- **Property type:** apartment
+- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762606.432, 1205618.197
+- **Price / rate:** Not recorded
+- **Other parties:** Nobilis-Estate AG — agency; Thöny-Treuhand — agency
+- **Public contacts:** phone: +41 81 632 30 20: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: desk@nobilis-estate.com: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 330 64 91: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: thoeny.treuhand@bluewin.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
+- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:11:30Z
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Nobilis-Estate AG — official public contact details](https://nobilis-estate.com/de/ueber-uns/kontakt); [Thöny-Treuhand — official public contact details](https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA)
+
+---
+
 ## 2 Zimmer — Wohnung mieten Löwengasse 1, 7208 Malans
 - **Locality:** Malans
-- **Property address:** Wohnung mieten Löwengasse 1, 7208 Malans
+- **Property address:** Löwengasse 1, 7208 Malans
 - **Property type:** apartment
 - **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762606.432, 1205618.197
 - **Price / rate:** Not recorded
@@ -5380,7 +5332,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — Wohnung mieten Unterdorfstrasse 19, 7208 Malans
 - **Locality:** Malans
-- **Property address:** Wohnung mieten Unterdorfstrasse 19, 7208 Malans
+- **Property address:** Unterdorfstrasse 19, 7208 Malans
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762380.577, 1205547.998
 - **Price / rate:** Not recorded
@@ -5444,22 +5396,6 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans
 - **Locality:** Malans
-- **Property address:** Löwengasse 1, 7208 Malans GR
-- **Property type:** apartment
-- **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762606.432, 1205618.197
-- **Price / rate:** Not recorded
-- **Other parties:** Nobilis-Estate AG — agency; Thöny-Treuhand — agency
-- **Public contacts:** phone: +41 81 632 30 20: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: desk@nobilis-estate.com: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 81 330 64 91: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: thoeny.treuhand@bluewin.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Nobilis-Estate AG — official public contact details](https://nobilis-estate.com/de/ueber-uns/kontakt); [Thöny-Treuhand — official public contact details](https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA)
-
----
-
-## 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans
-- **Locality:** Malans
 - **Property address:** Jeninserstrasse 41, 7208 Malans GR
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761983.876, 1206093.342
@@ -5492,7 +5428,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Wohnung mieten Broggerweg 1, 7208 Malans
 - **Locality:** Malans
-- **Property address:** Wohnung mieten Broggerweg 1, 7208 Malans
+- **Property address:** Broggerweg 1, 7208 Malans
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 90 m²
 - **Price / rate:** Not recorded
@@ -5620,7 +5556,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 1 Zimmer · 29 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix
 - **Locality:** Malix
-- **Property address:** Wohnung mieten Hauptstrasse 4, 7074 Malix
+- **Property address:** Hauptstrasse 4, 7074 Malix
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 29 m²
 - **Price / rate:** Not recorded
@@ -5668,7 +5604,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 2.5 Zimmer — Wohnung mieten Dorfstrasse 4, 7074 Malix
 - **Locality:** Malix
-- **Property address:** Wohnung mieten Dorfstrasse 4, 7074 Malix
+- **Property address:** Dorfstrasse 4, 7074 Malix
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759976.691, 1187204.569
 - **Price / rate:** Not recorded
@@ -6244,9 +6180,9 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — mieten Via Nova 2, 7403 Rhäzüns
 - **Locality:** Rhäzüns
-- **Property address:** mieten Via Nova 2, 7403 Rhäzüns
+- **Property address:** Via Nova 2, 7403 Rhäzüns
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 355 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749599.339, 1185600.675
+- **Characteristics:** apartment · 3.5 rooms · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749599.339, 1185600.675
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -6260,7 +6196,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — Wohnung Via Nova 2, 7403 Rhäzüns
 - **Locality:** Rhäzüns
-- **Property address:** mieten Via Nova 2, 7403 Rhäzüns
+- **Property address:** Via Nova 2, 7403 Rhäzüns
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 112 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749599.339, 1185600.675
 - **Price / rate:** Not recorded
@@ -6372,7 +6308,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Wohnung mieten Domleschgerstrasse 59, 7415 Rodels
 - **Locality:** Rodels
-- **Property address:** Wohnung mieten Domleschgerstrasse 59, 7415 Rodels
+- **Property address:** Domleschgerstrasse 59, 7415 Rodels
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753222.938, 1178253.433
 - **Price / rate:** Not recorded
@@ -6468,7 +6404,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — Wohnung mieten Dorfstrasse 15, 7405 Rothenbrunnen
 - **Locality:** Rothenbrunnen
-- **Property address:** Wohnung mieten Dorfstrasse 15, 7405 Rothenbrunnen
+- **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2751792.057, 1181800.376
 - **Price / rate:** Not recorded
@@ -6644,7 +6580,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Penthouse mieten Heinzenbergstrasse 22, 7421 Summaprada
 - **Locality:** Summaprada
-- **Property address:** Penthouse mieten Heinzenbergstrasse 22, 7421 Summaprada
+- **Property address:** Heinzenbergstrasse 22, 7421 Summaprada
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752383.479, 1175444.46
 - **Price / rate:** Not recorded
@@ -6867,7 +6803,7 @@ User-facing export generated from the same display model as the application. Tec
 ---
 
 ## 1 Zimmer — Wohnung Galbutz 13, 7203 Trimmis
-- **Locality:** Trimmis
+- **Locality:** trimmis
 - **Property address:** Galbutz 13, 7203 Trimmis
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761900.611, 1196195.081
@@ -6882,8 +6818,24 @@ User-facing export generated from the same display model as the application. Tec
 
 ---
 
+## 1 Zimmer — Wohnung Galbutz 13, 7203 Trimmis
+- **Locality:** trimmis
+- **Property address:** Galbutz 13, 7203 Trimmis
+- **Property type:** apartment
+- **Characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761900.611, 1196195.081
+- **Price / rate:** Not recorded
+- **Other parties:** Not recorded
+- **Public contacts:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T07:53:43.758Z
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung)
+
+---
+
 ## 4.5 Zimmer — 7203 Trimmis
-- **Locality:** Trimmis
+- **Locality:** trimmis
 - **Property address:** Not recorded
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms
@@ -6899,7 +6851,7 @@ User-facing export generated from the same display model as the application. Tec
 ---
 
 ## 4.5 Zimmer — Cholplatzweg 22, 7203 Trimmis
-- **Locality:** Trimmis
+- **Locality:** trimmis
 - **Property address:** Cholplatzweg 22, 7203 Trimmis
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms
@@ -6915,24 +6867,8 @@ User-facing export generated from the same display model as the application. Tec
 ---
 
 ## 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis
-- **Locality:** Trimmis
-- **Property address:** Galbutz 13, 7203 Trimmis
-- **Property type:** apartment
-- **Characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761900.611, 1196195.081
-- **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T07:53:43.758Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung)
-
----
-
-## 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis
-- **Locality:** Trimmis
-- **Property address:** Wohnung mieten Montalinstrass 31, 7203 Trimmis
+- **Locality:** trimmis
+- **Property address:** Montalinstrass 31, 7203 Trimmis
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 100 m² · Building year: 1991 · Building area: 233 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761556.32, 1196100.387
 - **Price / rate:** Not recorded
@@ -6947,7 +6883,7 @@ User-facing export generated from the same display model as the application. Tec
 ---
 
 ## 4.5 Zimmer — Wohnung mieten Rüfiwisweg 4A, 7203 Trimmis
-- **Locality:** Trimmis
+- **Locality:** trimmis
 - **Property address:** Rüfiwisweg 4A, 7203 Trimmis
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 408 m² · Building area: 265 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761608.03, 1196671.522
@@ -6963,7 +6899,7 @@ User-facing export generated from the same display model as the application. Tec
 ---
 
 ## 4.5 Zimmer — Wohnung Montalinstrass 31, 7203 Trimmis
-- **Locality:** Trimmis
+- **Locality:** trimmis
 - **Property address:** Montalinstrass 31, 7203 Trimmis
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 100 m² · Building year: 1991 · Building area: 233 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761556.32, 1196100.387
@@ -7094,7 +7030,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Tschiertschen
 - **Property address:** Aegerta 18, 7064 Tschiertschen
 - **Property type:** house
-- **Characteristics:** house · 109 m² · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
+- **Characteristics:** house · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Elfrieda Stucki — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Elfrieda Stucki — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
 - **Public contacts:** phone: +41 79 398 53 72: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact
@@ -8460,7 +8396,7 @@ Tsch
 - **Locality:** Tschiertschen
 - **Property address:** Tumabüelstrasse 18, 7064 Tschiertschen
 - **Property type:** apartment
-- **Characteristics:** apartment · 3 rooms · 100 m² · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
+- **Characteristics:** apartment · 3 rooms · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Urs Weber — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
 - **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
@@ -8476,7 +8412,7 @@ Tsch
 - **Locality:** Tschiertschen
 - **Property address:** Tumabüelstrasse 18, 7064 Tschiertschen
 - **Property type:** apartment
-- **Characteristics:** apartment · 4 rooms · 100 m² · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
+- **Characteristics:** apartment · 4 rooms · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Urs Weber — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
 - **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact
@@ -8598,7 +8534,7 @@ The Alpina Mountain
 - **Locality:** Tschiertschen
 - **Property address:** Ägerta 18, 7064 Tschiertschen
 - **Property type:** apartment
-- **Characteristics:** apartment · 3 rooms · 109 m² · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
+- **Characteristics:** apartment · 3 rooms · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Janine Gisler — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
 - **Public contacts:** phone: +41 81 373 11 24: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact
@@ -8646,7 +8582,7 @@ The Alpina Mountain
 - **Locality:** Untervaz
 - **Property address:** Hintergasse 3, 7204 Untervaz
 - **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 198 m² · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759590.788, 1199577.045
+- **Characteristics:** apartment · 3.5 rooms · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759590.788, 1199577.045
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -8658,9 +8594,25 @@ The Alpina Mountain
 
 ---
 
+## 3.5 Zimmer — Wohnung Hintergasse 3, 7204 Untervaz
+- **Locality:** Untervaz
+- **Property address:** Hintergasse 3, 7204 Untervaz
+- **Property type:** apartment
+- **Characteristics:** apartment · 3.5 rooms · 104 m² · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759590.788, 1199577.045
+- **Price / rate:** Not recorded
+- **Other parties:** Conrad + Magnin AG — agency
+- **Public contacts:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
+- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:11:30Z
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung); [Conrad + Magnin AG — official public contact details](https://cmimmo.ch/impressum/)
+
+---
+
 ## 3.5 Zimmer · 104 m² — Wohnung mieten Hintergasse 3, 7204 Untervaz
 - **Locality:** Untervaz
-- **Property address:** Wohnung mieten Hintergasse 3, 7204 Untervaz
+- **Property address:** Hintergasse 3, 7204 Untervaz
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 104 m²
 - **Price / rate:** Not recorded
@@ -8708,9 +8660,9 @@ The Alpina Mountain
 
 ## 4.5 Zimmer — Wohnung mieten Cosenzstrasse 2, 7204 Untervaz
 - **Locality:** Untervaz
-- **Property address:** Wohnung mieten Cosenzstrasse 2, 7204 Untervaz
+- **Property address:** Cosenzstrasse 2, 7204 Untervaz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 197 m² · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759873.55, 1199312.677
+- **Characteristics:** apartment · 4.5 rooms · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759873.55, 1199312.677
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -8719,22 +8671,6 @@ The Alpina Mountain
 - **Last checked:** 2026-12-03T11:44:03.340Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung)
-
----
-
-## 4.5 Zimmer · 104 m² — Wohnung mieten Quadergasse 26, 7204 Untervaz
-- **Locality:** Untervaz
-- **Property address:** Hintergasse 3, 7204 Untervaz
-- **Property type:** apartment
-- **Characteristics:** apartment · 3.5 rooms · 104 m² · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759590.788, 1199577.045
-- **Price / rate:** Not recorded
-- **Other parties:** Conrad + Magnin AG — agency
-- **Public contacts:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung); [Conrad + Magnin AG — official public contact details](https://cmimmo.ch/impressum/)
 
 ---
 
@@ -9268,7 +9204,7 @@ The Alpina Mountain
 
 ## 1.5 Zimmer — Wohnung mieten Vialstrasse 15, 7205 Zizers
 - **Locality:** Zizers
-- **Property address:** Wohnung mieten Vialstrasse 15, 7205 Zizers
+- **Property address:** Vialstrasse 15, 7205 Zizers
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761964.238, 1200363.516
 - **Price / rate:** Not recorded
@@ -9279,6 +9215,22 @@ The Alpina Mountain
 - **Last checked:** 2026-12-03T16:10:00Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [Wohnung mieten in Zizers (7205) - 11 Angebote](https://www.remax.ch/de/immobilienbueros)
+
+---
+
+## 1.5 Zimmer — Wohnung Vialstrasse 15, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Vialstrasse 15, 7205 Zizers
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761964.238, 1200363.516
+- **Price / rate:** Not recorded
+- **Other parties:** RE/MAX Immobilien in Zizers — agency; UMS AG — agency; Auwiesen Immobilien AG — agency
+- **Public contacts:** phone: +41 81 300 07 54: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: zizers@remax.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: service@ums.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 52 260 33 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@auwiesen.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
+- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:11:30Z
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [RE/MAX Immobilien in Zizers — official public contact details](https://www.remax.ch/de/immobilienbueros); [UMS AG — official public contact details](https://www.ums.ch/ueber-uns/kontakt/); [Auwiesen Immobilien AG — official public contact details](https://www.auwiesen.ch/Impressum)
 
 ---
 
@@ -9300,7 +9252,7 @@ The Alpina Mountain
 
 ## 2 Zimmer — Wohnung mieten Kantonsstrasse 31, 7205 Zizers
 - **Locality:** Zizers
-- **Property address:** Wohnung mieten Kantonsstrasse 31, 7205 Zizers
+- **Property address:** Kantonsstrasse 31, 7205 Zizers
 - **Property type:** apartment
 - **Characteristics:** apartment · 2 rooms · 121 m²
 - **Price / rate:** 980 CHF (period unknown; требует подтверждение)
@@ -9380,7 +9332,7 @@ The Alpina Mountain
 
 ## 2.5 Zimmer — Wohnung mieten Vialstrasse 15, 7205 Zizers
 - **Locality:** Zizers
-- **Property address:** Wohnung mieten Vialstrasse 15, 7205 Zizers
+- **Property address:** Vialstrasse 15, 7205 Zizers
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 36 m²
 - **Price / rate:** Not recorded
@@ -9551,22 +9503,6 @@ The Alpina Mountain
 - **Last checked:** 2026-12-03T08:05:13.594Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung)
-
----
-
-## 5.5 Zimmer — Wohnung mieten Plätzlistrasse 12, 7205 Zizers
-- **Locality:** Zizers
-- **Property address:** Wohnung mieten Vialstrasse 15, 7205 Zizers
-- **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761964.238, 1200363.516
-- **Price / rate:** Not recorded
-- **Other parties:** RE/MAX Immobilien in Zizers — agency; UMS AG — agency; Auwiesen Immobilien AG — agency
-- **Public contacts:** phone: +41 81 300 07 54: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: zizers@remax.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: service@ums.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; phone: +41 52 260 33 00: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency; email: info@auwiesen.ch: Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя.: listing_agency
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [RE/MAX Immobilien in Zizers — official public contact details](https://www.remax.ch/de/immobilienbueros); [UMS AG — official public contact details](https://www.ums.ch/ueber-uns/kontakt/); [Auwiesen Immobilien AG — official public contact details](https://www.auwiesen.ch/Impressum)
 
 ---
 
