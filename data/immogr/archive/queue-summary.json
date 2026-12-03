@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:00:29.523Z",
+  "generatedAt": "2026-12-03T08:00:44.128Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4275,8 +4275,8 @@
     },
     "flasch": {
       "queue": {
-        "total": 14,
-        "pending": 2,
+        "total": 13,
+        "pending": 1,
         "captured": 9,
         "metadata_only": 0,
         "manual_review": 3,
@@ -4337,15 +4337,6 @@
           "error": 0,
           "other": 0,
           "total": 3
-        },
-        "internet_archive_discovery": {
-          "pending": 1,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
         }
       },
       "documents": 9,
@@ -4461,8 +4452,8 @@
     },
     "flims": {
       "queue": {
-        "total": 10,
-        "pending": 4,
+        "total": 8,
+        "pending": 2,
         "captured": 5,
         "metadata_only": 0,
         "manual_review": 1,
@@ -4507,13 +4498,13 @@
           "total": 2
         },
         "internet_archive_discovery": {
-          "pending": 3,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 1
         }
       },
       "documents": 5,
@@ -6325,8 +6316,8 @@
     "says": {
       "queue": {
         "total": 9,
-        "pending": 1,
-        "captured": 7,
+        "pending": 0,
+        "captured": 8,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -6352,8 +6343,8 @@
           "total": 7
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 0,
+          "pending": 0,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6361,7 +6352,7 @@
           "total": 1
         }
       },
-      "documents": 7,
+      "documents": 8,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
