@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:52:50.197Z",
+  "generatedAt": "2026-12-03T11:52:56.120Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4452,9 +4452,9 @@
     },
     "flims": {
       "queue": {
-        "total": 8,
-        "pending": 1,
-        "captured": 6,
+        "total": 20,
+        "pending": 12,
+        "captured": 7,
         "metadata_only": 1,
         "manual_review": 0,
         "error": 0,
@@ -4489,13 +4489,13 @@
           "total": 3
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 1,
+          "pending": 12,
+          "captured": 2,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 2
+          "total": 14
         },
         "internet_archive_discovery": {
           "pending": 0,
