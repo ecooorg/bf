@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-02T22:11:58.451Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0e41ab35c797cf7c",
+      "localityId": "trin-mulin",
+      "name": "Wohnung mieten in Trin Mulin (7016) - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7016-trin-mulin/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T10:59:25.450Z",
+      "lastCheckedAt": "2026-12-03T10:59:25.450Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
