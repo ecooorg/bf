@@ -155,6 +155,18 @@
       "lastCheckedAt": "2026-12-03T11:53:31.551Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0b6a2e31bc69301d",
+      "localityId": "flims",
+      "name": "Moléson-sur-Gruyères",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/moleson-sur-gruyeres",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:37.287Z",
+      "lastCheckedAt": "2026-12-03T11:53:37.287Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
