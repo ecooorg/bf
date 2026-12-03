@@ -61,11 +61,12 @@ function includesWholePhrase(value: string, phrase: string): boolean {
 export function hasLocalitySignal(localityId: string, value: string): boolean {
   const profile = ARCHIVE_LOCALITIES.find(locality => locality.id === localityId);
   if (!profile) return false;
-  const normalized = normalizeLocalityText(value);
-  // "Says" is also a common English verb. Treating the bare word as a place-name
-  // caused unrelated Internet Archive records to be assigned to the Swiss village.
+  // "Says" is also a common English verb. Only accept explicit place-name context.
   if (localityId === 'says') {
-    return /\bsays\s+(?:gr|graubunden|grisons|switzerland|schweiz|gemeinde|ortsteil|dorf|bei trimmis)\b|\b(?:gemeinde|ortsteil|dorf|village)\s+says\b|\bsays\s+(?:is a|ist ein)\s+(?:village|ort|dorf|ortsteil)\b/.test(normalized);
+    const raw = String(value || '');
+    return /\\bSays(?:\\s*,\\s*|\\s+)(?:GR|Graubünden|Graubunden|Grisons|Schweiz|Gemeinde|Ortsteil|Dorf|bei\\s+Trimmis)\\b/.test(raw)
+      || /\\b(?:Gemeinde|Ortsteil|Dorf)\\s+Says\\b/.test(raw)
+      || /\\bvillage of Says\\b/i.test(raw);
   }
   const signals = [profile.id, profile.canonicalName, ...profile.aliases, ...profile.postcodes];
   return signals.some(signal => includesWholePhrase(value, signal));
