@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-03T07:56:23.799Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9a29dc2fd3f8131e",
+      "localityId": "flims",
+      "name": "Flims Laax Falera — offizielles Unterkunftsverzeichnis",
+      "canonicalUrl": "https://shop.flimslaax.com/FlimsLaax/ukv?lang=de",
+      "canonicalDomain": "shop.flimslaax.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:05:33.013Z",
+      "lastCheckedAt": "2026-12-03T08:05:33.013Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

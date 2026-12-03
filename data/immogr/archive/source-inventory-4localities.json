@@ -16151,11 +16151,17 @@
       "title": "Flims Laax Falera — offizielles Unterkunftsverzeichnis",
       "url": "https://shop.flimslaax.com/FlimsLaax/ukv?lang=de",
       "period": "Official Flims Laax Falera accommodation catalogue; retain only entries explicitly associated with Flims.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_official_flims_tourism_catalogue",
-      "sourceType": "official_tourism_catalogue_seed"
+      "sourceType": "official_tourism_catalogue_seed",
+      "sourceId": "src-9a29dc2fd3f8131e",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T08:05:33.013Z",
+      "finalUrl": "https://shop.flimslaax.com/FlimsLaax/ukv?lang=de",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T08:05:33.013Z"
     },
     {
       "recordId": "src-be6ae3c05d367419",
@@ -16350,8 +16356,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "flasch",
-  "lastCollectionAt": "2026-12-03T08:05:28.046Z",
+  "collectionCursorLocality": "flims",
+  "lastCollectionAt": "2026-12-03T08:05:33.013Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
