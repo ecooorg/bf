@@ -144,7 +144,7 @@ export function renderCanonicalPropertyCardsMarkdown(properties: CanonicalProper
       dwellingStatusText: property.dwellingStatusText ?? null,
       mapReference, reviewFlags: property.reviewFlags || [],
       excerpt: property.description || null, status: property.status || property.reviewStatus || null,
-      roles: property.roles || [], contacts: property.contacts || [],
+      roles: property.roles || [], contacts: (property.contacts || []).filter(contact => contact.type && contact.value).map(contact => ({ type: String(contact.type), value: String(contact.value), role: contact.role || null, directness: contact.directness || null })),
       rentalEpisodes: property.rentalEpisodes || [], evidence: property.evidence || []
     };
   });
@@ -228,7 +228,7 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
     const reviewRaw = String(fields['Research review status'] || '');
     const reviewStatus = reviewRaw.split(/[·|]/)[0].trim() || 'requires_confirmation';
     const coordMatch = characteristics.match(/LV95 entrance coordinates:\s*([0-9.,]+)\s*,\s*([0-9.,]+)/i);
-    const evidence = sourceUrls.map((url) => ({
+    const evidence: Evidence[] = sourceUrls.map((url) => ({
       sourceId: 'property-cards-archive-401-section-' + (index + 1),
       url, title: sourceTitle, quote: [displayName, address || '', characteristics, description].filter(Boolean).join(' · ').slice(0,1800),
       retrievedAt: lastChecked, confidence: 'unassessed', identityEligible: false,
