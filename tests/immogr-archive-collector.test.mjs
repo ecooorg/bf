@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('historic newspaper and archive document families are eligible for rental-card extraction',()=>{
@@ -650,4 +650,17 @@ test('oversized source responses are moved to manual review instead of retrying 
   assert.deepEqual(classifyArchiveCaptureFailure('SOURCE_TOO_LARGE'), { permanent: true, failureClass: 'response_size_limit' });
   assert.deepEqual(classifyArchiveCaptureFailure('SOURCE_HTTP_403'), { permanent: true, failureClass: 'access_restricted_or_not_found' });
   assert.deepEqual(classifyArchiveCaptureFailure('SOURCE_HTTP_503'), { permanent: false, failureClass: 'transient' });
+});
+
+
+test('Swiss archival catalogue discovery requires accommodation-specific records and filters map-only records',()=>{
+ assert.equal(isAccommodationCatalogueRecordTitle('Ferienwohnung Bergblick — Chur'),true);
+ assert.equal(isAccommodationCatalogueRecordTitle('Unterkunftsverzeichnis Maienfeld'),true);
+ assert.equal(isAccommodationCatalogueRecordTitle('Ortsplan Domat/Ems 2007'),false);
+ assert.equal(isAccommodationCatalogueRecordTitle('Arosa, Langwies, Peist : Ortsplan'),false);
+});
+
+test('scheduled property extraction batch covers all 45 localities in one pass',()=>{
+ const localities=ARCHIVE_LOCALITIES.map(item=>({id:item.id}));
+ assert.equal(selectPropertyProcessingBatch(localities,'').length,45);
 });
