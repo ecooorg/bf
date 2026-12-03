@@ -8,6 +8,7 @@ on:
       - 'server/immogr/archive-collector.ts'
       - 'server/immogr/canonical-registry.ts'
       - 'server/immogr/locality-archive.ts'
+      - '.github/workflows/immogr-archive-processing.yml'
       - 'scripts/immogr-manual-zip-import.py'
       - 'scripts/immogr-extract-manual-zips.py'
       - 'scripts/immogr-second-pass-enrichment.py'
