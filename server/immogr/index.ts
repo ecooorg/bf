@@ -1,4 +1,4 @@
-import { invalidateLocalityArchiveCache, mergeSavedImmoGRCardsIntoArchiveResults, readLocalityArchiveStatus, searchLocalityArchive } from './locality-archive.ts';
+import { invalidateLocalityArchiveCache, mergeSavedImmoGRCardsIntoArchiveResults, readLocalityArchiveStatus, searchAllLocalitiesArchive, searchLocalityArchive } from './locality-archive.ts';
 import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle, runArchiveSearchCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
@@ -315,6 +315,24 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
       const code = String((error as Error)?.message || error);
       console.error('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'button_processing_failed', requestId, localityId, durationMs: Date.now() - startedAt, errorCode: code.slice(0, 180) }));
       return res.status(503).json({ success: false, code: 'IMMOGR_PROCESSING_FAILED', error: 'Не удалось обработать архив выбранного населённого пункта.' });
+    }
+  });
+
+  app.post('/api/immogr/search-all', async (req, res) => {
+    if (!requireOwner(req, res)) return;
+    res.setHeader('Cache-Control', 'no-store');
+    const requestId = randomUUID();
+    const startedAt = Date.now();
+    console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'all_localities_search_started', requestId, localityCount: IMMOGR_LOCALITIES.length }));
+    try {
+      const savedCards = await readSavedImmoGRCardsFromGitHub();
+      const result = await searchAllLocalitiesArchive(savedCards);
+      console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'all_localities_search_completed', requestId, durationMs: Date.now() - startedAt, summary: result.summary }));
+      return res.json({ success: true, mode: 'github_all_locality_archives', externalSearchProvidersInvoked: false, ...result });
+    } catch (error) {
+      const code = String((error as Error)?.message || error);
+      console.error('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'archive-search', event: 'all_localities_search_failed', requestId, durationMs: Date.now() - startedAt, errorCode: code.slice(0, 180) }));
+      return res.status(503).json({ success: false, code: 'IMMOGR_ALL_ARCHIVES_READ_FAILED', error: 'Не удалось загрузить сохранённые карточки всех населённых пунктов.' });
     }
   });
 
