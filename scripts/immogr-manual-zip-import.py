@@ -46,7 +46,7 @@ def identify_locality(record):
     if len(matches) == 1:
         return matches[0]
     # Postal-code-only fallback is safe only when a postcode belongs to one target.
-    digits = re.findall(r"(?<!\\d)(\\d{4})(?!\\d)", text)
+    digits = re.findall(r"(?<!\d)(\d{4})(?!\d)", text)
     postcode_hits = [lid for lid, meta in TARGETS.items()
                      if any(code in digits for code in meta.get("postcodes", []))]
     return postcode_hits[0] if len(postcode_hits) == 1 else None
