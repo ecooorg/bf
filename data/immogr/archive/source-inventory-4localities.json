@@ -15165,6 +15165,45 @@
       "finalUrl": "https://archive.org/details/mein-herz-ruft-immer-nur-nach-dir-oh-marita-jan-kiepura-robert-stolz-tonfilm-orchester-2",
       "captureReason": null,
       "capturedAt": "2026-12-03T07:35:07.444Z"
+    },
+    {
+      "recordId": "src-974e4b9d0d04796a",
+      "locality": "domat-ems",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Domat/Ems (7013) - 18 Angebote - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung",
+      "period": "Current rental/accommodation listing result for domat-ems; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Domat%2FEms%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-f2b799cd326f42f7",
+      "locality": "felsberg",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Felsberg (7012) - 4 Angebote - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7012-felsberg/wohnung",
+      "period": "Current rental/accommodation listing result for felsberg; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Felsberg%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-d2bf099821941b74",
+      "locality": "haldenstein",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Haldenstein (7023) - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung",
+      "period": "Current rental/accommodation listing result for haldenstein; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Haldenstein%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15282,21 +15321,27 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T06:11:22.511Z",
+      "lastProbedAt": "2026-12-03T07:40:52.780Z",
       "leadsAdded": 30,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
-      "lastStatus": "leads_added",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
+      "lastStatus": "provider_error",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches"
+        "openalex": "no_local_matches",
+        "public_property_search": "no_results"
       },
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastErrorProviders": [
+        [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:30:19.098Z"
@@ -15313,21 +15358,27 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T06:18:35.345Z",
+      "lastProbedAt": "2026-12-03T07:40:52.780Z",
       "leadsAdded": 30,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
-      "lastStatus": "leads_added",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
+      "lastStatus": "provider_error",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
-        "openalex": "no_results"
+        "openalex": "no_results",
+        "public_property_search": "no_results"
       },
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastErrorProviders": [
+        [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:32:10.386Z"
@@ -15344,26 +15395,27 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T06:22:58.141Z",
-      "leadsAdded": 33,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:40:52.780Z",
+      "leadsAdded": 34,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "http_404",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
-        "openalex": "no_local_matches"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastErrorProviders": [
         [
-          "e_periodica",
-          "http_404"
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:35:37.994Z"
@@ -15380,26 +15432,27 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:25:10.395Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:40:52.780Z",
+      "leadsAdded": 25,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastStatus": "leads_added",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastErrorProviders": [
         [
-          "openalex",
-          "http_429"
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:42:14.534Z"
@@ -15416,26 +15469,27 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T21:27:07.427Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:40:52.780Z",
+      "leadsAdded": 25,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "openalex",
-          "http_429"
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T18:45:12.846Z"
@@ -16702,7 +16756,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "araschgen",
-  "lastDiscoveryAt": "2026-12-03T07:34:34.184Z",
+  "discoveryCursorLocality": "haldenstein",
+  "lastDiscoveryAt": "2026-12-03T07:40:52.780Z",
   "propertyProcessingCursorLocality": "malans"
 }
