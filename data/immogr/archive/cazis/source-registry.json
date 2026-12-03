@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-03T07:56:05.979Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-bddad3639b6fb80f",
+      "localityId": "cazis",
+      "name": "Wohnung mieten in Cazis - 8 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:05:18.583Z",
+      "lastCheckedAt": "2026-12-03T08:05:18.583Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
