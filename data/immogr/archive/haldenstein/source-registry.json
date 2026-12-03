@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-03T07:41:09.309Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7b719dceb0786107",
+      "localityId": "haldenstein",
+      "name": "Ferienwohnungen in Haldenstein | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/haldenstein/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:05:08.006Z",
+      "lastCheckedAt": "2026-12-03T08:05:08.006Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
