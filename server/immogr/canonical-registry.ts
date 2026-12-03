@@ -2,6 +2,7 @@ import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { createHash } from 'node:crypto';
+import { renderPropertyCardsMarkdown } from '../../src/immogr/property-display-model.ts';
 
 type Contact = Record<string, any> & { type?: string; value?: string; role?: string };
 type Evidence = Record<string, any> & { url?: string; sourceId?: string };
@@ -116,6 +117,41 @@ export function canonicalizeResidentialProperties(input: CanonicalProperty[]): C
   }
   return result.sort((a,b) => a.localityId.localeCompare(b.localityId) || a.displayName.localeCompare(b.displayName, 'de-CH'));
 }
+export function renderCanonicalPropertyCardsMarkdown(properties: CanonicalProperty[]): string {
+  const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
+  const displayCards = (Array.isArray(properties) ? properties : []).map(property => {
+    const buildingContext = property.buildingContext || {};
+    const buildingAreaText = String(buildingContext.buildingAreaText || '');
+    const buildingArea = buildingAreaText.match(/([0-9]+(?:[.,][0-9]+)?)/);
+    const mapReference = typeof property.mapReference === 'string' ? property.mapReference
+      : property.mapReference && typeof property.mapReference === 'object'
+        ? 'LV95 entrance coordinates: ' + String(property.mapReference.easting ?? '') + ', ' + String(property.mapReference.northing ?? '')
+        : null;
+    return {
+      id: property.propertyId, title: property.displayName,
+      locality: localityNames.get(property.localityId) || property.localityId,
+      address: property.address, unitType: property.unitType,
+      rooms: property.rooms, areaSqm: property.areaSqm,
+      priceText: property.priceText || null,
+      askingRentCHF: property.askingRentCHF ?? null,
+      askingRentPeriod: property.askingRentPeriod || null,
+      buildingYear: property.buildingYear ?? buildingContext.year ?? null,
+      buildingAreaSqm: property.buildingAreaSqm ?? (buildingArea ? parseMarkdownNumber(buildingArea[1]) : null),
+      buildingFloors: property.buildingFloors ?? buildingContext.floors ?? null,
+      buildingCategoryText: property.buildingCategoryText ?? buildingContext.category ?? null,
+      buildingClassText: property.buildingClassText ?? buildingContext.class ?? null,
+      dwellingFloorText: property.dwellingFloorText ?? null,
+      dwellingStatusText: property.dwellingStatusText ?? null,
+      mapReference, reviewFlags: property.reviewFlags || [],
+      excerpt: property.description || null, status: property.status || property.reviewStatus || null,
+      roles: property.roles || [], contacts: property.contacts || [],
+      rentalEpisodes: property.rentalEpisodes || [], evidence: property.evidence || []
+    };
+  });
+  displayCards.sort((a,b) => a.locality.localeCompare(b.locality) || a.title.localeCompare(b.title, 'de-CH'));
+  return renderPropertyCardsMarkdown(displayCards);
+}
+
 function markdownFields(section: string): Record<string,string> {
   const fields: Record<string,string> = {};
   for (const line of section.split(/\r?\n/)) {
@@ -338,5 +374,6 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     contactPolicy: 'union of unique public contacts, preserving role, source and review status'
   };
   await writeFile(path.join(directory, 'manifest.json'), JSON.stringify(summary, null, 2) + '\n', 'utf8');
+  await writeFile(path.join(root, 'data/PROPERTY_CARDS_ARCHIVE_401.md'), renderCanonicalPropertyCardsMarkdown(properties), 'utf8');
   return summary;
 }
