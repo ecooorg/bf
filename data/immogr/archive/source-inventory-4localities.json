@@ -17142,19 +17142,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/parpan/"
     },
     {
-      "recordId": "src-7964286930eea422",
-      "sourceId": "src-7964286930eea422",
-      "locality": "parpan",
-      "family": "rental_portals",
-      "title": "Bettmeralp",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/bettmeralp",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Parpan | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/parpan/"
-    },
-    {
       "recordId": "src-8e609ab1165fa2cc",
       "sourceId": "src-8e609ab1165fa2cc",
       "locality": "parpan",
@@ -17298,7 +17285,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "parpan",
-  "lastCollectionAt": "2026-12-03T12:20:59.106Z",
+  "lastCollectionAt": "2026-12-03T12:21:04.299Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
