@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T16:45:39.901Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-379a8e71534d71d7",
+      "localityId": "jenins",
+      "name": "Wohnung mieten in Jenins (7307) - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7307-jenins/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:19:04.595Z",
+      "lastCheckedAt": "2026-12-03T07:19:04.595Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

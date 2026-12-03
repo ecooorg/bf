@@ -14795,11 +14795,17 @@
       "title": "Wohnung mieten in Jenins (7307) - RealAdvisor",
       "url": "https://realadvisor.ch/de/mieten/7307-jenins/wohnung",
       "period": "Current rental/accommodation listing result for jenins; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Jenins%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-379a8e71534d71d7",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:19:04.595Z",
+      "finalUrl": "https://realadvisor.ch/de/mieten/7307-jenins/wohnung",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:19:04.595Z"
     },
     {
       "recordId": "src-12163adf106f458b",
@@ -14853,8 +14859,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "grusch",
-  "lastCollectionAt": "2026-12-03T07:18:59.656Z",
+  "collectionCursorLocality": "jenins",
+  "lastCollectionAt": "2026-12-03T07:19:04.595Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
