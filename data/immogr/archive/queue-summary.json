@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T09:58:00.847Z",
+  "generatedAt": "2026-12-03T09:58:07.663Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1926,9 +1926,9 @@
     },
     "igis": {
       "queue": {
-        "total": 3,
-        "pending": 1,
-        "captured": 1,
+        "total": 15,
+        "pending": 12,
+        "captured": 2,
         "metadata_only": 0,
         "manual_review": 1,
         "error": 0,
@@ -1954,13 +1954,13 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 0,
+          "pending": 12,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 1
+          "total": 13
         }
       },
       "documents": 2,
