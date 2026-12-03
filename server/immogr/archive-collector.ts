@@ -1124,7 +1124,12 @@ export function dedupeRentalPortalPropertyRecords(records:any[]):any[] {
   const evidencedArea=reliableAreaSqmFromQuote(sourceText);
   if(evidencedArea!=null)property.areaSqm=evidencedArea;
   else if(/(?:CHF|EUR|USD|GBP)\s*\d[\d'’.,]*\s*m²\s*\/\s*(?:jahr|year)/i.test(sourceText))property.areaSqm=null;
-  const identity=normalizePropertyIdentity([property.displayName||'',property.unitType||'',property.rooms??'',property.areaSqm??''].join(' '));
+  const titleIdentity=normalizePropertyIdentity(property.displayName||'')
+   .replace(/^\\d+(?:\\s+\\d+)?\\s+zimmer\\s*/,'')
+   .replace(/\\b\\d+(?:\\s+\\d+)?\\s+m2\\b/g,'')
+   .replace(/\\bmieten\\b/g,' ')
+   .replace(/\\s+/g,' ').trim();
+  const identity=[normalizePropertyIdentity(property.address||''),titleIdentity,String(property.unitType||''),String(property.rooms??''),String(property.areaSqm??'')].join('|');
   if(!identity){output.push(property);continue;}
   const existing=byIdentity.get(identity);
   if(!existing){
