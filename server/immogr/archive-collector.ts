@@ -572,7 +572,9 @@ async function fetchPublicPropertySearchBatch(locality:any,knownUrls:Set<string>
   const queryUrl='https://html.duckduckgo.com/html/?q='+encodeURIComponent(query);
   const leads:Lead[]=[];const seen=new Set(knownUrls);
   // Deterministic Switzerland Tourism catalogue URL: do not depend on a search engine
-  // returning a result for every small municipality. This is the same live rental feed
+  // returning a result for every small municipality. The durable inventory is also seeded
+  // for every one of the 45 localities, so a single scheduled pass cannot silently omit them.
+  // This is the same live rental feed
   // that already yielded 32 individually named Lenzerheide property records.
   const portalUrl='https://chalet.myswitzerland.com/ferienwohnung/'+locality.id+'/';
   if(!seen.has(portalUrl)){
