@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 type ArchiveEvidence = { sourceId: string; documentId?: string; url: string; title?: string; page?: number | null; entry?: string | null; quote?: string; publishedAt?: string | null; retrievedAt?: string | null; confidence?: string };
-type ArchiveCard = { id: string; title: string; url: string; host: string; locality: string; address?: string | null; unitType?: string; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; bedsText?: string | null; priceText?: string | null; excerpt: string; sourceId: string; status?: string; evidence: ArchiveEvidence[]; rentalEpisodes: Array<{ from?: string | null; to?: string | null; format?: string }>; roles: Array<{ name?: string | null; role: string; confidence?: string; contactAddress?: string | null }>; contacts: Array<{ type: string; value: string; role: string; directness?: string }>; supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt: string; sourceFamily: string; pageCount?: number; sha256?: string }> };
+type ArchiveCard = { id: string; localityId?: string; title: string; url: string; host: string; locality: string; address?: string | null; unitType?: string; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; bedsText?: string | null; priceText?: string | null; excerpt: string; sourceId: string; status?: string; evidence: ArchiveEvidence[]; rentalEpisodes: Array<{ from?: string | null; to?: string | null; format?: string }>; roles: Array<{ name?: string | null; role: string; confidence?: string; contactAddress?: string | null }>; contacts: Array<{ type: string; value: string; role: string; directness?: string }>; supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt: string; sourceFamily: string; pageCount?: number; sha256?: string }> };
 type DocumentMatch = { id: string; title: string; url: string; archiveUrl?: string | null; publisher?: string | null; sourceFamily: string; publishedAt?: string | null; retrievedAt: string; excerpt: string; score: number };
 type ArchiveReport = { success: boolean; mode: string; localityId: string; localityName: string; summary: Record<string, number>; cards: ArchiveCard[]; documentMatches: DocumentMatch[]; coverage: unknown[]; completeness: unknown; disclaimer: string };
 const LOCALITIES = [
@@ -64,7 +64,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  const characteristics=[card.unitType&&({apartment:'квартира для отдыха',house:'дом целиком',chalet:'шале',room:'комната',other:'жилой объект',unknown:''} as Record<string,string>)[card.unitType],card.rooms!=null?card.rooms+' комнаты':null,card.areaSqm!=null?card.areaSqm+' м²':null,card.bedsText].filter(Boolean).join(', ');
  const sources=[...new Map(card.evidence.filter(item=>item.url).map(item=>[item.url,item])).values()];
  return <article data-testid="immogr-property-card" style={{border:'1px solid #d6dce3',borderRadius:8,background:'#fff',color:'#202124',padding:'15px 17px',minWidth:0,boxShadow:'0 1px 3px rgba(0,0,0,.08)'}}>
-  <h3 style={{fontSize:18,fontWeight:700,margin:'0 0 11px',lineHeight:1.3}}>{card.title}</h3>
+  <p style={{...rowStyle,marginTop:0,marginBottom:5,fontWeight:700,color:'#526b83'}}>Населённый пункт: {card.locality}</p>\n  <h3 style={{fontSize:18,fontWeight:700,margin:'0 0 11px',lineHeight:1.3}}>{card.title}</h3>
   <p style={rowStyle}><strong>Адрес:</strong> {card.address?<Value>{card.address}</Value>:<Missing>не указан</Missing>}</p>
   <p style={rowStyle}><strong>Владелец:</strong> {ownerNames.length?<Value>{ownerNames.join('; ')}</Value>:<Missing>имя владельца/контактного лица не указано</Missing>}</p>
   <p style={rowStyle}><strong>Почтовый адрес контактного лица:</strong> {contactAddresses.length?<Value>{contactAddresses.map((item,i)=><span key={item.address}>{i?'; ':''}{item.name?item.name+': ':''}{item.address}</span>)}</Value>:<Missing>не указан в источнике</Missing>}</p>
@@ -75,14 +75,14 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  </article>;
 }
 export default function ImmoGR() {
- const [selected,setSelected]=useState('tschiertschen'),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
+ const [selected,setSelected]=useState('all'),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
  const [report,setReport]=useState<ArchiveReport|null>(null),[error,setError]=useState('');
  const [processingReport,setProcessingReport]=useState<Record<string,any>|null>(null);
  const reportCache=useRef(new Map<string,ArchiveReport>()),requestSequence=useRef(0);
  useEffect(()=>{
   let active=true;const localityId=selected,sequence=++requestSequence.current;
   setReport(reportCache.current.get(localityId)||null);setError('');setProcessingReport(null);setBusy(false);setLoadingSaved(true);
-  void fetch('/api/immogr/search',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({localityId})})
+  const endpoint=localityId==='all'?'/api/immogr/search-all':'/api/immogr/search';\n  void fetch(endpoint,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(localityId==='all'?{}:{localityId})})
    .then(async response=>{const body=await response.json().catch(()=>({}));if(!response.ok||!body.success)throw new Error(body.error||('Archive load failed ('+response.status+')'));return body as ArchiveReport;})
    .then(body=>{if(active&&sequence===requestSequence.current){reportCache.current.set(localityId,body);setReport(body);}})
    .catch(reason=>{if(active&&sequence===requestSequence.current)setError(reason instanceof Error?reason.message:'Не удалось загрузить сохранённые карточки');})
@@ -117,17 +117,17 @@ export default function ImmoGR() {
  const localityName=LOCALITIES.find(([id])=>id===selected)?.[1]||'Tschiertschen';
  return <main data-testid="immogr-root" style={{maxWidth:1240,margin:'0 auto',padding:'12px',fontFamily:'system-ui,sans-serif'}}>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
-   <label data-testid="immogr-locality-select" style={{flex:'1 1 190px',minHeight:48,display:'flex',alignItems:'center',gap:8,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}><span>Выбрать населённый пункт:</span><select aria-label="Выбрать населённый пункт" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>setSelected(e.target.value)} style={{flex:1,minWidth:0,minHeight:46,appearance:'none',border:0,outline:0,background:'transparent',color:'#eef4ff',font:'inherit',cursor:'pointer'}}>{LOCALITIES.map(([id,name])=><option key={id} value={id} style={{background:'#14283e',color:'#eef4ff'}}>{name}</option>)}</select><span aria-hidden="true">▾</span></label>
-   <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Обрабатываю архив…':'Новый поиск'}</button>
+   <label data-testid="immogr-locality-select" style={{flex:'1 1 190px',minHeight:48,display:'flex',alignItems:'center',gap:8,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}><span>Показать карточки:</span><select aria-label="Показать карточки" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>setSelected(e.target.value)} style={{flex:1,minWidth:0,minHeight:46,appearance:'none',border:0,outline:0,background:'transparent',color:'#eef4ff',font:'inherit',cursor:'pointer'}}>{<option value="all" style={{background:'#14283e',color:'#eef4ff'}}>Все 45 населённых пунктов</option>}{LOCALITIES.map(([id,name])=><option key={id} value={id} style={{background:'#14283e',color:'#eef4ff'}}>{name}</option>)}</select><span aria-hidden="true">▾</span></label>
+   <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy||selected==='all'} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Обрабатываю архив…':selected==='all'?'Выберите населённый пункт для нового поиска':'Новый поиск'}</button>
   </section>
   {processingReport&&<p role="status" data-testid="immogr-processing-result" style={{padding:10,marginBottom:12,borderRadius:8,background:'#17334a',color:'#d9edff'}}>
    {processingReport.status==='waiting'?'Архив занят фоновым процессом; ожидаю освобождения и повторяю запуск…':'Источники проверены: найдено источников '+Number(processingReport.sourceCollection?.discovery?.leadsAdded||0)+', сохранено документов '+Number(processingReport.sourceCollection?.captured||0)+', обработано документов '+Number(processingReport.byLocality?.[selected]?.documents||0)+', кандидаты '+Number(processingReport.byLocality?.[selected]?.candidates||0)+', новые карточки '+Number(processingReport.byLocality?.[selected]?.newCards||0)+', дополнено карточек '+Number(processingReport.byLocality?.[selected]?.updatedCards||0)+'.'}
    {processingReport.status==='idle'?' Новых карточек не найдено.':''}
   </p>}
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
-  <section aria-label="Карточки объектов" aria-live="polite">
+  {report?.localityId==='all'&&<p data-testid="immogr-all-localities-summary" style={{margin:'8px 0 14px',fontWeight:700,color:'#dce9f5'}}>Сохранённые карточки: {cards.length}. Населённых пунктов с карточками: {Number(report.summary.localitiesWithCards||0)} из 45.</p>}\n  <section aria-label="Карточки объектов" aria-live="polite">
    {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Загружаю ранее сохранённые карточки…</p>}
-   {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">Для этого населённого пункта пока нет сохранённых карточек.</p>}
+   {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">{selected==='all'?'В архивах 45 населённых пунктов пока нет сохранённых карточек.':'Для этого населённого пункта пока нет сохранённых карточек.'}</p>}
    {cards.length>0&&<div data-testid="immogr-candidate-cards" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,380px),1fr))',gap:12,alignItems:'start'}}>
     {cards.map(card=><PropertyCard key={card.id} card={card}/>)}
    </div>}
