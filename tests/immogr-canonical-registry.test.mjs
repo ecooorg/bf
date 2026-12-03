@@ -106,7 +106,7 @@ test('recovers +41 (0) and international phone formats and keeps manager contact
   '- **Property address:** Dorfstrasse 4, 7064 Tschiertschen',
   '- **Property type:** apartment',
   '- **Characteristics:** apartment · 3.5 rooms · 75 m²',
-  '- **Public contacts:** phone: +41 (0)76 380 06 58: public listing contact; phone: +49 228 48 11 11: historical public contact',
+  '- **Public contacts:** phone: +41 (0)76 380 06 58: public listing contact; phone: +49 228 48 11 11: historical public contact; ownership unverified',
   '- **Other parties:** Steinbach Verwaltung AG — property manager',
   '- **Description:** Historical residential listing.',
   '- **Sources:** [Property archive](https://example.test/steinbachhaus)'

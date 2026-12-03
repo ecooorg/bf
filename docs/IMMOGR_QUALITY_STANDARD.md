@@ -7,7 +7,8 @@ A property record requires evidence of an independent self-contained residential
 
 A search-result snippet or generic locality page alone is insufficient. For catalogue/PDF records, cite the exact entry and page/section; the entire catalogue must be enumerated.
 
-## 2. Owner and contact evidence\n- **Contact-person completeness is independent of owner verification.** A property contact may be a host, landlord, manager, management company, letting agency, broker, tourism-office representative or other intermediary; capture it even when the legal owner is unknown.\n- Search the full archived text around each matching property entry, not only the shortened evidence quote. Preserve relevant named people/organisations and public phone, email, website or business contact address with source provenance. Do not attach unrelated footer or neighbouring-listing contacts.
+## 2. Owner and contact evidence
+- **Contact-person completeness is independent of owner verification.** A property contact may be a host, landlord, manager, management company, letting agency, broker, tourism-office representative or other intermediary; capture it even when the legal owner is unknown.\n- Search the full archived text around each matching property entry, not only the shortened evidence quote. Preserve relevant named people/organisations and public phone, email, website or business contact address with source provenance. Do not attach unrelated footer or neighbouring-listing contacts.
 - Attribute legal owner only when a source supports that relationship.
 - Distinguish owner, landlord, host, manager, agency, platform, and tourism office.
 - A public accommodation contact is not automatically the owner.

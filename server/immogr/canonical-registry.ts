@@ -236,7 +236,7 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
       : /listing_agency|agency|agentur|makler|broker/i.test(contactText) ? 'agency'
       : /tourismusbüro|tourist.?office|guest.?information|verkehrsverein/i.test(contactText) ? 'tourism_office'
       : /gastgeber|host/i.test(contactText) ? 'host'
-      : /eigentümer|owner|landlord|vermieter/i.test(contactText) ? 'owner_landlord'
+      : /eigentümer|eigentumer|\\bowner\\b|\\blandlord\\b|vermieter/i.test(contactText) ? 'owner_landlord'
       : 'public_contact_role_unverified';
     const contactDirectness = ['property_manager','agency','tourism_office'].includes(contactRole) ? 'intermediary_contact'
       : contactRole === 'host' ? 'direct_host_contact'
@@ -387,7 +387,7 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
   for (const property of properties) {
     const docs = documentsByLocality.get(property.localityId) || [];
     const anchors = [...new Set([
-      property.displayName, ...(property.aliases || []), property.address,
+      property.displayName, ...((property.aliases || []).length <= 3 ? (property.aliases || []) : []), property.address,
       String(property.address || '').split(',')[0]
     ].map(value => String(value || '').trim()).filter(value => value.length >= 8))];
     if (!anchors.length || !docs.length) continue;
@@ -431,7 +431,7 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
               : /immobilienagentur|agentur|agency|makler|broker|vermittlung/i.test(context) ? 'agency'
               : /tourismusbüro|tourist.?office|guest.?information|verkehrsverein/i.test(context) ? 'tourism_office'
               : /gastgeber|host/i.test(context) ? 'host'
-              : /eigentümer|owner|landlord|vermieter/i.test(context) ? 'owner_landlord'
+              : /eigentümer|eigentumer|\\bowner\\b|\\blandlord\\b|vermieter/i.test(context) ? 'owner_landlord'
               : 'public_contact_role_unverified';
             const directness = ['property_manager','agency','tourism_office'].includes(role) ? 'intermediary_contact'
               : role === 'host' ? 'direct_host_contact'
@@ -521,6 +521,23 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   let backupMarkdown = ''; try { backupMarkdown = await readFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), 'utf8'); } catch {}
   const backupRecovery = propertyCardsArchiveMarkdownToResidentialProperties(backupMarkdown, localityNames);
   const properties = canonicalizeResidentialProperties([...existingCanonical, ...staged, ...importedLegacy, ...backupRecovery.properties]);
+  // Do not infer owner/landlord from phrases such as "ownership unverified".
+  // Use a named role from the card where available; otherwise keep the contact unclassified.
+  for (const property of properties) {
+    const roles = property.roles || [];
+    for (const contact of property.contacts || []) {
+      if (contact.role !== 'owner_landlord' || contact.directness !== 'direct_owner_contact') continue;
+      if (roles.some(role => role.role === 'host')) {
+        contact.role = 'host'; contact.directness = 'direct_host_contact';
+      } else if (roles.some(role => role.role === 'agency')) {
+        contact.role = 'agency'; contact.directness = 'intermediary_contact';
+      } else if (roles.some(role => role.role === 'property_manager')) {
+        contact.role = 'property_manager'; contact.directness = 'intermediary_contact';
+      } else {
+        contact.role = 'public_contact_role_unverified'; contact.directness = 'public_contact_role_unverified';
+      }
+    }
+  }
   await enrichArchivedPropertyContacts(properties, root);
   await mkdir(directory, { recursive: true });
   const jsonl = properties.map(property => JSON.stringify(property)).join('\n') + (properties.length ? '\n' : '');
