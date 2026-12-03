@@ -70,7 +70,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Locality:** Bonaduz
 - **Property address:** mieten Untere Bahnhofstrasse 1, 7402 Bonaduz
 - **Property type:** apartment
-- **Characteristics:** apartment · 4.5 rooms · 72 m²
+- **Characteristics:** apartment · 4.5 rooms · 72 m² · Building area: 214 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749538.644, 1186406.255
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
@@ -1700,17 +1700,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Casa Admisa
 - **Locality:** Flims
-- **Property address:** Not recorded
+- **Property address:** Via Cangina 8B, 7017 Flims
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 79 337 07 23: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: casa.admisa@gmail.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:56:23.799Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:12:59Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Casa Admisa — public contact details](https://www.allbiz.ch/casa-admisa-ferienwohnung-079-337-07-23)
 
 ---
 
@@ -1961,12 +1961,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 928 11 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: flims@hapimag.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:56:23.799Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:12:59Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Hapimag Resort Flims — public contact details](https://www.local.ch/en/d/flims-waldhaus/7018/hapimag-resort-flims-BbLd3pUzeFxq-3XyRlaVQw)
 
 ---
 
@@ -3353,12 +3353,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 77 466 93 60: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: haus-montana@bluewin.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:50.406Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:12:59Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [Haus Montana 1/9 — public contact details](https://www.graubuenden.ch/de/beherbergung/haus-montana-19)
 
 ---
 
@@ -3673,12 +3673,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 385 01 01: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: info@tgesalaroiva.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:50.406Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:12:59Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [Tgesa La Roiva 30 — public contact details](https://www.graubuenden.ch/de/beherbergung/tgesa-la-roiva-30)
 
 ---
 
