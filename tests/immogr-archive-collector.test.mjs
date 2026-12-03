@@ -119,6 +119,13 @@ test('archive collector immediately advances past a failed URL without a retry c
  assert.equal(selectNextArchiveLead([delayed,next,other]).url,delayed.url);
 });
 
+test('manual-review-only queue is not treated as queue-cleanup work',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ assert.match(collector,/if\(!lead\)\{if\(rejectedRecords\|\|rejectedIrrelevant\)\{/);
+ assert.doesNotMatch(collector,/if\(!lead\)\{if\(rejectedRecords\|\|rejectedIrrelevant\|\|manualReviewCount\)\{/);
+});
+
 test('manual-download queue exposes actionable URLs without mislabeling unavailable sources',()=>{
  const queue=JSON.parse(buildManualDownloadQueue([
   {locality:'chur',title:'OCR PDF',url:'https://example.org/ocr.pdf',family:'public_documents_and_maps',fullCaptureStatus:'manual_review',captureReason:'PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED'},
