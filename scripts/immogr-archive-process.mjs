@@ -1,3 +1,4 @@
+// Re-run the all-locality archive pass after the latest owner-supplied uploads.
 // Reprocess all 45 localities after archive captures; parser v25 also normalizes tariff/area evidence and title-variant deduplication.
 import { runArchivePropertyProcessingCycle } from '../server/immogr/archive-collector.ts';
 
