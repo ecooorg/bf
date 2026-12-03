@@ -719,7 +719,7 @@ const PROPERTY_EXTRACTION_SOURCE_FAMILIES = new Set([
 ]);
 export function isPropertyExtractionSourceFamily(family:string):boolean { return PROPERTY_EXTRACTION_SOURCE_FAMILIES.has(String(family||'')); }
 // Bump to reprocess already-captured text from newly eligible historic source families.
-const PROPERTY_EXTRACTION_PARSER_VERSION = 16;
+const PROPERTY_EXTRACTION_PARSER_VERSION = 17;
 let propertyProcessingCursorLocality = '';
 export function selectPropertyProcessingBatch<T extends {id:string}>(localities:T[],cursor:string,limit=PROPERTY_LOCALITIES_PER_CYCLE):T[] {
   if(!localities.length)return [];
@@ -753,23 +753,21 @@ export function extractArchivedRentalCandidates(doc:any,locality:{id:string;name
       if(quote.length>1800||!/(?:wohnung|zimmer|apartment|appartement|haus|chalet|ferienwohnung|ferienhaus|mietobjekt|studio|holiday rentals|ferienwohnungen)/i.test(quote))continue;
       if(!hasLocalitySignal(locality.id,quote))continue;
       const postalMatches=[...contextLines.join(' ').matchAll(/\b\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+/g)];
-      if(postalMatches.length&&!postalMatches.some((match:any)=>hasLocalitySignal(locality.id,String(match[0]||''))))continue;
-      const street=contextLines.join(' ').match(/[A-ZÄÖÜ][A-Za-zÄÖÜäöüß'’.-]*(?:strasse|straße|str\.|weg|gasse|platz)\s+\d+[A-Za-z]?(?:,\s*\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+)?/i);
-      const address=street?.[0]||postalMatches[0]?.[0]||'';
+      const localPostalMatch=postalMatches.find((match:any)=>{
+        const town=String(match[0]||'');const inferred=inferLocalityFromText(town);
+        return inferred?inferred===locality.id:hasLocalitySignal(locality.id,town);
+      });
+      if(postalMatches.length&&!localPostalMatch)continue;
+      const contextText=contextLines.join(' ');
+      const street=contextText.match(/[A-ZÄÖÜ][A-Za-zÄÖÜäöüß'’.-]*(?:strasse|straße|str\.|weg|gasse|platz)\s+\d+[A-Za-z]?(?:,\s*\d{4}\s+[A-ZÄÖÜ][A-Za-zÄÖÜäöüß-]+)?/i);
+      const address=street?.[0]||localPostalMatch?.[0]||'';
       const room=quote.match(/\b\d+(?:[.,]\d+)?\s*(?:zimmer|rooms?)\b/i);
       const area=quote.match(/\b\d+(?:[.,]\d+)?\s*m²\b/i);
-      const localityKey=normalizePropertyIdentity(locality.canonicalName||locality.name);
-      const propertyName=contextLines.find((line:string)=>{
-        const key=normalizePropertyIdentity(line);
-        if(!key||key===localityKey||line.length<3||line.length>90)return false;
-        if(/\b\d{4}\s+[A-ZÄÖÜ]/.test(line)||/CHF|woche|week|mehr erfahren|ergebnisse|filter|sortieren|anmelden|suchen/i.test(line))return false;
-        if(/^\d{1,2}\s+[A-Za-zÄÖÜäöüß]{3,}\.?\s+\d{4}$/.test(line)||/^\d+(?:[.,]\d+)?\s*(?:zimmer|m²|m2)\b/i.test(line))return false;
-        if(/^ab\s*CHF|^CHF|^1\s+woche$/i.test(line))return false;
-        if(hasLocalitySignal(locality.id,line)&&line.split(/\s+/).length<=1)return false;
-        return true;
-      });
-      let title=address?(room?.[0]||'Wohnung')+(area?' · '+area[0]:'')+' — '+address:propertyName||(room?.[0]||'Mietobjekt')+' in '+locality.name+(area?' · '+area[0]:'');
-      if(!address&&!propertyName)continue;
+      const detailLine=contextLines.find((line:string)=>/^mehr erfahren über:/i.test(line));
+      const detailName=detailLine?detailLine.replace(/^mehr erfahren über:\s*/i,'').trim():'';
+      if(!detailName&&!street&&!(localPostalMatch&&room))continue;
+      const title=detailName&&!address?detailName:address?(room?.[0]||'Wohnung')+(area?' · '+area[0]:'')+' — '+address:detailName;
+      if(!title)continue;
       const key=normalizePropertyIdentity(title);if(seenRentalRows.has(key))continue;
       rows.push([null,null,title,quote]);seenRentalRows.add(key);
     }
@@ -907,7 +905,7 @@ export function isValidCurrentTourismPropertyRecord(property:any,localityId:stri
   const evidence=Array.isArray(property.evidence)?property.evidence:[];
   const explicitTitle=/^(?:ferienwohnung|ferienhaus|ferienstudio|holiday apartment|holiday home|apartment|appartement|chalet|studio)\s+\S/i.test(title)||/\b(?:walserhaus|chalet|appartement|apartments?|apartment)\s*\d*$/i.test(title);
   const explicitSelfContained=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|holiday apartment|holiday home|apartment|appartement|chalet|studio|walserhaus)\s+(?!in\b|im\b|am\b|auf\b|an\b|der\b|die\b|das\b|den\b|dem\b|zur\b|zum\b)[A-ZÄÖÜ][A-Za-zÄÖÜäöüß0-9'’_-]{2,}/iu.test(String(item.quote||''))||/self[- ]contained\s+(?:ferienwohnung|apartment|appartement|studio)/i.test(String(item.quote||'')));
-  const generic=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:hotels?|ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus)$/i.test(title);
+  const generic=/mögliche belegung|zimmer\/wohnung|zum erreichen|kategorien\s+1\s+bis\s+5|musskriterien|info@|^café$|^(?:hotels?|ferienwohnungen?|ferienhäuser?|holiday apartments?|holiday homes?|apartments?|appartements?|studios?|chalet|walserhaus|anzeige|fertig|liste schliessen karte|transport\s*&\s*aufenthalt|navigationsmenü anzeigen|wg-zimmer zur miete|mehr erfahren(?: über)?|\d+\s+kinder|mietobjekt in .+|wohnung mieten(?: in .+)?|wohnungen? zur miete(?: in .+)?|immobilien auf der karte anzeigen.*|durchstöbern sie alle mietangebote.*|der mittlere mietpreis.*|(?:malans|grüsch) gr?\s*\(\d{4}\).*|grüsch\s*[-–—]\s*wohnungen zur miete)$/i.test(title)||/\b20\d{2}\b/i.test(title);
   const groupTitle=/hotel|guest\s*house|guesthouse|pension|gasthof|gasthaus|hostel|camping|café|restaurant|bar/i.test(title);
   const localityEvidence=evidence.some((item:any)=>hasLocalitySignal(localityId,[item.title,item.url,item.quote].filter(Boolean).join(' ')));
   const residentialEvidence=evidence.some((item:any)=>/(?:ferienwohnung|ferienhaus|ferienstudio|holiday apartment|holiday home|apartment|appartement|wohnung|wohnhaus|chalet|walserhaus|mietwohnung|mietobjekt|zu vermieten|vermietung|rental|unterkunft|gastgeberverzeichnis|accommodation directory|studio apartment)/i.test(String(item.quote||'')+' '+String(item.title||'')));
