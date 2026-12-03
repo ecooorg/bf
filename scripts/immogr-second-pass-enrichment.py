@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "data/immogr/archive"
 INDEX = json.loads((ARCHIVE / "locality-index.json").read_text(encoding="utf-8"))
 NOW = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-REPORT = {"pass": 2, "generatedAt": NOW, "engine": "second-pass-2.3", "localities": 0, "cards": 0, "cardsChanged": 0,
+REPORT = {"pass": 2, "generatedAt": NOW, "engine": "second-pass-2.4", "localities": 0, "cards": 0, "cardsChanged": 0,
           "addressSuggestions": 0, "roomsFilled": 0, "areaFilled": 0,
           "rentSuggestions": 0, "gwrExact": 0, "gwrReviewMatches": 0,
           "cardsStillSparse": 0, "fieldSuggestions": 0, "errors": []}
