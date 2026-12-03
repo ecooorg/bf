@@ -890,7 +890,7 @@ test('rental portal listing text becomes a locality-scoped property candidate',(
 
 
 test('locality archive reads current GitHub files instead of relying on stale Render checkout',async()=>{
- const {readLocalityArchive}=await import('../server/immogr/locality-archive.ts');
+ const {readLocalityArchive,invalidateLocalityArchiveCache}=await import('../server/immogr/locality-archive.ts');
  const previousFetch=global.fetch;
  const previousToken=process.env.IMMOGR_GITHUB_TOKEN;
  const previousRepo=process.env.IMMOGR_GITHUB_REPOSITORY;
@@ -910,10 +910,12 @@ test('locality archive reads current GitHub files instead of relying on stale Re
   return new Response(files.get(file)||'',{status:200,headers:{'content-type':'application/vnd.github.raw; charset=utf-8'}});
  };
  try{
+  invalidateLocalityArchiveCache('chur');
   const archive=await readLocalityArchive('chur');
   assert.equal(archive.properties.length,1);
   assert.equal(archive.properties[0].displayName,'Remote archive card');
  }finally{
+  invalidateLocalityArchiveCache('chur');
   global.fetch=previousFetch;
   if(previousToken===undefined)delete process.env.IMMOGR_GITHUB_TOKEN;else process.env.IMMOGR_GITHUB_TOKEN=previousToken;
   if(previousRepo===undefined)delete process.env.IMMOGR_GITHUB_REPOSITORY;else process.env.IMMOGR_GITHUB_REPOSITORY=previousRepo;

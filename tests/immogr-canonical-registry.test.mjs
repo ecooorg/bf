@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from '../server/immogr/canonical-registry.ts';
+import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from '../server/immogr/canonical-registry.ts';
 
 const property = (id, overrides = {}) => ({
   propertyId:id, localityId:'igis', displayName:'4.5 Zimmer Wohnung Stationsstrasse 12',
@@ -45,4 +48,28 @@ test('imports legacy cards only when a residential unit is identifiable and extr
  ],new Map([['tschiertschen','Tschiertschen']]));
  assert.equal(rows.length,1);
  assert.equal(rows[0].contacts.length,2);
+});
+
+
+test('canonical registry builder writes parseable JSONL with one record per line', async () => {
+ const root = await mkdtemp(path.join(tmpdir(), 'immogr-registry-'));
+ try {
+  await mkdir(path.join(root, 'data/immogr/archive/chur'), { recursive: true });
+  await writeFile(path.join(root, 'data/immogr/archive/chur/properties.jsonl'), JSON.stringify(property('staged', { localityId:'chur', address:'Bahnhofstrasse 1, 7000 Chur' })) + '\n');
+  await writeFile(path.join(root, 'data/immogr/saved-cards.json'), JSON.stringify({ cards:[
+   { title:'Ferienwohnung Legacy', url:'https://legacy.example/flat', localityId:'tschiertschen', excerpt:'Ferienwohnung mit Kontakt legacy@example.test' }
+  ] }));
+  const summary = await buildCanonicalRegistryFromCheckout(root);
+  const content = await readFile(path.join(root, 'data/immogr/registry/properties.jsonl'), 'utf8');
+  const lines = content.trim().split(/\r?\n/);
+  const rows = lines.map(line => JSON.parse(line));
+  assert.equal(summary.stagedPropertyRecords, 1);
+  assert.equal(summary.legacyResidentialRecordsImported, 1);
+  assert.equal(summary.canonicalResidentialUnits, 2);
+  assert.equal(rows.length, 2);
+  assert.ok(rows.some(row => row.propertyId === 'staged'));
+  assert.ok(rows.some(row => row.contacts.some(contact => contact.value === 'legacy@example.test')));
+ } finally {
+  await rm(root, { recursive:true, force:true });
+ }
 });
