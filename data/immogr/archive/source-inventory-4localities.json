@@ -16680,10 +16680,15 @@
       "title": "Rougemont",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/rougemont",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Cazis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/cazis/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/cazis/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T11:50:37.613Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -16712,7 +16717,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-03T11:50:13.398Z",
+  "lastCollectionAt": "2026-12-03T11:50:37.613Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
