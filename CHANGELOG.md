@@ -1,3 +1,15 @@
+## 2026-12-03 — P133.1 — standardize ImmoGR property cards
+
+### Change record
+
+The screen and Markdown card export now share one English presentation model. Owner/landlord attribution is role- and evidence-gated; intermediaries and party postal addresses remain distinct from property facts.
+
+### Technical record
+
+- **CHANGE:** Add shared display projection, archive-to-Markdown exporter, English UI labels, and user-facing field contract; retain technical provenance in archive data.
+- **TEST:** Add regression coverage for owner attribution, contact roles, source links, export exclusions and screen/export model parity. CI verification pending.
+- **VERSION:** version 133, patch 133.1.
+
 ## 2026-12-03 — follow through rental portal detail links
 
 The scheduled collector now expands per-property detail links from public rental catalogue landing pages immediately, rather than waiting for every other locality lead to be exhausted. These detail pages are where street addresses and listing contact details may be published. Existing HTTPS, same-host, locality-relevance and archive-hint gates remain in force. Regression coverage verifies the portal-specific queue behavior. The recurring contact audit also reports the count of cards that still have no captured contact fields.
