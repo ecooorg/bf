@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-03T07:49:21.291Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5efdafd5afcc2cf9",
+      "localityId": "landquart",
+      "name": "Wohnung mieten in Landquart - 8 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:49:42.636Z",
+      "lastCheckedAt": "2026-12-03T07:49:42.636Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
