@@ -19,7 +19,7 @@ if code_file.exists():
             label=str(row.get("CODTXTLD") or "").strip()
             if all(key) and label: CODE_LABELS[key]=label
 
-REPORT = {"pass": 2, "generatedAt": NOW, "engine": "second-pass-2.5", "localities": 0, "cards": 0, "cardsChanged": 0,
+REPORT = {"pass": 2, "generatedAt": NOW, "engine": "second-pass-2.6", "localities": 0, "cards": 0, "cardsChanged": 0,
           "addressSuggestions": 0, "roomsFilled": 0, "areaFilled": 0,
           "rentSuggestions": 0, "gwrExact": 0, "gwrReviewMatches": 0,
           "cardsStillSparse": 0, "fieldSuggestions": 0, "errors": []}
@@ -184,6 +184,24 @@ for target in INDEX.get("targets",[]):
             REPORT["gwrReviewMatches"] += 1
         if card.get("officialGwr"):
             gwr_card=card["officialGwr"]
+            # Entrance coordinates are building-level LV95 references, not unit-centre coordinates.
+            if not card.get("mapReference"):
+                ident=gwr_card.get("identity") or {}
+                coordinate_rows=[x for x in gwr if (x.get("identity") or {}).get("EGID")==ident.get("EGID")
+                                 and (x.get("identity") or {}).get("EGAID")==ident.get("EGAID")
+                                 and (x.get("address") or {}).get("eastLV95") not in (None,"")
+                                 and (x.get("address") or {}).get("northLV95") not in (None,"")]
+                coordinate_pairs={(str((x.get("address") or {}).get("eastLV95")),str((x.get("address") or {}).get("northLV95"))) for x in coordinate_rows}
+                if len(coordinate_pairs)==1:
+                    east,north=next(iter(coordinate_pairs))
+                    card["mapReference"]=f"LV95 entrance coordinates: {east}, {north}"
+                    card.setdefault("fieldEvidence",{})["mapReference"]={
+                        "source":coordinate_rows[0].get("source") or {},"confidence":"medium",
+                        "reviewStatus":"requires_confirmation",
+                        "note":"Координаты официального входа в здание (LV95), не координаты отдельной квартиры; проверить адресное совпадение."
+                    }
+                    card.setdefault("reviewFlags",[])
+                    if "требует подтверждение" not in card["reviewFlags"]: card["reviewFlags"].append("требует подтверждение")
             b=gwr_card.get("building") or {}
             src=gwr_card.get("source") or {}
             # Translate official GWR code values using the supplied BFS multilingual code table.
