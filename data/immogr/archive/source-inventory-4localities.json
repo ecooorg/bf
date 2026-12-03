@@ -16410,19 +16410,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-ca4cb6eea1b4814a",
-      "sourceId": "src-ca4cb6eea1b4814a",
-      "locality": "zizers",
-      "family": "rental_portals",
-      "title": "Hasliberg",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/hasliberg",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Zizers | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/zizers/"
-    },
-    {
       "recordId": "src-8a8bf109d0809efb",
       "sourceId": "src-8a8bf109d0809efb",
       "locality": "zizers",
@@ -17558,7 +17545,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "zizers",
-  "lastCollectionAt": "2026-12-03T13:34:04.365Z",
+  "lastCollectionAt": "2026-12-03T13:34:12.066Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
