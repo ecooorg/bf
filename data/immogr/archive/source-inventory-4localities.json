@@ -16307,10 +16307,10 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Laax%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
       "sourceType": "public_property_portal_search_result",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-03T08:05:43.669Z",
+      "attempts": 2,
+      "lastAttemptAt": "2026-12-03T09:32:30.939Z",
       "lastError": "SOURCE_HTTP_429",
-      "nextAttemptAt": "2026-12-03T08:10:43.842Z",
+      "nextAttemptAt": "2026-12-03T09:42:31.088Z",
       "failureClass": "transient"
     },
     {
@@ -16474,8 +16474,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T09:32:20.495Z",
+  "collectionCursorLocality": "laax",
+  "lastCollectionAt": "2026-12-03T09:32:30.939Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
