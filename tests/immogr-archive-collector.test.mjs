@@ -1,8 +1,19 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, parseSwissNewspaperSearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
+test('Swiss newspaper discovery returns only individual article permalinks, never collection/search pages',()=>{
+ const html='<a class="result__a" href="https://www.e-newspaperarchives.ch/?a=d&amp;d=LBP18881103-01.2.1">Hotel Chur: Neues Kurhaus eröffnet</a>'+
+ '<a class="result__a" href="https://www.e-newspaperarchives.ch/?a=q&amp;txq=Chur">Search all newspapers</a>'+
+ '<a class="result__a" href="https://www.e-newspaperarchives.ch/">Über die Sammlung</a>';
+ const leads=parseSwissNewspaperSearchResults(html,'https://html.duckduckgo.com/html/?q=Chur','chur');
+ assert.equal(leads.length,1);
+ assert.equal(leads[0].url,'https://www.e-newspaperarchives.ch/?a=d&d=LBP18881103-01.2.1');
+ assert.equal(leads[0].family,'historical_newspapers_and_classifieds');
+ assert.match(leads[0].title,/Chur/);
+ assert.equal(isArchiveSearchListingUrl('https://www.e-newspaperarchives.ch/?a=q&txq=Chur'),true);
+});
 test('historic newspaper and archive document families are eligible for rental-card extraction',()=>{
  const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
  const text='1. Ferienwohnung Bergblick — 7000 Chur, 3 Zimmer, ehemals zur Ferienvermietung angeboten';
