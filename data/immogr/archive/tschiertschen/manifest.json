@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T00:00:00Z",
-  "updatedAt": "2026-12-03T11:51:48.250Z",
+  "updatedAt": "2026-12-03T17:18:25.045Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -390,7 +390,7 @@
     "documents": 89,
     "pages": 47,
     "entries": 237,
-    "propertyRecords": 33
+    "propertyRecords": 2
   },
   "completeness": {
     "assessedAt": "2026-12-01T17:42:41.324Z",
@@ -447,15 +447,15 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-03T11:51:48.250Z",
+    "lastProcessedAt": "2026-12-03T17:18:25.045Z",
     "documentsScanned": 91,
-    "extractedCandidates": 9,
+    "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 2,
-    "reviewRequired": 15,
+    "reviewRequired": 1,
     "documentExtraction": {
       "doc-tsch-2015-directory": {
         "parserVersion": 25,
@@ -916,7 +916,7 @@
     "2015": {
       "sourcePeriodClaims": 0,
       "publishedDocuments": 2,
-      "propertyCandidates": 32
+      "propertyCandidates": 1
     },
     "2016": {
       "sourcePeriodClaims": 8,
@@ -971,7 +971,7 @@
     "2026": {
       "sourcePeriodClaims": 0,
       "publishedDocuments": 2,
-      "propertyCandidates": 12
+      "propertyCandidates": 1
     }
   }
 }
