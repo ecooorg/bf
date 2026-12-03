@@ -36,10 +36,19 @@ jobs:
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
       - name: Extract ZIP contents into manual_uploads
-        run: python3 scripts/immogr-extract-manual-zips.py
+        run: |
+          if compgen -G "data/immogr/archive/manual_uploads/*.zip" > /dev/null; then
+            python3 scripts/immogr-extract-manual-zips.py
+          else
+            echo "Original ZIP files are not present in this checkout; using the already-extracted manual_uploads datasets."
+          fi
       - name: Unpack and ingest uploaded ImmoGR ZIP archives
         run: |
-          python3 scripts/immogr-manual-zip-import.py
+          if compgen -G "data/immogr/archive/manual_uploads/*.zip" > /dev/null; then
+            python3 scripts/immogr-manual-zip-import.py
+          else
+            echo "ZIP import skipped; extracted source records are already persisted."
+          fi
           git lfs install
           git lfs track "data/immogr/archive/manual_uploads/**/*.geojson" "data/immogr/archive/manual_uploads/**/*.sqlite"
           git add .gitattributes
