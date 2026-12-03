@@ -16415,19 +16415,6 @@
       "lastError": "fetch failed",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "failureClass": "transient"
-    },
-    {
-      "recordId": "src-680a779aa6a0774b",
-      "sourceId": "src-680a779aa6a0774b",
-      "locality": "untervaz",
-      "family": "rental_portals",
-      "title": "Arosa",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/arosa",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Untervaz | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/untervaz/"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -16456,7 +16443,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "untervaz",
-  "lastCollectionAt": "2026-12-03T11:46:09.930Z",
+  "lastCollectionAt": "2026-12-03T11:46:39.794Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
