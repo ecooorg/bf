@@ -58,6 +58,7 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "ImmoGR: unpack and index supplied archives"
             git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+            git pull --rebase origin main
             git push
           fi
       - name: Reprocess captured evidence across all 45 localities
