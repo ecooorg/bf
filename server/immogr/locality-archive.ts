@@ -66,31 +66,66 @@ function emptyManifest(localityId: string): LocalityArchiveManifest {
   totals: { sources: 0, documents: 0, pages: 0, entries: 0, propertyRecords: 0 },
   completeness: { assessedAt: null, complete: false, unresolvedFamilies: SOURCE_FAMILIES.map(family => family.id), notes: ['No locality archive inventory has been completed.'] } };
 }
-async function readJson<T>(filePath: string, fallback: T): Promise<T> {
- try { return JSON.parse(await readFile(filePath, 'utf8')) as T; }
- catch (error) { if ((error as NodeJS.ErrnoException).code === 'ENOENT') return fallback; throw error; }
+const REMOTE_ARCHIVE_CACHE = new Map<string,{expiresAt:number;text:string|null}>();
+const REMOTE_ARCHIVE_CACHE_TTL_MS = 15_000;
+export async function readArchiveRepositoryText(repositoryPath:string):Promise<string|null> {
+ const normalized=String(repositoryPath||'').replace(/\\/g,'/').replace(/^\/+/,'');
+ if(!normalized.startsWith('data/immogr/archive/')||normalized.split('/').includes('..'))return null;
+ const repository=process.env.IMMOGR_GITHUB_REPOSITORY||'ecooorg/bf';
+ const branch=process.env.IMMOGR_GITHUB_BRANCH||'main';
+ const cacheKey=repository+'@'+branch+':'+normalized;
+ const cached=REMOTE_ARCHIVE_CACHE.get(cacheKey);
+ if(cached&&cached.expiresAt>Date.now())return cached.text;
+ const token=process.env.IMMOGR_GITHUB_TOKEN||'';
+ if(token){
+  try{
+   const encodedPath=normalized.split('/').map(encodeURIComponent).join('/');
+   const response=await fetch('https://api.github.com/repos/'+repository+'/contents/'+encodedPath+'?ref='+encodeURIComponent(branch),{
+    headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github.raw+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'ImmoGR-ArchiveReader/1.0'},
+    signal:AbortSignal.timeout(12_000)
+   });
+   if(response.status===404){REMOTE_ARCHIVE_CACHE.set(cacheKey,{expiresAt:Date.now()+REMOTE_ARCHIVE_CACHE_TTL_MS,text:null});return null;}
+   if(response.ok){
+    const contentType=response.headers.get('content-type')||'';
+    let text:string;
+    if(contentType.includes('application/json')){
+     const payload=await response.json() as {content?:string;encoding?:string};
+     text=payload.encoding==='base64'&&typeof payload.content==='string'?Buffer.from(payload.content.replace(/\s/g,''),'base64').toString('utf8'):String(payload.content||'');
+    }else text=await response.text();
+    REMOTE_ARCHIVE_CACHE.set(cacheKey,{expiresAt:Date.now()+REMOTE_ARCHIVE_CACHE_TTL_MS,text});
+    return text;
+   }
+  }catch{/* fall back to the deployed checkout if GitHub is temporarily unavailable */}
+ }
+ const localRoot=path.resolve(process.cwd(),'data/immogr/archive');
+ const localPath=path.resolve(process.cwd(),normalized);
+ if(!localPath.startsWith(localRoot+path.sep))return null;
+ try{return await readFile(localPath,'utf8');}
+ catch(error){if((error as NodeJS.ErrnoException).code==='ENOENT')return null;throw error;}
 }
-async function readJsonl<T>(filePath: string): Promise<T[]> {
- try {
-  const content = await readFile(filePath, 'utf8');
-  if (Buffer.byteLength(content, 'utf8') > MAX_JSONL_BYTES) throw new Error('ARCHIVE_FILE_TOO_LARGE');
-  const records: T[] = [];
-  for (const line of content.split(/\r?\n/)) {
-   if (!line.trim() || Buffer.byteLength(line, 'utf8') > MAX_RECORD_BYTES) continue;
-   try { records.push(JSON.parse(line) as T); } catch { /* malformed archive line remains visible for repair */ }
-  }
-  return records;
- } catch (error) { if ((error as NodeJS.ErrnoException).code === 'ENOENT') return []; throw error; }
+function parseJsonlContent<T>(content:string):T[] {
+ if(Buffer.byteLength(content,'utf8')>MAX_JSONL_BYTES)throw new Error('ARCHIVE_FILE_TOO_LARGE');
+ const records:T[]=[];
+ for(const line of content.split(/\r?\n/)){
+  if(!line.trim()||Buffer.byteLength(line,'utf8')>MAX_RECORD_BYTES)continue;
+  try{records.push(JSON.parse(line) as T);}catch{/* malformed archive line remains visible for repair */}
+ }
+ return records;
 }
 export async function readLocalityArchive(localityId: string) {
  safeLocality(localityId);
- const manifest = await readJson(archivePath(localityId, 'manifest.json'), emptyManifest(localityId));
- const sourceRegistry = await readJson<any>(archivePath(localityId, 'source-registry.json'), { sources: [] });
- const sources = Array.isArray(sourceRegistry) ? sourceRegistry : Array.isArray(sourceRegistry?.sources) ? sourceRegistry.sources : [];
- const storedDocuments = await readJsonl<ArchiveDocument>(archivePath(localityId, 'documents.jsonl'));
- const manualDocuments = await readManualUploadDocuments(localityId);
- const documents: ArchiveDocument[] = [...storedDocuments, ...manualDocuments];
- const properties = await readJsonl<ArchiveProperty>(archivePath(localityId, 'properties.jsonl'));
+ const base='data/immogr/archive/'+safeLocality(localityId).id;
+ const [manifestText,registryText,documentsText,propertiesText]=await Promise.all([
+  readArchiveRepositoryText(base+'/manifest.json'),readArchiveRepositoryText(base+'/source-registry.json'),
+  readArchiveRepositoryText(base+'/documents.jsonl'),readArchiveRepositoryText(base+'/properties.jsonl')
+ ]);
+ const manifest=manifestText?JSON.parse(manifestText) as LocalityArchiveManifest:emptyManifest(localityId);
+ const sourceRegistry=registryText?JSON.parse(registryText):{sources:[]};
+ const sources=Array.isArray(sourceRegistry)?sourceRegistry:Array.isArray(sourceRegistry?.sources)?sourceRegistry.sources:[];
+ const storedDocuments=parseJsonlContent<ArchiveDocument>(documentsText||'');
+ const manualDocuments=await readManualUploadDocuments(localityId);
+ const documents:ArchiveDocument[]=[...storedDocuments,...manualDocuments];
+ const properties=parseJsonlContent<ArchiveProperty>(propertiesText||'');
  return {
   manifest, sources: [...sources.filter(item => item && item.localityId === localityId && typeof item.sourceId === 'string'),
    ...manualDocuments.map(document => ({ sourceId: document.sourceId, localityId, sourceFamily: document.sourceFamily,
@@ -117,7 +152,9 @@ async function documentText(localityId: string, document: ArchiveDocument): Prom
   const localityRoot = path.resolve(ARCHIVE_ROOT, safeLocality(localityId).id);
   const resolved = path.resolve(localityRoot, document.textPath);
   if (!resolved.startsWith(localityRoot + path.sep)) return '';
-  try { return await readFile(resolved, 'utf8'); } catch { return ''; }
+  const repositoryPath=document.textPath.startsWith('data/immogr/archive/')?document.textPath:'data/immogr/archive/'+safeLocality(localityId).id+'/'+document.textPath.replace(/^\/+/, '');
+  if(!repositoryPath.startsWith('data/immogr/archive/'+safeLocality(localityId).id+'/'))return '';
+  try { return await readArchiveRepositoryText(repositoryPath)||''; } catch { return ''; }
 }
 function documentExcerpt(content: string, terms: string[]) {
   const normalized = normalize(content);
