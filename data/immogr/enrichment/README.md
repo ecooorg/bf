@@ -4,7 +4,7 @@ This directory stores compact, locality-scoped snapshots from official Swiss pub
 
 ## Current dataset
 
-- `official/gwr-units.jsonl`: public GWR level-A building entrances and dwelling facts for target locality names.
+- `official/gwr-units.jsonl.gz` (gzip-compressed JSONL; decompress with gzip): public GWR level-A building entrances and dwelling facts for target locality names.
 - `official/manifest.json`: retrieval time, source attribution, per-locality counts/status, and SHA-256 checksum.
 
 The downloader queries the Federal Register of Buildings and Dwellings (GWR) public MADD interface for exact locality names from `data/immogr/archive/locality-index.json`. It is rate-limited to fewer than 20 requests per minute. A monthly GitHub Actions workflow refreshes the snapshot and commits only changed outputs to `main`.

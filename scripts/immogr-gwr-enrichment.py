@@ -7,6 +7,7 @@ published MADD limit (20 requests/minute).
 """
 from __future__ import annotations
 
+import gzip
 import hashlib
 import json
 import os
@@ -21,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / "data/immogr/archive/locality-index.json"
 OUT_DIR = ROOT / "data/immogr/enrichment/official"
-OUT_JSONL = OUT_DIR / "gwr-units.jsonl"
+OUT_JSONL_GZ = OUT_DIR / "gwr-units.jsonl.gz"
 OUT_MANIFEST = OUT_DIR / "manifest.json"
 ENDPOINT = "https://madd.bfs.admin.ch/eCH-0206"
 SOURCE_PAGE = "https://www.gwr.admin.ch/de/data/supply/public_content.html"
@@ -113,6 +114,8 @@ def post_madd(locality: str) -> ET.Element:
             root = ET.fromstring(payload)
             status = value(root, "status")
             status_code = nested_value(root, ("status", "code"))
+            if status_code == "101":
+                return root  # valid exact-name query with no matching objects
             if status_code and status_code != "100":
                 raise RuntimeError(f"MADD status {status_code}: {nested_value(root, ('status','message'))}")
             return root
@@ -243,12 +246,14 @@ def main() -> int:
     ordered = sorted(all_records.values(), key=lambda r: (
         r["localityId"], str(r["identity"].get("EGID") or ""),
         str(r["identity"].get("EGAID") or ""), str(r["identity"].get("EWID") or "")))
-    tmp = OUT_JSONL.with_suffix(".jsonl.tmp")
-    with tmp.open("w", encoding="utf-8", newline="\n") as handle:
-        for row in ordered:
-            handle.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
-    tmp.replace(OUT_JSONL)
-    digest = hashlib.sha256(OUT_JSONL.read_bytes()).hexdigest()
+    tmp = OUT_JSONL_GZ.with_suffix(".jsonl.gz.tmp")
+    with tmp.open("wb") as raw:
+        with gzip.GzipFile(fileobj=raw, mode="wb", mtime=0, filename="") as compressed:
+            for row in ordered:
+                compressed.write((json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8"))
+    tmp.replace(OUT_JSONL_GZ)
+    digest = hashlib.sha256(OUT_JSONL_GZ.read_bytes()).hexdigest()
+    compressed_bytes = OUT_JSONL_GZ.stat().st_size
     manifest = {
         "schemaVersion": 1,
         "datasetId": "immogr-public-gwr-locality-enrichment",
@@ -268,13 +273,15 @@ def main() -> int:
             "warning": "A locality with no returned records is not evidence that no buildings or properties exist. Verify spelling, administrative boundaries, and MADD query coverage."
         },
         "recordCount": len(ordered),
+        "compression": "gzip",
+        "compressedBytes": compressed_bytes,
         "sha256": digest,
-        "file": OUT_JSONL.name,
+        "file": OUT_JSONL_GZ.name,
         "localities": locality_stats,
         "errors": errors,
     }
     OUT_MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"TOTAL public records: {len(ordered)}; errors: {len(errors)}; sha256: {digest}")
+    print(f"TOTAL public records: {len(ordered)}; compressed bytes: {compressed_bytes}; errors: {len(errors)}; sha256: {digest}")
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
             summary.write("## ImmoGR public GWR enrichment\n\n")
