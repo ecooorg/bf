@@ -15002,11 +15002,17 @@
       "title": "Internet Archive record for Says: IUMA: Joe Stanton",
       "url": "https://archive.org/details/iuma-joe_stanton",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-a9ff4cc4df4368f2",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:28:38.634Z",
+      "finalUrl": "https://archive.org/details/iuma-joe_stanton",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:28:38.634Z"
     },
     {
       "recordId": "src-d5a91acec69cb44f",
@@ -15045,6 +15051,45 @@
       "finalUrl": "https://realadvisor.ch/de/mieten/7412-scharans/wohnung",
       "captureReason": null,
       "capturedAt": "2026-12-03T07:28:25.777Z"
+    },
+    {
+      "recordId": "src-867f96fb0fa4a1d3",
+      "sourceId": "src-867f96fb0fa4a1d3",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "Graphic Violence",
+      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2Fiuma-joe_stanton",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Says: IUMA: Joe Stanton",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/details/iuma-joe_stanton"
+    },
+    {
+      "recordId": "src-d78d68fbf9956166",
+      "sourceId": "src-d78d68fbf9956166",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "download 1 file",
+      "url": "https://archive.org/download/iuma-joe_stanton/__ia_thumb.jpg",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Says: IUMA: Joe Stanton",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/details/iuma-joe_stanton"
+    },
+    {
+      "recordId": "src-23647c2b03cdeb41",
+      "sourceId": "src-23647c2b03cdeb41",
+      "locality": "says",
+      "family": "internet_archive_discovery",
+      "title": "download 2 files",
+      "url": "https://archive.org/compress/iuma-joe_stanton/formats=OGG%20VORBIS&file=/iuma-joe_stanton.zip",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Says: IUMA: Joe Stanton",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/details/iuma-joe_stanton"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15072,8 +15117,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-03T07:28:25.777Z",
+  "collectionCursorLocality": "says",
+  "lastCollectionAt": "2026-12-03T07:28:38.634Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
