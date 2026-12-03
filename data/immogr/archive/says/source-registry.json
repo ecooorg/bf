@@ -203,6 +203,18 @@
       "lastCheckedAt": "2026-12-03T10:22:56.614Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8b63dee0b2e8f68b",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: CIA Reading Room cia-rdp79-00927a004500120001-1: WEEKLY SUMMARY",
+      "canonicalUrl": "https://archive.org/details/cia-readingroom-document-cia-rdp79-00927a004500120001-1",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T10:34:47.377Z",
+      "lastCheckedAt": "2026-12-03T10:34:47.377Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
