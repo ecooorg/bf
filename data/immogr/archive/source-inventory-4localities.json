@@ -15644,11 +15644,15 @@
       "title": "Ferienwohnungen in Domleschg | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/domleschg/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T07:56:12.590Z",
+      "lastError": "SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-1088d983723a306e",
@@ -16082,8 +16086,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-03T07:56:05.979Z",
+  "collectionCursorLocality": "domleschg",
+  "lastCollectionAt": "2026-12-03T07:56:12.590Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
