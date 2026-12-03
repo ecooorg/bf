@@ -241,7 +241,7 @@ test('archive cards expose supporting manual upload documents in the user interf
  const { readFile } = await import('node:fs/promises');
  const ui = await readFile(new URL('../src/ImmoGR.tsx', import.meta.url), 'utf8');
  const archive = await readFile(new URL('../server/immogr/locality-archive.ts', import.meta.url), 'utf8');
- assert.match(archive, /supportingDocuments: archive\.documents\.filter/);
+ assert.match(archive, /const supportingDocuments = documentIndex\.filter/);
  assert.match(ui, /card\.supportingDocuments\?\.length/);
  assert.match(ui, /immogr-manual-supporting-documents/);
  assert.match(ui, /Подтверждающие материалы из manual_uploads/);
