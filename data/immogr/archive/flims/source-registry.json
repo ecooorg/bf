@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T22:32:37.849Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b85685626c9e4f72",
+      "localityId": "flims",
+      "name": "Ferienwohnungen in Flims | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/flims/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:56:23.799Z",
+      "lastCheckedAt": "2026-12-03T07:56:23.799Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

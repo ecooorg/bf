@@ -15691,11 +15691,17 @@
       "title": "Ferienwohnungen in Flims | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/flims/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
+      "sourceType": "public_property_portal_seed",
+      "sourceId": "src-b85685626c9e4f72",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:56:23.799Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/flims/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:56:23.799Z"
     },
     {
       "recordId": "src-5658366036a095ae",
@@ -16090,8 +16096,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "flasch",
-  "lastCollectionAt": "2026-12-03T07:56:18.734Z",
+  "collectionCursorLocality": "flims",
+  "lastCollectionAt": "2026-12-03T07:56:23.799Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
