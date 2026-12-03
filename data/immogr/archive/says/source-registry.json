@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-02T20:53:07.617Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-97b3167ba1f1e897",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: Ensiferum - Winter Storm (Full Album)",
+      "canonicalUrl": "https://archive.org/details/ensiferum-winter-storm-full-album",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T07:28:08.330Z",
+      "lastCheckedAt": "2026-12-03T07:28:08.330Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
