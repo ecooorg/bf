@@ -606,11 +606,11 @@ export function parsePublicPropertySearchResults(html:string,queryUrl:string,loc
 }
 export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,localityId:string,knownUrls:string[]=[]):Lead[] {
  const seen=new Set(knownUrls);const leads:Lead[]=[];
- const anchors=[...String(html||'').matchAll(/<a\\b([^>]*)>([\\s\\S]*?)<\\/a>/gi)];
+ const anchors=[...String(html||'').matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)];
  for(const match of anchors){
   const attrs=String(match[1]||'');
-  if(!/class\\s*=\\s*["'][^"']*(?:result__a|result-link|search-result)[^"']*["']/i.test(attrs)&&!attrs.includes('data-result'))continue;
-  const href=attrs.match(/href\\s*=\\s*["']([^"']+)["']/i)?.[1];if(!href)continue;
+  if(!/class\s*=\s*["'][^"']*(?:result__a|result-link|search-result)[^"']*["']/i.test(attrs)&&!attrs.includes('data-result'))continue;
+  const href=attrs.match(/href\s*=\s*["']([^"']+)["']/i)?.[1];if(!href)continue;
   let target:URL;
   try{
    target=new URL(decodeArchiveHtmlAttribute(href),queryUrl);
