@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-03T07:59:34.836Z",
+  "updatedAt": "2026-12-03T09:10:30.642Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -242,7 +242,7 @@
     "documents": 3,
     "pages": 0,
     "entries": 0,
-    "propertyRecords": 8
+    "propertyRecords": 10
   },
   "completeness": {
     "assessedAt": null,
@@ -282,33 +282,33 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-03T07:59:34.836Z",
+    "lastProcessedAt": "2026-12-03T09:10:30.642Z",
     "documentsScanned": 3,
-    "extractedCandidates": 0,
-    "newCards": 0,
+    "extractedCandidates": 7,
+    "newCards": 2,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
-    "reviewRequired": 8,
+    "reviewRequired": 10,
     "documentExtraction": {
       "doc-034c2be59d9557ee": {
-        "parserVersion": 22,
+        "parserVersion": 23,
         "textSha256": "681cd7fa02e6a1300ed36278430ad772e99d3cc1e0c3fb7a9de179b40a7238b4",
         "candidateCount": 0,
-        "processedAt": "2026-12-03T07:52:23.679Z"
+        "processedAt": "2026-12-03T09:10:30.642Z"
       },
       "doc-379a8e71534d71d7": {
-        "parserVersion": 22,
+        "parserVersion": 23,
         "textSha256": "91659424b8b0bc25da4f7e1e5be3f2c02eeebfadc459408ae3a56e1debade607",
         "candidateCount": 6,
-        "processedAt": "2026-12-03T07:52:23.679Z"
+        "processedAt": "2026-12-03T09:10:30.642Z"
       },
       "doc-d75c6fa6ea9b9430": {
-        "parserVersion": 22,
+        "parserVersion": 23,
         "textSha256": "81e2672abc669685d58bb5b15812eb709d500691b108d97b3a0544c5f5b3acc9",
         "candidateCount": 4,
-        "processedAt": "2026-12-03T07:58:45.880Z"
+        "processedAt": "2026-12-03T09:10:30.642Z"
       }
     }
   },
@@ -391,7 +391,7 @@
     "2021": {
       "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
-      "propertyCandidates": 0
+      "propertyCandidates": 1
     },
     "2022": {
       "sourcePeriodClaims": 0,
