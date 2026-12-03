@@ -155,6 +155,18 @@
       "lastCheckedAt": "2026-12-03T09:59:10.870Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-04f93d182d0bfe72",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: The Controlled Demolition of the World Economy & Algorithmic Takeover - Chris Dorsey",
+      "canonicalUrl": "https://archive.org/details/youtube-L0jlPv5kILk",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T09:59:16.296Z",
+      "lastCheckedAt": "2026-12-03T09:59:16.296Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
