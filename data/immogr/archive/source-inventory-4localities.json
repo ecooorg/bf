@@ -16410,19 +16410,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-680a779aa6a0774b",
-      "sourceId": "src-680a779aa6a0774b",
-      "locality": "zizers",
-      "family": "rental_portals",
-      "title": "Arosa",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/arosa",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Zizers | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/zizers/"
-    },
-    {
       "recordId": "src-be8692db69cd13e5",
       "sourceId": "src-be8692db69cd13e5",
       "locality": "zizers",
@@ -17493,7 +17480,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "zizers",
-  "lastCollectionAt": "2026-12-03T13:34:38.775Z",
+  "lastCollectionAt": "2026-12-03T13:34:45.135Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
