@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 
 test('historic newspaper and archive document families are eligible for rental-card extraction',()=>{
@@ -205,6 +205,13 @@ test('archive links normalize HTML entities, remove fragments and infer locality
  assert.equal(inferArchiveLinkLocality(second.canonicalName+'.pdf','https://example.org/'+second.id,first.id),second.id);
 });
 
+test('rental portal detail pages expand before unrelated locality leads are exhausted',()=>{
+ const current={recordId:'portal',locality:'parpan',family:'rental_portals',title:'Ferienwohnungen in Parpan',url:'https://chalet.myswitzerland.com/ferienwohnung/parpan/',fullCaptureStatus:'captured_text'};
+ const pending={recordId:'other',locality:'parpan',family:'historical_accommodation_catalogues',title:'Historic archive lead',url:'https://example.org/archive.pdf',fullCaptureStatus:'pending'};
+ assert.equal(mayExpandArchiveQueue([current,pending],current),false);
+ assert.equal(shouldExpandArchiveChildren([current,pending],current),true);
+ assert.equal(shouldExpandArchiveChildren([current,pending],{...current,family:'historical_accommodation_catalogues'}),false);
+});
 test('archive link expansion stays on the approved source host and family',()=>{
  assert.equal(canExpandArchiveSourceFamily('historical_accommodation_catalogues'),true);
  assert.equal(canExpandArchiveSourceFamily('owner_websites'),true);
