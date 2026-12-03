@@ -87,12 +87,11 @@ test('rental archive area parser ignores CHF per-square-metre tariffs and keeps 
  const doc={documentId:'bonaduz-area-regression',sourceId:'bonaduz-area-regression',localityId:'bonaduz',sourceFamily:'rental_portals',
   title:'Wohnung mieten in Bonaduz (7402) - Angebote',url:'https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung'};
  const text=[
-  'Wohnung mieten in Bonaduz (7402)',
-  '1.5 Zimmer — Wohnung Dorfstrasse 34, 7402 Bonaduz',
   'CHF 264 m² / Jahr',
-  '1.5 Zimmer • 31 m² • Wohnung — Dorfstrasse 34, 7402 Bonaduz',
+  '1.5 Zimmer • 31 m² • Wohnung',
+  'Dorfstrasse 34, 7402 Bonaduz',
   "CHF 1'140"
- ].join('\\n');
+ ].join(String.fromCharCode(10));
  const candidates=extractArchivedRentalCandidates(doc,locality,text,'2026-12-03T00:00:00.000Z');
  assert.equal(candidates.length,1);
  assert.equal(candidates[0].areaSqm,31);
@@ -103,6 +102,7 @@ test('rental archive area parser ignores CHF per-square-metre tariffs and keeps 
  }]);
  assert.equal(corrected[0].areaSqm,31);
 });
+
 test('unknown room-count metadata does not misclassify an entire residential unit as a hotel room',()=>{
  const locality=ARCHIVE_LOCALITIES.find(item=>item.id==='chur');
  const doc={documentId:'unknown-unit-type',sourceId:'unknown-unit-type',localityId:'chur',sourceFamily:'historical_accommodation_catalogues',title:'Unterkunftsverzeichnis Chur 2015',url:'https://example.org/chur-directory',publishedAt:'2015-01-01'};
@@ -1044,7 +1044,7 @@ test('locality rental discovery seeds Switzerland Tourism and Flims official cat
  assert.match(collector,/deterministic_switzerland_tourism_locality_catalogue/);
  assert.match(collector,/chalet\.myswitzerland\.com\/ferienwohnung\/'\+locality\.id/);
  assert.match(collector,/shop\.flimslaax\.com\/FlimsLaax\/ukv\?lang=de/);
- assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 24/);
+ assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 25/);
 });
 
 
