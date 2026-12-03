@@ -35,7 +35,7 @@ test('does not merge separate apartments at the same building address',()=>{
 test('filters non-residential objects',()=>{
  const rows=canonicalizeResidentialProperties([
   property('flat'),
-  property('inferred',{unitType:'unknown',displayName:'Wohnung Bahnhofstrasse 2'}),
+  property('inferred',{unitType:'unknown',displayName:'Wohnung Bahnhofstrasse 2',address:'Bahnhofstrasse 2, 7206 Igis'}),
   property('lift',{displayName:'Liftzugang zum Studio',unitType:'other',address:null,rooms:null,areaSqm:392}),
   property('hotel',{displayName:'Hotelzimmer mit Balkon',unitType:'other',address:null})
  ]);
