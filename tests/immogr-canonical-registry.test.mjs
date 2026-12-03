@@ -4,6 +4,7 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
+import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 
 const property = (id, overrides = {}) => ({
   propertyId:id, localityId:'igis', displayName:'4.5 Zimmer Wohnung Stationsstrasse 12',
@@ -66,6 +67,19 @@ test('filters non-residential objects',()=>{
  assert.equal(rows.find(x=>x.propertyId==='inferred').unitType,'apartment');
 });
 
+test('recovers all residential cards from the committed 401-card backup', async () => {
+ const markdown = await readFile(new URL('../data/PROPERTY_CARDS_ARCHIVE_401.md', import.meta.url), 'utf8');
+ const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
+ const result = propertyCardsArchiveMarkdownToResidentialProperties(markdown, localityNames);
+ assert.equal(result.totalCards, 401);
+ assert.equal(result.properties.length, 398);
+ assert.equal(result.excluded.length, 3);
+ assert.equal(result.excluded.filter(item => item.reason === 'non_residential_or_not_an_independent_dwelling').length, 1);
+ assert.equal(result.excluded.filter(item => item.reason === 'unit_type_unidentified_preserved_in_original_backup').length, 2);
+ assert.equal(new Set(result.properties.map(item => item.propertyId)).size, 398);
+ assert.ok(result.properties.some(item => item.displayName === 'Montana' && item.contacts.some(contact => contact.value.includes('+41 55 243 13 55'))));
+ assert.ok(result.properties.some(item => item.displayName === 'Montana' && item.contacts.some(contact => contact.value.includes('+41 71 411 74 89'))));
+});
 test('restores backup cards without collapsing separate units sharing a catalogue URL',()=>{
  const markdown = [
   '# ImmoGR property cards',
