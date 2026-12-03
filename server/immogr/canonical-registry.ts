@@ -244,16 +244,16 @@ export function propertyCardsArchiveMarkdownToResidentialProperties(markdown: st
       : /historic_public_listing/i.test(contactText) ? 'historical_public_contact'
       : 'public_contact_role_unverified';
     const contacts: Contact[] = [];
-    const emails = contactText.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/gi) || [];
+    const emails = contactText.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi) || [];
     for (const value of emails) contacts.push({
       type: 'email', value, role: contactRole, directness: contactDirectness,
       source: { url: contactSourceUrl || null, title: sourceTitle },
       confidence: 'unassessed', reviewStatus: 'requires_confirmation'
     });
     // Swiss and nearby international formats, including +41 (0)xx and +49 numbers.
-    const phones = contactText.match(/(?:\\+|00)\\s*\\d{1,3}\\s*(?:\\(0\\)\\s*)?\\d[\\d\\s()./-]{5,}\\d|(?<!\\d)0\\d{1,3}[\\d\\s()./-]{5,}\\d/g) || [];
+    const phones = contactText.match(/(?:\+|00)\s*\d{1,3}\s*(?:\(0\)\s*)?\d[\d\s()./-]{5,}\d|(?<!\d)0\d{1,3}[\d\s()./-]{5,}\d/g) || [];
     for (const value of phones) contacts.push({
-      type: 'phone', value: value.replace(/\\s+/g, ' ').trim().replace(/[.,;:]+$/, ''), role: contactRole, directness: contactDirectness,
+      type: 'phone', value: value.replace(/\s+/g, ' ').trim().replace(/[.,;:]+$/, ''), role: contactRole, directness: contactDirectness,
       source: { url: contactSourceUrl || null, title: sourceTitle },
       confidence: 'unassessed', reviewStatus: 'requires_confirmation'
     });

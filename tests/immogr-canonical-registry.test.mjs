@@ -110,7 +110,7 @@ test('recovers +41 (0) and international phone formats and keeps manager contact
   '- **Other parties:** Steinbach Verwaltung AG — property manager',
   '- **Description:** Historical residential listing.',
   '- **Sources:** [Property archive](https://example.test/steinbachhaus)'
- ].join('\\n');
+ ].join('\n');
  const result=propertyCardsArchiveMarkdownToResidentialProperties(markdown,new Map([['tschiertschen','Tschiertschen']]));
  assert.equal(result.properties.length,1);
  const row=result.properties[0];
