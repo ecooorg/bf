@@ -167,6 +167,18 @@
       "lastCheckedAt": "2026-12-03T09:59:16.296Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5bb5014030cf389b",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: Telebasel And SRF 1 Swiss Television Channel Tamara Wernli – TV Superhuman Miroslaw Magola",
+      "canonicalUrl": "https://archive.org/details/TelebaselAndSRF1SwissTelevisionChannelTamaraWernli-TVSuperhumanMiroslawMagola",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T09:59:25.746Z",
+      "lastCheckedAt": "2026-12-03T09:59:25.746Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
