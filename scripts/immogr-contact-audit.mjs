@@ -36,7 +36,7 @@ export function auditPropertyContactCoverage(localityId, properties, documents) 
     const hasPhone = contacts.some(item => /phone|telephone/i.test(String(item.type)));
     const hasEmail = contacts.some(item => String(item.type).toLowerCase() === 'email');
     if (hasName && hasPostal && hasPhone && hasEmail) continue;
-    const context = cardContext(property, documents || []);
+    const context = cardContext(property, documents || []).replace(/\\bfooter\\b[\\s\\S]*$/i, '');
     const missing = [];
     const emails = [...context.matchAll(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi)].map(m=>m[0].toLowerCase());
     const phones = [...context.matchAll(/(?:\+41\s*(?:\(0\)\s*)?\d{2}\s*\d{3}\s*\d{2}\s*\d{2}|0\d{2}\s*\d{3}\s*\d{2}\s*\d{2})/g)].map(m=>m[0].replace(/\s+/g,' ').trim());
