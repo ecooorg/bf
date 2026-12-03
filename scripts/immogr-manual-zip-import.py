@@ -287,18 +287,31 @@ def main():
         cards=[json.loads(x) for x in propfile.read_text(encoding="utf-8").splitlines() if x.strip()]
         records=[x for x in rows if x.get("recordType")=="official_gwr_public_register"]
         for card in cards:
-            address=card.get("address") or ""
-            if isinstance(address, dict):
-                address=" ".join(str(address.get(k) or "") for k in ("street","houseNumber","postcode","locality"))
-            if not address: continue
-            cn=norm(address)
-            candidates=[]
+            address_value=card.get("address") or ""
+            card_postcode=None
+            if isinstance(address_value, dict):
+                address_text=" ".join(str(address_value.get(k) or "") for k in ("street","houseNumber","postcode","locality"))
+                card_postcode=norm(address_value.get("postcode")) or None
+            else:
+                address_text=str(address_value)
+                postcode_match=re.search(r"(?<!\\d)(\\d{4})(?!\\d)", address_text)
+                card_postcode=norm(postcode_match.group(1)) if postcode_match else None
+            if not address_text: continue
+            address_words=" "+phrase(address_text)+" "
             for rec in records:
                 a=rec.get("address") or {}
-                key=norm(" ".join(str(a.get(k) or "") for k in ("street","houseNumber","postcode","locality")))
-                # Require all four address components in both source and card string.
-                components=[norm(a.get(k)) for k in ("street","houseNumber","postcode","locality")]
-                if all(components) and all(c in cn for c in components): candidates.append(rec)
+                street=phrase(a.get("street"))
+                house_number=phrase(a.get("houseNumber"))
+                source_postcode=norm(a.get("postcode"))
+                source_locality=phrase(a.get("locality"))
+                # Address strings in existing cards often omit PLZ; street + exact house number
+                # + locality-folder identity is sufficient, with PLZ enforced when supplied.
+                if not street or not house_number: continue
+                if " "+street+" " not in address_words or " "+house_number+" " not in address_words: continue
+                if card_postcode and source_postcode != card_postcode: continue
+                if rec.get("localityId") != lid: continue
+                if source_locality and source_locality not in address_words and card.get("localityId") != lid: continue
+                candidates.append(rec)
             # Multiple dwellings may share one entrance address. Match the unique EGID/EGAID
             # building entrance, but copy room/area values only when exactly one dwelling exists.
             by_entrance={}
