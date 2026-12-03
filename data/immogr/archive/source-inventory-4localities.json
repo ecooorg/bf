@@ -16208,11 +16208,15 @@
       "title": "7 Wohnung mieten in Cazis - comparis.ch",
       "url": "https://www.comparis.ch/immobilien/marktplatz/cazis/wohnung/mieten",
       "period": "Current rental/accommodation listing result for cazis; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Cazis%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T08:05:51.995Z",
+      "lastError": "SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-4ffc2908a10df631",
@@ -16352,8 +16356,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-03T08:05:47.299Z",
+  "collectionCursorLocality": "cazis",
+  "lastCollectionAt": "2026-12-03T08:05:51.995Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
