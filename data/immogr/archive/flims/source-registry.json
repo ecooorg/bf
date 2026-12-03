@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-03T11:53:14.142Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d8cbe7345f865e03",
+      "localityId": "flims",
+      "name": "Crans-Montana",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/crans-montana",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:20.193Z",
+      "lastCheckedAt": "2026-12-03T11:53:20.193Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
