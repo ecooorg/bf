@@ -906,3 +906,21 @@ test('real Swiss rental portal captures produce separate locality-scoped cards f
  assert.ok(candidates.some(item=>String(item.displayName).includes('Galbutz 13')));
  for(const item of candidates)assert.equal(isValidCurrentTourismPropertyRecord(item,'trimmis'),true);
 });
+
+
+test('regional Flims-Laax rental catalogue does not assign Laax listings to Flims',()=>{
+ const doc={documentId:'regional-flims-laax',sourceId:'regional-flims-laax',localityId:'flims',sourceFamily:'rental_portals',title:'Flims Laax Falera — offizielles Unterkunftsverzeichnis',url:'https://shop.flimslaax.com/FlimsLaax/ukv?lang=de'};
+ const text=[
+  'Laax Dorf',
+  '3 Zimmer • Wohnung',
+  'Via Principala 12, 7031 Laax',
+  'CHF 1\\'800',
+  'Flims',
+  '4.5 Zimmer • Wohnung',
+  'Via Nova 22, 7017 Flims',
+  'CHF 2\\'500'
+ ].join('\n');
+ const candidates=extractArchivedRentalCandidates(doc,{id:'flims',name:'Flims'},text,'2026-12-03T00:00:00.000Z');
+ assert.equal(candidates.length,1);
+ assert.match(candidates[0].displayName,/7017 Flims/);
+});
