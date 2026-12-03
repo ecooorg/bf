@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-03T19:11:07.446Z",
+  "generatedAt": "2026-12-03T19:39:01.614Z",
   "localities": 45,
   "stagedPropertyRecords": 42,
   "legacyCardsRead": 28,
@@ -30,7 +30,7 @@
   ],
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 549,
+  "canonicalResidentialUnits": 545,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
   "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
   "contactPolicy": "union of unique public contacts, preserving role, source and review status",
@@ -58,12 +58,12 @@
     "domat-ems": 41,
     "felsberg": 9,
     "flasch": 16,
-    "flims": 51,
+    "flims": 50,
     "grusch": 4,
     "haldenstein": 4,
     "igis": 5,
     "jenins": 12,
-    "laax": 36,
+    "laax": 33,
     "landquart": 15,
     "lenzerheide": 35,
     "maienfeld": 9,
@@ -115,5 +115,70 @@
         "supplied-20261203-b2-003"
       ]
     }
-  ]
+  ],
+  "remediationBackupPath": "data/immogr/backups/properties-2026-12-03-pre-remediation-549.jsonl",
+  "remediationBackupCommit": "a647c30e1a48727d269dabce2807b7f03341f793",
+  "excludedPropertiesPath": "data/immogr/registry/excluded-properties.jsonl",
+  "remediationExclusions": [
+    {
+      "propertyId": "backup-c55a7e6ec923084b96",
+      "localityId": "flims",
+      "displayName": "Hapimag Resort Flims",
+      "reason": "Complex-level resort record; no independently identified apartment or dwelling unit."
+    },
+    {
+      "propertyId": "backup-3cea4088a8c7c5ed0b",
+      "localityId": "laax",
+      "displayName": "Alp Resort Ski In/Ski Out",
+      "reason": "Complex-level resort record; no independently identified apartment or dwelling unit."
+    },
+    {
+      "propertyId": "backup-926dc298a2312546d0",
+      "localityId": "laax",
+      "displayName": "Curnera I/6",
+      "reason": "GWR classifies the building as non-residential collective accommodation; no dwelling-level identity is evidenced."
+    },
+    {
+      "propertyId": "backup-24e3da6c7cfdd500d5",
+      "localityId": "laax",
+      "displayName": "Peaks Place",
+      "reason": "GWR classifies the building as a hotel; the card identifies the complex, not an independent dwelling."
+    }
+  ],
+  "remediationExclusionCount": 4,
+  "fieldRemediation": {
+    "addressPrefixesNormalized": 40,
+    "priceValuesRemovedFromAddress": 2,
+    "buildingAreaValuesClearedAsNonDwellingArea": 25,
+    "sourceBackedFieldMismatchesCorrected": 8,
+    "exactCardFieldMatchGroups": 16,
+    "exactCardFieldMatchRecords": 32,
+    "duplicateGroupsClaimedByPriorAudit": 18,
+    "duplicateGroupsMerged": 0,
+    "duplicateMergeReason": "No qualifying unique listing-detail URL, GWR dwelling EWID, or address plus explicit unit identifier was established for the field-matched groups."
+  },
+  "contactAudit": {
+    "auditedAt": "2026-12-03T19:39:01.614Z",
+    "newCandidates": 96,
+    "localitiesChecked": 15,
+    "archivedDocumentsInspected": 420,
+    "candidateSourceDocumentIdsMatched": 0,
+    "candidatesWithAnyContact": 1,
+    "candidatesWithoutContact": 95,
+    "candidatesWithPhone": 1,
+    "candidatesWithEmail": 0,
+    "candidatesWithNamedRole": 0,
+    "confirmedOwners": 0,
+    "additionalContactPointsAdded": 0,
+    "existingPublicContact": {
+      "propertyId": "supplied-20261203-b1-029",
+      "displayName": "Ferienwohnung La Scala",
+      "type": "phone",
+      "value": "+41 78 636 02 63",
+      "sourceUrl": "https://bnb.ch/bb-la-scala-3095/",
+      "role": "public_contact_role_unverified",
+      "reviewStatus": "requires_confirmation"
+    },
+    "result": "No additional contact details were present in matching archived source documents; the existing La Scala phone contact was preserved."
+  }
 }
