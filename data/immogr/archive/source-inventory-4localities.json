@@ -17324,19 +17324,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
     },
     {
-      "recordId": "src-14e7605d43d998ca",
-      "sourceId": "src-14e7605d43d998ca",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Bern Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/bern-region",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
       "recordId": "src-448b8d71dfdf022d",
       "sourceId": "src-448b8d71dfdf022d",
       "locality": "rodels",
@@ -17480,7 +17467,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "rodels",
-  "lastCollectionAt": "2026-12-03T12:25:27.319Z",
+  "lastCollectionAt": "2026-12-03T12:25:36.624Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
