@@ -31,10 +31,10 @@ test('ImmoGR button searches only the checked-in locality archives', async () =>
   const allDocuments = archives.flatMap(row => row.documents);
 
   assert.ok(ui.includes("fetch('/api/immogr/search'"));
-  assert.ok(ui.includes('Выбрать населённый пункт'));
-  assert.ok(ui.includes('Новый поиск'));
+  assert.ok(ui.includes('Select a locality'));
+  assert.ok(ui.includes('New search'));
   assert.ok(ui.includes('immogr-candidate-cards'));
-  for (const label of ['Адрес:', 'Владелец:', 'Контакты:', 'Характеристики:', 'Цена / тариф:', 'Источники:']) assert.ok(ui.includes(label));
+  for (const label of ['Property address:', 'Owner / landlord:', 'Public contact details:', 'Property type and characteristics:', 'Price / rate:', 'Sources:']) assert.ok(ui.includes(label));
   assert.ok(ui.includes('#0b5394'));
   assert.ok(ui.includes('#cc0000'));
   assert.ok(ui.includes('card.address'));
