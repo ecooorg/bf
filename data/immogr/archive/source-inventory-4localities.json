@@ -14844,6 +14844,45 @@
       "lastAttemptAt": "2026-12-03T07:19:20.628Z",
       "lastError": "SOURCE_HTTP_403",
       "failureClass": "access_restricted_or_not_found"
+    },
+    {
+      "recordId": "src-92672b761a5d76e6",
+      "locality": "lenzerheide",
+      "family": "rental_portals",
+      "title": "Ferienwohnungen in Lenzerheide - Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/",
+      "period": "Current rental/accommodation listing result for lenzerheide; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Lenzerheide%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-a63e6cd2c7e7fe9d",
+      "locality": "malans",
+      "family": "rental_portals",
+      "title": "13 Wohnung mieten in Malans GR, 7208 (Malans GR), 7214 ... - Homegate",
+      "url": "https://www.homegate.ch/mieten/wohnung/ort-malans-gr/trefferliste?loc=geo-zipcode-7208%2Cgeo-zipcode-7214%2Cgeo-city-bad-ragaz",
+      "period": "Current rental/accommodation listing result for malans; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Malans%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
+    },
+    {
+      "recordId": "src-0f0d1d7a8725c84e",
+      "locality": "malans",
+      "family": "rental_portals",
+      "title": "Wohnung mieten in Malans GR (7208) - 5 Angebote - RealAdvisor",
+      "url": "https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung",
+      "period": "Current rental/accommodation listing result for malans; verify the exact unit from captured page text.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://html.duckduckgo.com/html/?q=Malans%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
+      "sourceType": "public_property_portal_search_result"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -15902,26 +15941,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:45:06.215Z",
-      "leadsAdded": 21,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:21:41.383Z",
+      "leadsAdded": 22,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:05:41.327Z"
@@ -15938,26 +15973,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:52:39.134Z",
+      "lastProbedAt": "2026-12-03T07:21:41.383Z",
       "leadsAdded": 30,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "no_results"
       },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "probed_no_candidates",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:12:42.817Z"
@@ -15974,26 +16005,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:55:58.742Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProbedAt": "2026-12-03T07:21:41.383Z",
+      "leadsAdded": 26,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_local_matches",
+        "public_property_search": "leads_added"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:16:18.068Z"
@@ -16010,26 +16037,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T22:59:18.169Z",
+      "lastProbedAt": "2026-12-03T07:21:41.383Z",
       "leadsAdded": 20,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "no_results"
       },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "probed_no_candidates",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:19:21.352Z"
@@ -16046,26 +16069,22 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-02T23:02:47.498Z",
+      "lastProbedAt": "2026-12-03T07:21:41.383Z",
       "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
-        "e_periodica": "leads_added",
-        "swisscollections": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "openalex": "http_429"
+        "openalex": "no_results",
+        "public_property_search": "no_results"
       },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_429"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "lastStatus": "probed_no_candidates",
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-02T20:22:26.251Z"
@@ -16431,7 +16450,7 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "laax",
-  "lastDiscoveryAt": "2026-12-03T07:18:46.414Z",
+  "discoveryCursorLocality": "parpan",
+  "lastDiscoveryAt": "2026-12-03T07:21:41.383Z",
   "propertyProcessingCursorLocality": "malans"
 }

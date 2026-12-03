@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:20:47.121Z",
+  "generatedAt": "2026-12-03T07:21:41.383Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4845,8 +4845,8 @@
     },
     "lenzerheide": {
       "queue": {
-        "total": 6,
-        "pending": 0,
+        "total": 7,
+        "pending": 1,
         "captured": 5,
         "metadata_only": 0,
         "manual_review": 1,
@@ -4871,6 +4871,15 @@
           "error": 0,
           "other": 0,
           "total": 5
+        },
+        "rental_portals": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
         }
       },
       "documents": 5,
@@ -5145,8 +5154,8 @@
     },
     "malans": {
       "queue": {
-        "total": 6,
-        "pending": 0,
+        "total": 8,
+        "pending": 2,
         "captured": 5,
         "metadata_only": 0,
         "manual_review": 1,
@@ -5180,6 +5189,15 @@
           "error": 0,
           "other": 0,
           "total": 4
+        },
+        "rental_portals": {
+          "pending": 2,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 2
         }
       },
       "documents": 5,
