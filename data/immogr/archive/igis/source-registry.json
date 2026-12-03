@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-02T16:54:14.274Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-79f51d3d5047f0c5",
+      "localityId": "igis",
+      "name": "Ferienwohnungen in Igis | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/igis/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:49:15.398Z",
+      "lastCheckedAt": "2026-12-03T07:49:15.398Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
