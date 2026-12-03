@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:37:22.342Z",
+  "generatedAt": "2026-12-03T07:37:29.373Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1405,8 +1405,8 @@
     "domat-ems": {
       "queue": {
         "total": 14,
-        "pending": 1,
-        "captured": 10,
+        "pending": 0,
+        "captured": 11,
         "metadata_only": 0,
         "manual_review": 3,
         "error": 0,
@@ -1450,8 +1450,8 @@
           "total": 5
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 0,
+          "pending": 0,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -1459,7 +1459,7 @@
           "total": 1
         }
       },
-      "documents": 11,
+      "documents": 12,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {

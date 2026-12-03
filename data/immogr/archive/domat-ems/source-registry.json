@@ -131,6 +131,18 @@
       "lastCheckedAt": "2026-12-03T06:56:05.623Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-94a6ab1796c946e1",
+      "localityId": "domat-ems",
+      "name": "Wohnung mieten in Domat/Ems (7013) - 18 Angebote - RealAdvisor",
+      "canonicalUrl": "https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung",
+      "canonicalDomain": "realadvisor.ch",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:37:29.373Z",
+      "lastCheckedAt": "2026-12-03T07:37:29.373Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
