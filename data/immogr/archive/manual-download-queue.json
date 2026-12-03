@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T10:59:16.434Z",
-  "totalManualReview": 96,
+  "generatedAt": "2026-12-03T10:59:20.709Z",
+  "totalManualReview": 94,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 43,
-  "manualActionRequiredCandidates": 4,
+  "manualActionRequiredCandidates": 2,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1018,32 +1018,6 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
-      "originalAlreadyArchived": false
-    },
-    {
-      "locality": "says",
-      "title": "Fiesch",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/fiesch",
-      "sourceFamily": "rental_portals",
-      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-03T10:22:32.463Z",
-      "manualDownloadRequired": false,
-      "manualAccessCheckRequired": false,
-      "manualActionRequired": true,
-      "originalAlreadyArchived": false
-    },
-    {
-      "locality": "says",
-      "title": "Nendaz",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/nendaz",
-      "sourceFamily": "rental_portals",
-      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-03T10:22:08.992Z",
-      "manualDownloadRequired": false,
-      "manualAccessCheckRequired": false,
-      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
