@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Third-pass ImmoGR contact enrichment from property-specific evidence and verified agency contacts."""
+"""Third-pass ImmoGR contact enrichment v1.1 from property-specific evidence and verified agency contacts."""
 from __future__ import annotations
 import json, re, unicodedata
 from pathlib import Path
