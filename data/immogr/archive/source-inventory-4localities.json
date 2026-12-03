@@ -17491,19 +17491,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
-      "recordId": "src-eaa279ab4eecc23b",
-      "sourceId": "src-eaa279ab4eecc23b",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Parkplatz",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_parkplatz=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -17532,7 +17519,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-03T12:27:24.044Z",
+  "lastCollectionAt": "2026-12-03T12:27:29.312Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
