@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T08:05:43.669Z",
+  "generatedAt": "2026-12-03T08:05:47.299Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5247,8 +5247,8 @@
     },
     "maienfeld": {
       "queue": {
-        "total": 11,
-        "pending": 3,
+        "total": 10,
+        "pending": 2,
         "captured": 7,
         "metadata_only": 0,
         "manual_review": 1,
@@ -5284,13 +5284,13 @@
           "total": 4
         },
         "internet_archive_discovery": {
-          "pending": 3,
+          "pending": 2,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 4
+          "total": 3
         },
         "rental_portals": {
           "pending": 0,
