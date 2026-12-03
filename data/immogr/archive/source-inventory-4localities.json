@@ -16497,19 +16497,6 @@
       "capturedAt": "2026-12-03T09:59:52.592Z"
     },
     {
-      "recordId": "src-0b25db8257038b0d",
-      "sourceId": "src-0b25db8257038b0d",
-      "locality": "bonaduz",
-      "family": "rental_portals",
-      "title": "Les Collons Thyon",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/les-collons-thyon",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Bonaduz | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/bonaduz/"
-    },
-    {
       "recordId": "src-a4b4cc079c7f4e8d",
       "sourceId": "src-a4b4cc079c7f4e8d",
       "locality": "igis",
@@ -16860,8 +16847,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T10:01:03.234Z",
+  "collectionCursorLocality": "bonaduz",
+  "lastCollectionAt": "2026-12-03T10:01:46.326Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
