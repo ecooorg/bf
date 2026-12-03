@@ -203,6 +203,18 @@
       "lastCheckedAt": "2026-12-03T11:53:53.384Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c986314bc3df1fed",
+      "localityId": "flims",
+      "name": "Adelboden",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/adelboden",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:58.423Z",
+      "lastCheckedAt": "2026-12-03T11:53:58.423Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
