@@ -5390,3 +5390,1431 @@
 - **Map reference:** None recorded
 - **Updated:** 2026-12-03T11:51:48.250Z
 - **Sources:** Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 4.5 Zimmer — Wohnung Montalinstrass 31, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 4.5 Zimmer • 100 m² • Wohnung — Montalinstrass 31, 7203 Trimmis — Heller offener Wohnbereich — Moderne Küche mit Insel — Ruhige Wohnlage — CHF 2&#x27;250 — CHF 270 m² / Jahr — homegate.ch — Wohnung mieten; Wohnung mieten in Trimmis - 4 Angebote — https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung — 4.5 Zimmer · 100 m² — Wohnung Montalinstrass 31, 7203 Trimmis — Wohnung mieten in Trimmis - 4 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 1 Dez. 2026 — 4.5 Zimmer • 100 m² • Wohnung — Montalinstrass 31, 7203 Trimmis — Heller offener Wohnbereich — Moderne Küche mit Insel — Ruhige Wohnlage — CHF 2&#x27;250 — CHF 270 m² / Jahr — homegate.ch — Wohnung mieten
+
+## Abitaziun Patgific - Ferienwohnung im Casa Hirundella
+- **Locality:** trin
+- **Property ID:** rental-b843559052d0a98da4
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Trin \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/trin/ — Abitaziun Patgific - Ferienwohnung im Casa Hirundella — Ferienwohnungen in Trin \| Schweiz Tourismus — Mehr erfahren über: Caflisch Jacob und Erika — Abitaziun Patgific - Ferienwohnung im Casa Hirundella — Trin Mulin — 1 Woche — ab CHF 1002.– — Mehr erfahren über: Abitaziun Patgific - Ferienwohnung im Casa Hirundella — Casa Hirundella — Trin Mulin
+
+## Caflisch Jacob und Erika
+- **Locality:** trin
+- **Property ID:** rental-39d856b0ccba0499ce
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Trin \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/trin/ — Caflisch Jacob und Erika — Ferienwohnungen in Trin \| Schweiz Tourismus — Mehr erfahren über: Panorama da muntognas — Caflisch Jacob und Erika — Trin Mulin — 1 Woche — ab CHF 2187.– — Mehr erfahren über: Caflisch Jacob und Erika — Abitaziun Patgific - Ferienwohnung im Casa Hirundella — Trin Mulin
+
+## Casa Hirundella
+- **Locality:** trin
+- **Property ID:** rental-17e04dc60873287696
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Trin \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/trin/ — Casa Hirundella — Ferienwohnungen in Trin \| Schweiz Tourismus — Mehr erfahren über: Abitaziun Patgific - Ferienwohnung im Casa Hirundella — Casa Hirundella — Trin Mulin — 1 Woche — ab CHF 1067.– — Mehr erfahren über: Casa Hirundella — Anzeige — Transport & Aufenthalt
+
+## Panorama da muntognas
+- **Locality:** trin
+- **Property ID:** rental-4ea413b8bda2ee5d01
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Trin \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/trin/ — Panorama da muntognas — Ferienwohnungen in Trin \| Schweiz Tourismus — Liste Schliessen Karte — 4 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Trin — Tag trin löschen — Panorama da muntognas — Trin — 1 Woche — ab CHF 673.– — Mehr erfahren über: Panorama da muntognas — Caflisch Jacob und Erika — Trin Mulin
+
+## Aegerta
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-001
+- **Type:** house
+- **Address:** Aegerta 18, 7064 Tschiertschen
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** cross_checked_historical_current
+- **Aliases:** Elfrieda Stucki
+- **Roles:** Elfrieda Stucki — historical catalogue contact/proprietor label; legal ownership unverified — medium; Elfrieda Stucki — current tourism-directory host/contact; legal ownership unverified — high — Aegerta 18, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 79 398 53 72 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** E5
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Aegerta — Elfrieda Stucki; map E5; contact address null; telephone none visible; type unknown; rooms unknown; area unknown m²; beds unknown.; Ferienhaus Aegerta — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012687681318 — Current public listing: Ferienhaus Aegerta; Aegerta 18, 7064 Tschiertschen; contact Elfrieda Stucki; phone +41 79 398 53 72.
+
+## Bächli
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-002
+- **Type:** apartment
+- **Address:** Bächli 58, 7064 Tschiertschen
+- **Rooms:** 4
+- **Area:** 120 m²
+- **Status:** cross_checked_historical_current
+- **Aliases:** Simon Held-Fili
+- **Roles:** Simon Held-Fili — historical catalogue contact/proprietor label; legal ownership unverified — medium — Bächli 58, 7064 Tschiertschen; Rosa Held — current tourism-directory host/contact; legal ownership unverified — high — Bächli 58, 7064 Tschiertschen; Simon Held-Fili — Historical catalogue contact; legal ownership unverified — medium — Bächli 58, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 81 373 12 56 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** E6
+- **Updated:** 2026-12-03T09:13:10.390Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Bächli — Simon Held-Fili; map E6; contact address Bächli 58, 7064 Tschiertschen; telephone +41 81 373 12 56; type apartment; rooms 4; area 120 m²; beds 6 (column ambiguous).; Ferienwohnung Held — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060 — Current public listing: Ferienwohnung Held; Bächli 58, 7064 Tschiertschen; contact Rosa Held; phone +41 81 373 12 56.
+
+## Bächlistall
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-003
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 3
+- **Area:** 65 m²
+- **Status:** needs_review
+- **Aliases:** Anna Willi
+- **Roles:** Anna Willi — historical catalogue contact/proprietor label; legal ownership unverified — medium — Dorfladen, 7064 Tschiertschen; Anna Willi — Historical catalogue contact; legal ownership unverified — medium — Dorfladen, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 81 373 11 06 — historical brochure contact (current status unverified)
+- **Map reference:** E5
+- **Updated:** 2026-12-03T09:13:10.390Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Bächlistall — Anna Willi; map E5; contact address Dorfladen, 7064 Tschiertschen; telephone +41 81 373 11 06; type apartment; rooms 3; area 65 m²; beds 4 (column ambiguous).
+
+## Bazar
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-004
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** 77 m²
+- **Status:** needs_review
+- **Aliases:** Kathrin & Silvio Brüesch
+- **Roles:** Kathrin & Silvio Brüesch — historical catalogue contact/proprietor label; legal ownership unverified — medium — Bächli 34, 7064 Tschiertschen; Historical catalogue contact; legal ownership unverified — medium — Bächli 34, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 81 356 10 36 — historical brochure contact (current status unverified)
+- **Map reference:** E6
+- **Updated:** 2026-12-03T09:13:10.390Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Bazar — Kathrin & Silvio Brüesch; map E6; contact address Bächli 34, 7064 Tschiertschen; telephone +41 81 356 10 36; type apartment; rooms 4.5; area 77 m²; beds 5 (column ambiguous).
+
+## Calanda
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-005
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 3
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** Fam. Bergmann-Beck
+- **Roles:** Fam. Bergmann-Beck — historical catalogue contact/proprietor label; legal ownership unverified — medium — Sonnenweg 8, 8383 Elgg
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 52 364 10 96 — historical brochure contact (current status unverified)
+- **Map reference:** H14
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Calanda — Fam. Bergmann-Beck; map H14; contact address Sonnenweg 8, 8383 Elgg; telephone +41 52 364 10 96; type apartment; rooms 3; area unknown m²; beds 4–5 (OCR sequence).
+
+## Chalet Högger
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-006
+- **Type:** house
+- **Address:** Runcs 55g, 7064 Tschiertschen
+- **Rooms:** 4.5
+- **Area:** 100 m²
+- **Status:** cross_checked_historical_current
+- **Aliases:** Franziska und Roland Högger
+- **Roles:** Franziska und Roland Högger — historical catalogue contact/proprietor label; legal ownership unverified — medium — Bachtelstrasse 19, 8640 Rapperswil; Roland Högger — current tourism-directory host/contact; legal ownership unverified — high — Runcs 55g, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 55 211 91 21 — historical brochure contact (current status unverified); phone — +41 79 400 49 75 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** D8
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Chalet Högger — Franziska und Roland Högger; map D8; contact address Bachtelstrasse 19, 8640 Rapperswil; telephone +41 55 211 91 21, +41 79 400 49 75; type house; rooms 4.5; area 100 m²; beds 2–6.; Chalet Högger — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012490008760 — Current public listing: Chalet Högger; Runcs 55g, 7064 Tschiertschen; contact Roland Högger; phone +41 79 400 49 75.
+
+## Christoffel
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-027
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** Georg Christoffel
+- **Roles:** Georg Christoffel — historical catalogue contact/proprietor label; legal ownership unverified — medium — Aspermonstrasse 6, 7000 Chur
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 81 353 40 66 — historical brochure contact (current status unverified); phone — +41 81 373 11 72 — historical brochure contact (current status unverified)
+- **Map reference:** E6
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Christoffel — Georg Christoffel; map E6; contact address Aspermonstrasse 6, 7000 Chur; telephone +41 81 353 40 66, +41 81 373 11 72; type apartment; rooms 4; area unknown m²; beds unknown.
+
+## Clüsbuel
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-007
+- **Type:** house
+- **Address:** Clüsstrasse 26, 7064 Tschiertschen
+- **Rooms:** 3.5
+- **Area:** 40 m²
+- **Status:** cross_checked_historical_current
+- **Aliases:** Ruth und Jürg Zinsli
+- **Roles:** Ruth und Jürg Zinsli — historical catalogue contact/proprietor label; legal ownership unverified — medium — Austrasse 26, 7000 Chur; Jürg & Ruth Zinsli — current tourism-directory host/contact; legal ownership unverified — high — Clüsstrasse 26, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 81 284 33 18 — historical brochure contact (current status unverified); phone — +41 79 319 01 70 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** D8
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Clüsbuel — Ruth und Jürg Zinsli; map D8; contact address Austrasse 26, 7000 Chur; telephone +41 81 284 33 18; type apartment; rooms 3.5; area 40 m²; beds 4–6.; Ferienhaus Clüsbuel — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256 — Current public listing: Ferienhaus Clüsbuel; Clüsstrasse 26, 7064 Tschiertschen; contact Jürg & Ruth Zinsli; phone +41 79 319 01 70.
+
+## Enderdorf
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-008
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 3.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** Jürg und Marianne Kohler
+- **Roles:** Jürg und Marianne Kohler — historical catalogue contact/proprietor label; legal ownership unverified — medium — Matonstrasse 2, 7310 Bad Ragaz
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 81 330 71 24 — historical brochure contact (current status unverified)
+- **Map reference:** F8
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Enderdorf — Jürg und Marianne Kohler; map F8; contact address Matonstrasse 2, 7310 Bad Ragaz; telephone +41 81 330 71 24; type apartment; rooms 3.5; area unknown m²; beds 4–5 (OCR sequence).
+
+## Engi Café
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-009
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 2
+- **Area:** 65 m²
+- **Status:** needs_review
+- **Aliases:** Graziella Engi / Jörg Schönfelder
+- **Roles:** Graziella Engi / Jörg Schönfelder — historical catalogue contact/proprietor label; legal ownership unverified — medium — Café Engi, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 81 373 11 55 — historical brochure contact (current status unverified)
+- **Map reference:** F8
+- **Updated:** 2026-12-02T14:02:51.418Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Engi Café — Graziella Engi / Jörg Schönfelder; map F8; contact address Café Engi, 7064 Tschiertschen; telephone +41 81 373 11 55; type apartment; rooms 2; area 65 m²; beds 4 (column ambiguous).
+
+## Erika
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-028
+- **Type:** unknown
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** Brigitte Graf
+- **Roles:** Brigitte Graf — historical catalogue contact/proprietor label; legal ownership unverified — medium — Chalenstrasse 62, 8123 Ebmatingen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 78 710 46 10 — historical brochure contact (current status unverified)
+- **Map reference:** None recorded
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Erika — Brigitte Graf; map not legible; contact address Chalenstrasse 62, 8123 Ebmatingen; telephone +41 78 710 46 10; type unknown; rooms unknown; area unknown m²; beds unknown.
+
+## Excerpt
+- **Locality:** tschiertschen
+- **Property ID:** rental-f207e7f2ac6136c212
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2019 — catalogue publication; exact rental dates unverified — doc-tsch-business-model-2019
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-02T21:23:07.154Z
+- **Sources:** Business Modell Tschiertschen — https://tschiertschen-praden.ch/wp-content/uploads/2019/06/Business-Modell-Tschiertschen_V1-7_public.pdf — 2019-06-25 — Excerpt — : report discusses increasing third-party rental of second homes. It estimates roughly 6,000 holiday-apartment overnight stays (85% winter); at its baseline 24 holiday-apartment offers and 3 Airbnb offers. Aggregate context, no individual property records. PDF not retained.
+
+## Hasslers Hüsli
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-030
+- **Type:** unknown
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** A. Margreth Duvel-Hassler
+- **Roles:** A. Margreth Duvel-Hassler — historical catalogue contact/proprietor label; legal ownership unverified — medium — Bachtelweg 1, 8132 Egg
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Hasslers Hüsli — A. Margreth Duvel-Hassler; map not legible; contact address Bachtelweg 1, 8132 Egg; telephone none visible; type unknown; rooms unknown; area unknown m²; beds unknown.
+
+## Haus 18
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-029
+- **Type:** house
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** Christian Suter
+- **Roles:** Christian Suter — historical catalogue contact/proprietor label; legal ownership unverified — medium — Feldgüetliweg 9, 8706 Feldmeilen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 79 824 06 17 — historical brochure contact (current status unverified)
+- **Map reference:** None recorded
+- **Updated:** 2026-12-02T21:23:07.154Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Haus 18 — Christian Suter; map not legible; contact address Feldgüetliweg 9, 8706 Feldmeilen; telephone +41 79 824 06 17; type unknown; rooms unknown; area unknown m²; beds unknown.
+
+## J.O.Y.
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-010
+- **Type:** house
+- **Address:** None recorded
+- **Rooms:** 3.5
+- **Area:** 60 m²
+- **Status:** provisional_historical_candidate
+- **Aliases:** Otto Geiger
+- **Roles:** Otto Geiger — historical catalogue contact/proprietor label; legal ownership unverified — medium — Kirchmattstrasse 16, 6312 Steinhausen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 41 741 42 49 — historical brochure contact (current status unverified); phone — +41 79 211 62 61 — historical brochure contact (current status unverified)
+- **Map reference:** G8
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — J.O.Y. — Otto Geiger; map G8; contact address Kirchmattstrasse 16, 6312 Steinhausen; telephone +41 41 741 42 49, +41 79 211 62 61; type house; rooms 3.5; area 60 m²; beds 4.
+
+## Luzi Sprecher
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-011
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 3
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** Luzi Sprecher
+- **Roles:** Luzi Sprecher — historical catalogue contact/proprietor label; legal ownership unverified — medium — 7064 Tschiertschen; Historical catalogue contact; legal ownership unverified — medium — 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 81 373 11 62 — historical brochure contact (current status unverified)
+- **Map reference:** F3
+- **Updated:** 2026-12-03T09:13:10.390Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Luzi Sprecher — map F3; contact address 7064 Tschiertschen; telephone +41 81 373 11 62; type apartment; rooms 3; area unknown m²; beds 5–6 (OCR sequence).
+
+## Mia Grundlehner
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-012
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 2
+- **Area:** 44 m²
+- **Status:** provisional_historical_candidate
+- **Aliases:** Peter Grundlehner
+- **Roles:** Peter Grundlehner — historical catalogue contact/proprietor label; legal ownership unverified — medium — Blumenstrasse 13, 9430 St. Margrethen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 71 744 72 34 — historical brochure contact (current status unverified)
+- **Map reference:** D3
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Mia Grundlehner — Peter Grundlehner; map D3; contact address Blumenstrasse 13, 9430 St. Margrethen; telephone +41 71 744 72 34; type apartment; rooms 2; area 44 m²; beds 2–6.
+
+## Miraval
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-013
+- **Type:** house
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** 80 m²
+- **Status:** provisional_historical_candidate
+- **Aliases:** Marion Meiler
+- **Roles:** Marion Meiler — historical catalogue contact/proprietor label; legal ownership unverified — medium — Spechtweg 8, 7000 Chur
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 81 250 69 86 — historical brochure contact (current status unverified)
+- **Map reference:** A14
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Miraval — Marion Meiler; map A14; contact address Spechtweg 8, 7000 Chur; telephone +41 81 250 69 86; type house; rooms 4.5; area 80 m²; beds 6.
+
+## Montalin — lower apartment
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-016b
+- **Type:** apartment
+- **Address:** Pajüel 5G, 7064 Tschiertschen
+- **Rooms:** 2.5
+- **Area:** 41 m²
+- **Status:** cross_checked_historical_current
+- **Aliases:** Georg Wüest
+- **Roles:** Georg Wüest — historical catalogue contact/proprietor label; legal ownership unverified — medium — Einsiedlerstrasse 13D, 8820 Wädenswil; Georg Wüest — current tourism-directory host/contact; legal ownership unverified — high — Pajüel 5G, 7064 Tschiertschen
+- **Description:** Current tourism directory identifies the upper unit as a 3.5-room, 65 m² apartment. Historic 2015/16 brochure rented the whole Montalin house; unit-specific historic rental is not established.
+- **Rental episodes:** 2015 — 2016 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established — doc-tsch-2015-directory; 2026 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 44 680 35 46 — historical brochure contact (current status unverified); phone — +41 78 654 12 11 — current public tourism-directory contact (retrieved 2026-12-01); email — georg.wuest@amantes.ch — current public tourism-directory contact
+- **Map reference:** B1
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Montalin — Georg Wüest; map B1; contact address Einsiedlerstrasse 13D, 8820 Wädenswil; telephone +41 44 680 35 46; type house; rooms 5.5; area 105 m²; beds 12.; Ferienhaus Montalin — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432833406 — Current listing identifies lower unit (UG): 2.5 rooms, 41 m², 4–6 beds, address Pajüel 5G.
+
+## Montalin — upper apartment
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-016a
+- **Type:** apartment
+- **Address:** Pajüel 5G, 7064 Tschiertschen
+- **Rooms:** 3.5
+- **Area:** 65 m²
+- **Status:** cross_checked_historical_current
+- **Aliases:** Georg Wüest
+- **Roles:** Georg Wüest — historical catalogue contact/proprietor label; legal ownership unverified — medium — Einsiedlerstrasse 13D, 8820 Wädenswil; Georg Wüest — current tourism-directory host/contact; legal ownership unverified — high — Pajüel 5G, 7064 Tschiertschen
+- **Description:** Current tourism directory identifies the upper unit as a 3.5-room, 65 m² apartment. Historic 2015/16 brochure rented the whole Montalin house; unit-specific historic rental is not established.
+- **Rental episodes:** 2015 — 2016 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established — doc-tsch-2015-directory; 2026 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 44 680 35 46 — historical brochure contact (current status unverified); phone — +41 78 654 12 11 — current public tourism-directory contact (retrieved 2026-12-01); email — georg.wuest@amantes.ch — current public tourism-directory contact
+- **Map reference:** B1
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Montalin — Georg Wüest; map B1; contact address Einsiedlerstrasse 13D, 8820 Wädenswil; telephone +41 44 680 35 46; type house; rooms 5.5; area 105 m²; beds 12.; Ferienhaus Montalin — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432833406 — Current public listing: Ferienhaus Montalin; Pajüel 5G, 7064 Tschiertschen; contact Georg Wüest; phone +41 78 654 12 11; email georg.wuest@amantes.ch.
+
+## Montana
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-014
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 1.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** Hans Vetsch
+- **Roles:** Hans Vetsch — historical catalogue contact/proprietor label; legal ownership unverified — medium — Wisshaldenstrasse 1, 8633 Wolfhausen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 55 243 13 55 — historical brochure contact (current status unverified)
+- **Map reference:** B1
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Montana — Hans Vetsch; map B1; contact address Wisshaldenstrasse 1, 8633 Wolfhausen; telephone +41 55 243 13 55; type apartment; rooms 1.5; area unknown m²; beds 2 (OCR sequence).
+
+## Montana
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-015
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** 77 m²
+- **Status:** provisional_historical_candidate
+- **Aliases:** Karl-Heinz Nufer
+- **Roles:** Karl-Heinz Nufer — historical catalogue contact/proprietor label; legal ownership unverified — medium — Neustrasse 20, 8590 Romanshorn
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 71 411 74 89 — historical brochure contact (current status unverified)
+- **Map reference:** B1
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Montana — Karl-Heinz Nufer; map B1; contact address Neustrasse 20, 8590 Romanshorn; telephone +41 71 411 74 89; type apartment; rooms 4.5; area 77 m²; beds 4–10.
+
+## Ob der Mühle
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-017
+- **Type:** house
+- **Address:** None recorded
+- **Rooms:** 5
+- **Area:** 140 m²
+- **Status:** provisional_historical_candidate
+- **Aliases:** Michael Hiepler
+- **Roles:** Michael Hiepler — historical catalogue contact/proprietor label; legal ownership unverified — medium — Am Wolsbach 10, D-53229 Bonn
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +49 228 48 11 11 — historical brochure contact (current status unverified)
+- **Map reference:** G6
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Ob der Mühle — Michael Hiepler; map G6; contact address Am Wolsbach 10, D-53229 Bonn; telephone +49 228 48 11 11; type house; rooms 5; area 140 m²; beds 8.
+
+## Pajüel
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-018
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4
+- **Area:** 90 m²
+- **Status:** needs_review
+- **Aliases:** Lu Engi-Willi
+- **Roles:** Lu Engi-Willi — historical catalogue contact/proprietor label; legal ownership unverified — medium — Pajöl D5, 7064 Tschiertschen; Lu Engi-Willi — Historical catalogue contact; legal ownership unverified — medium — Pajöl D5, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 81 373 13 09 — historical brochure contact (current status unverified)
+- **Map reference:** D5
+- **Updated:** 2026-12-03T09:13:10.390Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Pajüel — Lu Engi-Willi; map D5; contact address Pajöl D5, 7064 Tschiertschen; telephone +41 81 373 13 09; type apartment; rooms 4; area 90 m²; beds 4.
+
+## Panoramablick
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-019
+- **Type:** apartment
+- **Address:** Aegerta 17H, 7064 Tschiertschen
+- **Rooms:** 3.5
+- **Area:** 70 m²
+- **Status:** cross_checked_historical_current
+- **Aliases:** Marija Engi
+- **Roles:** Marija Engi — historical catalogue contact/proprietor label; legal ownership unverified — medium — Ägerta 18 A, 7064 Tschiertschen; Herbert & Michaela Miebach — current tourism-directory host/contact; legal ownership unverified — high — Aegerta 17H, 7064 Tschiertschen; Marija Engi — Historical catalogue contact; legal ownership unverified — medium — Ägerta 18 A, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 81 373 13 64 — historical brochure contact (current status unverified); phone — +49 177 7700113 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** D3
+- **Updated:** 2026-12-03T09:13:10.390Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Panoramablick — Marija Engi; map D3; contact address Ägerta 18 A, 7064 Tschiertschen; telephone +41 81 373 13 64; type apartment; rooms 3.5; area 70 m²; beds 1–4.; Ferienwohnung Panoramablick-Galerie — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012490060205 — Current public listing: Ferienwohnung Panoramablick-Galerie; Aegerta 17H, 7064 Tschiertschen; contact Herbert & Michaela Miebach; phone +49 177 7700113.
+
+## Rufer
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-020
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 2
+- **Area:** 45 m²
+- **Status:** provisional_historical_candidate
+- **Aliases:** Peter & Sylvia Rufer
+- **Roles:** Peter & Sylvia Rufer — historical catalogue contact/proprietor label; legal ownership unverified — medium — Karrenstrasse 7, 8810 Horgen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 44 725 33 48 — historical brochure contact (current status unverified)
+- **Map reference:** E7
+- **Updated:** 2026-12-01T15:35:00Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Rufer — Peter & Sylvia Rufer; map E7; contact address Karrenstrasse 7, 8810 Horgen; telephone +41 44 725 33 48; type apartment; rooms 2; area 45 m²; beds 2–4.
+
+## Sunnegga — apartment 1
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-021a
+- **Type:** apartment
+- **Address:** Tumabüelstrasse 18, 7064 Tschiertschen
+- **Rooms:** 3
+- **Area:** 100 m²
+- **Status:** cross_checked_historical_current
+- **Aliases:** Urs Weber
+- **Roles:** Urs Weber — historical catalogue contact/proprietor label; legal ownership unverified — medium — Im Langsamstig 5, 8953 Dietikon; Urs Weber-Scheffer — current tourism-directory host/contact; legal ownership unverified — high — Tumabüelstrasse 18, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 44 740 41 53 — historical brochure contact (current status unverified); phone — +41 79 352 69 01 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** D5
+- **Updated:** 2026-12-02T06:27:11.274Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Sunnegga — Urs Weber; map D5; contact address Im Langsamstig 5, 8953 Dietikon; telephone +41 44 740 41 53; type apartment; rooms 3; area 100 m²; beds 5.; Haus Sunnegga, apartment 1 — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282 — Current public listing: Haus Sunnegga, apartment 1; Tumabüelstrasse 18, 7064 Tschiertschen; contact Urs Weber-Scheffer; phone +41 79 352 69 01.; Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Sunnegga — Urs Weber; map D5; contact address Im Langsamstig 5, 8953 Dietikon; telephone +41 44 740 41 53; type apartment; rooms 3; area 100 m²; beds 5.
+
+## Sunnegga — apartment 2
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-021b
+- **Type:** apartment
+- **Address:** Tumabüelstrasse 18, 7064 Tschiertschen
+- **Rooms:** 4
+- **Area:** 100 m²
+- **Status:** cross_checked_historical_current
+- **Aliases:** Urs Weber
+- **Roles:** Urs Weber — historical catalogue contact/proprietor label; legal ownership unverified — medium — Im Langsamstig 5, 8953 Dietikon; Urs Weber-Scheffer — current tourism-directory host/contact; legal ownership unverified — high — Tumabüelstrasse 18, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 44 740 41 53 — historical brochure contact (current status unverified); phone — +41 79 352 69 01 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** D5
+- **Updated:** 2026-12-02T06:27:11.274Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Sunnegga — Urs Weber; map D5; contact address Im Langsamstig 5, 8953 Dietikon; telephone +41 44 740 41 53; type apartment; rooms 4; area 100 m²; beds 6.; Haus Sunnegga, apartment 2 — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282 — Current public listing: Haus Sunnegga, apartment 2; Tumabüelstrasse 18, 7064 Tschiertschen; contact Urs Weber-Scheffer; phone +41 79 352 69 01.; Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Sunnegga — Urs Weber; map D5; contact address Im Langsamstig 5, 8953 Dietikon; telephone +41 44 740 41 53; type apartment; rooms 4; area 100 m²; beds 6.
+
+## Sünneli
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-022
+- **Type:** house
+- **Address:** None recorded
+- **Rooms:** 4
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** M. Frischknecht
+- **Roles:** M. Frischknecht — historical catalogue contact/proprietor label; legal ownership unverified — medium — Poststrasse 36, 8462 Rheinau
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 52 319 15 52 — historical brochure contact (current status unverified)
+- **Map reference:** E10
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Sünneli — M. Frischknecht; map E10; contact address Poststrasse 36, 8462 Rheinau; telephone +41 52 319 15 52; type house; rooms 4; area unknown m²; beds 8 (OCR sequence).
+
+## Tscheppa
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-023
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** None recorded
+- **Status:** cross_checked_historical_current
+- **Aliases:** Antoinette Haldi
+- **Roles:** Antoinette Haldi — historical catalogue contact/proprietor label; legal ownership unverified — medium — Büelstrasse 3, 9430 St. Margrethen; Antoinette Haldi — current tourism-directory host/contact; legal ownership unverified — high
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 71 744 24 48 — historical brochure contact (current status unverified); phone — +41 79 465 51 34 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** H10
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Tscheppa — Antoinette Haldi; map H10; contact address Büelstrasse 3, 9430 St. Margrethen; telephone +41 71 744 24 48; type apartment; rooms 4.5; area unknown m²; beds 6 (OCR sequence).; Ferienwohnung Tscheppa — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340169793 — Current public listing: Ferienwohnung Tscheppa; street address not shown; contact Antoinette Haldi; phone +41 79 465 51 34.
+
+## Uf Ägerta
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-025
+- **Type:** apartment
+- **Address:** Ägerta 18, 7064 Tschiertschen
+- **Rooms:** 3
+- **Area:** None recorded
+- **Status:** cross_checked_historical_current
+- **Aliases:** Janine Gisler
+- **Roles:** Janine Gisler — historical catalogue contact/proprietor label; legal ownership unverified — medium — Uf Ägerta, 7064 Tschiertschen; Janine Gisler — current tourism-directory host/contact; legal ownership unverified — high — Ägerta 18, 7064 Tschiertschen; Janine Gisler — Historical catalogue contact; legal ownership unverified — medium — Uf Ägerta, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 81 373 11 24 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** D3
+- **Updated:** 2026-12-03T09:13:10.390Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Uf Ägerta — Janine Gisler; map D3; contact address Uf Ägerta, 7064 Tschiertschen; telephone +41 81 373 11 24; type apartment; rooms 3; area unknown m²; beds 3 (OCR sequence).; Ferienwohnung Uf Aegerta — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012431349479 — Current public listing: Ferienwohnung Uf Aegerta; Ägerta 18, 7064 Tschiertschen; contact Janine Gisler; phone +41 81 373 11 24.
+
+## Vinzens
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-024
+- **Type:** apartment
+- **Address:** Bächli 35A, 7064 Tschiertschen
+- **Rooms:** 3
+- **Area:** None recorded
+- **Status:** cross_checked_historical_current
+- **Aliases:** Peter Vinzens
+- **Roles:** Peter Vinzens — historical catalogue contact/proprietor label; legal ownership unverified — medium — Dorfstrasse 25, 3084 Wabern; Peter Vinzens — current tourism-directory host/contact; legal ownership unverified — high — Bächli 35A, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory; 2026 — current public tourism-directory listing at retrieval — doc-tsch-current-directory-2026
+- **Contacts:** phone — +41 31 961 03 89 — historical brochure contact (current status unverified); phone — +41 78 627 06 99 — current public tourism-directory contact (retrieved 2026-12-01)
+- **Map reference:** E6
+- **Updated:** 2026-12-02T06:29:38.207Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Vinzens — Peter Vinzens; map E6; contact address Dorfstrasse 25, 3084 Wabern; telephone +41 31 961 03 89; type apartment; rooms 3; area unknown m²; beds unknown.; Ferienwohnung Vinzens — https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012917077994 — Current public listing: Ferienwohnung Vinzens; Bächli 35A, 7064 Tschiertschen; contact Peter Vinzens; phone +41 78 627 06 99.
+
+## Walser
+- **Locality:** tschiertschen
+- **Property ID:** tsch-2015-candidate-026
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 4.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** Annina Walser
+- **Roles:** Annina Walser — historical catalogue contact/proprietor label; legal ownership unverified — medium — Enderdorf, 7064 Tschiertschen; Annina Walser — Historical catalogue contact; legal ownership unverified — medium — Enderdorf, 7064 Tschiertschen
+- **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
+- **Rental episodes:** 2015 — 2016 — seasonal holiday accommodation directory entry — doc-tsch-2015-directory
+- **Contacts:** phone — +41 81 373 13 46 — historical brochure contact (current status unverified); phone — +41 79 482 72 67 — historical brochure contact (current status unverified)
+- **Map reference:** E6
+- **Updated:** 2026-12-03T09:13:10.390Z
+- **Sources:** Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16 — https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre — 2015/16 — Walser — Annina Walser; map E6; contact address Enderdorf, 7064 Tschiertschen; telephone +41 81 373 13 46, +41 79 482 72 67; type apartment; rooms 4.5; area unknown m²; beds unknown.
+
+## 3.5 Zimmer — Wohnung Hintergasse 3, 7204 Untervaz
+- **Locality:** untervaz
+- **Property ID:** rental-2724a910d0320f8095
+- **Type:** apartment
+- **Address:** Hintergasse 3, 7204 Untervaz
+- **Rooms:** 3.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ef1a86b203560157
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Untervaz (7204) - 5 Angebote — https://realadvisor.ch/de/mieten/7204-untervaz/wohnung — 3.5 Zimmer — Wohnung Hintergasse 3, 7204 Untervaz — Wohnung mieten in Untervaz (7204) - 5 Angebote — 150+ m² — Empfohlen Neueste Niedrigster Preis Höchster Preis — 27 Nov. 2026 — 3.5 Zimmer • Wohnung — Hintergasse 3, 7204 Untervaz — Moderne Küche mit Talblick — Regendusche im stilvollen Bad — Windgeschützte Loggia zum Entspannen — CHF 1&#x27;700 — - — newhome.ch — Wohnung mieten
+
+## 3.5 Zimmer · 104 m² — Wohnung mieten Hintergasse 3, 7204 Untervaz
+- **Locality:** untervaz
+- **Property ID:** rental-c745c051698e10f257
+- **Type:** apartment
+- **Address:** Hintergasse 3, Nachmieter gesucht für 3.5 Zi Wohnung in Untervaz
+- **Rooms:** 3.5
+- **Area:** 104 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ef1a86b203560157
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Untervaz (7204) - 5 Angebote — https://realadvisor.ch/de/mieten/7204-untervaz/wohnung — 3.5 Zimmer · 104 m² — Wohnung mieten Hintergasse 3, 7204 Untervaz — Wohnung mieten in Untervaz (7204) - 5 Angebote — Wohnung mieten — Hintergasse 3, 7204 Untervaz — newhome.ch — Nachmieter gesucht für 3.5 Zi Wohnung in Untervaz — 3.5 Zimmer • Wohnung — Moderne Küche mit Talblick — Regendusche im stilvollen Bad — Windgeschützte Loggia zum Entspannen — CHF 1&#x27;700 — 12 Nov. 2026 — Conrad + Magnin AG — 4.5 Zimmer • 104 m² • Wohnung
+
+## 3.5 Zimmer · 87 m² — 7204 Untervaz
+- **Locality:** untervaz
+- **Property ID:** rental-66e422692d41ee2419
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 3.5
+- **Area:** 87 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ef1a86b203560157
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Untervaz (7204) - 5 Angebote — https://realadvisor.ch/de/mieten/7204-untervaz/wohnung — 3.5 Zimmer · 87 m² — 7204 Untervaz — Wohnung mieten in Untervaz (7204) - 5 Angebote — CHF 261 m² / Jahr — 14 Nov. 2026 — 3.5 Zimmer • 87 m² • Möblierte Wohnung — 7204 Untervaz — Voll möbliert für einfachen Einzug — Ruhige zentrale Lage — Balkon mit schöner Aussicht — CHF 2&#x27;000 — CHF 276 m² / Jahr — newhome.ch — Möblierte Wohnung mieten
+
+## 4.5 Zimmer — Wohnung Cosenzstrasse 2, 7204 Untervaz
+- **Locality:** untervaz
+- **Property ID:** rental-0a1919fcde88d0696a
+- **Type:** apartment
+- **Address:** Cosenzstrasse 2, 7204 Untervaz
+- **Rooms:** 4.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ef1a86b203560157
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Untervaz (7204) - 5 Angebote — https://realadvisor.ch/de/mieten/7204-untervaz/wohnung — 4.5 Zimmer — Wohnung Cosenzstrasse 2, 7204 Untervaz — Wohnung mieten in Untervaz (7204) - 5 Angebote — CHF 207 m² / Jahr — 1 Dez. 2026 — Samantha — 4.5 Zimmer • Wohnung — Cosenzstrasse 2, 7204 Untervaz — Atemberaubende Talansicht — Heller Wohnbereich — Waschmaschine in der Wohnung — CHF 1&#x27;840 — - — immoscout24.ch — Samantha
+
+## 4.5 Zimmer — Wohnung mieten Cosenzstrasse 2, 7204 Untervaz
+- **Locality:** untervaz
+- **Property ID:** rental-30f78fef4b9dbc647e
+- **Type:** apartment
+- **Address:** Cosenzstrasse 2, Ähnliche Inserate von Wohnungen in der Nähe von Untervaz (7204)
+- **Rooms:** 4.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ef1a86b203560157
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Untervaz (7204) - 5 Angebote — https://realadvisor.ch/de/mieten/7204-untervaz/wohnung — 4.5 Zimmer — Wohnung mieten Cosenzstrasse 2, 7204 Untervaz — Wohnung mieten in Untervaz (7204) - 5 Angebote — Wohnung mieten — Cosenzstrasse 2, 7204 Untervaz — immoscout24.ch — 4,5 Zimmerwohnung — 4.5 Zimmer • Wohnung — Atemberaubende Talansicht — Heller Wohnbereich — Waschmaschine in der Wohnung — CHF 1&#x27;840 — 5 Immobilien anzeigen — Ähnliche Inserate von Wohnungen in der Nähe von Untervaz (7204) — 1 Dez. 2026
+
+## 4.5 Zimmer · 104 m² — Wohnung mieten Quadergasse 26, 7204 Untervaz
+- **Locality:** untervaz
+- **Property ID:** rental-bddd70fe185cac149d
+- **Type:** apartment
+- **Address:** Quadergasse 26, 7204 Untervaz
+- **Rooms:** 4.5
+- **Area:** 104 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ef1a86b203560157
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Untervaz (7204) - 5 Angebote — https://realadvisor.ch/de/mieten/7204-untervaz/wohnung — 4.5 Zimmer · 104 m² — Wohnung mieten Quadergasse 26, 7204 Untervaz — Wohnung mieten in Untervaz (7204) - 5 Angebote — Wohnung mieten — Quadergasse 26, 7204 Untervaz — immoscout24.ch — Moderne 4.5-Zimmerwohnung an ruhiger Wohnlage — 4.5 Zimmer • 104 m² • Wohnung — Hochwertige Schweizer Geräte — Energieeffiziente Bauweise — Direkter Zugang zur Tiefgarage — CHF 2&#x27;260 — CHF 261 m² / Jahr — 14 Nov. 2026 — 3.5 Zimmer • 87 m² • Möblierte Wohnung; Wohnung mieten in Untervaz (7204) - 5 Angebote — https://realadvisor.ch/de/mieten/7204-untervaz/wohnung — 4.5 Zimmer · 104 m² — Wohnung Quadergasse 26, 7204 Untervaz — Wohnung mieten in Untervaz (7204) - 5 Angebote — 12 Nov. 2026 — Conrad + Magnin AG — 4.5 Zimmer • 104 m² • Wohnung — Quadergasse 26, 7204 Untervaz — Hochwertige Schweizer Geräte — Energieeffiziente Bauweise — Direkter Zugang zur Tiefgarage — CHF 2&#x27;260 — CHF 261 m² / Jahr — immoscout24.ch — Conrad + Magnin AG
+
+## 5.5 Zimmer · 110 m² — Wohnung Hintergasse 27, 7204 Untervaz
+- **Locality:** untervaz
+- **Property ID:** rental-e678085580d5c9f059
+- **Type:** apartment
+- **Address:** Hintergasse 27, 7204 Untervaz
+- **Rooms:** 5.5
+- **Area:** 110 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-ef1a86b203560157
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Untervaz (7204) - 5 Angebote — https://realadvisor.ch/de/mieten/7204-untervaz/wohnung — 5.5 Zimmer · 110 m² — Wohnung Hintergasse 27, 7204 Untervaz — Wohnung mieten in Untervaz (7204) - 5 Angebote — CHF 276 m² / Jahr — 27 Nov. 2026 — 5.5 Zimmer • 110 m² • Wohnung — Hintergasse 27, 7204 Untervaz — Offene Küche mit Wohnraum — Gedeckter Parkplatz inklusive — Ideal für Wohngemeinschaften — CHF 1&#x27;900 — CHF 207 m² / Jahr — newhome.ch — Wohnung mieten; Wohnung mieten in Untervaz (7204) - 5 Angebote — https://realadvisor.ch/de/mieten/7204-untervaz/wohnung — 5.5 Zimmer · 110 m² — Wohnung mieten Hintergasse 27, 7204 Untervaz — Wohnung mieten in Untervaz (7204) - 5 Angebote — Wohnung mieten — Hintergasse 27, 7204 Untervaz — newhome.ch — 5.5 Zi-Wohnung auf zwei Etagen — 5.5 Zimmer • 110 m² • Wohnung — Offene Küche mit Wohnraum — Gedeckter Parkplatz inklusive — Ideal für Wohngemeinschaften — CHF 1&#x27;900 — CHF 207 m² / Jahr — 1 Dez. 2026 — Samantha
+
+## Maiensäss Chlara
+- **Locality:** untervaz
+- **Property ID:** rental-eb8f026badac12353c
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T07:58:45.880Z
+- **Sources:** Ferienwohnungen in Untervaz \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/untervaz/ — Maiensäss Chlara — Ferienwohnungen in Untervaz \| Schweiz Tourismus — Liste Schliessen Karte — 1 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Untervaz — Tag untervaz löschen — Maiensäss Chlara — Untervaz — 1 Woche — ab CHF 1488.– — Mehr erfahren über: Maiensäss Chlara — Anzeige — Sommerdestinationen
+
+## Appartement mit Bergblick
+- **Locality:** valbella
+- **Property ID:** rental-03d13d783f43152ede
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Appartement mit Bergblick — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Erholung mit Ausblick in das Tal von Lenzerheide
+
+## CANOLS#32
+- **Locality:** valbella
+- **Property ID:** rental-0068ec5b1ae592cb0c
+- **Type:** apartment
+- **Address:** Im Park 2, Valbella
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — CANOLS#32 — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Haus Tschuetta - zentrale Lage in Valbella — CANOLS#32 — Valbella — 1 Woche — ab CHF 802.– — Mehr erfahren über: CANOLS#32 — Im Park 2 — Valbella
+
+## Casa Culmoina
+- **Locality:** valbella
+- **Property ID:** rental-3f116904d4eebed0a7
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Casa Culmoina — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Chalet Heimeli — Casa Culmoina — Valbella — 1 Woche — ab CHF 945.– — Mehr erfahren über: Casa Culmoina — Tgiesa Canols — Valbella
+
+## Casa Hofer
+- **Locality:** valbella
+- **Property ID:** rental-110cbbc5400ef5033c
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Casa Hofer — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Segl Crest Gübeli — Casa Hofer — Valbella — 1 Woche — ab CHF 2453.– — Mehr erfahren über: Casa Hofer — Cresta Sartons Brenn — Valbella
+
+## Casa Selva Amalia
+- **Locality:** valbella
+- **Property ID:** rental-f876a77978bff0d526
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Casa Selva Amalia — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Haus Tgamona — Casa Selva Amalia — Valbella — 1 Woche — ab CHF 472.– — Mehr erfahren über: Casa Selva Amalia — Casa Surasontga — Valbella
+
+## Casa Selva Hauggaard
+- **Locality:** valbella
+- **Property ID:** rental-b63d853ab483e11cee
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Casa Selva Hauggaard — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Ferienwohnung Sur Lai — Casa Selva Hauggaard — Valbella — 1 Woche — ab CHF 893.– — Mehr erfahren über: Casa Selva Hauggaard — Anzeige — Haus Colani Ingold
+
+## Casa Surasontga
+- **Locality:** valbella
+- **Property ID:** rental-87cc55c86c863083d4
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Casa Surasontga — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Casa Selva Amalia — Casa Surasontga — Valbella — 1 Woche — ab CHF 1600.– — Mehr erfahren über: Casa Surasontga — Haus Tschuetta - zentrale Lage in Valbella — Valbella
+
+## Chalet Heimeli
+- **Locality:** valbella
+- **Property ID:** rental-dc2dcc61a24b64799f
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Chalet Heimeli — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Im Park 16 Schildknecht
+
+## Chesa Parpan
+- **Locality:** valbella
+- **Property ID:** rental-94e0eaf5f80a439bb4
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Chesa Parpan — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Haus Colani Ingold — Chesa Parpan — Valbella — 1 Woche — ab CHF 2983.– — Mehr erfahren über: Chesa Parpan — Haus Tgamona — Valbella
+
+## Cresta Sartons Brenn
+- **Locality:** valbella
+- **Property ID:** rental-5797a66078718ac97f
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Cresta Sartons Brenn — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Casa Hofer — Cresta Sartons Brenn — Valbella — 1 Woche — ab CHF 1001.– — Mehr erfahren über: Cresta Sartons Brenn — Golden Peaks Ferienhaus — Valbella
+
+## Culmoina
+- **Locality:** valbella
+- **Property ID:** rental-12bcbf322dff2c4552
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Culmoina — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Golden Peaks Ferienhaus — Culmoina — Valbella — 1 Woche — ab CHF 1541.– — Mehr erfahren über: Culmoina — Stgirat Bellaval — Valbella
+
+## Erholung mit Ausblick in das Tal von Lenzerheide
+- **Locality:** valbella
+- **Property ID:** rental-7f820e12d81d8fc750
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Erholung mit Ausblick in das Tal von Lenzerheide — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Im Park 2 — Erholung mit Ausblick in das Tal von Lenzerheide — Valbella — 1 Woche — ab CHF 1120.– — Mehr erfahren über: Erholung mit Ausblick in das Tal von Lenzerheide
+
+## Ferienwohnung Degen
+- **Locality:** valbella
+- **Property ID:** rental-f1ede867059d545862
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Ferienwohnung Degen — Ferienwohnungen in Valbella \| Schweiz Tourismus — Liste Schliessen Karte — 29 Ergebnisse — Die Suche wurde nach folgenden Tags gefiltert — Valbella — Tag valbella löschen
+
+## Ferienwohnung Sur Lai
+- **Locality:** valbella
+- **Property ID:** rental-0181df99b882ffa15e
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Ferienwohnung Sur Lai — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Barlangia Hoijer
+
+## Golden Peaks Ferienhaus
+- **Locality:** valbella
+- **Property ID:** rental-9a2a84a1b9eaa195d0
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Golden Peaks Ferienhaus — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Cresta Sartons Brenn — Golden Peaks Ferienhaus — Valbella — 1 Woche — ab CHF 2202.– — Mehr erfahren über: Golden Peaks Ferienhaus — Culmoina — Valbella
+
+## Haus Colani Ingold
+- **Locality:** valbella
+- **Property ID:** rental-b19d00243a0da599d8
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Haus Colani Ingold — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Casa Selva Hauggaard — Anzeige — Haus Colani Ingold — Valbella — 1 Woche — ab CHF 774.– — Mehr erfahren über: Haus Colani Ingold — Chesa Parpan — Valbella
+
+## Haus Curver Bächtold
+- **Locality:** valbella
+- **Property ID:** rental-d15a6e41a019ac954e
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Haus Curver Bächtold — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Appartement mit Bergblick — Uehlinger Züger — Valbella — Mehr erfahren über: Uehlinger Züger — Haus Curver Bächtold — Valbella — 1 Woche — ab CHF 1273.– — Mehr erfahren über: Haus Curver Bächtold — Transport & Aufenthalt — Reisen in der Schweiz
+
+## Haus Tgamona
+- **Locality:** valbella
+- **Property ID:** rental-3eaa6df615d7f34bf9
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Haus Tgamona — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Chesa Parpan — Haus Tgamona — Valbella — 1 Woche — ab CHF 585.– — Mehr erfahren über: Haus Tgamona — Casa Selva Amalia — Valbella
+
+## Haus Tschuetta - zentrale Lage in Valbella
+- **Locality:** valbella
+- **Property ID:** rental-470d265713863c041f
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Haus Tschuetta - zentrale Lage in Valbella — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Casa Surasontga — Haus Tschuetta - zentrale Lage in Valbella — Valbella — 1 Woche — ab CHF 4113.– — Mehr erfahren über: Haus Tschuetta - zentrale Lage in Valbella — CANOLS#32 — Valbella
+
+## Im Park 16 Schildknecht
+- **Locality:** valbella
+- **Property ID:** rental-9c29e4a5ed450e182e
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Im Park 16 Schildknecht — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Haus Curver Bächtold — Transport & Aufenthalt — Reisen in der Schweiz — Sommerdestinationen — Finde die passende Sommerdestination — Im Park 16 Schildknecht — Valbella — 1 Woche — ab CHF 1391.– — Mehr erfahren über: Im Park 16 Schildknecht
+
+## Im Park 2
+- **Locality:** valbella
+- **Property ID:** rental-0335719e77290b0b55
+- **Type:** apartment
+- **Address:** Im Park 2, Valbella
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Im Park 2 — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: CANOLS#32 — Im Park 2 — Valbella — 1 Woche — ab CHF 978.– — Mehr erfahren über: Im Park 2 — Erholung mit Ausblick in das Tal von Lenzerheide — Valbella
+
+## La Civetta (714La)
+- **Locality:** valbella
+- **Property ID:** rental-2a1bb3794c90014797
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — La Civetta (714La) — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Stgirat Bellaval — La Civetta (714La) — Valbella — 1 Woche — ab CHF 2475.– — Mehr erfahren über: La Civetta (714La) — Barlangia Hoijer — Valbella
+
+## Segl Crest Gübeli
+- **Locality:** valbella
+- **Property ID:** rental-93099870c451fbb5b1
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Segl Crest Gübeli — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Tgiesa Muloin — Segl Crest Gübeli — Valbella — 1 Woche — ab CHF 516.– — Mehr erfahren über: Segl Crest Gübeli — Casa Hofer — Valbella
+
+## Stgirat Bellaval
+- **Locality:** valbella
+- **Property ID:** rental-008911671af116cca0
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Stgirat Bellaval — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Culmoina — Stgirat Bellaval — Valbella — 1 Woche — ab CHF 1561.– — Mehr erfahren über: Stgirat Bellaval — La Civetta (714La) — Valbella
+
+## Tgiesa Canols
+- **Locality:** valbella
+- **Property ID:** rental-7bbfa982bc2efb58da
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Tgiesa Canols — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Casa Culmoina — Tgiesa Canols — Valbella — 1 Woche — ab CHF 970.– — Mehr erfahren über: Tgiesa Canols — Chesa Crest Blatter — Valbella
+
+## Tgiesa Muloin
+- **Locality:** valbella
+- **Property ID:** rental-3c68f7aabea3ea3dd6
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** None recorded
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** None recorded
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Ferienwohnungen in Valbella \| Schweiz Tourismus — https://chalet.myswitzerland.com/ferienwohnung/valbella/ — Tgiesa Muloin — Ferienwohnungen in Valbella \| Schweiz Tourismus — Mehr erfahren über: Ferienwohnung Degen — Tgiesa Muloin — Valbella — 1 Woche — ab CHF 1152.– — Mehr erfahren über: Tgiesa Muloin — Segl Crest Gübeli — Valbella
+
+## 1.5 Zimmer — Wohnung mieten Vialstrasse 15, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-8cad04234038036201
+- **Type:** apartment
+- **Address:** Vialstrasse 15, RE/MAX Immobilien in Zizers
+- **Rooms:** 1.5
+- **Area:** 25 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 1.5 Zimmer — Wohnung mieten Vialstrasse 15, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Vialstrasse 15, 7205 Zizers — newhome.ch — Gemütliche 1.5-Zimmerwohnung in Zizers — 1.5 Zimmer • 25 m² • Wohnung — Kompakte und funktionale Aufteilung — Bequemer Zugang zu öffentlichen Verkehrsmitteln — Einkaufsmöglichkeiten in der Nähe — CHF 950 — CHF 456 m² / Jahr — 23 Nov. 2026 — RE/MAX Immobilien in Zizers; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 1.5 Zimmer — Wohnung Vialstrasse 15, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Empfohlen Neueste Niedrigster Preis Höchster Preis — 23 Nov. 2026 — RE/MAX Immobilien in Zizers — 1.5 Zimmer • 25 m² • Wohnung — Vialstrasse 15, 7205 Zizers — Kompakte und funktionale Aufteilung — Bequemer Zugang zu öffentlichen Verkehrsmitteln — Einkaufsmöglichkeiten in der Nähe — CHF 950 — CHF 456 m² / Jahr — newhome.ch — RE/MAX Immobilien in Zizers; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 1.5 Zimmer · 25 m² — Wohnung mieten Vialstrasse 15, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Vialstrasse 15, 7205 Zizers — newhome.ch — Gemütliche 1.5-Zimmerwohnung in Zizers — 1.5 Zimmer • 25 m² • Wohnung — Kompakte und funktionale Aufteilung — Bequemer Zugang zu öffentlichen Verkehrsmitteln — Einkaufsmöglichkeiten in der Nähe — CHF 950 — CHF 456 m² / Jahr — 23 Nov. 2026 — RE/MAX Immobilien in Zizers; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 1.5 Zimmer · 25 m² — Wohnung Vialstrasse 15, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Empfohlen Neueste Niedrigster Preis Höchster Preis — 23 Nov. 2026 — RE/MAX Immobilien in Zizers — 1.5 Zimmer • 25 m² • Wohnung — Vialstrasse 15, 7205 Zizers — Kompakte und funktionale Aufteilung — Bequemer Zugang zu öffentlichen Verkehrsmitteln — Einkaufsmöglichkeiten in der Nähe — CHF 950 — CHF 456 m² / Jahr — newhome.ch — RE/MAX Immobilien in Zizers
+
+## 2 Zimmer — Wohnung Kantonsstrasse 31, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-cc767f5c70313a0585
+- **Type:** apartment
+- **Address:** Kantonsstrasse 31, 7205 Zizers
+- **Rooms:** 2
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2 Zimmer — Wohnung Kantonsstrasse 31, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 260 m² / Jahr — 10 Okt. 2026 — 2 Zimmer • Wohnung — Kantonsstrasse 31, 7205 Zizers — Gemütlicher, durchdachter Grundriss — Voll möbliert und bezugsbereit — Hervorragende Verkehrsanbindung — CHF 980 — - — flatfox.ch — Wohnung mieten
+
+## 2 Zimmer — Wohnung mieten Kantonsstrasse 31, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-6e4ef27300d0ae87a1
+- **Type:** apartment
+- **Address:** Kantonsstrasse 31, voll möblierte 2-Zimmer-Wohnung zur Untermiete in Zizers (April
+- **Rooms:** 2
+- **Area:** 121 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2 Zimmer — Wohnung mieten Kantonsstrasse 31, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Kantonsstrasse 31, 7205 Zizers — flatfox.ch — Wunderschöne, voll möblierte 2-Zimmer-Wohnung zur Untermiete in Zizers (April – Oktober 2027) — 2 Zimmer • Wohnung — Gemütlicher, durchdachter Grundriss — Voll möbliert und bezugsbereit — Hervorragende Verkehrsanbindung — CHF 980 — 20 Sep. 2026 — UMS AG - Untermietservice - Temporary Housing — 3.5 Zimmer • 121 m² • Möblierte Woh; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2 Zimmer · 121 m² — Wohnung mieten Kantonsstrasse 31, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Kantonsstrasse 31, 7205 Zizers — flatfox.ch — Wunderschöne, voll möblierte 2-Zimmer-Wohnung zur Untermiete in Zizers (April – Oktober 2027) — 2 Zimmer • Wohnung — Gemütlicher, durchdachter Grundriss — Voll möbliert und bezugsbereit — Hervorragende Verkehrsanbindung — CHF 980 — 20 Sep. 2026 — UMS AG - Untermietservice - Temporary Housing — 3.5 Zimmer • 121 m² • Möbl
+
+## 2.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-859014ce526dd7887e
+- **Type:** apartment
+- **Address:** Kantonsstrasse 21, 7205 Zizers
+- **Rooms:** 2.5
+- **Area:** 63 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — 27 Nov. 2026 — Treuhand Center AG — 2.5 Zimmer • 63 m² • Wohnung — Kantonsstrasse 21, 7205 Zizers — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 1&#x27;625 — CHF 310 m² / Jahr — newhome.ch — Treuhand Center AG; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer — Wohnung mieten Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Kantonsstrasse 21, 7205 Zizers — newhome.ch — Erstvermietung - Überbauung Falknis — 2.5 Zimmer • 63 m² • Wohnung — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 1&#x27;625 — CHF 310 m² / Jahr — 27 Nov. 2026 — Treuhand Center AG; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer · 63 m² — Wohnung Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — 27 Nov. 2026 — Treuhand Center AG — 2.5 Zimmer • 63 m² • Wohnung — Kantonsstrasse 21, 7205 Zizers — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 1&#x27;625 — CHF 310 m² / Jahr — newhome.ch — Treuhand Center AG; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer · 63 m² — Wohnung mieten Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Kantonsstrasse 21, 7205 Zizers — newhome.ch — Erstvermietung - Überbauung Falknis — 2.5 Zimmer • 63 m² • Wohnung — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 1&#x27;625 — CHF 310 m² / Jahr — 27 Nov. 2026 — Treuhand Center AG
+
+## 2.5 Zimmer — Wohnung Kantonsstrasse 38, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-2c6f190a9cda0981bd
+- **Type:** apartment
+- **Address:** Kantonsstrasse 38, 7205 Zizers
+- **Rooms:** 2.5
+- **Area:** 49 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer — Wohnung Kantonsstrasse 38, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 450 m² / Jahr — 24 Nov. 2026 — 2.5 Zimmer • 49 m² • Wohnung — Kantonsstrasse 38, 7205 Zizers — Moderne Küchengeräte — Gemeinschaftlicher Grillplatz — 10 Min. zu Fuss zum Bahnhof — CHF 1&#x27;280 — CHF 313 m² / Jahr — flatfox.ch — Wohnung mieten; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer — Wohnung mieten Kantonsstrasse 38, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 313 m² / Jahr — flatfox.ch — Wohnung mieten — Kantonsstrasse 38, 7205 Zizers — flatfox.ch — Helle, lebendige, hübsche 2.5 Zimmer-Wohnung zu vermieten — 2.5 Zimmer • 49 m² • Wohnung — Moderne Küchengeräte — Gemeinschaftlicher Grillplatz; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer · 49 m² — Wohnung Kantonsstrasse 38, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 450 m² / Jahr — 24 Nov. 2026 — 2.5 Zimmer • 49 m² • Wohnung — Kantonsstrasse 38, 7205 Zizers — Moderne Küchengeräte — Gemeinschaftlicher Grillplatz — 10 Min. zu Fuss zum Bahnhof — CHF 1&#x27;280 — CHF 313 m² / Jahr — flatfox.ch — Wohnung mieten; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer · 49 m² — Wohnung mieten Kantonsstrasse 38, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 313 m² / Jahr — flatfox.ch — Wohnung mieten — Kantonsstrasse 38, 7205 Zizers — flatfox.ch — Helle, lebendige, hübsche 2.5 Zimmer-Wohnung zu vermieten — 2.5 Zimmer • 49 m² • Wohnung — Moderne Küchengeräte — Gemeinschaftlicher Grillplatz
+
+## 2.5 Zimmer — Wohnung mieten Vialstrasse 15, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-5be43b6816d3878173
+- **Type:** apartment
+- **Address:** Vialstrasse 15, Renovierte 2.5-Zimmerwohnung in Zizers
+- **Rooms:** 2.5
+- **Area:** 36 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer — Wohnung mieten Vialstrasse 15, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Vialstrasse 15, 7205 Zizers — newhome.ch — Renovierte 2.5-Zimmerwohnung in Zizers — 2.5 Zimmer • 36 m² • Wohnung — Moderne Küche installiert — LED-Spiegel im Bad — Nah an öffentlichen Verkehrsmitteln — CHF 1&#x27;350 — CHF 450 m² / Jahr — 24 Nov. 2026 — 2.5 Zimmer • 49 m² • Wohnung; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer · 36 m² — Wohnung mieten Vialstrasse 15, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Vialstrasse 15, 7205 Zizers — newhome.ch — Renovierte 2.5-Zimmerwohnung in Zizers — 2.5 Zimmer • 36 m² • Wohnung — Moderne Küche installiert — LED-Spiegel im Bad — Nah an öffentlichen Verkehrsmitteln — CHF 1&#x27;350 — CHF 450 m² / Jahr — 24 Nov. 2026 — 2.5 Zimmer • 49 m² • Wohnung
+
+## 2.5 Zimmer — Wohnung Vialstrasse 15, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-ec737f37a5c32ac0f2
+- **Type:** apartment
+- **Address:** Vialstrasse 15, RE/MAX Immobilien in Zizers
+- **Rooms:** 2.5
+- **Area:** 36 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer — Wohnung Vialstrasse 15, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 456 m² / Jahr — 23 Nov. 2026 — RE/MAX Immobilien in Zizers — 2.5 Zimmer • 36 m² • Wohnung — Vialstrasse 15, 7205 Zizers — Moderne Küche installiert — LED-Spiegel im Bad — Nah an öffentlichen Verkehrsmitteln — CHF 1&#x27;350 — CHF 450 m² / Jahr — newhome.ch — RE/MAX Immobilien in Zizers; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 2.5 Zimmer · 36 m² — Wohnung Vialstrasse 15, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 456 m² / Jahr — 23 Nov. 2026 — RE/MAX Immobilien in Zizers — 2.5 Zimmer • 36 m² • Wohnung — Vialstrasse 15, 7205 Zizers — Moderne Küche installiert — LED-Spiegel im Bad — Nah an öffentlichen Verkehrsmitteln — CHF 1&#x27;350 — CHF 450 m² / Jahr — newhome.ch — RE/MAX Immobilien in Zizers
+
+## 3.5 Zimmer — 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-49899c54f122ffd58a
+- **Type:** apartment
+- **Address:** None recorded
+- **Rooms:** 3.5
+- **Area:** 121 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 3.5 Zimmer — 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 290 m² / Jahr — 1 Dez. 2026 — UMS AG - Untermietservice - Temporary Housing — 3.5 Zimmer • 121 m² • Möblierte Wohnung — 7205 Zizers — Heller und luftiger Wohnbereich — Hohe Balkendecke — Zugang zum Gemeinschaftsgarten — CHF 2&#x27;625 — CHF 260 m² / Jahr — homegate.ch — UMS AG - Untermietservice - Temporary Housing; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 3.5 Zimmer · 121 m² — 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 290 m² / Jahr — 1 Dez. 2026 — UMS AG - Untermietservice - Temporary Housing — 3.5 Zimmer • 121 m² • Möblierte Wohnung — 7205 Zizers — Heller und luftiger Wohnbereich — Hohe Balkendecke — Zugang zum Gemeinschaftsgarten — CHF 2&#x27;625 — CHF 260 m² / Jahr — homegate.ch — UMS AG - Untermietservice - Temporary Housing
+
+## 3.5 Zimmer — Wohnung Bildgasse 2, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-6a9435e0a46bb55eb4
+- **Type:** apartment
+- **Address:** Bildgasse 2, 7205 Zizers
+- **Rooms:** 3.5
+- **Area:** None recorded
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T08:08:09.321Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 3.5 Zimmer — Wohnung Bildgasse 2, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 347 m² / Jahr — 29 Aug. 2026 — Auwiesen Immobilien AG — 3.5 Zimmer • Wohnung — Bildgasse 2, 7205 Zizers — Grosse Terrasse mit Aussicht — Offene Küche mit modernen Geräten — Zentrale Lage nahe Annehmlichkeiten — CHF 2&#x27;600 — - — homegate.ch — Auwiesen Immobilien AG
+
+## 3.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-96e634605adf014493
+- **Type:** apartment
+- **Address:** Kantonsstrasse 21, 7205 Zizers
+- **Rooms:** 3.5
+- **Area:** 84.5 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 3.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 274 m² / Jahr — 27 Nov. 2026 — Treuhand Center AG — 3.5 Zimmer • 84.5 m² • Wohnung — Kantonsstrasse 21, 7205 Zizers — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 2&#x27;190 — CHF 311 m² / Jahr — newhome.ch — Treuhand Center AG; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 3.5 Zimmer — Wohnung mieten Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Kantonsstrasse 21, 7205 Zizers — newhome.ch — Erstvermietung - Überbauung Falknis — 3.5 Zimmer • 84.5 m² • Wohnung — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 2&#x27;190 — CHF 311 m² / Jahr — 11 Immobilien anzeigen — Vermieten Sie Ihre Immobilie selbst; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 3.5 Zimmer · 84.5 m² — Wohnung Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 274 m² / Jahr — 27 Nov. 2026 — Treuhand Center AG — 3.5 Zimmer • 84.5 m² • Wohnung — Kantonsstrasse 21, 7205 Zizers — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 2&#x27;190 — CHF 311 m² / Jahr — newhome.ch — Treuhand Center AG; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 3.5 Zimmer · 84.5 m² — Wohnung mieten Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Kantonsstrasse 21, 7205 Zizers — newhome.ch — Erstvermietung - Überbauung Falknis — 3.5 Zimmer • 84.5 m² • Wohnung — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 2&#x27;190 — CHF 311 m² / Jahr — 11 Immobilien anzeigen — Vermieten Sie Ihre Immobilie selbst
+
+## 3.5 Zimmer — Wohnung mieten Bildgasse 2, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-8bec0f19e722c1f31a
+- **Type:** apartment
+- **Address:** Bildgasse 2, 7205 Zizers
+- **Rooms:** 3.5
+- **Area:** 63 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 3.5 Zimmer — Wohnung mieten Bildgasse 2, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Bildgasse 2, 7205 Zizers — homegate.ch — 3,5-Zimmer-Attikawohnung mit grosser Terrasse — 3.5 Zimmer • Wohnung — Grosse Terrasse mit Aussicht — Offene Küche mit modernen Geräten — Zentrale Lage nahe Annehmlichkeiten — CHF 2&#x27;600 — 27 Nov. 2026 — Treuhand Center AG — 2.5 Zimmer • 63 m² • Wohnung; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 3.5 Zimmer · 63 m² — Wohnung mieten Bildgasse 2, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Bildgasse 2, 7205 Zizers — homegate.ch — 3,5-Zimmer-Attikawohnung mit grosser Terrasse — 3.5 Zimmer • Wohnung — Grosse Terrasse mit Aussicht — Offene Küche mit modernen Geräten — Zentrale Lage nahe Annehmlichkeiten — CHF 2&#x27;600 — 27 Nov. 2026 — Treuhand Center AG — 2.5 Zimmer • 63 m² • Wohnung
+
+## 4.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-3fb14fb0029562e000
+- **Type:** apartment
+- **Address:** Kantonsstrasse 21, 7205 Zizers
+- **Rooms:** 4.5
+- **Area:** 121.5 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 4.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 310 m² / Jahr — 27 Nov. 2026 — Treuhand Center AG — 4.5 Zimmer • 121.5 m² • Wohnung — Kantonsstrasse 21, 7205 Zizers — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 2&#x27;770 — CHF 274 m² / Jahr — newhome.ch — Treuhand Center AG; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 4.5 Zimmer — Wohnung mieten Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Kantonsstrasse 21, 7205 Zizers — newhome.ch — Erstvermietung Überbauung Falknis — 4.5 Zimmer • 121.5 m² • Wohnung — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 2&#x27;770 — CHF 274 m² / Jahr — 27 Nov. 2026 — Treuhand Center AG; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 4.5 Zimmer · 121.5 m² — Wohnung Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 310 m² / Jahr — 27 Nov. 2026 — Treuhand Center AG — 4.5 Zimmer • 121.5 m² • Wohnung — Kantonsstrasse 21, 7205 Zizers — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 2&#x27;770 — CHF 274 m² / Jahr — newhome.ch — Treuhand Center AG; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 4.5 Zimmer · 121.5 m² — Wohnung mieten Kantonsstrasse 21, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Kantonsstrasse 21, 7205 Zizers — newhome.ch — Erstvermietung Überbauung Falknis — 4.5 Zimmer • 121.5 m² • Wohnung — Geräumige Loggia für Komfort — Hochwertige Naturmaterialien — Ausgezeichnete Anbindung an ÖPNV — CHF 2&#x27;770 — CHF 274 m² / Jahr — 27 Nov. 2026 — Treuhand Center AG
+
+## 5.5 Zimmer — Wohnung mieten Plätzlistrasse 12, 7205 Zizers
+- **Locality:** zizers
+- **Property ID:** rental-37940efc0063d174b4
+- **Type:** apartment
+- **Address:** Plätzlistrasse 12, 7205 Zizers
+- **Rooms:** 5.5
+- **Area:** 121 m²
+- **Status:** needs_review
+- **Aliases:** None recorded
+- **Roles:** None recorded
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Rental episodes:** 2026 — catalogue publication; exact rental dates unverified — doc-28ab1c43dfe41716
+- **Contacts:** None recorded
+- **Map reference:** None recorded
+- **Updated:** 2026-12-03T11:51:48.250Z
+- **Sources:** Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 5.5 Zimmer — Wohnung mieten Plätzlistrasse 12, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Plätzlistrasse 12, 7205 Zizers — newhome.ch — Erstvermietung - 5.5-Zimmerwohnung im Holzbau — 5.5 Zimmer • 121 m² • Wohnung — Helle offene Wohnräume — Moderne Einbauküche — Geräumige Loggia-Terrasse — CHF 2&#x27;920 — CHF 290 m² / Jahr — 1 Dez. 2026 — UMS AG - Untermietservice - Temporary Housing; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 5.5 Zimmer — Wohnung Plätzlistrasse 12, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 313 m² / Jahr — 10 Nov. 2026 — St.Galler Pensionskasse — 5.5 Zimmer • 121 m² • Wohnung — Plätzlistrasse 12, 7205 Zizers — Helle offene Wohnräume — Moderne Einbauküche — Geräumige Loggia-Terrasse — CHF 2&#x27;920 — CHF 290 m² / Jahr — newhome.ch — St.Galler Pensionskasse; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 5.5 Zimmer · 121 m² — Wohnung mieten Plätzlistrasse 12, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — Wohnung mieten — Plätzlistrasse 12, 7205 Zizers — newhome.ch — Erstvermietung - 5.5-Zimmerwohnung im Holzbau — 5.5 Zimmer • 121 m² • Wohnung — Helle offene Wohnräume — Moderne Einbauküche — Geräumige Loggia-Terrasse — CHF 2&#x27;920 — CHF 290 m² / Jahr — 1 Dez. 2026 — UMS AG - Untermietservice - Temporary Housing; Wohnung mieten in Zizers (7205) - 11 Angebote — https://realadvisor.ch/de/mieten/7205-zizers/wohnung — 5.5 Zimmer · 121 m² — Wohnung Plätzlistrasse 12, 7205 Zizers — Wohnung mieten in Zizers (7205) - 11 Angebote — CHF 313 m² / Jahr — 10 Nov. 2026 — St.Galler Pensionskasse — 5.5 Zimmer • 121 m² • Wohnung — Plätzlistrasse 12, 7205 Zizers — Helle offene Wohnräume — Moderne Einbauküche — Geräumige Loggia-Terrasse — CHF 2&#x27;920 — CHF 290 m² / Jahr — newhome.ch — St.Galler Pensionskasse
