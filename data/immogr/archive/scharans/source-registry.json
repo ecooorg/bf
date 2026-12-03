@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-02T23:26:55.545Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5137d7d07cb8c227",
+      "localityId": "scharans",
+      "name": "Ferienwohnungen in Scharans - Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/scharans/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T07:28:12.972Z",
+      "lastCheckedAt": "2026-12-03T07:28:12.972Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

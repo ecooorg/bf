@@ -15003,11 +15003,17 @@
       "title": "Ferienwohnungen in Scharans - Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/scharans/",
       "period": "Current rental/accommodation listing result for scharans; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Scharans%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "sourceId": "src-5137d7d07cb8c227",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T07:28:12.972Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/scharans/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T07:28:12.972Z"
     },
     {
       "recordId": "src-1c0828e9ab8722f9",
@@ -15048,8 +15054,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T07:28:08.330Z",
+  "collectionCursorLocality": "scharans",
+  "lastCollectionAt": "2026-12-03T07:28:12.972Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
