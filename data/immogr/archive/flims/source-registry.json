@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-03T11:53:02.932Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-17dbe00194ec03e3",
+      "localityId": "flims",
+      "name": "Zermatt",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/zermatt",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:53:08.535Z",
+      "lastCheckedAt": "2026-12-03T11:53:08.535Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
