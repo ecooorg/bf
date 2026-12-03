@@ -16896,10 +16896,15 @@
       "title": "Samnaun",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/samnaun",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Flims | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/flims/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/flims/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T11:54:04.123Z",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/samnaun/",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T11:54:04.123Z"
     },
     {
       "recordId": "src-60a6dccdcbf19728",
@@ -16908,11 +16913,11 @@
       "family": "rental_portals",
       "title": "Nendaz",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/nendaz",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-81624dcb5e60bbde",
@@ -16921,11 +16926,11 @@
       "family": "rental_portals",
       "title": "Fiesch",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/fiesch",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-d68df54e00cfd183",
@@ -16934,11 +16939,11 @@
       "family": "rental_portals",
       "title": "Morschach",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/morschach",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-cbaf1b03e45ee7b3",
@@ -16947,11 +16952,11 @@
       "family": "rental_portals",
       "title": "Neuchâtel",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/neuchatel",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-23a25d161d6b4894",
@@ -16960,11 +16965,11 @@
       "family": "rental_portals",
       "title": "Lenk i.S.",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-66820b28886b767d",
@@ -16973,11 +16978,11 @@
       "family": "rental_portals",
       "title": "Ascona",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/ascona",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-73857fa7997c28fe",
@@ -16986,11 +16991,11 @@
       "family": "rental_portals",
       "title": "Locarno",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/locarno",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-e1055c04b7bc9595",
@@ -16999,11 +17004,11 @@
       "family": "rental_portals",
       "title": "La Chaux-de-Fonds",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/la-chaux-de-fonds",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-208d90501d17df93",
@@ -17012,11 +17017,11 @@
       "family": "rental_portals",
       "title": "Engelberg",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/engelberg",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-9ff86b720ec9a7e2",
@@ -17025,11 +17030,11 @@
       "family": "rental_portals",
       "title": "Disentis",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/disentis",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-523f8992c2691de6",
@@ -17038,11 +17043,11 @@
       "family": "rental_portals",
       "title": "Saas-Fee",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/saas-fee",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     },
     {
       "recordId": "src-447d88e69fda654d",
@@ -17051,11 +17056,11 @@
       "family": "rental_portals",
       "title": "Interlaken",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/interlaken",
-      "period": "Discovered as a linked public archive/document from Adelboden",
+      "period": "Discovered as a linked public archive/document from Samnaun",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/adelboden"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/samnaun"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -17084,7 +17089,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-03T11:53:58.423Z",
+  "lastCollectionAt": "2026-12-03T11:54:04.123Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

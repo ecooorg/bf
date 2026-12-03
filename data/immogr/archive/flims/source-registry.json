@@ -215,6 +215,18 @@
       "lastCheckedAt": "2026-12-03T11:53:58.423Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f8b9694a5fb708bd",
+      "localityId": "flims",
+      "name": "Samnaun",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/samnaun",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T11:54:04.123Z",
+      "lastCheckedAt": "2026-12-03T11:54:04.123Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
