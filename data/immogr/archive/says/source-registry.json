@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-03T09:59:06.127Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9874a9dd5b55ac3d",
+      "localityId": "says",
+      "name": "Internet Archive record for Says: Episode 201 - World's first crypto bank, Chinese government crypto, and Craig Wright gets owned in court?!",
+      "canonicalUrl": "https://archive.org/details/2hiusm4faeujujj4umvufljazcnbyiw2quqhqtzg",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-03T09:59:10.870Z",
+      "lastCheckedAt": "2026-12-03T09:59:10.870Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

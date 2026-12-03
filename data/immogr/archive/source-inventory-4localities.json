@@ -16393,11 +16393,17 @@
       "title": "Internet Archive record for Says: Episode 201 - World's first crypto bank, Chinese government crypto, and Craig Wright gets owned in court?!",
       "url": "https://archive.org/details/2hiusm4faeujujj4umvufljazcnbyiw2quqhqtzg",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Says%22%20OR%20description%3A%22Says%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-9874a9dd5b55ac3d",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-03T09:59:10.870Z",
+      "finalUrl": "https://archive.org/details/2hiusm4faeujujj4umvufljazcnbyiw2quqhqtzg",
+      "captureReason": null,
+      "capturedAt": "2026-12-03T09:59:10.870Z"
     },
     {
       "recordId": "src-04f93d182d0bfe72",
@@ -17097,7 +17103,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-03T09:59:06.127Z",
+  "lastCollectionAt": "2026-12-03T09:59:10.870Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
