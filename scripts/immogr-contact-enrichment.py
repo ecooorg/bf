@@ -1,0 +1,191 @@
+#!/usr/bin/env python3
+"""Third-pass ImmoGR contact enrichment from property-specific evidence and verified agency contacts."""
+from __future__ import annotations
+import json, re, unicodedata
+from pathlib import Path
+from datetime import datetime, timezone
+
+ROOT = Path(__file__).resolve().parents[1]
+ARCHIVE = ROOT / "data/immogr/archive"
+INDEX = json.loads((ARCHIVE / "locality-index.json").read_text(encoding="utf-8"))
+NOW = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+# Public business contacts verified against each organisation's own contact/imprint page.
+# They are recorded only as intermediary/agency contacts when that organisation is named
+# in the property's own archived listing evidence; never as the property's owner.
+AGENCIES = {
+    "Conrad + Magnin AG": {"phone":"+41 81 533 05 05","email":"info@cmimmo.ch","url":"https://cmimmo.ch/impressum/"},
+    "ADDISSA AG": {"phone":"+41 81 925 33 55","email":"info@addissa.ch","url":"https://addissa.ch/"},
+    "Wincasa AG": {"phone":"+41 58 455 77 77","email":"info@wincasa.ch","url":"https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de"},
+    "Montana AG Liegenschaften": {"phone":"+41 81 255 16 77","email":"info@montana.ag","url":"https://www.montana.ag/kontakt/"},
+    "Privera AG": {"phone":"+41 81 258 30 80","email":"chur@privera.ch","url":"https://www.privera.ch/oeffnungszeiten"},
+    "Berger Immobilien Treuhand AG": {"phone":"+41 81 257 00 00","email":"info@bergerimmo.ch","url":"https://www.bergerimmo.ch/pages/kontakt/"},
+    "DEFLORIN AG": {"phone":"+41 81 377 70 12","email":"info@deflorin-ag.ch","url":"https://deflorin-ag.ch/ueber-uns/"},
+    "H.I.T. Untervaz GmbH": {"phone":"+41 79 953 51 75","email":"info@hit-untervaz.ch","url":"https://www.hitverwaltung.ch/kontakt/"},
+    "Th. Coray AG": {"phone":"+41 81 925 22 22","email":"info@thcoray.ch","url":"https://www.thcoray.ch/kontakt.html"},
+    "Pensionskasse Graubünden": {"phone":"+41 81 257 35 75","email":"immo@pkgr.ch","url":"https://www.pkgr.ch/kontakt/"},
+    "Livit AG": {"phone":"+41 58 360 33 33","email":"info@livit.ch","url":"https://www.livit.ch/de/information/kontakt"},
+    "Vontobel Rageth Immobilien": {"phone":"+41 81 633 40 00","email":"info@vr-immobilien.ch","url":"https://de.cdn-website.com/41ae60cac40e4f658a0ab50cb480a171/files/uploaded/Expos_NeubauMFHGinellasBonaduz_202303_16.pdf"},
+    "UMS AG": {"phone":"+41 31 381 00 01","email":"service@ums.ch","url":"https://www.ums.ch/ueber-uns/kontakt/"},
+    "City Tower GmbH": {"phone":"+41 43 234 91 61","email":"info@c-tower.ch","url":"https://c-tower.ch/contact/"},
+    "BHP Immobilien AG": {"phone":"+41 81 552 80 80","email":"info@bhp-immo.ch","url":"https://bhp-immo.ch/kontakt/"},
+    "Nocasa Partner AG": {"phone":"+41 81 252 90 62","email":"info@nocasa.ch","url":"https://www.nocasa.ch/kontakt"},
+    "Auwiesen Immobilien AG": {"phone":"+41 52 260 33 00","email":"info@auwiesen.ch","url":"https://www.auwiesen.ch/Impressum"},
+    "Nobilis-Estate AG": {"phone":"+41 81 632 30 20","email":"desk@nobilis-estate.com","url":"https://nobilis-estate.com/de/ueber-uns/kontakt"},
+    "RIVAG Immobilien AG": {"phone":"+41 71 595 11 00","email":"vermietung@rivag.ch","url":"https://www.rivag.ch/kontakt"},
+    "Thöny-Treuhand": {"phone":"+41 81 330 64 91","email":"thoeny.treuhand@bluewin.ch","url":"https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA"},
+    "Blaesi Immobilien AG": {"phone":None,"email":None,"url":None},
+    "6193 Immo AG": {"phone":None,"email":None,"url":None},
+    "Treuhand Center AG": {"phone":None,"email":None,"url":None},
+    "Hagenbuch Immobilien & Treuhand GmbH": {"phone":None,"email":None,"url":None},
+    "BRIC Immobilien AG": {"phone":None,"email":None,"url":None},
+    "Properti AG": {"phone":None,"email":None,"url":None},
+    "RE/MAX Immobilien": {"phone":None,"email":None,"url":None},
+    "Nocasa Partner AG": {"phone":"+41 81 252 90 62","email":"info@nocasa.ch","url":"https://www.nocasa.ch/kontakt"},
+}
+
+def jsonl(path):
+    if not path.exists(): return []
+    rows=[]
+    for line in path.read_text(encoding="utf-8").splitlines():
+        try:
+            if line.strip(): rows.append(json.loads(line))
+        except Exception: pass
+    return rows
+
+def norm(s):
+    s=unicodedata.normalize("NFKD",str(s or "").casefold())
+    return "".join(c for c in s if not unicodedata.combining(c))
+
+def add_flag(card):
+    card.setdefault("reviewFlags",[])
+    if "требует подтверждение" not in card["reviewFlags"]:
+        card["reviewFlags"].append("требует подтверждение")
+
+def mark(card, key, source, confidence, note):
+    card.setdefault("fieldEvidence",{})[key]={
+        "source":source,"confidence":confidence,"reviewStatus":"requires_confirmation","note":note
+    }
+    add_flag(card)
+
+PHONE_RE = re.compile(r"(?<!\w)(?:\+41\s*(?:\(0\)\s*)?\d{2}\s*\d{3}\s*\d{2}\s*\d{2}|0\d{2}\s*\d{3}\s*\d{2}\s*\d{2}|\+49\s*\d{2,4}[\s/-][\d\s/-]{5,}|\+423\s*\d{3}\s*\d{2}\s*\d{2})(?!\w)")
+EMAIL_RE = re.compile(r"(?<![\w.+-])[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}(?![\w.-])", re.I)
+
+def source_contexts(card, locality):
+    anchors=[]
+    for value in [card.get("displayName"), card.get("address"), *(card.get("aliases") or [])]:
+        if value and len(str(value).strip())>=4: anchors.append(str(value).strip())
+    contexts=[]
+    for ev in card.get("evidence") or []:
+        quote=str(ev.get("quote") or "")
+        entry=str(ev.get("entry") or "")
+        for anchor in [entry,*anchors]:
+            if not anchor: continue
+            at=norm(quote).find(norm(anchor))
+            if at>=0:
+                # Keep a narrow window around the exact property/listing label.
+                contexts.append((quote[max(0,at-100):min(len(quote),at+len(anchor)+260)], ev, "property_quote"))
+                break
+        # The direct-listing segment is an explicit property-level context.
+        for m in re.finditer(r"Current public listing:\s*([^|]+)",quote,re.I):
+            segment=m.group(1)
+            if any(norm(a) in norm(segment) for a in anchors if len(a)>4):
+                contexts.append((segment,ev,"current_public_listing"))
+    return contexts
+
+def clean_address_from_text(text, locality, postcodes):
+    # Address must include a street/house number and the exact locality. Contact postal
+    # addresses in other towns are intentionally not treated as property addresses.
+    locs=[locality]
+    if locality=="Domat/Ems": locs += ["Domat/Ems","Domat Ems"]
+    for loc in locs:
+        pattern=r"([A-ZÀ-ÿ0-9][A-ZÀ-ÿa-z0-9.'’/-]*(?:\s+[A-ZÀ-ÿa-z0-9.'’/-]+){0,5}\s+\d+[A-Za-z]?)\s*,?\s*(?:(\d{4})\s+)?"+re.escape(loc)+r"\b"
+        m=re.search(pattern,text,re.I)
+        if m:
+            street=m.group(1).strip()
+            pc=m.group(2) or (postcodes[0] if postcodes else "")
+            return (street+", "+(pc+" " if pc else "")+locality).strip()
+    return None
+
+REPORT={"generatedAt":NOW,"cards":0,"cardsWithAddressAdded":0,"propertyPhonesAdded":0,"propertyEmailsAdded":0,
+        "agencyPhonesAdded":0,"agencyEmailsAdded":0,"cardsWithAnyContactAdded":0,"errors":[],"agencyCompaniesApplied":{}}
+
+for target in INDEX.get("targets",[]):
+    lid=target["id"]; locality=target.get("canonicalName") or lid
+    pfile=ARCHIVE/lid/"properties.jsonl"
+    if not pfile.exists(): continue
+    cards=jsonl(pfile); changed=False
+    postcodes=[str(x) for x in target.get("postcodes",[]) if str(x)]
+    for card in cards:
+        REPORT["cards"]+=1
+        before_counts=(len(card.get("contacts") or []),bool(card.get("address")))
+        contexts=source_contexts(card,locality)
+        evidence_sources=[]
+        for _,ev,_ in contexts:
+            evidence_sources.append({"url":ev.get("url"),"title":ev.get("title"),"documentId":ev.get("documentId")})
+        evidence_sources=[x for x in evidence_sources if x.get("url")]
+        # Fill missing physical address only from a property-specific quote or explicit current listing.
+        if not card.get("address"):
+            candidate=None; candidate_ev=None
+            for context,ev,kind in contexts:
+                candidate=clean_address_from_text(context,locality,postcodes)
+                if candidate:
+                    candidate_ev=ev; break
+            if not candidate:
+                candidate=clean_address_from_text(str(card.get("displayName") or ""),locality,postcodes)
+                candidate_ev=(card.get("evidence") or [{}])[0] if candidate else None
+            if candidate:
+                card["address"]=candidate
+                mark(card,"address",{"url":candidate_ev.get("url") if candidate_ev else None,
+                     "title":candidate_ev.get("title") if candidate_ev else None},"medium",
+                     "Адрес с номером дома извлечён из контекста карточки; проверить точное соответствие отдельной квартире.")
+                REPORT["cardsWithAddressAdded"]+=1; changed=True
+        contacts=card.setdefault("contacts",[])
+        def add_contact(kind,value,role,directness,source,confidence="medium"):
+            nonlocal_dummy=None
+            if not value: return False
+            key=(kind,value.casefold())
+            if any((str(x.get("type","")).lower(),str(x.get("value","")).casefold())==key for x in contacts): return False
+            contacts.append({"type":kind,"value":value,"role":role,"directness":directness,
+                             "source":source,"confidence":confidence,"reviewStatus":"requires_confirmation"})
+            mark(card,"contacts."+kind,source,confidence,"Публичный контакт найден в источнике; актуальность и связь с объектом требуют подтверждения.")
+            return True
+        for context,ev,kind in contexts:
+            src={"url":ev.get("url"),"title":ev.get("title"),"documentId":ev.get("documentId")}
+            # If the text is a property-specific catalogue row, capture only numbers/emails
+            # close to the listing anchor; do not collect site footer or unrelated listings.
+            phones=list(dict.fromkeys(re.sub(r"\s+"," ",m.group(0)).strip() for m in PHONE_RE.finditer(context)))
+            emails=list(dict.fromkeys(m.group(0).lower() for m in EMAIL_RE.finditer(context)))
+            for value in phones:
+                if add_contact("phone",value,"Публичный контакт из объявления/каталога; роль и актуальность требуют подтверждения","property_specific_public_listing",src):
+                    REPORT["propertyPhonesAdded"]+=1; changed=True
+            for value in emails:
+                if add_contact("email",value,"Публичный контакт из объявления/каталога; роль и актуальность требуют подтверждения","property_specific_public_listing",src):
+                    REPORT["propertyEmailsAdded"]+=1; changed=True
+        # Agency contact details are attached only when the exact agency name is stated in
+        # the source quote for this property. They remain explicitly intermediary contacts.
+        all_quote=" ".join(str(e.get("quote") or "")+" "+str(e.get("entry") or "") for e in card.get("evidence") or [])
+        for company,details in AGENCIES.items():
+            if company.casefold() not in all_quote.casefold(): continue
+            if not details.get("url"): continue
+            src={"url":details["url"],"title":company+" — official contact page"}
+            role="Публичный контакт агентства/управляющей компании, указанной в объявлении; не подтверждает собственность или статус арендодателя."
+            added=False
+            if add_contact("phone",details.get("phone"),role,"listing_agency",src,"high"):
+                REPORT["agencyPhonesAdded"]+=1; changed=True; added=True
+            if add_contact("email",details.get("email"),role,"listing_agency",src,"high"):
+                REPORT["agencyEmailsAdded"]+=1; changed=True; added=True
+            if added:
+                REPORT["agencyCompaniesApplied"][company]=REPORT["agencyCompaniesApplied"].get(company,0)+1
+                roles=card.setdefault("roles",[])
+                if not any(str(x.get("name","")).casefold()==company.casefold() and x.get("role")=="agency" for x in roles):
+                    roles.append({"name":company,"role":"agency","confidence":"high","sourceUrl":details["url"],
+                                  "note":"Agency named in property listing; intermediary only, not owner/landlord."})
+        if len(contacts)>before_counts[0] or bool(card.get("address"))!=before_counts[1]:
+            REPORT["cardsWithAnyContactAdded"]+=1; changed=True
+    if changed:
+        pfile.write_text("".join(json.dumps(c,ensure_ascii=False,separators=(",",":"))+"\n" for c in cards),encoding="utf-8")
+
+report_path=ARCHIVE/"contact-enrichment-report.json"
+report_path.write_text(json.dumps(REPORT,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+print(json.dumps(REPORT,ensure_ascii=False))
