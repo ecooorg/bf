@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-03T06:23:10.238Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-75242d324116bc75",
+      "localityId": "churwalden",
+      "name": "Ferienwohnungen in Churwalden | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/churwalden/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-03T08:41:57.155Z",
+      "lastCheckedAt": "2026-12-03T08:41:57.155Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
