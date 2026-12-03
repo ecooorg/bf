@@ -179,6 +179,28 @@
       "role": "public_contact_role_unverified",
       "reviewStatus": "requires_confirmation"
     },
-    "result": "No additional contact details were present in matching archived source documents; the existing La Scala phone contact was preserved."
+    "result": "No additional contact details were present in matching archived source documents; the existing La Scala phone contact was preserved.",
+    "sourceFileContacts": [
+      {
+        "sourceBatch": "ADDITIONAL_PROPERTY_CARDS_2026-12-03_BATCH1.original.md",
+        "displayName": "Ferienwohnung La Scala",
+        "includedIn96Candidates": true,
+        "propertyId": "supplied-20261203-b1-029",
+        "type": "phone",
+        "value": "+41 78 636 02 63",
+        "result": "Already preserved in canonical card."
+      },
+      {
+        "sourceBatch": "ADDITIONAL_PROPERTY_CARDS_2026-12-03_BATCH1.original.md",
+        "displayName": "Kurhaus Praden",
+        "includedIn96Candidates": false,
+        "locality": "Praden",
+        "address": "Walaboda 75, 7063 Praden",
+        "type": "phone",
+        "value": "+41 76 507 11 99",
+        "result": "Excluded from residential candidate set as a whole guesthouse/kurhaus; contact not attached to a residential unit."
+      }
+    ],
+    "sourceBatchContactEntries": 2
   }
 }
