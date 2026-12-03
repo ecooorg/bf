@@ -16907,19 +16907,6 @@
       "capturedAt": "2026-12-03T11:54:04.123Z"
     },
     {
-      "recordId": "src-23a25d161d6b4894",
-      "sourceId": "src-23a25d161d6b4894",
-      "locality": "jenins",
-      "family": "rental_portals",
-      "title": "Lenk i.S.",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/lenk-is",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Jenins | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/jenins/"
-    },
-    {
       "recordId": "src-66820b28886b767d",
       "sourceId": "src-66820b28886b767d",
       "locality": "jenins",
@@ -17037,7 +17024,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-03T11:54:35.879Z",
+  "lastCollectionAt": "2026-12-03T11:54:40.891Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
