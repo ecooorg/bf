@@ -377,12 +377,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 2 rooms · 53 m²
 - **Price / rate:** 1'790 CHF / month (unverified; требует подтверждение)
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 79 632 24 34: owner_landlord: direct_owner_contact; phone: +41 81 511 01 09: owner_landlord: direct_owner_contact; phone: +41 78 705 24 24: owner_landlord: direct_owner_contact; phone: +41 79 204 02 85: owner_landlord: direct_owner_contact; phone: +41 81 252 10 96: owner_landlord: direct_owner_contact; email: info@ringelspitzhuette.ch: owner_landlord: direct_owner_contact; email: info@boardinghouse-chur.ch: owner_landlord: direct_owner_contact; email: info@livingmoments.ch: owner_landlord: direct_owner_contact; email: marsoel.hotel@bluewin.ch: owner_landlord: direct_owner_contact; email: info@schweizerhauschur.ch: owner_landlord: direct_owner_contact; phone: +41 79 256 68 32: owner_landlord: direct_owner_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Chur Summer Guide 2023 — accommodation section, pages 48–51](https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf); [Chur Winter Guide 2023/24 — accommodation index](https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf)
 
 ---
 
@@ -505,12 +505,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms · 91 m²
 - **Price / rate:** 1'950 CHF / month (unverified; требует подтверждение)
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 253 16 02: public_contact_role_unverified: public_contact_role_unverified; phone: +41 44 321 66 70: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 768 45 94: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 303 29 82: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 518 18 01: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 253 30 79: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 284 22 83: public_contact_role_unverified: public_contact_role_unverified; phone: +41 77 536 55 15: public_contact_role_unverified: public_contact_role_unverified; email: kuepfer.susann@gmail.com: public_contact_role_unverified: public_contact_role_unverified; email: b.ruh@gmx.ch: public_contact_role_unverified: public_contact_role_unverified; email: rs@renikaiser.ch: public_contact_role_unverified: public_contact_role_unverified; email: info@solution-grischun.ch: public_contact_role_unverified: public_contact_role_unverified; email: jaelstutz89@gmail.com: public_contact_role_unverified: public_contact_role_unverified; email: info@biohof-danuser.ch: public_contact_role_unverified: public_contact_role_unverified; email: info@camping-chur.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Chur Summer Guide 2023 — accommodation section, pages 48–51](https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf)
 
 ---
 
@@ -553,12 +553,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms
 - **Price / rate:** 1'940 CHF / month (unverified; требует подтверждение)
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 256 55 05: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 08 81: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 252 24 58: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 55 55: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 252 55 55: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 253 34 35: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 534 19 40: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 34 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 252 22 20: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 19 22: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 255 23 25: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 255 11 44 15: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 633 11 37: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 70 06: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 521 75 08: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 525 80 05: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 59 60: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Chur Summer Guide 2023 — accommodation section, pages 48–51](https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf); [Chur Winter Guide 2023/24 — accommodation index](https://www.chur.graubuenden.ch/sites/chur/files/2023-10/Winter%20Guide%202324_final.pdf); [Chur begeistert 2024 — accommodation section, page 9](https://www.chur.graubuenden.ch/sites/chur/files/2024-05/chur-begeistert-web.pdf)
 
 ---
 
@@ -969,7 +969,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 130 m² · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2760610.313, 1192029.413
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: atelier@david-barandun.ch: historic_public_listing: source_contact; phone: +41 81 353 11 44: historic_public_listing: source_contact; email: atelier@david-barandun.ch: owner_landlord: direct_owner_contact; phone: +41 81 353 11 44: owner_landlord: direct_owner_contact
+- **Public contacts:** email: atelier@david-barandun.ch: historic_public_listing: source_contact; phone: +41 81 353 11 44: historic_public_listing: source_contact; email: atelier@david-barandun.ch: owner_landlord: direct_owner_contact; phone: +41 81 353 11 44: owner_landlord: direct_owner_contact; phone: +41 81 641 19 69: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 641 27 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 433 20 98: public_contact_role_unverified: public_contact_role_unverified; phone: +41 76 385 00 77: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 70 48: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 256 68 32: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 252 60 15: public_contact_role_unverified: public_contact_role_unverified; email: info@riccis.ch: public_contact_role_unverified: public_contact_role_unverified; email: malu.joerimann@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: nadja.soldano@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: info@eh-apartments.ch: public_contact_role_unverified: public_contact_role_unverified; email: fam-caluori@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: info@guesthouse-chur.ch: public_contact_role_unverified: public_contact_role_unverified; email: renate.germann@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2023 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:45.109Z
@@ -985,7 +985,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 145 m² · Building area: 145 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759517.411, 1190747.007
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** phone: +41 76 385 00 77: historic_public_listing: source_contact; phone: +41 76 385 00 77: owner_landlord: direct_owner_contact
+- **Public contacts:** phone: +41 76 385 00 77: historic_public_listing: source_contact; phone: +41 76 385 00 77: owner_landlord: direct_owner_contact; phone: +41 79 433 20 98: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 11 44: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 70 48: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 256 68 32: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 252 60 15: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 35 45: public_contact_role_unverified: public_contact_role_unverified; email: malu.joerimann@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: nadja.soldano@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: atelier@david-barandun.ch: public_contact_role_unverified: public_contact_role_unverified; email: info@eh-apartments.ch: public_contact_role_unverified: public_contact_role_unverified; email: fam-caluori@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: info@guesthouse-chur.ch: public_contact_role_unverified: public_contact_role_unverified; email: renate.germann@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: hedi.luck@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: rimann@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2023 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:45.109Z
@@ -1001,7 +1001,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 127 m² · Building year: 1979 · Building area: 127 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2758792.532, 1190339.833
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** email: fam-caluori@bluewin.ch: historic_public_listing: source_contact; phone: +41 81 250 70 48: historic_public_listing: source_contact; email: fam-caluori@bluewin.ch: owner_landlord: direct_owner_contact; phone: +41 81 250 70 48: owner_landlord: direct_owner_contact
+- **Public contacts:** email: fam-caluori@bluewin.ch: historic_public_listing: source_contact; phone: +41 81 250 70 48: historic_public_listing: source_contact; email: fam-caluori@bluewin.ch: owner_landlord: direct_owner_contact; phone: +41 81 250 70 48: owner_landlord: direct_owner_contact; phone: +41 81 353 11 44: public_contact_role_unverified: public_contact_role_unverified; phone: +41 76 385 00 77: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 256 68 32: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 252 60 15: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 35 45: public_contact_role_unverified: public_contact_role_unverified; email: nadja.soldano@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: atelier@david-barandun.ch: public_contact_role_unverified: public_contact_role_unverified; email: info@eh-apartments.ch: public_contact_role_unverified: public_contact_role_unverified; email: info@guesthouse-chur.ch: public_contact_role_unverified: public_contact_role_unverified; email: renate.germann@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; email: hedi.luck@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 253 16 02: public_contact_role_unverified: public_contact_role_unverified; email: dano@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 254 13 13: host: direct_host_contact; phone: +41 81 256 55 00: host: direct_host_contact; phone: +41 81 258 57 57: host: direct_host_contact; phone: +41 81 254 34 00: host: direct_host_contact; phone: +41 81 255 15 15: host: direct_host_contact; email: abc@hotelabc.ch: host: direct_host_contact; email: hb7z9@accor.com: host: direct_host_contact; email: info@stern-chur.ch: host: direct_host_contact; email: info@hotelchur.ch: host: direct_host_contact
 - **Rental history:** 2023 — catalogue publication; exact rental dates unverified; 2024 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:50:22.315Z
@@ -1033,7 +1033,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 254 13 13: host: direct_host_contact; phone: +41 81 256 55 00: host: direct_host_contact; phone: +41 81 258 57 57: host: direct_host_contact; phone: +41 81 254 34 00: host: direct_host_contact; phone: +41 81 255 15 15: host: direct_host_contact; email: abc@hotelabc.ch: host: direct_host_contact; email: hb7z9@accor.com: host: direct_host_contact; email: info@stern-chur.ch: host: direct_host_contact; email: info@hotelchur.ch: host: direct_host_contact; email: hotel@freieck.ch: host: direct_host_contact
 - **Rental history:** 2024 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:50:22.315Z
@@ -1929,12 +1929,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 111 m² · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753523.129, 1189040.954
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: 081 632 82 00: public_contact_role_unverified: public_contact_role_unverified; phone: 00 - 18.00: public_contact_role_unverified: public_contact_role_unverified; phone: 08.30 - 11.30 / 14.00 - 16.00: public_contact_role_unverified: public_contact_role_unverified; email: info@domat-ems.ch: public_contact_role_unverified: public_contact_role_unverified; phone: 00 4470.00: public_contact_role_unverified: public_contact_role_unverified; phone: 040.00 4830.00: public_contact_role_unverified: public_contact_role_unverified; phone: 00 4910.10: public_contact_role_unverified: public_contact_role_unverified; phone: 068.00 3010.01: public_contact_role_unverified: public_contact_role_unverified; phone: 000 635.85 3053.00: public_contact_role_unverified: public_contact_role_unverified; phone: 00 200 142.85 3055.00: public_contact_role_unverified: public_contact_role_unverified; phone: 00 100 90.70 3101.00: public_contact_role_unverified: public_contact_role_unverified; phone: 000 3120.01: public_contact_role_unverified: public_contact_role_unverified; phone: 00 100 122.00 3120.02: public_contact_role_unverified: public_contact_role_unverified; phone: 093.90 3120.03: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Domat Ems](https://www.domat-ems.ch/); [Wayback snapshot candidate for Domat/Ems: /_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web_%28nach_%C3%84nderungen_GR-S.pdf](https://web.archive.org/web/20260610003405id_/https://www.domat-ems.ch/_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web_%28nach_%C3%84nderungen_GR-S.pdf)
 
 ---
 
@@ -2025,12 +2025,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 111 m² · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753523.129, 1189040.954
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: 081 632 82 00: public_contact_role_unverified: public_contact_role_unverified; phone: 00 - 18.00: public_contact_role_unverified: public_contact_role_unverified; phone: 08.30 - 11.30 / 14.00 - 16.00: public_contact_role_unverified: public_contact_role_unverified; email: info@domat-ems.ch: public_contact_role_unverified: public_contact_role_unverified; phone: 00 4470.00: public_contact_role_unverified: public_contact_role_unverified; phone: 040.00 4830.00: public_contact_role_unverified: public_contact_role_unverified; phone: 00 4910.10: public_contact_role_unverified: public_contact_role_unverified; phone: 068.00 3010.01: public_contact_role_unverified: public_contact_role_unverified; phone: 000 635.85 3053.00: public_contact_role_unverified: public_contact_role_unverified; phone: 00 200 142.85 3055.00: public_contact_role_unverified: public_contact_role_unverified; phone: 00 100 90.70 3101.00: public_contact_role_unverified: public_contact_role_unverified; phone: 000 3120.01: public_contact_role_unverified: public_contact_role_unverified; phone: 00 100 122.00 3120.02: public_contact_role_unverified: public_contact_role_unverified; phone: 093.90 3120.03: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Domat Ems](https://www.domat-ems.ch/); [Wayback snapshot candidate for Domat/Ems: /_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web_%28nach_%C3%84nderungen_GR-S.pdf](https://web.archive.org/web/20260610003405id_/https://www.domat-ems.ch/_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web_%28nach_%C3%84nderungen_GR-S.pdf)
 
 ---
 
@@ -6169,7 +6169,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** phone: +41 (0)76 380 06 58: owner_landlord: direct_owner_contact
+- **Public contacts:** phone: +41 (0)76 380 06 58: owner_landlord: direct_owner_contact; phone: +41 81 302 32 89: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 337 72 20: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0) 79 385 11 74: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:35.217Z
@@ -6185,7 +6185,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** phone: +41 (0)79 411 47 28: owner_landlord: direct_owner_contact
+- **Public contacts:** phone: +41 (0)79 411 47 28: owner_landlord: direct_owner_contact; phone: +41 (0)78 794 42 81: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0)79 398 53 72: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0)78 711 64 34: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:35.217Z
@@ -6201,7 +6201,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** house · 6 rooms · 120 m² · Building area: 93 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2763517.841, 1188143.454
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** phone: +41 78 794 42 81: public_contact_role_unverified: source_contact; phone: +41 78 794 42 81: owner_landlord: direct_owner_contact; phone: +41 (0)78 794 42 81: owner_landlord: direct_owner_contact
+- **Public contacts:** phone: +41 78 794 42 81: public_contact_role_unverified: source_contact; phone: +41 78 794 42 81: owner_landlord: direct_owner_contact; phone: +41 (0)78 794 42 81: owner_landlord: direct_owner_contact; phone: +41 (0)79 411 47 28: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0)79 398 53 72: public_contact_role_unverified: public_contact_role_unverified; phone: +41 (0)78 711 64 34: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-02T11:45:35.217Z
@@ -7097,12 +7097,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** house · 109 m² · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Elfrieda Stucki — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Elfrieda Stucki — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Elfrieda Stucki — host
-- **Public contacts:** phone: +41 79 398 53 72: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact; phone: +41 79 398 53 72: public_contact_role_unverified: public_contact_role_unverified
+- **Public contacts:** phone: +41 79 398 53 72: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact; phone: +41 79 398 53 72: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 12 56: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 352 69 01: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 627 06 99: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012687681318)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012687681318); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -7113,12 +7113,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +49 177 7700113: owner_landlord: direct_owner_contact; phone: +41 79 465 51 34: owner_landlord: direct_owner_contact; email: wuest@amantes.ch: owner_landlord: direct_owner_contact
 - **Rental history:** 2026 — active holiday rental directory listing
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Die besten Unterkünfte in Tschiertschen - Booking.com](https://www.booking.com/accommodation/city/ch/tschiertschen.de.html)
+- **Sources:** [Die besten Unterkünfte in Tschiertschen - Booking.com](https://www.booking.com/accommodation/city/ch/tschiertschen.de.html); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -7129,12 +7129,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4 rooms · 120 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Simon Held-Fili — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Rosa Held — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Simon Held-Fili — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Rosa Held — host
-- **Public contacts:** phone: +41 81 373 12 56: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact; phone: +41 81 373 12 56: public_contact_role_unverified: public_contact_role_unverified
+- **Public contacts:** phone: +41 81 373 12 56: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact; phone: +41 81 373 12 56: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 06: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 356 10 36: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 398 53 72: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 352 69 01: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 627 06 99: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340222060); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -7145,7 +7145,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3 rooms · 65 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Anna Willi — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Anna Willi — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 11 06: historic_public_listing: source_contact; phone: +41 81 373 11 06: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 81 373 11 06: historic_public_listing: source_contact; phone: +41 81 373 11 06: public_contact_role_unverified: historical_public_contact; phone: +41 81 373 12 56: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 356 10 36: public_contact_role_unverified: public_contact_role_unverified; phone: +41 52 364 10 96: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7161,7 +7161,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4.5 rooms · 77 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Kathrin & Silvio Brüesch — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 356 10 36: historic_public_listing: source_contact; phone: +41 81 356 10 36: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 81 356 10 36: historic_public_listing: source_contact; phone: +41 81 356 10 36: public_contact_role_unverified: historical_public_contact; phone: +41 81 373 11 06: public_contact_role_unverified: public_contact_role_unverified; phone: +41 52 364 10 96: public_contact_role_unverified: public_contact_role_unverified; phone: +41 55 211 91 21: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7193,12 +7193,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** house · 4.5 rooms · 100 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Franziska und Roland Högger — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Roland Högger — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Roland Högger — host
-- **Public contacts:** phone: +41 55 211 91 21: historic_public_listing: source_contact; phone: +41 79 400 49 75: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 55 211 91 21: public_contact_role_unverified: historical_public_contact; phone: +41 79 400 49 75: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 55 211 91 21: historic_public_listing: source_contact; phone: +41 79 400 49 75: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 55 211 91 21: public_contact_role_unverified: historical_public_contact; phone: +41 79 400 49 75: public_contact_role_unverified: historical_public_contact; phone: +41 81 356 10 36: public_contact_role_unverified: public_contact_role_unverified; phone: +41 52 364 10 96: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 284 33 18: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 330 71 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 352 69 01: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 627 06 99: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 319 01 70: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 654 12 11: public_contact_role_unverified: public_contact_role_unverified; email: georg.wuest@amantes.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012490008760)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012490008760); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -7209,7 +7209,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 4 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Georg Christoffel — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 353 40 66: historic_public_listing: source_contact; phone: +41 81 373 11 72: historic_public_listing: source_contact; phone: +41 81 353 40 66: public_contact_role_unverified: historical_public_contact; phone: +41 81 373 11 72: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 81 353 40 66: historic_public_listing: source_contact; phone: +41 81 373 11 72: historic_public_listing: source_contact; phone: +41 81 353 40 66: public_contact_role_unverified: historical_public_contact; phone: +41 81 373 11 72: public_contact_role_unverified: historical_public_contact; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 13 46: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 482 72 67: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 710 46 10: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 824 06 17: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7225,12 +7225,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** house · 3.5 rooms · 40 m² · Building area: 52 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung
 - **Price / rate:** Not recorded
 - **Other parties:** Ruth und Jürg Zinsli — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Jürg & Ruth Zinsli — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Jürg & Ruth Zinsli — host
-- **Public contacts:** phone: +41 81 284 33 18: historic_public_listing: source_contact; phone: +41 79 319 01 70: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 81 284 33 18: public_contact_role_unverified: historical_public_contact; phone: +41 79 319 01 70: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 81 284 33 18: historic_public_listing: source_contact; phone: +41 79 319 01 70: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 81 284 33 18: public_contact_role_unverified: historical_public_contact; phone: +41 79 319 01 70: public_contact_role_unverified: historical_public_contact; phone: +41 52 364 10 96: public_contact_role_unverified: public_contact_role_unverified; phone: +41 55 211 91 21: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 330 71 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 55: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 352 69 01: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 627 06 99: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 654 12 11: public_contact_role_unverified: public_contact_role_unverified; phone: +49 177 7700113: public_contact_role_unverified: public_contact_role_unverified; email: georg.wuest@amantes.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340145256); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -7241,7 +7241,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 3.5 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Jürg und Marianne Kohler — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 330 71 24: historic_public_listing: source_contact; phone: +41 81 330 71 24: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 81 330 71 24: historic_public_listing: source_contact; phone: +41 81 330 71 24: public_contact_role_unverified: historical_public_contact; phone: +41 55 211 91 21: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 284 33 18: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 55: public_contact_role_unverified: public_contact_role_unverified; phone: +41 41 741 42 49: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 13 46: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 482 72 67: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 40 66: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 72: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 710 46 10: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -7257,7 +7257,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 2 rooms · 65 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Graziella Engi / Jörg Schönfelder — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 11 55: historic_public_listing: source_contact; phone: +41 81 373 11 55: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 81 373 11 55: historic_public_listing: source_contact; phone: +41 81 373 11 55: public_contact_role_unverified: historical_public_contact; phone: +41 81 284 33 18: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 330 71 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 41 741 42 49: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 211 62 61: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 62: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8211,7 +8211,7 @@ Praden
 - **Characteristics:** apartment · 3 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Luzi Sprecher — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 81 373 11 62: historic_public_listing: source_contact; phone: +41 81 373 11 62: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 81 373 11 62: historic_public_listing: source_contact; phone: +41 81 373 11 62: public_contact_role_unverified: historical_public_contact; phone: +41 81 373 11 55: public_contact_role_unverified: public_contact_role_unverified; phone: +41 41 741 42 49: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 211 62 61: public_contact_role_unverified: public_contact_role_unverified; phone: +41 71 744 72 34: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 69 86: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8303,7 +8303,7 @@ Tsch
 - **Characteristics:** apartment · 2 rooms · 44 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Peter Grundlehner — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +41 71 744 72 34: historic_public_listing: source_contact; phone: +41 71 744 72 34: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 71 744 72 34: historic_public_listing: source_contact; phone: +41 71 744 72 34: public_contact_role_unverified: historical_public_contact; phone: +41 41 741 42 49: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 211 62 61: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 62: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 250 69 86: public_contact_role_unverified: public_contact_role_unverified; phone: +41 55 243 13 55: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** provisional_historical_candidate
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8335,12 +8335,12 @@ Tsch
 - **Characteristics:** apartment · 2.5 rooms · 41 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Georg Wüest — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — host
-- **Public contacts:** email: georg.wuest@amantes.ch: historic_public_listing: source_contact; phone: +41 44 680 35 46: historic_public_listing: source_contact; phone: +41 78 654 12 11: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; email: georg.wuest@amantes.ch: public_contact_role_unverified: historical_public_contact; phone: +41 44 680 35 46: public_contact_role_unverified: historical_public_contact; phone: +41 78 654 12 11: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** email: georg.wuest@amantes.ch: historic_public_listing: source_contact; phone: +41 44 680 35 46: historic_public_listing: source_contact; phone: +41 78 654 12 11: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; email: georg.wuest@amantes.ch: public_contact_role_unverified: historical_public_contact; phone: +41 44 680 35 46: public_contact_role_unverified: historical_public_contact; phone: +41 78 654 12 11: public_contact_role_unverified: historical_public_contact; phone: +41 78 627 06 99: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 319 01 70: public_contact_role_unverified: public_contact_role_unverified; phone: +49 177 7700113: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 465 51 34: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established; 2026 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** Current tourism directory identifies the upper unit as a 3.5-room, 65 m² apartment. Historic 2015/16 brochure rented the whole Montalin house; unit-specific historic rental is not established.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432833406)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432833406); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -8351,12 +8351,12 @@ Tsch
 - **Characteristics:** apartment · 3.5 rooms · 65 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Georg Wüest — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Georg Wüest — host
-- **Public contacts:** email: georg.wuest@amantes.ch: historic_public_listing: source_contact; phone: +41 44 680 35 46: historic_public_listing: source_contact; phone: +41 78 654 12 11: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; email: georg.wuest@amantes.ch: public_contact_role_unverified: historical_public_contact; phone: +41 44 680 35 46: public_contact_role_unverified: historical_public_contact; phone: +41 78 654 12 11: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** email: georg.wuest@amantes.ch: historic_public_listing: source_contact; phone: +41 44 680 35 46: historic_public_listing: source_contact; phone: +41 78 654 12 11: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; email: georg.wuest@amantes.ch: public_contact_role_unverified: historical_public_contact; phone: +41 44 680 35 46: public_contact_role_unverified: historical_public_contact; phone: +41 78 654 12 11: public_contact_role_unverified: historical_public_contact; phone: +41 78 627 06 99: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 319 01 70: public_contact_role_unverified: public_contact_role_unverified; phone: +49 177 7700113: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 465 51 34: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established; 2026 — whole-house holiday rental listed in 2015/16 directory; unit-specific rental not established
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** Current tourism directory identifies the upper unit as a 3.5-room, 65 m² apartment. Historic 2015/16 brochure rented the whole Montalin house; unit-specific historic rental is not established.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432833406)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432833406); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -8399,7 +8399,7 @@ Tsch
 - **Characteristics:** house · 5 rooms · 140 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Michael Hiepler — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified
-- **Public contacts:** phone: +49 228 48 11 11: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +49 228 48 11 11: public_contact_role_unverified: historical_public_contact; phone: +41 71 411 74 89: public_contact_role_unverified: public_contact_role_unverified; phone: +41 44 680 35 46: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 13 09: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 13 64: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry
 - **Research review status:** provisional_historical_candidate
 - **Last checked:** 2026-12-01T15:35:00Z
@@ -8431,12 +8431,12 @@ Tsch
 - **Characteristics:** apartment · 3.5 rooms · 70 m²
 - **Price / rate:** Not recorded
 - **Other parties:** Marija Engi — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Herbert & Michaela Miebach — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Marija Engi — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Herbert & Michaela Miebach — host
-- **Public contacts:** phone: +41 81 373 13 64: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 81 373 13 64: public_contact_role_unverified: historical_public_contact; phone: +49 177 7700113: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 81 373 13 64: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 81 373 13 64: public_contact_role_unverified: historical_public_contact; phone: +49 177 7700113: public_contact_role_unverified: historical_public_contact; phone: +49 228 48 11 11: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 13 09: public_contact_role_unverified: public_contact_role_unverified; phone: +41 44 725 33 48: public_contact_role_unverified: public_contact_role_unverified; phone: +41 44 740 41 53: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 654 12 11: owner_landlord: direct_owner_contact; phone: +41 79 465 51 34: owner_landlord: direct_owner_contact; email: georg.wuest@amantes.ch: owner_landlord: direct_owner_contact; email: wuest@amantes.ch: owner_landlord: direct_owner_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012490060205)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012490060205); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -8463,12 +8463,12 @@ Tsch
 - **Characteristics:** apartment · 3 rooms · 100 m² · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Urs Weber — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — host
-- **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 44 740 41 53: public_contact_role_unverified: historical_public_contact; phone: +41 79 352 69 01: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 44 740 41 53: public_contact_role_unverified: historical_public_contact; phone: +41 79 352 69 01: public_contact_role_unverified: historical_public_contact; phone: +41 79 398 53 72: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 12 56: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 627 06 99: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 319 01 70: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 654 12 11: public_contact_role_unverified: public_contact_role_unverified; email: georg.wuest@amantes.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -8479,12 +8479,12 @@ Tsch
 - **Characteristics:** apartment · 4 rooms · 100 m² · Building area: 100 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Urs Weber — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Urs Weber-Scheffer — host
-- **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 44 740 41 53: public_contact_role_unverified: historical_public_contact; phone: +41 79 352 69 01: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 44 740 41 53: historic_public_listing: source_contact; phone: +41 79 352 69 01: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 44 740 41 53: public_contact_role_unverified: historical_public_contact; phone: +41 79 352 69 01: public_contact_role_unverified: historical_public_contact; phone: +41 79 398 53 72: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 12 56: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 627 06 99: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 319 01 70: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 654 12 11: public_contact_role_unverified: public_contact_role_unverified; email: georg.wuest@amantes.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012432562282); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -8585,12 +8585,12 @@ The Alpina Mountain
 - **Characteristics:** apartment · 4.5 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Antoinette Haldi — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Antoinette Haldi — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Antoinette Haldi — host
-- **Public contacts:** phone: +41 71 744 24 48: historic_public_listing: source_contact; phone: +41 79 465 51 34: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 71 744 24 48: public_contact_role_unverified: historical_public_contact; phone: +41 79 465 51 34: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 71 744 24 48: historic_public_listing: source_contact; phone: +41 79 465 51 34: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 71 744 24 48: public_contact_role_unverified: historical_public_contact; phone: +41 79 465 51 34: public_contact_role_unverified: historical_public_contact; phone: +41 44 740 41 53: public_contact_role_unverified: public_contact_role_unverified; phone: +41 52 319 15 52: public_contact_role_unverified: public_contact_role_unverified; phone: +41 31 961 03 89: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +49 177 7700113: owner_landlord: direct_owner_contact
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340169793)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012340169793); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -8601,12 +8601,12 @@ The Alpina Mountain
 - **Characteristics:** apartment · 3 rooms · 109 m² · Building area: 109 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Price / rate:** Not recorded
 - **Other parties:** Janine Gisler — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Janine Gisler — host
-- **Public contacts:** phone: +41 81 373 11 24: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified
+- **Public contacts:** phone: +41 81 373 11 24: public_contact_role_unverified: source_contact; phone: 026-12-01): public_contact_role_unverified: source_contact; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 71 744 24 48: public_contact_role_unverified: public_contact_role_unverified; phone: +41 31 961 03 89: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 13 46: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 482 72 67: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 40 66: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 11 72: public_contact_role_unverified: public_contact_role_unverified; phone: +49 228 48 11 11: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 13 09: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 13 64: public_contact_role_unverified: public_contact_role_unverified; phone: +41 44 725 33 48: public_contact_role_unverified: public_contact_role_unverified; phone: +41 44 740 41 53: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 398 53 72: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 373 12 56: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 352 69 01: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 627 06 99: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 319 01 70: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012431349479)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012431349479); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
@@ -8617,12 +8617,12 @@ The Alpina Mountain
 - **Characteristics:** apartment · 3 rooms
 - **Price / rate:** Not recorded
 - **Other parties:** Peter Vinzens — historical proprietor label unverified; legal ownership unverified — historical contact or party unverified; Peter Vinzens — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Peter Vinzens — host
-- **Public contacts:** phone: +41 31 961 03 89: historic_public_listing: source_contact; phone: +41 78 627 06 99: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 31 961 03 89: public_contact_role_unverified: historical_public_contact; phone: +41 78 627 06 99: public_contact_role_unverified: historical_public_contact
+- **Public contacts:** phone: +41 31 961 03 89: historic_public_listing: source_contact; phone: +41 78 627 06 99: historic_public_listing: source_contact; phone: 026-12-01): historic_public_listing: source_contact; phone: +41 31 961 03 89: public_contact_role_unverified: historical_public_contact; phone: +41 78 627 06 99: public_contact_role_unverified: historical_public_contact; phone: +41 81 373 11 24: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 352 69 01: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 400 49 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 319 01 70: public_contact_role_unverified: public_contact_role_unverified; phone: +41 78 654 12 11: public_contact_role_unverified: public_contact_role_unverified; email: georg.wuest@amantes.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2015–2016 — seasonal holiday accommodation directory entry; 2026 — current public tourism-directory listing at retrieval
 - **Research review status:** cross_checked_historical_current
-- **Last checked:** 2026-12-01T15:35:00Z
+- **Last checked:** 2026-12-01T15:58:00Z
 - **Description:** 2015/16 directory rental candidate. Historical listing; physical unit identity and current existence unverified. Contact postal address may differ from rental-unit address; legal ownership unverified.
-- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012917077994)
+- **Sources:** [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://expydoc.com/doc/5573966/unterkunftsbrosch%C3%BCre); [Unterkunftsbroschüre — Information & Unterkünfte, Sommer 2015 / Winter 2015/16](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012917077994); [Chur Tourismus — current accommodation directory for Tschiertschen](https://shop.churtourismus.ch/Tschiertschen/ukv)
 
 ---
 
