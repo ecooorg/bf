@@ -1652,17 +1652,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Arcula
 - **Locality:** Flims
-- **Property address:** Not recorded
+- **Property address:** Via La Quadra 6, 7017 Flims Dorf
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:56:23.799Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Arcula — public contact details](https://chalet.myswitzerland.com/holiday-rentals/flims/arcula-57cbc085d93c477fb6bcad28cad60592/)
 
 ---
 
@@ -1716,49 +1716,49 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Casa Ariana
 - **Locality:** Flims
-- **Property address:** Not recorded
+- **Property address:** Via las Pleuncas 7, 7017 Flims Dorf
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:56:23.799Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Casa Ariana — public contact details](https://chalet.myswitzerland.com/holiday-rentals/flims/casa-ariana-03682272918b45218ad4a2ac163dccc3/)
 
 ---
 
 ## Casa Daida
 - **Locality:** Flims
-- **Property address:** Not recorded
+- **Property address:** Via Prau Curtgin 1, 7017 Flims Dorf
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
 - **Public contacts:** Not recorded
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:56:23.799Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Casa Daida — public contact details](https://www.graubuenden.ch/de/beherbergung/casa-daida)
 
 ---
 
 ## Casa Jettli
 - **Locality:** Flims
-- **Property address:** Not recorded
+- **Property address:** Via Davos 14, 7017 Flims Dorf
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:56:23.799Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Casa Jettli — public contact details](https://chalet.myswitzerland.com/ferienwohnung/flims/casa-jettli-37f1b330e16e442baf1d2c0b7e0c21b2/)
 
 ---
 
@@ -1956,7 +1956,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Hapimag Resort Flims
 - **Locality:** Flims
-- **Property address:** Quadra Apt. 222, Flims
+- **Property address:** Via Gutveina 8A, 7018 Flims Waldhaus
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
@@ -2004,17 +2004,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Holzerheim
 - **Locality:** Flims
-- **Property address:** Not recorded
+- **Property address:** Via Conn 573, 7017 Flims Dorf
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 79 433 67 49: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: casty@conn.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:56:23.799Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Holzerheim — public contact details](https://www.holzerheim.ch/)
 
 ---
 
@@ -2036,17 +2036,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Mandola
 - **Locality:** Flims
-- **Property address:** Not recorded
+- **Property address:** Via Nova 16, 7017 Flims Dorf
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:56:23.799Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Mandola — public contact details](https://chalet.myswitzerland.com/holiday-rentals/flims/mandola-695463c5bca44561890eb6f47f0a19d8/)
 
 ---
 
@@ -3172,17 +3172,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## A301
 - **Locality:** Lenzerheide
-- **Property address:** Not recorded
+- **Property address:** Voa Davos Lai 1, 7078 Lenzerheide
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 81 356 29 92: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: ferien@bosshard-fewo.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:50.406Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [A301 — public contact details](https://www.graubuenden.ch/de/beherbergung/a301)
 
 ---
 
@@ -3316,17 +3316,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Haus Montana 1/1
 - **Locality:** Lenzerheide
-- **Property address:** Not recorded
+- **Property address:** Fadail 1, 7078 Lenzerheide
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** email: haus-montana@bluewin.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:50.406Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [Haus Montana 1/1 — public contact details](https://www.graubuenden.ch/en/lodging/haus-montana-11-0)
 
 ---
 
@@ -3348,7 +3348,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Haus Montana 1/9
 - **Locality:** Lenzerheide
-- **Property address:** Tgesa La Roiva 30, Lenzerheide
+- **Property address:** Fadail 3, 7078 Lenzerheide
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
@@ -3412,17 +3412,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Haus Montana 3/7
 - **Locality:** Lenzerheide
-- **Property address:** Not recorded
+- **Property address:** Fadail 3, 7078 Lenzerheide
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** email: haus-montana@bluewin.ch: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:50.406Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [Haus Montana 3/7 — public contact details](https://chalet.myswitzerland.com/location-vacances/lenzerheide/haus-montana-37-a128c16d541242e88a2909ec7c49edb9/)
 
 ---
 
@@ -3604,17 +3604,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Soleval Tavanera 174 Hongler
 - **Locality:** Lenzerheide
-- **Property address:** Tgesa La Roiva 27, Lenzerheide
+- **Property address:** Ferienzentrum Soleval, 7078 Lenzerheide
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 79 473 91 49: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing; email: soleval174@gmail.com: Публичный контакт конкретного объекта/курортного размещения; текущий статус и полномочия требуют подтверждения.: property_specific_public_listing
 - **Rental history:** Not recorded
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:50.406Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [Soleval Tavanera 174 Hongler — public contact details](https://www.graubuenden.ch/de/beherbergung/soleval-tavanera-174-hongler)
 
 ---
 
@@ -3668,7 +3668,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## Tgesa La Roiva 30
 - **Locality:** Lenzerheide
-- **Property address:** Tgesa La Roiva 30, Lenzerheide
+- **Property address:** Voa Davos Lai 15, 7078 Lenzerheide
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
