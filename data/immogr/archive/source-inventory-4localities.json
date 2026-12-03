@@ -16510,19 +16510,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/igis/"
     },
     {
-      "recordId": "src-be8692db69cd13e5",
-      "sourceId": "src-be8692db69cd13e5",
-      "locality": "mastrils",
-      "family": "rental_portals",
-      "title": "Wengen",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/wengen",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Mastrils | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/mastrils/"
-    },
-    {
       "recordId": "src-4ad7ea7b1e85f5ae",
       "sourceId": "src-4ad7ea7b1e85f5ae",
       "locality": "mastrils",
@@ -16730,8 +16717,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-03T10:02:44.476Z",
+  "collectionCursorLocality": "mastrils",
+  "lastCollectionAt": "2026-12-03T10:21:00.051Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
