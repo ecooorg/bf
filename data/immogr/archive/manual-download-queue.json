@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:58:08.743Z",
-  "totalManualReview": 107,
+  "generatedAt": "2026-12-03T11:58:13.843Z",
+  "totalManualReview": 108,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 43,
-  "manualActionRequiredCandidates": 15,
+  "manualActionRequiredCandidates": 16,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -781,6 +781,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_429",
       "attempts": 3,
       "lastAttemptAt": "2026-12-03T11:56:52.359Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "lenzerheide",
+      "title": "Ferienwohnungen in Lenzerheide - Schweiz Tourismus",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-03T11:58:13.843Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
