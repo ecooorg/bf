@@ -21936,6 +21936,45 @@
       "finalUrl": "https://archive.org/details/hoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin",
       "captureReason": null,
       "capturedAt": "2026-12-04T23:16:20.609Z"
+    },
+    {
+      "recordId": "src-93778d21d0a65cec",
+      "locality": "tamins",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Tamins: /baupublikationen/2042137",
+      "url": "https://web.archive.org/web/20240112143040id_/https://www.tamins.ch/baupublikationen/2042137",
+      "period": "Wayback CDX capture 2024",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.tamins.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-97cee903dbc6d12b",
+      "locality": "tamins",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Tamins: /baupublikationen/2043991",
+      "url": "https://web.archive.org/web/20240119114309id_/https://www.tamins.ch/baupublikationen/2043991",
+      "period": "Wayback CDX capture 2024",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.tamins.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-b04aeb16ef66b042",
+      "locality": "tamins",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Tamins: /baupublikationen/2054656",
+      "url": "https://web.archive.org/web/20240126114331id_/https://www.tamins.ch/baupublikationen/2054656",
+      "period": "Wayback CDX capture 2024",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.tamins.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -22567,11 +22606,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T22:45:51.380Z",
+      "lastProbedAt": "2026-12-04T23:31:02.089Z",
       "leadsAdded": 29,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -22581,19 +22620,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T22:45:51.380Z"
+      "lastWaybackProbedAt": "2026-12-04T23:31:02.089Z"
     },
     {
       "locality": "tamins",
@@ -22607,8 +22646,124 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T22:45:51.380Z",
-      "leadsAdded": 32,
+      "lastProbedAt": "2026-12-04T23:31:02.089Z",
+      "leadsAdded": 35,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProviderStatuses": {
+        "wayback": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "swiss_newspapers": "archive_home_http_403"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-04T23:31:02.089Z"
+    },
+    {
+      "locality": "trimmis",
+      "canonicalName": "Trimmis",
+      "sourceDomains": [
+        {
+          "domain": "www.trimmis.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-04T23:31:02.089Z",
+      "leadsAdded": 40,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "swiss_newspapers": "archive_home_http_403"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-04T23:31:02.089Z"
+    },
+    {
+      "locality": "trin",
+      "canonicalName": "Trin",
+      "sourceDomains": [
+        {
+          "domain": "www.trin.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-04T23:31:02.089Z",
+      "leadsAdded": 45,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProviderStatuses": {
+        "wayback": "error:fetch failed",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_local_matches",
+        "swiss_newspapers": "archive_home_http_403"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:fetch failed"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-04T23:31:02.089Z"
+    },
+    {
+      "locality": "trin-digg",
+      "canonicalName": "Trin Digg",
+      "sourceDomains": [
+        {
+          "domain": "www.trin.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-04T23:31:02.089Z",
+      "leadsAdded": 16,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
@@ -22629,123 +22784,11 @@
         ]
       ],
       "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
+      "swissCollectionsNextPage": 1,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T22:45:51.380Z"
-    },
-    {
-      "locality": "trimmis",
-      "canonicalName": "Trimmis",
-      "sourceDomains": [
-        {
-          "domain": "www.trimmis.ch",
-          "localitySpecific": true,
-          "verification": "official_canton_directory",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T22:45:51.380Z",
-      "leadsAdded": 40,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastProviderStatuses": {
-        "wayback": "http_503",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "wayback",
-          "http_503"
-        ],
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ]
-      ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T22:45:51.380Z"
-    },
-    {
-      "locality": "trin",
-      "canonicalName": "Trin",
-      "sourceDomains": [
-        {
-          "domain": "www.trin.ch",
-          "localitySpecific": true,
-          "verification": "official_canton_directory",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T22:45:51.380Z",
-      "leadsAdded": 45,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastProviderStatuses": {
-        "wayback": "leads_added",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
-        "swiss_newspapers": "archive_home_http_403"
-      },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ]
-      ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T22:45:51.380Z"
-    },
-    {
-      "locality": "trin-digg",
-      "canonicalName": "Trin Digg",
-      "sourceDomains": [
-        {
-          "domain": "www.trin.ch",
-          "localitySpecific": false,
-          "verification": "parent_domain_candidate_pending",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T22:45:51.380Z",
-      "leadsAdded": 16,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastProviderStatuses": {
-        "wayback": "no_candidates",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ]
-      ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T22:45:51.380Z"
+      "lastWaybackProbedAt": "2026-12-04T23:31:02.089Z"
     },
     {
       "locality": "trin-mulin",
@@ -23776,8 +23819,8 @@
       "lastWaybackProbedAt": "2026-12-04T23:11:04.076Z"
     }
   ],
-  "discoveryCursorLocality": "reichenau",
-  "lastDiscoveryAt": "2026-12-04T23:26:02.357Z",
+  "discoveryCursorLocality": "trin-digg",
+  "lastDiscoveryAt": "2026-12-04T23:31:02.089Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
