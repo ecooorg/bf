@@ -21,3 +21,10 @@ Historical crawler reports, old prompts, benchmark files, portal registries, and
 ## Project history
 
 `CHANGELOG.md` is the single canonical history for product changes, technical implementation details, and verification evidence. The former `TECHNICAL_REPORT.md` has been retired; its historical records are consolidated into `CHANGELOG.md`.
+
+
+## Repository conventions
+
+- Maintained repository files outside the top-level `data/` directory use English only. Non-English and multilingual source content belongs under `data/`.
+- Nested directories are allowed at any depth within approved top-level project directories. Unsafe paths and unapproved top-level directories remain prohibited.
+- These conventions are enforced by patch preflight and regression tests in `tests/providers-models.test.mjs`.
