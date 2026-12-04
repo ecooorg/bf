@@ -4,7 +4,7 @@ import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
 import { IMMOGR_LOCALITIES } from './localities.ts';
-import { canonicalizeResidentialProperties, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, isBuildingLevelCandidate, hasNoCriticalPropertyFields, normalizeReviewStrings, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
+import { canonicalizeResidentialProperties, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, isBuildingLevelCandidate, normalizeReviewStrings, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
 import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
 
@@ -1479,7 +1479,6 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
  const rejectedRows=uniqueRows(allRows.filter(isRejected));
  const nonResidentialRows=uniqueRows(allRows.filter(hasNonResidentialBuildingContext));
  const buildingLevelRows=uniqueRows(allRows.filter(isBuildingLevelCandidate));
- const unidentifiedRows=uniqueRows(allRows.filter(hasNoCriticalPropertyFields));
  const excludedPath='data/immogr/registry/excluded-properties.jsonl';
  const previousExcluded=await readExistingBlobFromTree(entries,excludedPath);
  const excludedMap=new Map<string,any>(parseJsonl(previousExcluded).map((row:any)=>{const normalized=normalizeReviewStrings(row);return [String(normalized.propertyId||normalized.displayName),normalized];}));
@@ -1488,8 +1487,7 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
  addExcluded(rejectedRows,'Addressless duplicate accommodation row or property outside the configured target locality; retained for audit and excluded from runtime cards.');
  addExcluded(nonResidentialRows,'Official building category/class identifies a hotel, collective accommodation or non-residential building rather than an independent dwelling.');
  addExcluded(buildingLevelRows,'Whole multi-unit building-level candidate; no specific dwelling unit is identified for rent.');
- addExcluded(unidentifiedRows,'No property address, room count, rent/price or dwelling area; title-only candidate is insufficient for a user-facing residential card.');
- const canonical=canonicalizeResidentialProperties(allRows.filter(row=>!isAggregateCatalogueRecord(row)&&!isRejected(row)&&!hasNonResidentialBuildingContext(row)&&!isBuildingLevelCandidate(row)&&!hasNoCriticalPropertyFields(row)));
+ const canonical=canonicalizeResidentialProperties(allRows.filter(row=>!isAggregateCatalogueRecord(row)&&!isRejected(row)&&!hasNonResidentialBuildingContext(row)&&!isBuildingLevelCandidate(row)));
  updates[registryPath]=jsonl(canonical);
  updates[excludedPath]=jsonl([...excludedMap.values()].map(normalizeReviewStrings));
  updates['data/immogr-properties-compact.html']=renderCanonicalPropertyCardsHtml(canonical);
