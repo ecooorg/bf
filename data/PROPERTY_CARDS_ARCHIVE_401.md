@@ -2,23 +2,6 @@
 
 Compact user-facing export. Full evidence, contacts, provenance and extraction metadata remain in the canonical registry.
 
-## 1.5 Zimmer — Wohnung Dorfstrasse 34, 7402 Bonaduz
-- **Locality:** Bonaduz
-- **Property address:** Dorfstrasse 34, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Conrad + Magnin AG — agency
-- **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://cmimmo.ch/impressum)
-
----
-
 ## 2 Zimmer — Wohnung Dorfstrasse 15, 7402 Bonaduz
 - **Locality:** Bonaduz
 - **Property address:** Dorfstrasse 15, 7402 Bonaduz
@@ -53,71 +36,20 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 4,5 Zimmer — mieten Via Ginellas 18, 7402 Bonaduz
+## 4.5 Zimmer — Terrassenwohnung Via Ginellas 18, 7402 Bonaduz
 - **Locality:** Bonaduz
 - **Property address:** Via Ginellas 18, 7402 Bonaduz
 - **Property type and characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Conrad + Magnin AG — agency
-- **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency
+- **Other parties:** Conrad + Magnin AG — agency; Beat Caluori — public contact role unverified
+- **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency; phone: +41 79 549 02 89: public_contact_role_unverified
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://cmimmo.ch/impressum)
-
----
-
-## 4.5 Zimmer — mieten Untere Bahnhofstrasse 1, 7402 Bonaduz
-- **Locality:** Bonaduz
-- **Property address:** Untere Bahnhofstrasse 1, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 4.5 rooms · 72 m² · Building area: 214 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Not recorded
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T10:55:30.394Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung)
-
----
-
-## 4.5 Zimmer — mieten Via Crusch 5, 7402 Bonaduz
-- **Locality:** Bonaduz
-- **Property address:** Via Crusch 5, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** ADDISSA AG — agency
-- **Public contact details:** phone: +41 81 925 33 55: agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T10:55:30.394Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Helle 4.5-Zimmer-Wohnung mit Bergblick in Bonaduz](https://www.immoscout24.ch/mieten/4003581487)
-
----
-
-## 4.5 Zimmer — Terrassenwohnung Via Ginellas 18, 7402 Bonaduz
-- **Locality:** Bonaduz
-- **Property address:** Via Ginellas 18, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Beat Caluori — public contact role unverified
-- **Public contact details:** phone: +41 79 549 02 89: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T10:55:30.394Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Sehr schöne 4,5 Zimmer Seniorenwohnung im Seniorenzentrum Bongert](https://www.newhome.ch/de/mieten/immobilien/wohnung/terrassenwohnung/ort-bonaduz/4.5-zimmer/detail/6235494)
+- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://cmimmo.ch/impressum); [Sehr schöne 4,5 Zimmer Seniorenwohnung im Seniorenzentrum Bongert](https://www.newhome.ch/de/mieten/immobilien/wohnung/terrassenwohnung/ort-bonaduz/4.5-zimmer/detail/6235494)
 
 ---
 
@@ -127,14 +59,14 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency; ADDISSA AG — agency
-- **Public contact details:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, у…; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 925 33 55: Публичный контакт агентства/управляющей компании, у…; email: info@addissa.ch: Публичный контакт агентства/управляющей компании, у…
+- **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency; phone: +41 81 925 33 55: Публичный контакт агентства/управляющей компании, у…; email: info@addissa.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Conrad + Magnin AG — official public contact details](https://cmimmo.ch/impressum/); [ADDISSA AG — official public contact details](https://addissa.ch/)
+- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://cmimmo.ch/impressum); [Conrad + Magnin AG — official public contact details](https://cmimmo.ch/impressum/); [ADDISSA AG — official public contact details](https://addissa.ch/)
 
 ---
 
@@ -178,14 +110,14 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** ADDISSA AG — agency
-- **Public contact details:** email: info@addissa.ch: listing_agency; phone: +41 81 925 33 55: listing_agency
+- **Public contact details:** phone: +41 81 925 33 55: agency; email: info@addissa.ch: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://addissa.ch)
+- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Helle 4.5-Zimmer-Wohnung mit Bergblick in Bonaduz](https://www.immoscout24.ch/mieten/4003581487); [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://addissa.ch)
 
 ---
 
@@ -1600,23 +1532,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 2.5 Zimmer — mieten Via Nova 22, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** Via Nova 22, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 2.5 rooms · 80 m²
-- **Owner / landlord:** Not recorded
-- **Other parties:** Amanda Ribeiro — public contact role unverified
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:41:00.039Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [2.5-Zimmer-Maisonette-Wohnung in Domat/Ems](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/2.5-zimmer/detail/6233668)
-
----
-
 ## 2.5 Zimmer — Wohnung Frassen 14, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Frassen 14, 7013 Domat/Ems
@@ -1654,7 +1569,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Wohnung Via Nova 22, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 22, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 2.5 rooms · 80 m² · Building year: 1900 · Building area: 223 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Property type and characteristics:** apartment · 2.5 rooms · 80 m² · LV95 entrance coordinates: 2753346.647, 1188917.21
 - **Owner / landlord:** Not recorded
 - **Other parties:** Amanda Ribeiro — public contact role unverified
 - **Public contact details:** Not recorded
@@ -1682,57 +1597,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Apartment to rent Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten); [Kapic Mujo](https://www.local.ch/de/d/domatems/7013/kapic-mujo-l1puVEWbGJd0sdvKxCRzjw); [Lentini Maria](https://www.local.ch/en/d/domatems/7013/lentini-maria-xr4hReZyzb_ANKO5azGi5A); [Eftimov Milojco](https://www.local.ch/it/d/domatems/7013/eftimov-milojco-bCbwDT3wLD0D2Gq3Zp90tQ)
-
----
-
-## 3.5 Zimmer — mieten Via Fravi 5, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** Via Fravi 5, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Pascale Stettler — public contact role unverified; Carlo Venzin — public contact role unverified
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:41:00.039Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [3.5-room apartment in Domat/Ems — Via Fravi 5](https://www.homegate.ch/rent/4003639116)
-
----
-
-## 3.5 Zimmer — mieten Via Nova 102, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** Via Nova 102, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Wincasa AG — agency
-- **Public contact details:** email: info@wincasa.ch: listing_agency; phone: +41 58 455 77 77: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de)
-
----
-
-## 3.5 Zimmer — mieten Via Padrusa 36, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** Via Padrusa 36, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Montana AG Liegenschaften — agency; Wincasa AG — agency
-- **Public contact details:** email: info@montana.ag: listing_agency; phone: +41 81 255 16 77: listing_agency; phone: +41 81 254 27 11: agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.montana.ag/kontakt); [Friendly living with the family](https://www.immoscout24.ch/rent/4003379922)
 
 ---
 
@@ -1809,15 +1673,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Via Nova 102, 7013 Domat/Ems
 - **Property type and characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** H.I.T. Untervaz GmbH — agency
-- **Public contact details:** email: info@hit-untervaz.ch: listing_agency; phone: +41 79 953 51 75: listing_agency
+- **Other parties:** Wincasa AG — agency; H.I.T. Untervaz GmbH — agency
+- **Public contact details:** email: info@wincasa.ch: listing_agency; phone: +41 58 455 77 77: listing_agency; email: info@hit-untervaz.ch: listing_agency; phone: +41 79 953 51 75: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.hitverwaltung.ch/kontakt)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.hitverwaltung.ch/kontakt)
 
 ---
 
@@ -1826,15 +1690,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Via Padrusa 36, 7013 Domat/Ems
 - **Property type and characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Wincasa AG — agency
-- **Public contact details:** email: info@wincasa.ch: listing_agency; phone: +41 58 455 77 77: listing_agency; phone: +41 81 254 27 11: agency
+- **Other parties:** Montana AG Liegenschaften — agency; Wincasa AG — agency
+- **Public contact details:** email: info@montana.ag: listing_agency; phone: +41 81 255 16 77: listing_agency; phone: +41 81 254 27 11: agency; email: info@wincasa.ch: listing_agency; phone: +41 58 455 77 77: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de); [Friendly living with the family](https://www.immoscout24.ch/rent/4003379922)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.montana.ag/kontakt); [Friendly living with the family](https://www.immoscout24.ch/rent/4003379922); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de)
 
 ---
 
@@ -1877,15 +1741,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Via Nova 95, 7013 Domat/Ems
 - **Property type and characteristics:** apartment · 4.5 rooms · 105 m² · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei Wohnungen
 - **Owner / landlord:** Not recorded
-- **Other parties:** Privera AG — agency
-- **Public contact details:** email: chur@privera.ch: listing_agency; phone: +41 81 258 30 80: listing_agency
+- **Other parties:** Privera AG — agency; Berger Immobilien Treuhand AG — agency
+- **Public contact details:** email: chur@privera.ch: listing_agency; phone: +41 81 258 30 80: listing_agency; email: info@bergerimmo.ch: listing_agency; phone: +41 81 257 00 00: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.privera.ch/oeffnungszeiten)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.privera.ch/oeffnungszeiten); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.bergerimmo.ch/pages/kontakt)
 
 ---
 
@@ -1906,47 +1770,13 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 4.5 Zimmer — mieten Via Concordia 2, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** Via Concordia 2, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 4.5 rooms · 148 m² · Building year: 1946 · Building area: 139 m² (not dwelling area) · Building floors: 2 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Krättli Brigitte (-Zika) — public contact role unverified
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:41:00.039Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Phone book Via Concordia](https://www.local.ch/en/q/via-concordia/phone-book)
-
----
-
-## 4.5 Zimmer — mieten Via Nova 44, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** Via Nova 44, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Berger Immobilien Treuhand AG — agency
-- **Public contact details:** phone: +41 81 257 00 00: agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:41:00.039Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Gemütliche, schöne 4.5-Zimmer-Maisonettewohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/4.5-zimmer/detail/5996492)
-
----
-
 ## 4.5 Zimmer — mieten Via Nova 95, 7013 Domat/Ems
 - **Locality:** Domat/Ems
-- **Property address:** Via Nova 95, 7013 Domat/Ems
+- **Property address:** mieten Via Nova 95, 7013 Domat/Ems
 - **Property type and characteristics:** apartment · 4.5 rooms · 105 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Berger Immobilien Treuhand AG — agency
-- **Public contact details:** email: info@bergerimmo.ch: listing_agency; phone: +41 81 257 00 00: listing_agency
+- **Public contact details:** email: info@bergerimmo.ch: agency; phone: +41 81 257 00 00: agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
@@ -1971,23 +1801,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
-
----
-
-## 4.5 Zimmer — Penthouse Tircal 1, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** Tircal 1, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 4.5 rooms · 111 m² · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Not recorded
-- **Public contact details:** phone: 081 632 82 00: public_contact_role_unverified; email: info@domat-ems.ch: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:41:00.039Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Domat Ems](https://www.domat-ems.ch/); [Wayback snapshot candidate for Domat/Ems: /_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web…](https://web.archive.org/web/20260610003405id_/https://www.domat-ems.ch/_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web_%28nach_%C3%84nderungen_GR-S.pdf)
 
 ---
 
@@ -2116,14 +1929,14 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Berger Immobilien Treuhand AG — agency
-- **Public contact details:** email: info@bergerimmo.ch: listing_agency; phone: +41 81 257 00 00: listing_agency
+- **Public contact details:** phone: +41 81 257 00 00: agency; email: info@bergerimmo.ch: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.bergerimmo.ch/pages/kontakt); [Gemütliche, schöne 4.5-Zimmer-Maisonettewohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/4.5-zimmer/detail/5996492)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Gemütliche, schöne 4.5-Zimmer-Maisonettewohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/4.5-zimmer/detail/5996492); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.bergerimmo.ch/pages/kontakt)
 
 ---
 
@@ -2144,7 +1957,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 5.5 Zimmer — mieten Via Nova 63, 7013 Domat/Ems
+## 5.5 Zimmer — Penthouse Via Nova 63, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 63, 7013 Domat/Ems
 - **Property type and characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
@@ -2158,40 +1971,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.hitverwaltung.ch/kontakt); [Sehr helle Dachwohnung mit grosser Terrasse und Balkon](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-domatems/5.5-zimmer/detail/6125921)
-
----
-
-## 5.5 Zimmer — mieten Via Padrusa 7, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** Via Padrusa 7, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 5.5 rooms · 162 m² · Building year: 1962 · Building area: 153 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** DEFLORIN AG — agency
-- **Public contact details:** phone: +41 81 377 70 12: agency; email: fabio.deflorin@deflorin-ag.ch: agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:41:00.039Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Modern living experience in a quiet environment](https://www.homegate.ch/rent/4003454900); [DEFLORIN AG — official team contact](https://deflorin-ag.ch/ueber-uns/)
-
----
-
-## 5.5 Zimmer — Penthouse Via Nova 63, 7013 Domat/Ems
-- **Locality:** Domat/Ems
-- **Property address:** Via Nova 63, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Sergio Maissen — public contact role unverified
-- **Public contact details:** phone: +41 79 476 33 15: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:41:00.039Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Sehr helle Dachwohnung mit grosser Terrasse und Balkon](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-domatems/5.5-zimmer/detail/6125921)
 
 ---
 
@@ -2229,7 +2008,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 3 Zimmer — Bahnhofstrasse 4, 7012 Felsberg
+## 3 Zimmer — Penthouse Bahnhofstrasse 4, 7012 Felsberg
 - **Locality:** Felsberg
 - **Property address:** Bahnhofstrasse 4, 7012 Felsberg
 - **Property type and characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
@@ -2240,7 +2019,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:37:34.444Z
+- **Last checked:** 2026-12-03T07:41:04.821Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Schöne 3 Zimmer Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-felsberg/3.0-zimmer/detail/6224399); [Hübsche 3-Zimmer-Dachwohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.0-zimmer/detail/6214870)
 
@@ -2260,40 +2039,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T07:41:04.821Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Schöne 3 Zimmer Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-felsberg/3.0-zimmer/detail/6224399); [Hübsche 3-Zimmer-Dachwohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.0-zimmer/detail/6214870)
-
----
-
-## 3 Zimmer — Penthouse Bahnhofstrasse 4, 7012 Felsberg
-- **Locality:** Felsberg
-- **Property address:** Bahnhofstrasse 4, 7012 Felsberg
-- **Property type and characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Sascha Beckmann — public contact role unverified; Dorli Hauser-Nold — public contact role unverified
-- **Public contact details:** phone: +41 79 859 95 31: public_contact_role_unverified; phone: +41 79 261 14 60: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:41:04.821Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Schöne 3 Zimmer Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-felsberg/3.0-zimmer/detail/6224399); [Hübsche 3-Zimmer-Dachwohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.0-zimmer/detail/6214870)
-
----
-
-## 3.5 Zimmer — 7012 Felsberg
-- **Locality:** Felsberg
-- **Property address:** Vordere Gasse 49, 7012 Felsberg
-- **Property type and characteristics:** apartment · 3.5 rooms · 280 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** 6193 Immo AG — agency
-- **Public contact details:** phone: +41 81 650 30 39: agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:37:34.444Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Charmante 3.5-Zimmer-Wohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.5-zimmer/detail/5570649)
 
 ---
 
@@ -2365,37 +2110,20 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 1 Zimmer — Wohnung mieten Ausserdorf 1, 7306 Fläsch
-- **Locality:** Fläsch
-- **Property address:** Ausserdorf 1, 7306 Fläsch
-- **Property type and characteristics:** apartment · 1 rooms · 149 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** BHP Immobilien AG — agency
-- **Public contact details:** email: info@bhp-immo.ch: listing_agency; phone: +41 81 552 80 80: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://bhp-immo.ch/kontakt)
-
----
-
 ## 1.5 Zimmer — Möblierte Wohnung Ausserdorf 1, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
 - **Property type and characteristics:** apartment · 1 rooms · 149 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency; BHP Immobilien AG — agency; Properti AG — agency; RIVAG Immobilien AG — agency
-- **Public contact details:** phone: +41 81 286 67 67: Публичный контакт агентства/управляющей компании, у…; email: info@hagenbuch-immobilien.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 552 80 80: Публичный контакт агентства/управляющей компании, у…; email: info@bhp-immo.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 44 244 32 00: Публичный контакт агентства/управляющей компании, у…; email: info@properti.com: Публичный контакт агентства/управляющей компании, у…; +2 more (retained in source record)
+- **Other parties:** BHP Immobilien AG — agency; Hagenbuch Immobilien & Treuhand GmbH — agency; Properti AG — agency; RIVAG Immobilien AG — agency
+- **Public contact details:** email: info@bhp-immo.ch: listing_agency; phone: +41 81 552 80 80: listing_agency; phone: +41 81 286 67 67: Публичный контакт агентства/управляющей компании, у…; email: info@hagenbuch-immobilien.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 44 244 32 00: Публичный контакт агентства/управляющей компании, у…; email: info@properti.com: Публичный контакт агентства/управляющей компании, у…; +2 more (retained in source record)
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Hagenbuch Immobilien & Treuhand GmbH — official public contact details](https://hagenbuch-immobilien-treuhand.digitalone.site/); [BHP Immobilien AG — official public contact details](https://bhp-immo.ch/kontakt/); [Properti AG — official public contact details](https://properti.com/ch/de/unternehmen/kontakt); +1 more (retained in source record)
+- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://bhp-immo.ch/kontakt); [Hagenbuch Immobilien & Treuhand GmbH — official public contact details](https://hagenbuch-immobilien-treuhand.digitalone.site/); [BHP Immobilien AG — official public contact details](https://bhp-immo.ch/kontakt/); +2 more (retained in source record)
 
 ---
 
@@ -2450,23 +2178,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 2.5 Zimmer — Wohnung Unterdorf 12a, 7306 Fläsch
-- **Locality:** Fläsch
-- **Property address:** Unterdorf 12a, 7306 Fläsch
-- **Property type and characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** BHP Immobilien AG — agency
-- **Public contact details:** email: info@bhp-immo.ch: listing_agency; phone: +41 81 552 80 80: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://bhp-immo.ch/kontakt)
-
----
-
 ## 3.5 Zimmer — Wohnung Krüzgass 9, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Krüzgass 9, 7306 Fläsch
@@ -2489,32 +2200,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Unterdorf 12a, 7306 Fläsch
 - **Property type and characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency
-- **Public contact details:** email: info@hagenbuch-immobilien.ch: listing_agency; phone: +41 81 286 67 67: listing_agency
+- **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency; BHP Immobilien AG — agency
+- **Public contact details:** email: info@hagenbuch-immobilien.ch: listing_agency; phone: +41 81 286 67 67: listing_agency; email: info@bhp-immo.ch: listing_agency; phone: +41 81 552 80 80: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://hagenbuch-immobilien-treuhand.digitalone.site)
-
----
-
-## 3.5 Zimmer — Wohnung Unterdorf 12a, 7306 Fläsch
-- **Locality:** Fläsch
-- **Property address:** Unterdorf 12a, 7306 Fläsch
-- **Property type and characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** BHP Immobilien AG — agency
-- **Public contact details:** email: info@bhp-immo.ch: listing_agency; phone: +41 81 552 80 80: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://bhp-immo.ch/kontakt)
+- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://hagenbuch-immobilien-treuhand.digitalone.site); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://bhp-immo.ch/kontakt)
 
 ---
 
@@ -2540,32 +2234,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Steigstrasse 46, 7306 Fläsch
 - **Property type and characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency
-- **Public contact details:** email: info@hagenbuch-immobilien.ch: listing_agency; phone: +41 81 286 67 67: listing_agency
+- **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency; RIVAG Immobilien AG — agency
+- **Public contact details:** email: info@hagenbuch-immobilien.ch: listing_agency; phone: +41 81 286 67 67: listing_agency; email: vermietung@rivag.ch: listing_agency; phone: +41 71 595 11 00: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://hagenbuch-immobilien-treuhand.digitalone.site)
-
----
-
-## 4.5 Zimmer — Wohnung Steigstrasse 46, 7306 Fläsch
-- **Locality:** Fläsch
-- **Property address:** Steigstrasse 46, 7306 Fläsch
-- **Property type and characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** RIVAG Immobilien AG — agency
-- **Public contact details:** email: vermietung@rivag.ch: listing_agency; phone: +41 71 595 11 00: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://www.rivag.ch/kontakt)
+- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://hagenbuch-immobilien-treuhand.digitalone.site); [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://www.rivag.ch/kontakt)
 
 ---
 
@@ -2587,23 +2264,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ---
 
 ## 6.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
-- **Locality:** Fläsch
-- **Property address:** Unterdorf 12a, 7306 Fläsch
-- **Property type and characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Not recorded
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T08:05:28.046Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Fläsch (7306) - 9 Angebote](https://realadvisor.ch/de/mieten/7306-flasch/wohnung)
-
----
-
-## 6.5 Zimmer — Wohnung Unterdorf 12a, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, 7306 Fläsch
 - **Property type and characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
@@ -3506,7 +3166,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 2.5 Zimmer — Grillplatz 10
 - **Locality:** Grüsch
-- **Property address:** Grillplatz 10, Grüsch
+- **Property address:** Grillplatz 10, Wohnung mieten in Grüsch
 - **Property type and characteristics:** apartment · 2.5 rooms · 49 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -3555,23 +3215,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 3.5 Zimmer — 7023 Haldenstein
-- **Locality:** Haldenstein
-- **Property address:** Postgass 3, 7023 Haldenstein
-- **Property type and characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Anonymous Newhome advertiser — public contact role unverified
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:37:38.692Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung); [3 1/2 Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-haldenstein/3.5-zimmer/detail/6231224)
-
----
-
 ## 3.5 Zimmer — Penthouse mieten Postgass 3, 7023 Haldenstein
 - **Locality:** Haldenstein
 - **Property address:** Postgass 3, 7023 Haldenstein
@@ -3591,10 +3234,10 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 3.5 Zimmer — Penthouse mieten Postgass 3, 7023 Haldenstein
 - **Locality:** Haldenstein
-- **Property address:** Postgass 3, 7023 Haldenstein
+- **Property address:** Penthouse mieten Postgass 3, 7023 Haldenstein
 - **Property type and characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Anonymous Newhome advertiser — public contact role unverified
+- **Other parties:** Not recorded
 - **Public contact details:** Not recorded
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
@@ -3602,7 +3245,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:09.309Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung); [3 1/2 Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-haldenstein/3.5-zimmer/detail/6231224)
+- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung)
 
 ---
 
@@ -3623,7 +3266,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 4.5 Zimmer — Loft mieten Stationsstrasse 12, 7206 Igis
+## 4.5 Zimmer — Penthouse mieten Stationsstrasse 12, 7206 Igis
 - **Locality:** Igis
 - **Property address:** Stationsstrasse 12, 7206 Igis
 - **Property type and characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · +3 more (retained in source record)
@@ -3633,7 +3276,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Igis (7206) - 3 Angebote](https://realadvisor.ch/de/mieten/7206-igis/wohnung); [Wohnung mieten in Igis (7206) - 3 Angebote](https://www.livit.ch/de/information/kontakt)
@@ -3642,7 +3285,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 4.5 Zimmer — Penthouse mieten Stationsstrasse 12, 7206 Igis
 - **Locality:** Igis
-- **Property address:** Stationsstrasse 12, 7206 Igis
+- **Property address:** Penthouse mieten Stationsstrasse 12, 7206 Igis
 - **Property type and characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Livit AG — agency
@@ -3654,74 +3297,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Igis (7206) - 3 Angebote](https://realadvisor.ch/de/mieten/7206-igis/wohnung); [Livit AG — official public contact details](https://www.livit.ch/de/information/kontakt)
-
----
-
-## 4.5 Zimmer — Penthouse mieten Stationsstrasse 12, 7206 Igis
-- **Locality:** Igis
-- **Property address:** Stationsstrasse 12, 7206 Igis
-- **Property type and characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Not recorded
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T10:53:11.591Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Igis (7206) - 3 Angebote](https://realadvisor.ch/de/mieten/7206-igis/wohnung)
-
----
-
-## 4.5 Zimmer — Penthouse Stationsstrasse 12, 7206 Igis
-- **Locality:** Igis
-- **Property address:** Stationsstrasse 12, 7206 Igis
-- **Property type and characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Livit AG — agency
-- **Public contact details:** email: info@livit.ch: listing_agency; phone: +41 58 360 33 33: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Igis (7206) - 3 Angebote](https://realadvisor.ch/de/mieten/7206-igis/wohnung); [Wohnung mieten in Igis (7206) - 3 Angebote](https://www.livit.ch/de/information/kontakt)
-
----
-
-## 4.5 Zimmer — Wohnung mieten Stationsstrasse 12, 7206 Igis
-- **Locality:** Igis
-- **Property address:** Stationsstrasse 12, 7206 Igis
-- **Property type and characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Livit AG — agency
-- **Public contact details:** email: info@livit.ch: listing_agency; phone: +41 58 360 33 33: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Igis (7206) - 3 Angebote](https://realadvisor.ch/de/mieten/7206-igis/wohnung); [Wohnung mieten in Igis (7206) - 3 Angebote](https://www.livit.ch/de/information/kontakt)
-
----
-
-## 3.5 Zimmer — 7307 Jenins
-- **Locality:** Jenins
-- **Property address:** Oberdorf 6, 7307 Jenins
-- **Property type and characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Arno Poltera — public contact role unverified
-- **Public contact details:** phone: +41 79 619 27 76: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:19:04.595Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Sehr schöne 3.5-Zimmer-Dachwohnung in Jenins](https://www.homegate.ch/mieten/4003445211)
 
 ---
 
@@ -3746,23 +3321,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Locality:** Jenins
 - **Property address:** Dachgeschosswohnung mieten Oberdorf 6, 7307 Jenins
 - **Property type and characteristics:** apartment · 3.5 rooms · 80 m²
-- **Owner / landlord:** Not recorded
-- **Other parties:** Arno Poltera — public contact role unverified
-- **Public contact details:** phone: +41 79 619 27 76: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:19:04.595Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Sehr schöne 3.5-Zimmer-Dachwohnung in Jenins](https://www.homegate.ch/mieten/4003445211)
-
----
-
-## 3.5 Zimmer — Dachgeschosswohnung Oberdorf 6, 7307 Jenins
-- **Locality:** Jenins
-- **Property address:** Oberdorf 6, 7307 Jenins
-- **Property type and characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Arno Poltera — public contact role unverified
 - **Public contact details:** phone: +41 79 619 27 76: public_contact_role_unverified
@@ -3828,23 +3386,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ---
 
 ## 4.5 Zimmer — Maisonette Mühleweg 4, 7307 Jenins
-- **Locality:** Jenins
-- **Property address:** Mühleweg 4, 7307 Jenins
-- **Property type and characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Frau Hitz — public contact role unverified
-- **Public contact details:** phone: +41 78 880 05 99: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:19:04.595Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Aussichtsreiche, ruhige 4½-Zimmer-Maisonette-Wohnung](https://www.homegate.ch/mieten/4003376560)
-
----
-
-## 4.5 Zimmer — Mühleweg 4, 7307 Jenins
 - **Locality:** Jenins
 - **Property address:** Mühleweg 4, 7307 Jenins
 - **Property type and characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
@@ -4524,37 +4065,20 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 1.5 Zimmer — Wohnung Bahnhofstrasse 3, 7302 Landquart
-- **Locality:** Landquart
-- **Property address:** Bahnhofstrasse 3, 7302 Landquart
-- **Property type and characteristics:** apartment · 1.5 rooms · 24 m² · Building year: 1976 · Building area: 376 m² (not dwelling area) · Building floors: 17 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Hans-Peter and Linda Abegglen — public contact role unverified
-- **Public contact details:** phone: +41 79 611 04 83: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:49:42.636Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Abegglen Hans-Peter und Linda](https://www.local.ch/fr/d/landquart/7302/abegglen-hans-peter-und-linda-Ra7tdBNK3nJR1ptCBigSoQ)
-
----
-
 ## 1.5 Zimmer — Wohnung mieten Bahnhofstrasse 3, 7302 Landquart
 - **Locality:** Landquart
-- **Property address:** Bahnhofstrasse 3, 7302 Landquart
+- **Property address:** Wohnung mieten Bahnhofstrasse 3, 7302 Landquart
 - **Property type and characteristics:** apartment · 1.5 rooms · 24 m²
 - **Owner / landlord:** Not recorded
-- **Other parties:** Hans-Peter and Linda Abegglen — public contact role unverified
-- **Public contact details:** phone: +41 79 611 04 83: public_contact_role_unverified
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:42.636Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Abegglen Hans-Peter und Linda](https://www.local.ch/fr/d/landquart/7302/abegglen-hans-peter-und-linda-Ra7tdBNK3nJR1ptCBigSoQ)
+- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung)
 
 ---
 
@@ -4563,15 +4087,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Bahnhofstrasse 3, 7302 Landquart
 - **Property type and characteristics:** apartment · 1.5 rooms · 24 m² · Building year: 1976 · Building area: 376 m² (not dwelling area) · Building floors: 17 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — agency; Th. Coray AG — agency
-- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 925 22 22: Публичный контакт агентства/управляющей компании, у…; email: info@thcoray.ch: Публичный контакт агентства/управляющей компании, у…
+- **Other parties:** Hans-Peter and Linda Abegglen — public contact role unverified; Pensionskasse Graubünden — agency; Th. Coray AG — agency
+- **Public contact details:** phone: +41 79 611 04 83: public_contact_role_unverified; phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 925 22 22: Публичный контакт агентства/управляющей компании, у…; email: info@thcoray.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/); [Th. Coray AG — official public contact details](https://www.thcoray.ch/kontakt.html)
+- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Abegglen Hans-Peter und Linda](https://www.local.ch/fr/d/landquart/7302/abegglen-hans-peter-und-linda-Ra7tdBNK3nJR1ptCBigSoQ); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/); [Th. Coray AG — official public contact details](https://www.thcoray.ch/kontakt.html)
 
 ---
 
@@ -4580,32 +4104,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Sonnenheimstrasse 3, 7302 Landquart
 - **Property type and characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — agency
-- **Public contact details:** email: immo@pkgr.ch: listing_agency; phone: +41 81 257 35 75: listing_agency
+- **Other parties:** Pensionskasse Graubünden — agency; Peter Hermann — public contact role unverified
+- **Public contact details:** email: immo@pkgr.ch: listing_agency; phone: +41 81 257 35 75: listing_agency; phone: +41 81 322 27 20: public_contact_role_unverified
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Wohnung mieten in Landquart - 8 Angebote](https://www.pkgr.ch/kontakt)
-
----
-
-## 1.5 Zimmer — Wohnung Sonnenheimstrasse 3, 7302 Landquart
-- **Locality:** Landquart
-- **Property address:** Sonnenheimstrasse 3, 7302 Landquart
-- **Property type and characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Peter Hermann — public contact role unverified
-- **Public contact details:** phone: +41 81 322 27 20: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:49:42.636Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Hermann Peter](https://www.local.ch/de/d/landquart/7302/hermann-peter-aT13vtRd-0GmVXwGzS85iw)
+- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Wohnung mieten in Landquart - 8 Angebote](https://www.pkgr.ch/kontakt); [Hermann Peter](https://www.local.ch/de/d/landquart/7302/hermann-peter-aT13vtRd-0GmVXwGzS85iw)
 
 ---
 
@@ -4662,7 +4169,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 3.5 Zimmer — Wohnung mieten Schulstrasse 53, 7302 Landquart
 - **Locality:** Landquart
-- **Property address:** Schulstrasse 53, 7302 Landquart
+- **Property address:** Wohnung mieten Schulstrasse 53, 7302 Landquart
 - **Property type and characteristics:** apartment · 3.5 rooms · 75 m² · Building area: 176 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -4748,34 +4255,17 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Vilanstrasse 13, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Vilanstrasse 13, 7302 Landquart
-- **Property type and characteristics:** apartment · 4.5 rooms · 110 m²
+- **Property type and characteristics:** apartment · 4.5 rooms · 110 m² · LV95 entrance coordinates: 2761433.296, 1203795.557
 - **Owner / landlord:** Not recorded
-- **Other parties:** Th. Coray AG — agency
-- **Public contact details:** email: info@thcoray.ch: listing_agency; phone: +41 81 925 22 22: listing_agency
+- **Other parties:** Th. Coray AG — agency; Pensionskasse Graubünden — agency
+- **Public contact details:** email: info@thcoray.ch: listing_agency; phone: +41 81 925 22 22: listing_agency; email: immo@pkgr.ch: listing_agency; phone: +41 81 257 35 75: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Wohnung mieten in Landquart - 8 Angebote](https://www.thcoray.ch/kontakt.html)
-
----
-
-## 4.5 Zimmer — Wohnung Vilanstrasse 13, 7302 Landquart
-- **Locality:** Landquart
-- **Property address:** Vilanstrasse 13, 7302 Landquart
-- **Property type and characteristics:** apartment · 4.5 rooms · 110 m² · Building year: 1996 · Building area: 482 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — agency
-- **Public contact details:** email: immo@pkgr.ch: listing_agency; phone: +41 81 257 35 75: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Wohnung mieten in Landquart - 8 Angebote](https://www.pkgr.ch/kontakt)
+- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Wohnung mieten in Landquart - 8 Angebote](https://www.thcoray.ch/kontakt.html); [Wohnung mieten in Landquart - 8 Angebote](https://www.pkgr.ch/kontakt)
 
 ---
 
@@ -5546,7 +5036,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 2 Zimmer — Wohnung mieten Wingertweg 18, 7026 Maladers
 - **Locality:** Maladers
-- **Property address:** Wingertweg 18, 7026 Maladers
+- **Property address:** Wohnung mieten Wingertweg 18, 7026 Maladers
 - **Property type and characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -5558,57 +5048,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T07:49:46.816Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Maladers (7026)](https://realadvisor.ch/de/mieten/7026-maladers/wohnung)
-
----
-
-## 2 Zimmer — Wohnung Wingertweg 18, 7026 Maladers
-- **Locality:** Maladers
-- **Property address:** Wingertweg 18, 7026 Maladers
-- **Property type and characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Not recorded
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:49:46.816Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Maladers (7026)](https://realadvisor.ch/de/mieten/7026-maladers/wohnung)
-
----
-
-## 2 Zimmer — Löwengasse 1, 7208 Malans
-- **Locality:** Malans
-- **Property address:** Löwengasse 1, 7208 Malans GR
-- **Property type and characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Not recorded
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:59.000Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
-
----
-
-## 2 Zimmer — Wohnung Löwengasse 1, 7208 Malans
-- **Locality:** Malans
-- **Property address:** Löwengasse 1, 7208 Malans GR
-- **Property type and characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Not recorded
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:59.000Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
 
 ---
 
@@ -5626,23 +5065,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
-
----
-
-## 3.5 Zimmer — Unterdorfstrasse 19, 7208 Malans
-- **Locality:** Malans
-- **Property address:** Unterdorfstrasse 19, 7208 Malans GR
-- **Property type and characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Thöny-Treuhand — agency
-- **Public contact details:** email: thoeny.treuhand@bluewin.ch: listing_agency; phone: +41 81 330 64 91: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA)
 
 ---
 
@@ -5680,24 +5102,24 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 4.5 Zimmer — Broggerweg 1, 7208 Malans
+## 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans
 - **Locality:** Malans
-- **Property address:** Broggerweg 1, 7208 Malans GR
-- **Property type and characteristics:** apartment · 4.5 rooms · 90 m² · Building year: 1995 · Building area: 281 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Property address:** Löwengasse 1, 7208 Malans GR
+- **Property type and characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Andrea Gartmann — public contact role unverified
-- **Public contact details:** Not recorded
+- **Other parties:** Nobilis-Estate AG — agency; Thöny-Treuhand — agency
+- **Public contact details:** phone: +41 81 632 30 20: Публичный контакт агентства/управляющей компании, у…; email: desk@nobilis-estate.com: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 330 64 91: Публичный контакт агентства/управляющей компании, у…; email: thoeny.treuhand@bluewin.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:59.000Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [4.5-room apartment in Malans](https://www.homegate.ch/rent/4003565670)
+- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Nobilis-Estate AG — official public contact details](https://nobilis-estate.com/de/ueber-uns/kontakt); [Thöny-Treuhand — official public contact details](https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA)
 
 ---
 
-## 4.5 Zimmer — Jeninserstrasse 41, 7208 Malans
+## 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans
 - **Locality:** Malans
 - **Property address:** Jeninserstrasse 41, 7208 Malans GR
 - **Property type and characteristics:** house · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
@@ -5728,23 +5150,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Nobilis-Estate AG — official public contact details](https://nobilis-estate.com/de/ueber-uns/kontakt); [Thöny-Treuhand — official public contact details](https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA); [Newhome: Jeninserstrasse 41 — address correction](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-malans-gr/4.5-zimmer/detail/6221800)
-
----
-
-## 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans
-- **Locality:** Malans
-- **Property address:** Jeninserstrasse 41, 7208 Malans GR
-- **Property type and characteristics:** apartment · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Jasmin Gschwend — public contact role unverified
-- **Public contact details:** phone: +41 78 915 42 13: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:59.000Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [4.5-Zimmer-Wohnung in Malans](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-malans-gr/4.5-zimmer/detail/6221800)
 
 ---
 
@@ -5799,44 +5204,10 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 1 Zimmer — Möblierte Wohnung Hauptstrasse 4, 7074 Malix
-- **Locality:** Malix
-- **Property address:** Hauptstrasse 4, 7074 Malix
-- **Property type and characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
-- **Public contact details:** phone: +41 81 286 73 16: property_manager; phone: +41 81 286 73 10: property_manager
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:49:52.373Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
-
----
-
-## 1 Zimmer — Wohnung mieten Hauptstrasse 4, 7074 Malix
-- **Locality:** Malix
-- **Property address:** Hauptstrasse 4, 7074 Malix
-- **Property type and characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
-- **Public contact details:** phone: +41 81 286 73 16: property_manager; phone: +41 81 286 73 10: property_manager
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:49:52.373Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
-
----
-
 ## 1 Zimmer · 23 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
-- **Property type and characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +4 more (retained in source record)
+- **Property type and characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
 - **Public contact details:** phone: +41 81 286 73 16: property_manager; phone: +41 81 286 73 10: property_manager
@@ -5851,23 +5222,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ---
 
 ## 1 Zimmer · 23 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix
-- **Locality:** Malix
-- **Property address:** Hauptstrasse 4, 7074 Malix
-- **Property type and characteristics:** apartment · 1 rooms · 23 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
-- **Public contact details:** phone: +41 81 286 73 16: property_manager; phone: +41 81 286 73 10: property_manager
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:49:52.373Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
-
----
-
-## 1 Zimmer · 23 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
 - **Property type and characteristics:** apartment · 1 rooms · 23 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +2 more (retained in source record)
@@ -5903,18 +5257,18 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 1 Zimmer · 29 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix
 - **Locality:** Malix
-- **Property address:** Hauptstrasse 4, 7074 Malix
+- **Property address:** Wohnung mieten Hauptstrasse 4, 7074 Malix
 - **Property type and characteristics:** apartment · 1 rooms · 29 m²
 - **Owner / landlord:** Not recorded
-- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
-- **Public contact details:** phone: +41 81 286 73 16: property_manager; phone: +41 81 286 73 10: property_manager
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
 
 ---
 
@@ -5952,7 +5306,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 2.5 Zimmer — Wohnung Dorfstrasse 4, 7074 Malix
+## 2.5 Zimmer — Wohnung mieten Dorfstrasse 4, 7074 Malix
 - **Locality:** Malix
 - **Property address:** Dorfstrasse 4, 7074 Malix
 - **Property type and characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
@@ -5971,10 +5325,10 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 2.5 Zimmer — Wohnung mieten Dorfstrasse 4, 7074 Malix
 - **Locality:** Malix
-- **Property address:** Dorfstrasse 4, 7074 Malix
+- **Property address:** Wohnung mieten Dorfstrasse 4, 7074 Malix
 - **Property type and characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Eva Hürlimann — public contact role unverified
+- **Other parties:** Not recorded
 - **Public contact details:** Not recorded
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
@@ -5982,7 +5336,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möblierte Erdgeschosswohnung mit Gartensitzplatz in Malix](https://www.lookmove.ch/de/angebot/mieten/zum-mieten-wohnung-in-malix%2C14850352)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
 
 ---
 
@@ -6666,47 +6020,13 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 4.5 Zimmer — Domleschgerstrasse 59, 7415 Rodels
-- **Locality:** Rodels
-- **Property address:** Domleschgerstrasse 59, 7415 Rodels
-- **Property type and characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Nocasa Partner AG — agency
-- **Public contact details:** email: info@nocasa.ch: listing_agency; phone: +41 81 252 90 62: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rodels (7415)](https://realadvisor.ch/de/mieten/7415-rodels/wohnung); [Wohnung mieten in Rodels (7415)](https://www.nocasa.ch/kontakt)
-
----
-
-## 4.5 Zimmer — Wohnung Domleschgerstrasse 59, 7415 Rodels
-- **Locality:** Rodels
-- **Property address:** Domleschgerstrasse 59, 7415 Rodels
-- **Property type and characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Nocasa Partner AG — agency
-- **Public contact details:** email: info@nocasa.ch: listing_agency; phone: +41 81 252 90 62: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rodels (7415)](https://realadvisor.ch/de/mieten/7415-rodels/wohnung); [Wohnung mieten in Rodels (7415)](https://www.nocasa.ch/kontakt)
-
----
-
 ## 4.5 Zimmer — Wohnung mieten Domleschgerstrasse 59, 7415 Rodels
 - **Locality:** Rodels
 - **Property address:** Domleschgerstrasse 59, 7415 Rodels
 - **Property type and characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Nocasa Partner AG — agency
-- **Public contact details:** phone: +41 81 252 90 62: Публичный контакт агентства/управляющей компании, у…; email: info@nocasa.ch: Публичный контакт агентства/управляющей компании, у…
+- **Public contact details:** email: info@nocasa.ch: listing_agency; phone: +41 81 252 90 62: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
@@ -6719,7 +6039,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 4.5 Zimmer — Wohnung mieten Domleschgerstrasse 59, 7415 Rodels
 - **Locality:** Rodels
-- **Property address:** Domleschgerstrasse 59, 7415 Rodels
+- **Property address:** Wohnung mieten Domleschgerstrasse 59, 7415 Rodels
 - **Property type and characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -6768,40 +6088,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 3.5 Zimmer — Dorfstrasse 15, 7405 Rothenbrunnen
-- **Locality:** Rothenbrunnen
-- **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
-- **Property type and characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Marina Marugg — public contact role unverified
-- **Public contact details:** phone: +41 78 601 85 75: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:28:03.281Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung); [Nachmieter:in gesucht im steuergünstigen Rothenbrunnen](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-rothenbrunnen/3.5-zimmer/detail/6215668)
-
----
-
-## 3.5 Zimmer — Wohnung Dorfstrasse 15, 7405 Rothenbrunnen
-- **Locality:** Rothenbrunnen
-- **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
-- **Property type and characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Marina Marugg — public contact role unverified
-- **Public contact details:** phone: +41 78 601 85 75: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:28:03.281Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung); [Nachmieter:in gesucht im steuergünstigen Rothenbrunnen](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-rothenbrunnen/3.5-zimmer/detail/6215668)
-
----
-
 ## 3.5 Zimmer — Wohnung mieten Dorfstrasse 15, 7405 Rothenbrunnen
 - **Locality:** Rothenbrunnen
 - **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
@@ -6821,18 +6107,18 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 3.5 Zimmer — Wohnung mieten Dorfstrasse 15, 7405 Rothenbrunnen
 - **Locality:** Rothenbrunnen
-- **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
+- **Property address:** Wohnung mieten Dorfstrasse 15, 7405 Rothenbrunnen
 - **Property type and characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
-- **Other parties:** Marina Marugg — public contact role unverified
-- **Public contact details:** phone: +41 78 601 85 75: public_contact_role_unverified
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:28:03.281Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung); [Nachmieter:in gesucht im steuergünstigen Rothenbrunnen](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-rothenbrunnen/3.5-zimmer/detail/6215668)
+- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung)
 
 ---
 
@@ -6955,23 +6241,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 4.5 Zimmer — Heinzenbergstrasse 22, 7421 Summaprada
-- **Locality:** Summaprada
-- **Property address:** Heinzenbergstrasse 22, 7421 Summaprada
-- **Property type and characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Not recorded
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:31:25.850Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Summaprada (7421)](https://realadvisor.ch/de/mieten/7421-summaprada/wohnung)
-
----
-
 ## 4.5 Zimmer — Penthouse Heinzenbergstrasse 22, 7421 Summaprada
 - **Locality:** Summaprada
 - **Property address:** Penthouse Heinzenbergstrasse 22, 7421 Summaprada
@@ -7008,7 +6277,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## 4.5 Zimmer — Penthouse mieten Heinzenbergstrasse 22, 7421 Summaprada
 - **Locality:** Summaprada
-- **Property address:** Heinzenbergstrasse 22, 7421 Summaprada
+- **Property address:** Penthouse mieten Heinzenbergstrasse 22, 7421 Summaprada
 - **Property type and characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -7023,37 +6292,20 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 3 Zimmer — Dachgeschosswohnung Aussergasse 6, 7015 Tamins
-- **Locality:** Tamins
-- **Property address:** Aussergasse 6, 7015 Tamins
-- **Property type and characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** City Tower GmbH — agency
-- **Public contact details:** email: info@c-tower.ch: listing_agency; phone: +41 43 234 91 61: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Tamins (7015)](https://realadvisor.ch/de/mieten/7015-tamins/wohnung); [Wohnung mieten in Tamins (7015)](https://c-tower.ch/contact)
-
----
-
 ## 3 Zimmer — Dachgeschosswohnung mieten Aussergasse 6, 7015 Tamins
 - **Locality:** Tamins
 - **Property address:** Aussergasse 6, 7015 Tamins
 - **Property type and characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** City Tower GmbH — agency; UMS AG — agency
-- **Public contact details:** phone: +41 43 234 91 61: Публичный контакт агентства/управляющей компании, у…; email: info@c-tower.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, у…; email: service@ums.ch: Публичный контакт агентства/управляющей компании, у…
+- **Public contact details:** email: info@c-tower.ch: listing_agency; phone: +41 43 234 91 61: listing_agency; phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, у…; email: service@ums.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Tamins (7015)](https://realadvisor.ch/de/mieten/7015-tamins/wohnung); [City Tower GmbH — official public contact details](https://c-tower.ch/contact/); [UMS AG — official public contact details](https://www.ums.ch/ueber-uns/kontakt/)
+- **Sources:** [Wohnung mieten in Tamins (7015)](https://realadvisor.ch/de/mieten/7015-tamins/wohnung); [Wohnung mieten in Tamins (7015)](https://c-tower.ch/contact); [City Tower GmbH — official public contact details](https://c-tower.ch/contact/); [UMS AG — official public contact details](https://www.ums.ch/ueber-uns/kontakt/)
 
 ---
 
@@ -7244,23 +6496,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 1 Zimmer — Wohnung Galbutz 13, 7203 Trimmis
-- **Locality:** Trimmis
-- **Property address:** Galbutz 13, 7203 Trimmis
-- **Property type and characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Nadia Kocher — public contact role unverified
-- **Public contact details:** phone: +41 79 763 60 08: public_contact_role_unverified
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:53:43.758Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung); [Charmantes Studio zu vermieten – Galbutz 13](https://www.newhome.ch/de/mieten/immobilien/wohnung/studio-zimmer/ort-trimmis/1.0-zimmer/detail/6235466)
-
----
-
 ## 4.5 Zimmer — 7203 Trimmis
 - **Locality:** Trimmis
 - **Property address:** Not recorded
@@ -7292,6 +6527,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Property for rent in District Landquart — Homegate](https://www.homegate.ch/rent/real-estate/region-landquart/matching-list)
+
+---
+
+## 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis
+- **Locality:** Trimmis
+- **Property address:** Galbutz 13, 7203 Trimmis
+- **Property type and characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Owner / landlord:** Not recorded
+- **Other parties:** Nadia Kocher — public contact role unverified
+- **Public contact details:** phone: +41 79 763 60 08: public_contact_role_unverified
+- **Price / rate:** Not recorded
+- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T07:53:43.758Z
+- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
+- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung); [Charmantes Studio zu vermieten – Galbutz 13](https://www.newhome.ch/de/mieten/immobilien/wohnung/studio-zimmer/ort-trimmis/1.0-zimmer/detail/6235466)
 
 ---
 
@@ -7343,23 +6595,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T07:53:43.758Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung); [Heeb Robert (-Dickenmann)](https://www.local.ch/en/d/trimmis/7203/heeb-robert-dickenmann-nyDksTRhV1_MQ3sm_wWA0Q); [BST International](https://www.local.ch/fr/d/trimmis/7203/entreprise-de-construction/bst-international-EPlJ_WRNLlKxmCnBXVPZXw); [Rubina GmbH](https://www.allbiz.ch/fr/rubina-gmbh-081-353-66-55)
-
----
-
-## 4.5 Zimmer — Wohnung Montalinstrass 31, 7203 Trimmis
-- **Locality:** Trimmis
-- **Property address:** Montalinstrass 31, 7203 Trimmis
-- **Property type and characteristics:** apartment · 4.5 rooms · 100 m² · Building year: 1991 · Building area: 233 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** Not recorded
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:53:43.758Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung)
 
 ---
 
@@ -8281,23 +7516,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 3.5 Zimmer · 104 m² — Wohnung mieten Hintergasse 3, 7204 Untervaz
-- **Locality:** Untervaz
-- **Property address:** Hintergasse 3, 7204 Untervaz
-- **Property type and characteristics:** apartment · 3.5 rooms · 104 m²
-- **Owner / landlord:** Not recorded
-- **Other parties:** Conrad + Magnin AG — agency
-- **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung); [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://cmimmo.ch/impressum)
-
----
-
 ## 3.5 Zimmer · 87 m² — 7204 Untervaz
 - **Locality:** Untervaz
 - **Property address:** Not recorded
@@ -8352,17 +7570,17 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer · 104 m² — Wohnung mieten Quadergasse 26, 7204 Untervaz
 - **Locality:** Untervaz
 - **Property address:** Hintergasse 3, 7204 Untervaz
-- **Property type and characteristics:** apartment · 3.5 rooms · 104 m² · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5 · +3 more (retained in source record)
+- **Property type and characteristics:** apartment · 3.5 rooms · 104 m² · LV95 entrance coordinates: 2759590.788, 1199577.045
 - **Owner / landlord:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency
-- **Public contact details:** phone: +41 81 533 05 05: Публичный контакт агентства/управляющей компании, у…; email: info@cmimmo.ch: Публичный контакт агентства/управляющей компании, у…
+- **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung); [Conrad + Magnin AG — official public contact details](https://cmimmo.ch/impressum/)
+- **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung); [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://cmimmo.ch/impressum); [Conrad + Magnin AG — official public contact details](https://cmimmo.ch/impressum/)
 
 ---
 
@@ -8927,23 +8145,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## 1.5 Zimmer — Wohnung mieten Vialstrasse 15, 7205 Zizers
-- **Locality:** Zizers
-- **Property address:** Vialstrasse 15, 7205 Zizers
-- **Property type and characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
-- **Owner / landlord:** Not recorded
-- **Other parties:** RE/MAX Immobilien in Zizers — agency
-- **Public contact details:** email: zizers@remax.ch: listing_agency; phone: +41 81 300 07 54: listing_agency
-- **Price / rate:** Not recorded
-- **Rental history:** 2026 — catalogue publication; exact rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:10:00Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [Wohnung mieten in Zizers (7205) - 11 Angebote](https://www.remax.ch/de/immobilienbueros)
-
----
-
 ## 2 Zimmer — Wohnung Kantonsstrasse 31, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 31, 7205 Zizers
@@ -9239,7 +8440,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** RE/MAX Immobilien in Zizers — agency; UMS AG — agency; Auwiesen Immobilien AG — agency
-- **Public contact details:** phone: +41 81 300 07 54: Публичный контакт агентства/управляющей компании, у…; email: zizers@remax.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, у…; email: service@ums.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 52 260 33 00: Публичный контакт агентства/управляющей компании, у…; email: info@auwiesen.ch: Публичный контакт агентства/управляющей компании, у…
+- **Public contact details:** email: zizers@remax.ch: listing_agency; phone: +41 81 300 07 54: listing_agency; phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, у…; email: service@ums.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 52 260 33 00: Публичный контакт агентства/управляющей компании, у…; email: info@auwiesen.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
