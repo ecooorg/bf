@@ -21433,11 +21433,16 @@
       "title": "Wayback snapshot candidate for Jenins: /leben/sport-kultur-und-freizeit/geschichte.html/164",
       "url": "https://web.archive.org/web/20230812134943id_/https://www.jenins.ch/leben/sport-kultur-und-freizeit/geschichte.html/164",
       "period": "Wayback CDX capture 2023",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.jenins.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:12:28.628Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-9da9f354221db5a1",
@@ -21530,8 +21535,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-04T22:10:25.976Z",
+  "collectionCursorLocality": "jenins",
+  "lastCollectionAt": "2026-12-04T22:12:28.628Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

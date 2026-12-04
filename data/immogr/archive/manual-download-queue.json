@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:12:22.805Z",
-  "totalManualReview": 246,
+  "generatedAt": "2026-12-04T22:12:28.628Z",
+  "totalManualReview": 247,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 153,
+  "manualActionRequiredCandidates": 154,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1472,6 +1472,19 @@
       "lastAttemptAt": "2026-12-04T07:34:35.491Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "jenins",
+      "title": "Wayback snapshot candidate for Jenins: /leben/sport-kultur-und-freizeit/geschichte.html/164",
+      "url": "https://web.archive.org/web/20230812134943id_/https://www.jenins.ch/leben/sport-kultur-und-freizeit/geschichte.html/164",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:12:28.628Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
       "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
