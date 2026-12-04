@@ -20733,6 +20733,84 @@
       "lastError": "fetch failed",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "failureClass": "transient"
+    },
+    {
+      "recordId": "src-936f9d43c9b6a4e9",
+      "locality": "trimmis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Trimmis: /de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php",
+      "url": "https://web.archive.org/web/20190918075232id_/http://www.trimmis.ch/de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php?action=showaddunternehmen",
+      "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.trimmis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-4344685f0d808ea2",
+      "locality": "trimmis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Trimmis: /de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php",
+      "url": "https://web.archive.org/web/20190920185259id_/http://www.trimmis.ch/de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php?action=showunternehmen&unternehmen_id=31880",
+      "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.trimmis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-0580407a23b9086b",
+      "locality": "trimmis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Trimmis: /de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php",
+      "url": "https://web.archive.org/web/20190918071308id_/http://www.trimmis.ch/de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php?print=print&is_pdf=1",
+      "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.trimmis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-ef4ecff8760a447d",
+      "locality": "trin",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Trin: /aktuell/publikationen/details.htm",
+      "url": "https://web.archive.org/web/20150412182233id_/http://www.trin.ch:80/aktuell/publikationen/details.htm?",
+      "period": "Wayback CDX capture 2015",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.trin.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-3d91348e7cd05036",
+      "locality": "trin",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Trin: /aktuell/publikationen/details.htm",
+      "url": "https://web.archive.org/web/20160106085555id_/http://www.trin.ch:80/aktuell/publikationen/details.htm?view_RufNews_OID=119&client_request_381_embDetailView=false",
+      "period": "Wayback CDX capture 2016",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.trin.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-a3e6c31eba6ccd6f",
+      "locality": "trin",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Trin: /aktuell/publikationen/details.htm",
+      "url": "https://web.archive.org/web/20160106084954id_/http://www.trin.ch:80/aktuell/publikationen/details.htm?view_RufNews_OID=173&client_request_381_embDetailView=false",
+      "period": "Wayback CDX capture 2016",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.trin.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -21332,13 +21410,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:28:06.711Z",
+      "lastProbedAt": "2026-12-04T21:06:21.175Z",
       "leadsAdded": 29,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:fetch failed",
         "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -21349,16 +21427,20 @@
           "error:The operation was aborted due to timeout"
         ],
         [
+          "swisscollections",
+          "error:fetch failed"
+        ],
+        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:28:06.711Z"
+      "lastWaybackProbedAt": "2026-12-04T21:06:21.175Z"
     },
     {
       "locality": "tamins",
@@ -21372,13 +21454,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:28:06.711Z",
+      "lastProbedAt": "2026-12-04T21:06:21.175Z",
       "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -21386,6 +21468,10 @@
       "lastErrorProviders": [
         [
           "wayback",
+          "http_503"
+        ],
+        [
+          "swisscollections",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -21393,12 +21479,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:28:06.711Z"
+      "lastWaybackProbedAt": "2026-12-04T21:06:21.175Z"
     },
     {
       "locality": "trimmis",
@@ -21412,20 +21498,20 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:28:06.711Z",
-      "leadsAdded": 31,
+      "lastProbedAt": "2026-12-04T21:06:21.175Z",
+      "leadsAdded": 34,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
+          "swisscollections",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -21433,12 +21519,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:28:06.711Z"
+      "lastWaybackProbedAt": "2026-12-04T21:06:21.175Z"
     },
     {
       "locality": "trin",
@@ -21452,33 +21538,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:28:06.711Z",
-      "leadsAdded": 38,
+      "lastProbedAt": "2026-12-04T21:06:21.175Z",
+      "leadsAdded": 41,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:fetch failed",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "leads_added",
+        "swisscollections": "error:The operation was aborted due to timeout",
+        "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:fetch failed"
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:28:06.711Z"
+      "lastWaybackProbedAt": "2026-12-04T21:06:21.175Z"
     },
     {
       "locality": "trin-digg",
@@ -21492,13 +21578,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:28:06.711Z",
+      "lastProbedAt": "2026-12-04T21:06:21.175Z",
       "leadsAdded": 16,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -21506,6 +21592,10 @@
       "lastErrorProviders": [
         [
           "wayback",
+          "http_503"
+        ],
+        [
+          "swisscollections",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -21513,12 +21603,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:28:06.711Z"
+      "lastWaybackProbedAt": "2026-12-04T21:06:21.175Z"
     },
     {
       "locality": "trin-mulin",
@@ -22553,8 +22643,8 @@
       "lastWaybackProbedAt": "2026-12-04T20:51:21.279Z"
     }
   ],
-  "discoveryCursorLocality": "reichenau",
-  "lastDiscoveryAt": "2026-12-04T21:03:05.851Z",
+  "discoveryCursorLocality": "trin-digg",
+  "lastDiscoveryAt": "2026-12-04T21:06:21.175Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
