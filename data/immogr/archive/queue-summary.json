@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:55:57.884Z",
+  "generatedAt": "2026-12-04T16:59:40.616Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3498,8 +3498,8 @@
     },
     "trin-mulin": {
       "queue": {
-        "total": 9,
-        "pending": 0,
+        "total": 10,
+        "pending": 1,
         "captured": 7,
         "metadata_only": 1,
         "manual_review": 1,
@@ -3533,6 +3533,15 @@
           "error": 0,
           "other": 0,
           "total": 2
+        },
+        "wayback_discovery": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
         }
       },
       "documents": 8,
@@ -3640,7 +3649,7 @@
           "propertyCandidates": 0
         },
         "2026": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         }
@@ -3648,8 +3657,8 @@
     },
     "untervaz": {
       "queue": {
-        "total": 17,
-        "pending": 0,
+        "total": 20,
+        "pending": 3,
         "captured": 9,
         "metadata_only": 1,
         "manual_review": 7,
@@ -3694,13 +3703,13 @@
           "total": 6
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 6
         }
       },
       "documents": 9,
@@ -3733,7 +3742,7 @@
           "propertyCandidates": 0
         },
         "2011": {
-          "sourcePeriodClaims": 3,
+          "sourcePeriodClaims": 5,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -3758,7 +3767,7 @@
           "propertyCandidates": 0
         },
         "2016": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
