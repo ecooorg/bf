@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-04T13:54:18.068Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f278171fc3610626",
+      "localityId": "summaprada",
+      "name": "日本語",
+      "canonicalUrl": "https://chalet.myswitzerland.com/holiday-rentals-ja/summaprada",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-04T13:54:22.389Z",
+      "lastCheckedAt": "2026-12-04T13:54:22.389Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
