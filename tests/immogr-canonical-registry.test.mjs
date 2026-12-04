@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, isAggregateCatalogueRecord, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
+import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, isAggregateCatalogueRecord, isBuildingLevelCandidate, hasNoCriticalPropertyFields, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
 import { PROPERTY_CARD_DISPLAY_LIMITS, googleMapsUrlFromSwissGrid, renderPropertyCardMarkdown, swissGridToWgs84, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 
@@ -30,6 +30,24 @@ test('aggregate catalogue rows with twelve or more unrelated aliases are exclude
  const aggregate=property('aggregate-alias-only',{aliases:Array.from({length:12},(_,i)=>'Unrelated property '+i)});
  assert.equal(isAggregateCatalogueRecord(aggregate),true);
  assert.equal(canonicalizeResidentialProperties([aggregate]).length,0);
+});
+
+test('whole-building candidates and title-only records are excluded from residential cards',()=>{
+ const building=property('building-level',{displayName:'Mehrfamilienhaus — Austrasse 1A/1B',reviewFlags:['multi_unit_building_level_candidate']});
+ const empty=property('title-only',{address:null,rooms:null,priceText:'Not recorded',areaSqm:null});
+ assert.equal(isBuildingLevelCandidate(building),true);
+ assert.equal(hasNoCriticalPropertyFields(empty),true);
+ assert.equal(canonicalizeResidentialProperties([building,empty]).length,0);
+});
+
+test('Russian review metadata is normalized and GWR default year 1900 is not asserted as verified',()=>{
+ const grammar=canonicalizeResidentialProperties([property('grammar',{reviewStatusRaw:'needs_review · требует подтверждение',reviewFlags:['требует подтверждение']})])[0];
+ assert.equal(grammar.reviewStatusRaw,'needs_review · требует подтверждения');
+ assert.ok(grammar.reviewFlags.includes('требует подтверждения'));
+ const tircal=canonicalizeResidentialProperties([property('backup-c2c19ae778135bba78',{displayName:'4.5 Zimmer — Penthouse Tircal 1, 7013 Domat/Ems',address:'Tircal 1, 7013 Domat/Ems',buildingYear:'1900',buildingContext:{year:'1900'}})])[0];
+ assert.equal(tircal.buildingYear,null);
+ assert.equal(tircal.buildingContext.year,null);
+ assert.ok(tircal.reviewFlags.includes('gwr_year_1900_default_not_verified'));
 });
 
 test('shared brochure URLs are provenance, not proof of one dwelling identity',()=>{

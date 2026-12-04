@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T16:30:00.000Z",
+  "generatedAt": "2026-12-04T16:42:00.000Z",
   "localities": 45,
   "stagedPropertyRecords": 421,
   "legacyCardsRead": 28,
@@ -78,7 +78,7 @@
   ],
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 592,
+  "canonicalResidentialUnits": 365,
   "excludedAggregateCatalogueRecords": 4,
   "excludedKnownNonResidentialBuildingRecords": 4,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 14,
@@ -130,7 +130,7 @@
   "canonicalPropertyShape": "Every JSONL record has the same top-level key set; missing optional arrays are empty arrays and missing scalar/object fields are null.",
   "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced",
   "excludedKnownContaminatedOrOutOfScopeRecords": 2,
-  "excludedRecordsAuditCount": 23,
+  "excludedRecordsAuditCount": 246,
   "sourceOfTruth": "data/immogr/registry/properties.jsonl",
   "derivedCardOutputs": [
     "data/immogr-properties-compact.html",
@@ -142,5 +142,8 @@
     "data/immogr/saved-cards.json"
   ],
   "backupArchiveUsage": "audit-only; one-time import completed; never read during future canonical rebuilds or runtime rendering",
-  "legacySourceUsage": "retired; legacy import counters are historical only; saved-cards.json is never read or written"
+  "legacySourceUsage": "retired; legacy import counters are historical only; saved-cards.json is never read or written",
+  "excludedBuildingLevelCandidates": 63,
+  "excludedUnidentifiedRecords": 164,
+  "reviewStatusField": "reviewStatusRaw (single canonical key; no alternate misspelled key found)"
 }
