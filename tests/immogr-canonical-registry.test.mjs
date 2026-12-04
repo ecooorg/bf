@@ -115,11 +115,11 @@ test('does not merge separate apartments at the same building address',()=>{
  assert.equal(rows.length,2);
 });
 
-test('does not merge separate dwellings based on agency pages, building EGID or matching floorplans',()=>{
+test('does not merge dwellings on shared agency pages or building EGID when dwelling characteristics differ',()=>{
  const sharedContactPage='https://agency.example/impressum/';
  const rows=canonicalizeResidentialProperties([
-  property('a',{address:'Stationsstrasse 12, 7206 Igis',displayName:'4.5 Zimmer TOP A301',officialGwr:{identity:{EGID:'123',EGAID:'456'}} ,evidence:[{url:sharedContactPage}]}),
-  property('b',{address:'Stationsstrasse 12, 7206 Igis',displayName:'4.5 Zimmer TOP A302',officialGwr:{identity:{EGID:'123',EGAID:'456'}},evidence:[{url:sharedContactPage}]})
+  property('a',{address:'Stationsstrasse 12, 7206 Igis',displayName:'4.5 Zimmer TOP A301',areaSqm:95,officialGwr:{identity:{EGID:'123',EGAID:'456'}},evidence:[{url:sharedContactPage}]}),
+  property('b',{address:'Stationsstrasse 12, 7206 Igis',displayName:'4.5 Zimmer TOP A302',areaSqm:96,officialGwr:{identity:{EGID:'123',EGAID:'456'}},evidence:[{url:sharedContactPage}]})
  ]);
  assert.equal(rows.length,2);
 });
