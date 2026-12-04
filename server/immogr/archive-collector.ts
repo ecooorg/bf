@@ -522,18 +522,18 @@ export function selectNextDiscoveryLocality<T extends {id:string}>(targets:T[],c
   const start=targets.findIndex(item=>item.id===cursor);
   return targets[(Math.max(-1,start)+1)%targets.length]||null;
 }
-export function selectPriorityArchiveLocalities<T extends {id:string}>(targets:T[],cursor:string,emptyCardIds:string[],limit=5):T[] {
+export function selectPriorityArchiveLocalities<T extends {id:string}>(targets:T[],cursor:string,cardCounts:Record<string,number>,limit=5):T[] {
   if(!targets.length)return [];
   const start=targets.findIndex(item=>item.id===cursor);
-  const nextIndex=Math.max(-1,start)+1;
-  const forward=targets.slice(nextIndex);
-  const ordered=[...forward,...targets.slice(0,nextIndex)];
+  const distance=(index:number)=>(index-start-1+targets.length)%targets.length;
+  const ordered=[...targets].sort((a,b)=>{
+    const countA=Math.max(0,Number(cardCounts[a.id]||0));
+    const countB=Math.max(0,Number(cardCounts[b.id]||0));
+    if(countA!==countB)return countA-countB;
+    return distance(targets.indexOf(a))-distance(targets.indexOf(b));
+  });
   const count=Math.max(1,Math.min(targets.length,Math.floor(Number(limit)||1)));
-  const empty=new Set(emptyCardIds);
-  const priorityPool=forward.some(item=>empty.has(item.id))?forward.filter(item=>empty.has(item.id)):ordered.filter(item=>empty.has(item.id));
-  const selected=priorityPool.slice(0,count);
-  if(selected.length<count){const selectedIds=new Set(selected.map(item=>item.id));selected.push(...ordered.filter(item=>!selectedIds.has(item.id)).slice(0,count-selected.length));}
-  return selected;
+  return ordered.slice(0,count);
 }
 export function parseWaybackCdxResponse(payload:string):Array<{original:string;timestamp:string;statuscode:string;mimetype:string;digest:string}>{
   let rows:any;try{rows=JSON.parse(payload);}catch{return [];}
@@ -811,20 +811,15 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
   if(!nextLocality)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
   let batch=[nextLocality];
   if(!requestedLocalityId){
-    const emptyCardIds:string[]=[];
-    for(const locality of targets){
-      const base='data/immogr/archive/'+locality.id;
-      const manifestPath=base+'/manifest.json';
-      const manifestEntry=entries.find((item:any)=>item.path===manifestPath);
-      if(manifestEntry){
-        const manifest=JSON.parse(await readExistingBlobFromTree(entries,manifestPath).catch(()=> '{}'));
-        const count=Number(manifest.totals?.propertyRecords);
-        if(Number.isFinite(count)&&count>0)continue;
-      }
-      const propertiesText=await readExistingBlobFromTree(entries,base+'/properties.jsonl').catch(()=> '');
-      if(!propertiesText.split(/\r?\n/).filter(line=>line.trim()).length)emptyCardIds.push(locality.id);
+    // Rank from the canonical, deduplicated property registry, not locality manifests.
+    const registryText=await readExistingBlobFromTree(entries,'data/immogr/registry/properties.jsonl').catch(()=> '');
+    const cardCounts:Record<string,number>={};
+    for(const locality of targets)cardCounts[locality.id]=0;
+    for(const property of parseJsonl(registryText)){
+      const localityId=String(property.localityId||'');
+      if(Object.prototype.hasOwnProperty.call(cardCounts,localityId))cardCounts[localityId]+=1;
     }
-    batch=selectPriorityArchiveLocalities(targets,cursor,emptyCardIds,ARCHIVE_BATCH_SIZE);
+    batch=selectPriorityArchiveLocalities(targets,cursor,cardCounts,ARCHIVE_BATCH_SIZE);
   }
   const known=new Set<string>((inventory.records||[]).map((row:any)=>String(row.url||'')));
   const outcomes:any[]=[];
@@ -860,6 +855,23 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
   if(added.length)inventory.records=[...(inventory.records||[]),...added];
   const saved=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:'archive-discovery:'+batch.map(item=>item.id).join(',')});
   return {status:added.length?'leads_added':'probed_no_candidates',localitiesProbed:outcomes.map(x=>x.locality),leadsAdded:added.length,perLocality:outcomes.map(x=>({locality:x.locality,leads:x.leads.length,providers:x.providers})),commitSha:saved.commitSha};
+}
+
+export async function runArchiveScheduledCycle():Promise<Record<string,unknown>>{
+  // Required order: discover five low-card localities, download/capture their sources
+  // into GitHub, then immediately extract the captured archive into property cards.
+  const collection=await runArchiveCollectionCycle();
+  const discovery=(collection.discovery||{}) as Record<string,any>;
+  if(discovery.status==='blocked'||discovery.status==='rate_limited'||discovery.status==='error'){
+    return {status:String(discovery.status),collection,propertyProcessing:[]};
+  }
+  const localityIds=Array.isArray(collection.localitiesProcessed)?collection.localitiesProcessed.map(String):[];
+  const propertyProcessing:Record<string,unknown>[]=[];
+  for(const localityId of localityIds){
+    const result=await runArchivePropertyProcessingCycle(localityId);
+    propertyProcessing.push({localityId,...result});
+  }
+  return {status:'scheduled_cycle_completed',localitiesProcessed:localityIds,collection,propertyProcessing};
 }
 
 export async function runArchiveCollectionCycle(requestedLocalityId?:string):Promise<Record<string,unknown>>{
