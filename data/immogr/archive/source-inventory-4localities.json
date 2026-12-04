@@ -18404,11 +18404,17 @@
       "title": "Internet Archive record for Chur: Chemische Untersuchung der Heilquellen zu Schuls und Tarasp im Kanton Graubünden",
       "url": "https://archive.org/details/11425348bsb",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-982be412c3641b73",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T16:16:07.886Z",
+      "finalUrl": "https://archive.org/details/11425348bsb",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T16:16:07.886Z"
     },
     {
       "recordId": "src-7c700f1218d2c5a1",
@@ -18450,7 +18456,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T16:16:01.578Z",
+  "lastCollectionAt": "2026-12-04T16:16:07.886Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
