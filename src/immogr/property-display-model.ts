@@ -315,8 +315,9 @@ export function renderPropertyCardsHtml(
     const contacts = model.contacts.length ? model.contacts.map(htmlContact).join(' · ') : 'Не указаны';
     const titleIsAddress = Boolean(model.address && model.title.toLocaleLowerCase('de-CH').includes(model.address.toLocaleLowerCase('de-CH')));
     const title = titleIsAddress ? '' : '<h3>' + htmlEscape(model.title) + '</h3>';
-    const characteristics = model.characteristics.length
-      ? '<p><strong>Характеристики:</strong> ' + htmlEscape(model.characteristics.join(' · ')) + '</p>' : '';
+    const extraCharacteristics = [model.propertyType, ...model.characteristics].filter(Boolean);
+    const characteristics = extraCharacteristics.length
+      ? '<p><strong>Тип и характеристики:</strong> ' + htmlEscape(extraCharacteristics.join(' · ')) + '</p>' : '';
     const parties = [
       model.ownerOrLandlord.length ? '<p><strong>Подтверждённый владелец / арендодатель:</strong> ' + htmlEscape(model.ownerOrLandlord.join('; ')) + '</p>' : '',
       model.ownerPostalAddresses.length ? '<p><strong>Почтовый адрес владельца:</strong> ' + htmlEscape(model.ownerPostalAddresses.map(item => item.name + ': ' + item.address).join('; ')) + '</p>' : '',
