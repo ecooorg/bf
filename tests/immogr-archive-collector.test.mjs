@@ -14,10 +14,9 @@ test('all-localities register is derived only from canonical registry records ac
   properties:locality.id==='chur'?[{propertyId:'chur-property-1',localityId:'chur',displayName:'Haus am Bahnhof',unitType:'house',
    evidence:[{sourceId:'chur-source',url:'https://example.org/chur-house'}]}]:[]
  }));
- const saved=[{id:'legacy-tsch',localityId:'tschiertschen',locality:'Tschiertschen',title:'Altes Walserhaus',url:'https://example.org/tsch-house',excerpt:'Saved card'}];
- const cards=buildAllLocalityArchiveCards(archives,saved);
- assert.equal(cards.length,2);
- assert.deepEqual(cards.map(card=>card.localityId).sort(),['chur','tschiertschen']);
+ const cards=buildAllLocalityArchiveCards(archives);
+ assert.equal(cards.length,1);
+ assert.deepEqual(cards.map(card=>card.localityId),['chur']);
  assert.ok(cards.every(card=>card.id.startsWith(card.localityId+':')));
 });
 
