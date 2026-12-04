@@ -1,10 +1,14 @@
 name: ImmoGR scheduled archive collection
 on:
+  schedule:
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# All scheduled/manual ImmoGR archive writers share one repository-wide lock.
+# Never cancel an active writer: it may already be committing to main.
 concurrency:
   group: immogr-archive-main-writer
   cancel-in-progress: false
