@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-04T17:07:46.750Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-43a2f6ae2e11d762",
+      "localityId": "mastrils",
+      "name": "Wayback snapshot candidate for Mastrils: /informationen-zur-trinkwasserqualitaet-2020-mastrils/",
+      "canonicalUrl": "https://web.archive.org/web/20210122115803id_/https://www.landquart.ch/informationen-zur-trinkwasserqualitaet-2020-mastrils/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:07:57.287Z",
+      "lastCheckedAt": "2026-12-04T17:07:57.287Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
