@@ -172,7 +172,7 @@ function directPropertyPage(card: PropertyCardInput): { url: string; title: stri
     const matched = identityTokens.some(token => evidenceText.includes(token));
     return matched && item.url ? { url: String(item.url), title: clean(item.title) || clean(item.entry) || 'Страница объекта' } : null;
   }).filter((item): item is { url: string; title: string } => Boolean(item));
-  const unique = [...new Map(candidates.map(item => [item.url, item])).values()];
+  const unique = [...new Map(candidates.map(item => [item.url.replace(/\\/$/, ''), { ...item, url: item.url.replace(/\\/$/, '') }])).values()];
   return unique.length === 1 ? unique[0] : null;
 }
 
