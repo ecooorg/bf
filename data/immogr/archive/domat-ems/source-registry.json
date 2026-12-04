@@ -215,6 +215,18 @@
       "lastCheckedAt": "2026-12-04T14:42:59.993Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-797c38b360ab8206",
+      "localityId": "domat-ems",
+      "name": "Česky",
+      "canonicalUrl": "https://chalet.myswitzerland.com/apartmany/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-04T14:43:07.282Z",
+      "lastCheckedAt": "2026-12-04T14:43:07.282Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -18068,10 +18068,15 @@
       "title": "Česky",
       "url": "https://chalet.myswitzerland.com/apartmany/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Domat/Ems | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/domat-ems/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/domat-ems/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T14:43:07.282Z",
+      "finalUrl": "https://chalet.myswitzerland.com/apartmany/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T14:43:07.282Z"
     },
     {
       "recordId": "src-52ed0400fc9ae34e",
@@ -18518,7 +18523,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-04T14:42:59.993Z",
+  "lastCollectionAt": "2026-12-04T14:43:07.282Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
