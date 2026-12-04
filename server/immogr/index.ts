@@ -1,5 +1,5 @@
 import { invalidateLocalityArchiveCache, readLocalityArchiveStatus, searchAllLocalitiesArchive, searchLocalityArchive } from './locality-archive.ts';
-import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle, runArchiveSearchCycle, runArchiveScheduledCycle } from './archive-collector.ts';
+import { runArchivePropertyProcessingCycle, runArchiveSearchCycle, runArchiveScheduledCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
 import { timingSafeEqual } from 'node:crypto';
