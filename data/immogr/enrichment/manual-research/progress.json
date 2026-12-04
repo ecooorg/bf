@@ -959,7 +959,12 @@
       "address": "Gürtelstrasse 58, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact immomax/Homegate listing confirms Gürtelstrasse 58, 5.5 rooms/161 m², three-level maisonette, CHF 3,400 gross (2,970 + 430), EG entry, available 16.01.2027; on-site superintendent Herr Schocher +41 81 353 46 41 is the named viewing contact, not an owner."
+      "outcome": "Exact immomax/Homegate listing confirms Gürtelstrasse 58, 5.5 rooms/161 m², three-level maisonette, CHF 3,400 gross (2,970 + 430), EG entry, available 16.01.2027; on-site superintendent Herr Schocher +41 81 353 46 41 is the named viewing contact, not an owner.",
+      "sourcesChecked": [
+        "immomax exact detail",
+        "Homegate original listing link",
+        "named on-site caretaker/viewing-contact statement in the exact listing"
+      ]
     }
   ],
   "note": "Manual external research batches 1-10, 11-30, and 31-80 completed and documented in the corresponding batch reports. The canonical inventory order is the sole cursor basis."
