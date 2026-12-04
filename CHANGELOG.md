@@ -8,6 +8,7 @@ ImmoGR cards now show a bounded type-and-characteristics summary and a direct li
 
 - **CODE:** Align the screen and shared HTML renderer on the compact characteristics budget; classify known property-detail URL routes and require address evidence before linking.
 - **HTML:** Regenerated the single compact catalogue from the canonical registry: 365 cards, with visible characteristics on all cards and 113 verified direct object links.
+- **DOCS:** Updated the binding ImmoGR compact-card directive to match the approved primary fields.
 - **TESTS:** Add regression coverage for detail-route classification, address matching, ambiguity rejection and visible primary fields.
 - **VERSION:** version 133, patch 133.15; package-lock metadata synchronized.
 - **VERIFICATION:** NOT_RUN in this branch; GitHub Actions checks and production deployment remain pending.
