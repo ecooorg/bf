@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T06:44:32.641Z",
+  "generatedAt": "2026-12-04T07:30:00.019Z",
   "localities": 45,
-  "stagedPropertyRecords": 42,
+  "stagedPropertyRecords": 40,
   "legacyCardsRead": 28,
   "legacyResidentialRecordsImported": 20,
   "backupArchiveCardsRead": 401,
@@ -30,10 +30,9 @@
   ],
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 546,
+  "canonicalResidentialUnits": 545,
+  "excludedAggregateCatalogueRecords": 1,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
   "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
-  "contactPolicy": "union of unique public contacts, preserving role, source and review status",
-  "excludedAggregateCatalogueRecords": 1,
-  "lastPresentationPolicy": "P133.10 compact card budgets; aggregate catalogue record excluded from runtime cards"
+  "contactPolicy": "union of unique public contacts, preserving role, source and review status"
 }

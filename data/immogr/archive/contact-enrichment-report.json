@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T06:44:29Z",
-  "cards": 42,
+  "generatedAt": "2026-12-04T07:29:56Z",
+  "cards": 40,
   "cardsWithAddressAdded": 0,
   "propertyPhonesAdded": 0,
   "propertyEmailsAdded": 0,
@@ -9,15 +9,15 @@
   "cardsWithAnyContactAdded": 0,
   "errors": [],
   "agencyCompaniesApplied": {},
-  "cardsWithAddress": 31,
+  "cardsWithAddress": 29,
   "cardsMissingAddress": 11,
-  "cardsWithPhone": 17,
+  "cardsWithPhone": 15,
   "cardsMissingPhone": 25,
-  "cardsWithEmail": 16,
+  "cardsWithEmail": 14,
   "cardsMissingEmail": 26,
-  "cardsWithAnyContact": 17,
-  "agencyContactRecords": 54,
-  "propertySpecificContactRecords": 104,
-  "cardsWithPropertySpecificContact": 6,
-  "cardsWithAgencyContact": 11
+  "cardsWithAnyContact": 15,
+  "agencyContactRecords": 40,
+  "propertySpecificContactRecords": 64,
+  "cardsWithPropertySpecificContact": 5,
+  "cardsWithAgencyContact": 10
 }
