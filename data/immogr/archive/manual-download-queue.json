@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:31:24.247Z",
-  "totalManualReview": 268,
+  "generatedAt": "2026-12-04T23:31:27.819Z",
+  "totalManualReview": 269,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 175,
+  "manualActionRequiredCandidates": 176,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2588,6 +2588,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T17:37:16.960Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "tamins",
+      "title": "Baupublikationen (ausgewählt)",
+      "url": "https://web.archive.org/baupublikationen",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:31:27.819Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
