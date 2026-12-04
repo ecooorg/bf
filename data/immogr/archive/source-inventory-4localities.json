@@ -20669,11 +20669,16 @@
       "title": "Wayback snapshot candidate for Felsberg: /de/aktuelles/publikationsorgan/welcome.php",
       "url": "https://web.archive.org/web/20131021220613id_/http://www.felsberg.ch:80/de/aktuelles/publikationsorgan/welcome.php?print=print&is_pdf=1",
       "period": "Wayback CDX capture 2013",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.felsberg.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:01:25.197Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -20702,7 +20707,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "felsberg",
-  "lastCollectionAt": "2026-12-04T21:01:01.254Z",
+  "lastCollectionAt": "2026-12-04T21:01:25.197Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:01:01.254Z",
-  "totalManualReview": 212,
+  "generatedAt": "2026-12-04T21:01:25.197Z",
+  "totalManualReview": 213,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 119,
+  "manualActionRequiredCandidates": 120,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1067,6 +1067,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T21:01:01.254Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "felsberg",
+      "title": "Wayback snapshot candidate for Felsberg: /de/aktuelles/publikationsorgan/welcome.php",
+      "url": "https://web.archive.org/web/20131021220613id_/http://www.felsberg.ch:80/de/aktuelles/publikationsorgan/welcome.php?print=print&is_pdf=1",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:01:25.197Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
