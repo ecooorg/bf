@@ -197,7 +197,7 @@ export function buildAllLocalityArchiveCards(
     id:property.propertyId,title:property.displayName,url:first?.url||'',
     host:(()=>{try{return new URL(first?.url||'').hostname;}catch{return '';}})(),
     locality:localityArchive.localityName,address:property.address||null,unitType:property.unitType||'unknown',
-    priceText:property.priceText||null,priceAmount:property.askingRentCHF??null,currency:property.askingRentCHF!=null?'CHF':null,pricePeriod:property.askingRentPeriod||null,rooms:property.rooms??null,
+    priceText:property.priceText || (property.askingRentCHF != null ? String(property.askingRentCHF) + ' CHF' + (property.askingRentPeriod ? ' / ' + property.askingRentPeriod : '') : null),priceAmount:property.askingRentCHF??null,currency:property.askingRentCHF!=null?'CHF':null,pricePeriod:property.askingRentPeriod||null,rooms:property.rooms??null,
     areaSqm:property.areaSqm??null,mapReference:property.mapReference||null,
     bedsText:(property as ArchiveProperty&{bedsText?:string|null}).bedsText||null,
     excerpt:property.description||first?.quote||'',description:property.description||null,
@@ -263,7 +263,7 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
     pageCount: document.pageCount, sha256: document.sha256 }));
   cards.push({ id: property.propertyId, title: property.displayName, url: first?.url || '',
    host: (() => { try { return new URL(first?.url || '').hostname; } catch { return ''; } })(),
-   locality: locality.name, address: property.address || null, unitType: property.unitType || 'unknown', priceText: property.priceText || null, priceAmount: property.askingRentCHF ?? null, currency: property.askingRentCHF != null ? 'CHF' : null, pricePeriod: property.askingRentPeriod || null, rooms: property.rooms ?? null, areaSqm: property.areaSqm ?? null, mapReference: property.mapReference || null, bedsText: (property as ArchiveProperty & { bedsText?: string | null }).bedsText || null,
+   locality: locality.name, address: property.address || null, unitType: property.unitType || 'unknown', priceText: property.priceText || (property.askingRentCHF != null ? String(property.askingRentCHF) + ' CHF' + (property.askingRentPeriod ? ' / ' + property.askingRentPeriod : '') : null), priceAmount: property.askingRentCHF ?? null, currency: property.askingRentCHF != null ? 'CHF' : null, pricePeriod: property.askingRentPeriod || null, rooms: property.rooms ?? null, areaSqm: property.areaSqm ?? null, mapReference: property.mapReference || null, bedsText: (property as ArchiveProperty & { bedsText?: string | null }).bedsText || null,
    excerpt: property.description || first?.quote || '', description: property.description || null,
    sourceId: first?.sourceId || '', httpStatus: 0, fetchedAt: first?.retrievedAt || property.updatedAt || '',
    evidence, rentalEpisodes: property.rentalEpisodes || [], roles: property.roles || [], contacts: property.contacts || [],
