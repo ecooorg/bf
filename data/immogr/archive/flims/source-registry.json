@@ -263,6 +263,18 @@
       "lastCheckedAt": "2026-12-04T20:04:53.244Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1bba2d826375aaf5",
+      "localityId": "flims",
+      "name": "Inhaltsverzeichnis",
+      "canonicalUrl": "https://web.archive.org/web/20191021152436id_/http://www.gemeindeflims.ch/de/toolbar/index",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T20:04:57.024Z",
+      "lastCheckedAt": "2026-12-04T20:04:57.024Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

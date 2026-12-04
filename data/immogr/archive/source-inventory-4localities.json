@@ -20192,10 +20192,15 @@
       "title": "Inhaltsverzeichnis",
       "url": "https://web.archive.org/web/20191021152436id_/http://www.gemeindeflims.ch/de/toolbar/index",
       "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Flims: /de/politik/abstimmungsresultate/vorlagenarchiv/",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://web.archive.org/web/20191021152436id_/http://www.gemeindeflims.ch/de/politik/abstimmungsresultate/vorlagenarchiv/"
+      "discoveredFrom": "https://web.archive.org/web/20191021152436id_/http://www.gemeindeflims.ch/de/politik/abstimmungsresultate/vorlagenarchiv/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T20:04:57.024Z",
+      "finalUrl": "https://web.archive.org/web/20191021150255id_/http://www.gemeindeflims.ch/de/toolbar/index/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T20:04:57.024Z"
     },
     {
       "recordId": "src-0be1ca71bfae784c",
@@ -20302,7 +20307,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-04T20:04:53.244Z",
+  "lastCollectionAt": "2026-12-04T20:04:57.024Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
