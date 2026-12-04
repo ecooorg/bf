@@ -1181,7 +1181,7 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
  assert.ok(html.includes('Контактная информация:'));
  assert.ok(html.includes('Описание:'));
  assert.ok(html.includes('<summary>Дополнительно</summary>'));
- assert.ok(html.includes('Полная дополнительная информация'));
+ assert.ok(html.includes('Роли и происхождение контактов'));
  assert.ok(html.includes('Объектов пока нет'));
  assert.equal((html.match(/class="card"/g)||[]).length,2);
 });
