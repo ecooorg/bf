@@ -2987,6 +2987,18 @@
       "lastCheckedAt": "2026-12-04T20:56:51.232Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cf323f875d9f00f6",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Geschichte der Republik der drei Bünde (Graubünden) im achtzehnten Jahrhundert. 1",
+      "canonicalUrl": "https://archive.org/details/11250172bsb",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T21:52:29.544Z",
+      "lastCheckedAt": "2026-12-04T21:52:29.544Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
