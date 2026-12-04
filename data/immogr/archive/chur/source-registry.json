@@ -2771,6 +2771,18 @@
       "lastCheckedAt": "2026-12-04T16:47:53.923Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-853eeeee5d181ce6",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Mein Herz ruft immer nur nach dir, oh Marita - Jan Kiepura & Robert Stolz Original Tonfilm Orchester",
+      "canonicalUrl": "https://archive.org/details/mein-herz-ruft-immer-nur-nach-dir-oh-marita-jan-kiepura-robert-stolz-original-tonfilm-orchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T17:18:29.409Z",
+      "lastCheckedAt": "2026-12-04T17:18:29.409Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
