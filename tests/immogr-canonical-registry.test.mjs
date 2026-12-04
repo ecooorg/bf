@@ -32,12 +32,12 @@ test('aggregate catalogue rows with twelve or more unrelated aliases are exclude
  assert.equal(canonicalizeResidentialProperties([aggregate]).length,0);
 });
 
-test('whole-building candidates and title-only records are excluded from residential cards',()=>{
+test('whole-building candidates are excluded, but title-only residential leads remain for research',()=>{
  const building=property('building-level',{displayName:'Mehrfamilienhaus — Austrasse 1A/1B',reviewFlags:['multi_unit_building_level_candidate']});
  const empty=property('title-only',{address:null,rooms:null,priceText:'Not recorded',areaSqm:null});
  assert.equal(isBuildingLevelCandidate(building),true);
  assert.equal(hasNoCriticalPropertyFields(empty),true);
- assert.equal(canonicalizeResidentialProperties([building,empty]).length,0);
+ assert.deepEqual(canonicalizeResidentialProperties([building,empty]).map(x=>x.propertyId),['title-only']);
 });
 
 test('Russian review metadata is normalized and GWR default year 1900 is not asserted as verified',()=>{
