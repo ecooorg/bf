@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parsePublicPropertySearchResults, parseSwissNewspaperSearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parseSwissNewspaperSearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 import { buildAllLocalityArchiveCards } from '../server/immogr/locality-archive.ts';
@@ -857,18 +857,7 @@ test('generic mention of a holiday home is not a named property card',()=>{
 });
 
 
-test('public property search parser keeps only locality-specific trusted rental portal pages',()=>{
- const html=[
-  '<a class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.home.ch%2Fde%2Fmieten%2Fwohnung%2Fin-bonaduz">Wohnung mieten: Bonaduz</a>',
-  '<a class="result__a" href="https://example.org/bonaduz-ortsplan">Ortsplan Bonaduz</a>',
-  '<a class="result__a" href="https://www.immoscout24.ch/de/wohnung/mieten/ort-igis">Wohnungen mieten in Igis</a>'
- ].join('');
- const leads=parsePublicPropertySearchResults(html,'https://html.duckduckgo.com/html/?q=Bonaduz','bonaduz');
- assert.equal(leads.length,1);
- assert.equal(leads[0].family,'rental_portals');
- assert.equal(leads[0].locality,'bonaduz');
- assert.equal(leads[0].url,'https://www.home.ch/de/mieten/wohnung/in-bonaduz');
-});
+
 test('rental portal listing text becomes a locality-scoped property candidate',()=>{
  const doc={localityId:'bonaduz',sourceFamily:'rental_portals',title:'Wohnung mieten in Bonaduz'};
  const text="4.5 Zimmer • 72 m² • Wohnung\nVia Crusch 5, 7402 Bonaduz\nFrisch renovierte Wohnung zu vermieten\nCHF 2'400 pro Monat\nCHF 400 m² / Jahr";
@@ -1038,6 +1027,8 @@ test('locality rental discovery seeds Switzerland Tourism and Flims official cat
  assert.match(collector,/deterministic_switzerland_tourism_locality_catalogue/);
  assert.match(collector,/chalet\.myswitzerland\.com\/ferienwohnung\/'\+locality\.id/);
  assert.match(collector,/shop\.flimslaax\.com\/FlimsLaax\/ukv\?lang=de/);
+ assert.match(collector,/fetchOfficialTourismCatalogueSeed/);
+ assert.doesNotMatch(collector,/duckduckgo|public_property_search|fetchPublicPropertySearchBatch/i);
  assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 25/);
 });
 
