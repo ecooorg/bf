@@ -20406,11 +20406,17 @@
       "title": "Wayback snapshot candidate for Untervaz: /de/portrait/geschichte/",
       "url": "https://web.archive.org/web/20110501015847id_/http://www.untervaz.ch:80/de/portrait/geschichte/?print=print",
       "period": "Wayback CDX capture 2011",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.untervaz.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-7b3560ba628da683",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T20:33:12.199Z",
+      "finalUrl": "https://web.archive.org/web/20110501015847id_/http://www.untervaz.ch:80/de/portrait/geschichte/?print=print",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T20:33:12.199Z"
     },
     {
       "recordId": "src-57c39a581956904c",
@@ -20503,8 +20509,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-04T20:28:19.114Z",
+  "collectionCursorLocality": "untervaz",
+  "lastCollectionAt": "2026-12-04T20:33:12.199Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

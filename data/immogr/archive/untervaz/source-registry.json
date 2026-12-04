@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-03T11:44:03.340Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7b3560ba628da683",
+      "localityId": "untervaz",
+      "name": "Wayback snapshot candidate for Untervaz: /de/portrait/geschichte/",
+      "canonicalUrl": "https://web.archive.org/web/20110501015847id_/http://www.untervaz.ch:80/de/portrait/geschichte/?print=print",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T20:33:12.199Z",
+      "lastCheckedAt": "2026-12-04T20:33:12.199Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
