@@ -21451,11 +21451,16 @@
       "title": "Wayback snapshot candidate for Jenins: /leben/tourismus/buendnerwanderwege.html/126",
       "url": "https://web.archive.org/web/20260312161814id_/https://www.jenins.ch/leben/tourismus/buendnerwanderwege.html/126",
       "period": "Wayback CDX capture 2026",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.jenins.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:12:52.659Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-a228537220062616",
@@ -21536,7 +21541,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-04T22:12:28.628Z",
+  "lastCollectionAt": "2026-12-04T22:12:52.659Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

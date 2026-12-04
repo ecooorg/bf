@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:12:28.628Z",
+  "generatedAt": "2026-12-04T22:12:52.659Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4879,10 +4879,10 @@
     "jenins": {
       "queue": {
         "total": 15,
-        "pending": 2,
+        "pending": 1,
         "captured": 6,
         "metadata_only": 1,
-        "manual_review": 6,
+        "manual_review": 7,
         "error": 0,
         "other": 0
       },
@@ -4915,10 +4915,10 @@
           "total": 7
         },
         "wayback_discovery": {
-          "pending": 2,
+          "pending": 1,
           "captured": 3,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 2,
           "error": 0,
           "other": 0,
           "total": 6
