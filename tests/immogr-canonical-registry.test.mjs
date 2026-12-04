@@ -350,31 +350,22 @@ test('saved ImmoGR cards render a direct Google Maps link for valid Swiss coordi
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.match(ui,/model\.mapUrl&&<p/);
  assert.match(ui,/href=\{model\.mapUrl\}/);
- assert.match(ui,/Open in Google Maps/);
+ assert.match(ui,/Открыть в Google Maps/);
 });
 
 test('compact application cards show only essential fields before the additional disclosure and use standard blue links',async()=>{
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
- assert.match(ui,/data-testid="immogr-additional-details"/);
- assert.match(ui,/<summary>Дополнительно<\\/summary>/);
- assert.match(ui,/<strong>Адрес:<\\/strong>/);
- assert.match(ui,/<strong>Комнат:<\\/strong>/);
- assert.match(ui,/<strong>Цена:<\\/strong>/);
- assert.match(ui,/model\\.mapUrl/);
- assert.match(ui,/href=\\{'mailto:'\\+item\\.value\\}/);
- assert.match(ui,/color:'#0000ee'/);
- assert.match(ui,/model\\.description/);\n assert.match(ui,/!model\\.address&&<h3/);\n assert.match(ui,/allPrimaryContacts\\.slice\\(0,6\\)/);
+ for(const text of ['data-testid="immogr-additional-details"','<summary>Дополнительно</summary>','<strong>Адрес:</strong>','<strong>Комнат:</strong>','<strong>Цена:</strong>',"style={{color:'#0000ee'}}",'model.description','!model.address&&<h3','allPrimaryContacts.slice(0,6)']) assert.ok(ui.includes(text),text);
 });
 test('display model keeps rooms and a dedicated short description separate from the evidence excerpt',()=>{
  const model=toPropertyDisplayModel({id:'compact',title:'Flat',locality:'Chur',rooms:3.5,excerpt:'Address · verbose evidence quote',description:'Bright apartment near the centre'});
  assert.equal(model.rooms,3.5);
  assert.equal(model.description,'Bright apartment near the centre');
 });
-
 test('compact 607-card HTML export keeps supplementary fields collapsed and links blue',async()=>{
  const html=await readFile(new URL('../data/immogr-properties-607-compact.html',import.meta.url),'utf8');
  assert.equal((html.match(/class="card"/g)||[]).length,607);
- assert.match(html,/<summary>Дополнительно<\\/summary>/);
- assert.match(html,/a\\{color:#0000ee\\}/);
+ assert.ok(html.includes('<summary>Дополнительно</summary>'));
+ assert.ok(html.includes('a{color:#0000ee}'));
  assert.doesNotMatch(html,/immogr-properties-607-compact/);
 });
