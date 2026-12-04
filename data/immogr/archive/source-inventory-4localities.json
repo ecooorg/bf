@@ -17171,19 +17171,6 @@
       "capturedAt": "2026-12-03T18:23:02.839Z"
     },
     {
-      "recordId": "src-52ed0400fc9ae34e",
-      "sourceId": "src-52ed0400fc9ae34e",
-      "locality": "chur",
-      "family": "rental_portals",
-      "title": "Celerina",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/celerina",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Chur | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/chur/"
-    },
-    {
       "recordId": "src-f7fb98944d673505",
       "sourceId": "src-f7fb98944d673505",
       "locality": "chur",
@@ -18223,8 +18210,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-04T13:57:43.937Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-04T13:57:50.792Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
