@@ -18922,11 +18922,16 @@
       "title": "Wayback snapshot candidate for Rothenbrunnen: /archiv",
       "url": "https://web.archive.org/web/20250606063146id_/http://www.rothenbrunnen.ch/archiv",
       "period": "Wayback CDX capture 2025",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.rothenbrunnen.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:09:47.965Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-2805fb3f7f21526e",
@@ -19006,8 +19011,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "mastrils",
-  "lastCollectionAt": "2026-12-04T17:07:57.287Z",
+  "collectionCursorLocality": "rothenbrunnen",
+  "lastCollectionAt": "2026-12-04T17:09:47.965Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

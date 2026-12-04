@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:09:33.158Z",
-  "totalManualReview": 167,
+  "generatedAt": "2026-12-04T17:09:47.965Z",
+  "totalManualReview": 168,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 48,
-  "manualActionRequiredCandidates": 75,
+  "manualActionRequiredCandidates": 76,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1629,6 +1629,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "rothenbrunnen",
+      "title": "Wayback snapshot candidate for Rothenbrunnen: /archiv",
+      "url": "https://web.archive.org/web/20250606063146id_/http://www.rothenbrunnen.ch/archiv",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:09:47.965Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
