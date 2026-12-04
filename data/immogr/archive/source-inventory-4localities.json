@@ -19645,11 +19645,17 @@
       "title": "Wayback snapshot candidate for Scharans: /aktuelles/aktuelle-meldungen.php&nid=315&archiv=1",
       "url": "https://web.archive.org/web/20190724074749id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&nid=315&archiv=1",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.scharans.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-4be3be7ff40591ef",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:16:27.816Z",
+      "finalUrl": "https://web.archive.org/web/20190724074749id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&nid=315&archiv=1",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:16:27.816Z"
     },
     {
       "recordId": "src-5ec5ae03d349b695",
@@ -19703,8 +19709,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-04T18:13:23.163Z",
+  "collectionCursorLocality": "scharans",
+  "lastCollectionAt": "2026-12-04T18:16:27.816Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
