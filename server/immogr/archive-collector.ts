@@ -562,6 +562,12 @@ export function isAccommodationCatalogueRecordTitle(title:string):boolean {
 }
 
 
+function decodeArchiveSearchLabel(value:string):string {
+  return decodeArchiveHtmlAttribute(String(value||'').replace(/<[^>]+>/g,' '))
+    .replace(/&quot;/gi,'"').replace(/&#0*39;|&apos;/gi,"'")
+    .replace(/&nbsp;/gi,' ').replace(/&lt;/gi,'<').replace(/&gt;/gi,'>')
+    .replace(/\s+/g,' ').trim();
+}
 export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,localityId:string,knownUrls:string[]=[]):Lead[] {
  const normalize=(value:string)=>{try{const u=new URL(value);u.hostname=u.hostname.replace(/^www\./,'');u.hash='';u.searchParams.sort();return u.toString();}catch{return value;}};
  const seen=new Set(knownUrls.map(value=>normalize(value)));
