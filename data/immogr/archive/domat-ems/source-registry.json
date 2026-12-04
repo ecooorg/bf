@@ -203,6 +203,18 @@
       "lastCheckedAt": "2026-12-04T14:02:56.070Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fdadc6704541ad08",
+      "localityId": "domat-ems",
+      "name": "Polski",
+      "canonicalUrl": "https://chalet.myswitzerland.com/mieszkania/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-04T14:42:59.993Z",
+      "lastCheckedAt": "2026-12-04T14:42:59.993Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
