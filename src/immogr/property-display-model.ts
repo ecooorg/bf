@@ -57,6 +57,8 @@ export type PropertyDisplayModel = {
   reviewStatus: string;
   lastChecked: string | null;
   description: string | null;
+  propertyUrl: string | null;
+  propertyUrlTitle: string | null;
   sources: Array<{ title: string; url: string }>;
   mapUrl: string | null;
 };
@@ -138,6 +140,42 @@ export function googleMapsUrlFromSwissGrid(reference: unknown): string | null {
     + encodeURIComponent(point.latitude + ',' + point.longitude);
 }
 
+
+function normalizedUrlMatchText(value: unknown): string {
+  return String(value || '').normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+/** A property link must be a detail page, not a locality feed, portal landing page or agency contact page. */
+function isPropertyDetailUrl(value: unknown): boolean {
+  try {
+    const url = new URL(String(value || ''));
+    if (!/^https?:$/.test(url.protocol)) return false;
+    const host = url.hostname.toLowerCase().replace(/^www\\./, '');
+    const path = url.pathname.toLowerCase().replace(/\\/+$/, '');
+    if (!path || /(?:search|suche|marktplatz|mieten|rentals?$|wohnungen?$|apartments?$|kontakt|contact|impressum|about|agency|agentur|tel|directory|category|kategorie)(?:\\/|$)/i.test(path)) return false;
+    if (/^(?:google\\.|maps\\.|local\\.ch|search\\.ch)$/.test(host)) return false;
+    const segments = path.split('/').filter(Boolean);
+    const last = segments.at(-1) || '';
+    const hasStableObjectId = /(?:^|[-_])[a-f0-9]{12,}$/i.test(last) || /^\\d{6,}$/.test(last);
+    const knownDetailRoute = /\\/(?:rent|buy|rooms|holiday-rentals|ferienwohnung|immobilien)\\//i.test(path) && last.length >= 12;
+    return hasStableObjectId || knownDetailRoute;
+  } catch { return false; }
+}
+
+function directPropertyPage(card: PropertyCardInput): { url: string; title: string } | null {
+  const identityText = normalizedUrlMatchText([card.title, card.address, ...(card.aliases || [])].join(' '));
+  const identityTokens = identityText.split(' ').filter(token => token.length >= 4 && !/^(wohnung|apartment|ferienwohnung|house|chalet|zimmer|rooms|mieten|rent|house|flat)$/.test(token));
+  if (!identityTokens.length) return null;
+  const candidates = (card.evidence || []).filter(item => isPropertyDetailUrl(item.url)).map(item => {
+    const evidenceText = normalizedUrlMatchText([item.title, item.entry, item.quote, item.url].join(' '));
+    const matched = identityTokens.some(token => evidenceText.includes(token));
+    return matched && item.url ? { url: String(item.url), title: clean(item.title) || clean(item.entry) || 'Страница объекта' } : null;
+  }).filter((item): item is { url: string; title: string } => Boolean(item));
+  const unique = [...new Map(candidates.map(item => [item.url, item])).values()];
+  return unique.length === 1 ? unique[0] : null;
+}
+
 export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplayModel {
   const roles = card.roles || [];
   const ownerOrLandlord = [...new Set(roles.filter(confirmedOwner).map(item => clean(item.name) as string))];
@@ -214,6 +252,8 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     reviewStatus: compactDisplayText(reviewStatus, PROPERTY_CARD_DISPLAY_LIMITS.status),
     lastChecked: lastCheckedValues.at(-1) || null,
     description: [clean(card.description), clean(card.excerpt)].find(value => Boolean(value) && !/historical accommodation catalogue candidate|additional rental catalogue candidate|sie verwenden einen veralteten browser|exact unit identity.*require review/i.test(String(value))) || null,
+    propertyUrl: directPropertyPage(card)?.url || null,
+    propertyUrlTitle: directPropertyPage(card)?.title || null,
     sources: [...sourceMap.values()],
     mapUrl: googleMapsUrlFromSwissGrid(card.mapReference)
   };
@@ -316,7 +356,10 @@ export function renderPropertyCardsHtml(
     const title = '';
     const extraCharacteristics = [model.propertyType, ...model.characteristics].filter(Boolean);
     const characteristics = extraCharacteristics.length
-      ? '<p><strong>Тип и характеристики:</strong> ' + htmlEscape(extraCharacteristics.join(' · ')) + '</p>' : '';
+      ? '<p><strong>Тип и характеристики:</strong> ' + htmlEscape(extraCharacteristics.join(' · ')) + '</p>' : '<p><strong>Тип и характеристики:</strong> Не указаны</p>';
+    const propertyPage = model.propertyUrl
+      ? '<p><strong>Страница объекта:</strong> ' + htmlLink(model.propertyUrl, 'Открыть страницу объекта') + '</p>'
+      : '<p><strong>Страница объекта:</strong> Прямая ссылка не найдена</p>';
     const parties = [
       model.ownerOrLandlord.length ? '<p><strong>Владелец / арендодатель:</strong> ' + htmlEscape(model.ownerOrLandlord.join('; ')) + '</p>' : '',
       model.ownerPostalAddresses.length ? '<p><strong>Почтовый адрес владельца:</strong> ' + htmlEscape(model.ownerPostalAddresses.map(item => item.name + ': ' + item.address).join('; ')) + '</p>' : '',
@@ -346,13 +389,14 @@ export function renderPropertyCardsHtml(
       htmlEscape([model.title, model.locality, model.address, model.description, ...model.contacts.map(item => item.value)].join(' ').toLocaleLowerCase('de-CH')) + '">' +
       title +
       '<p><strong>Адрес:</strong> ' + htmlEscape(model.address || 'Не указан') + '</p>' +
+      characteristics + propertyPage +
       '<p><strong>Количество комнат:</strong> ' + htmlEscape(model.rooms == null ? 'Не указано' : model.rooms) + '</p>' +
       '<p><strong>Цена:</strong> ' + htmlEscape(model.price || 'Не указана') + '</p>' +
       '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Открыть карту') + '</p>' +
       '<p><strong>Контактная информация:</strong> ' + contacts + '</p>' +
       '<p><strong>Описание:</strong> ' + htmlEscape(model.description || 'Описание не указано') + '</p>' +
       '<details><summary>Дополнительно</summary><div class="extra">' +
-      characteristics + parties + rental +
+      parties + rental +
       '<p><strong>Статус:</strong> ' + htmlEscape(model.marketingStatus) + '</p>' +
       '<p><strong>Проверка:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
       '<p><strong>Последняя проверка:</strong> ' + htmlEscape(model.lastChecked || 'Не указана') + '</p>' +

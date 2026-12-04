@@ -1158,9 +1158,13 @@ test('ImmoGR UI uses the shared display model and Russian presentation labels',a
  assert.match(ui,/toPropertyDisplayModel\(card\)/);
  assert.doesNotMatch(ui,/card\.roles\.map\(role=>role\.name\)/);
  assert.match(ui,/Адрес:/);
+ assert.match(ui,/Тип и характеристики:/);
+ assert.match(ui,/Страница объекта:/);
+ assert.match(ui,/model\\.propertyUrl/);
  assert.match(ui,/Владелец \/ арендодатель:/);
  assert.match(ui,/Проверка:/);
  assert.match(ui,/Дополнительно/);
+ assert.doesNotMatch(ui,/Дополнительно[\\s\\S]{0,200}Тип и характеристики:/);
  assert.match(exporter,/renderCanonicalPropertyCardsHtml\(properties\)/);
  assert.match(exporter,/data\/immogr-properties-compact\.html/);
  assert.doesNotMatch(exporter,/PROPERTY_CARDS_ARCHIVE_401\.md|saved-cards\.json/);
@@ -1174,7 +1178,7 @@ test('ImmoGR UI uses the shared display model and Russian presentation labels',a
 test('compact HTML catalogue keeps every card in one uniform primary/additional layout',async()=>{
  const {renderPropertyCardsHtml}=await import('../src/immogr/property-display-model.ts');
  const html=renderPropertyCardsHtml([
-  {id:'p2',title:'Zeta house',locality:'Bonaduz',address:'Dorfstrasse 2',rooms:3,priceText:'CHF 1,500 / month',contacts:[{type:'email',value:'zeta@example.org',role:'landlord'}],description:'Short description',evidence:[{url:'https://example.org/zeta',title:'Zeta source',quote:'Source excerpt',page:2}]},
+  {id:'p2',title:'Zeta house',locality:'Bonaduz',address:'Dorfstrasse 2',rooms:3,priceText:'CHF 1,500 / month',contacts:[{type:'email',value:'zeta@example.org',role:'landlord'}],description:'Short description',evidence:[{url:'https://example.org/property/zeta-house-1234567890abcdef',title:'Zeta house',quote:'Zeta house at Dorfstrasse 2',page:2}]},
   {id:'p1',title:'Alpha apartment',locality:'Bonaduz',address:null,rooms:null,priceText:null,contacts:[],description:null,evidence:[]}
  ],[{id:'bonaduz',name:'Bonaduz'},{id:'chur',name:'Chur'},{id:'araschgen',name:'Araschgen'}]);
  assert.ok(html.indexOf('Araschgen')<html.indexOf('Bonaduz'));
@@ -1187,6 +1191,11 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
  assert.ok(html.includes('Google Maps:'));
  assert.ok(html.includes('Контактная информация:'));
  assert.ok(html.includes('Описание:'));
+ assert.ok(html.includes('Тип и характеристики:'));
+ assert.ok(html.includes('Страница объекта:'));
+ assert.ok(html.includes('href=\"https://example.org/property/zeta-house-1234567890abcdef\"'));
+ assert.ok(html.includes('Прямая ссылка не найдена'));
+ assert.ok(!html.includes('Source excerpt'));
  assert.ok(html.includes('<summary>Дополнительно</summary>'));
  assert.ok(html.includes('Роли и происхождение контактов'));
  assert.ok(html.includes('Объектов пока нет'));
@@ -1219,7 +1228,7 @@ test('generated compact HTML file contains all canonical cards in the same six-f
  const localityNames=toc.split('<a href="#locality-').slice(1).map(part=>part.split('<span>')[1].split('</span>')[0]);
  assert.deepEqual(localityNames,[...localityNames].sort((a,b)=>a.localeCompare(b,'de-CH')));
  for(const card of cards){
-  for(const label of ['Адрес:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'])assert.ok(card.includes('<strong>'+label+'</strong>'));
+  for(const label of ['Адрес:','Тип и характеристики:','Страница объекта:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'])assert.ok(card.includes('<strong>'+label+'</strong>'));
   assert.equal(card.split('<summary>Дополнительно</summary>').length-1,1);
  }
  assert.ok(html.indexOf('<nav class="toc"')<html.indexOf('<section class="locality"'));
