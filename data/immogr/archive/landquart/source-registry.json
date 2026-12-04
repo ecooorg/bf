@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-04T16:52:08.110Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-470d189c775415de",
+      "localityId": "landquart",
+      "name": "Wayback snapshot candidate for Landquart: /attraktive-lagerhalle-in-igis-landquart-zu-vermieten/",
+      "canonicalUrl": "https://web.archive.org/web/20250319081244id_/https://www.landquart.ch/attraktive-lagerhalle-in-igis-landquart-zu-vermieten/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:21:37.784Z",
+      "lastCheckedAt": "2026-12-04T17:21:37.784Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
