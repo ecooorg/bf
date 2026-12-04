@@ -62,20 +62,21 @@ const rowStyle = { margin: '6px 0', lineHeight: 1.42, fontSize: 13, overflowWrap
 function Missing({children}:{children:string}) { return <span style={{color:red}}>{children}</span>; }
 function PropertyCard({card}:{card:ArchiveCard}) {
  const model=toPropertyDisplayModel(card);
- const contacts=model.contacts.filter(item=>['phone','email','website'].includes(item.type));
+ const allPrimaryContacts=model.contacts.filter(item=>['phone','email','website'].includes(item.type));
+ const contacts=allPrimaryContacts.slice(0,6);
+ const extraContacts=[...allPrimaryContacts.slice(6),...model.contacts.filter(item=>!['phone','email','website'].includes(item.type))];
  const renderContact=(item:typeof contacts[number])=>{
   const value=compactDisplayText(item.value,PROPERTY_CARD_DISPLAY_LIMITS.contactValue);
   if(item.type==='email')return <a href={'mailto:'+item.value} style={{color:'#0000ee'}}>{value}</a>;
-  if(item.type==='phone')return <a href={'tel:'+item.value.replace(/[^+\\d]/g,'')} style={{color:'#0000ee'}}>{value}</a>;
+  if(item.type==='phone')return <a href={'tel:'+item.value.replace(/[^+\d]/g,'')} style={{color:'#0000ee'}}>{value}</a>;
   if(item.type==='website'&&item.value.startsWith('http'))return <a href={item.value} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{value}</a>;
   return <span>{value}</span>;
  };
  const sources=model.sources.slice(0,PROPERTY_CARD_DISPLAY_LIMITS.sources);
  const extraSources=model.sources.slice(PROPERTY_CARD_DISPLAY_LIMITS.sources);
- const extraContacts=model.contacts.filter(item=>!['phone','email','website'].includes(item.type));
  return <article data-testid="immogr-property-card" style={{border:'1px solid #d6dce3',borderRadius:8,background:'#fff',color:'#202124',padding:'13px 15px',minWidth:0,width:'100%',maxWidth:560,boxShadow:'0 1px 3px rgba(0,0,0,.08)',overflowWrap:'anywhere'}}>
   <p style={{...rowStyle,marginTop:0,marginBottom:5,fontWeight:700,color:'#526b83'}}>{model.locality}</p>
-  <h3 style={{fontSize:17,fontWeight:700,margin:'0 0 9px',lineHeight:1.3,display:'-webkit-box',WebkitLineClamp:2,WebkitBoxOrient:'vertical',overflow:'hidden',overflowWrap:'anywhere'}}>{model.title}</h3>
+  {!model.address&&<h3 style={{fontSize:17,fontWeight:700,margin:'0 0 9px',lineHeight:1.3,overflowWrap:'anywhere'}}>{model.title}</h3>}
   <p style={rowStyle}><strong>Адрес:</strong> {model.address||<Missing>Не указан</Missing>}</p>
   <p style={rowStyle}><strong>Комнат:</strong> {model.rooms==null?<Missing>Не указано</Missing>:model.rooms}</p>
   <p style={rowStyle}><strong>Цена:</strong> {model.price||<Missing>Не указана</Missing>}</p>
@@ -88,7 +89,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
     <p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics.filter(value=>!value.toLowerCase().endsWith(' rooms'))].filter(Boolean).join(' · ')||'Не указано'}</p>
     <p style={rowStyle}><strong>Владелец / арендодатель:</strong> {model.ownerOrLandlord.length?model.ownerOrLandlord.join('; '):'Не установлен'}</p>
     <p style={rowStyle}><strong>Другие лица и организации:</strong> {model.otherParties.length?model.otherParties.map(item=>[item.name,item.role,item.postalAddress].filter(Boolean).join(' — ')).join('; '):'Не указаны'}</p>
-    {extraContacts.length>0&&<p style={rowStyle}><strong>Другие контакты:</strong> {extraContacts.map(item=>item.type+': '+item.value).join('; ')}</p>}
+    {extraContacts.length>0&&<p style={rowStyle}><strong>Дополнительные контакты:</strong> {extraContacts.map(item=>item.type+': '+item.value).join('; ')}</p>}
     <p style={rowStyle}><strong>История аренды:</strong> {model.rentalHistory.length?model.rentalHistory.join('; '):'Не указана'}</p>
     <p style={rowStyle}><strong>Статус:</strong> {model.marketingStatus}</p>
     <p style={rowStyle}><strong>Проверка:</strong> {model.reviewStatus}</p>

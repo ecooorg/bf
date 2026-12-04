@@ -17,6 +17,7 @@ export type ArchiveProperty = {
  propertyId: string; localityId: string; displayName: string; unitType: 'apartment' | 'house' | 'chalet' | 'other' | 'unknown';
  address?: string | null; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; aliases?: string[]; description?: string;
  priceText?: string | null; askingRentCHF?: number | null; askingRentPeriod?: string | null;
+ priceText?: string | null; askingRentCHF?: number | null; askingRentPeriod?: string | null;
  rentalEpisodes?: Array<{ from?: string | null; to?: string | null; format?: string; evidenceIds?: string[] }>;
  roles?: Array<{ name: string; role: string; confidence?: string; evidenceIds?: string[] }>;
  contacts?: Array<{ type: 'email' | 'phone' | 'website' | 'postal'; value: string; role: string; directness?: string; evidenceIds?: string[] }>;
@@ -262,7 +263,7 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
     pageCount: document.pageCount, sha256: document.sha256 }));
   cards.push({ id: property.propertyId, title: property.displayName, url: first?.url || '',
    host: (() => { try { return new URL(first?.url || '').hostname; } catch { return ''; } })(),
-   locality: locality.name, address: property.address || null, unitType: property.unitType || 'unknown', priceText: null, priceAmount: null, currency: null, pricePeriod: null, rooms: property.rooms ?? null, areaSqm: property.areaSqm ?? null, mapReference: property.mapReference || null, bedsText: (property as ArchiveProperty & { bedsText?: string | null }).bedsText || null,
+   locality: locality.name, address: property.address || null, unitType: property.unitType || 'unknown', priceText: property.priceText || null, priceAmount: property.askingRentCHF ?? null, currency: property.askingRentCHF != null ? 'CHF' : null, pricePeriod: property.askingRentPeriod || null, rooms: property.rooms ?? null, areaSqm: property.areaSqm ?? null, mapReference: property.mapReference || null, bedsText: (property as ArchiveProperty & { bedsText?: string | null }).bedsText || null,
    excerpt: property.description || first?.quote || '', description: property.description || null,
    sourceId: first?.sourceId || '', httpStatus: 0, fetchedAt: first?.retrievedAt || property.updatedAt || '',
    evidence, rentalEpisodes: property.rentalEpisodes || [], roles: property.roles || [], contacts: property.contacts || [],
