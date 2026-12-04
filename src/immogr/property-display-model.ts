@@ -336,7 +336,7 @@ export function renderPropertyCardsHtml(
       }).join('') + '</ul></div>' : '';
     const backupDetails = ['backupCharacteristics', 'backupOtherParties', 'backupRentalHistory', 'buildingContext', 'contactPostalAddress',
       'originalUnitType', 'priceTextRaw', 'registryStatus', 'reviewStatusRaw', 'updatedAt', 'recoverySources', 'officialGwr', 'fieldEvidence', 'extraction']
-      .filter(key => (card as any)[key] != null)
+      .filter(key => { const value = (card as any)[key]; return value != null && value !== '' && !(Array.isArray(value) && value.length === 0) && !(typeof value === 'object' && !Array.isArray(value) && Object.keys(value).length === 0); })
       .map(key => '<p><strong>' + htmlEscape(key) + ':</strong> ' + htmlEscape(JSON.stringify((card as any)[key])) + '</p>').join('');
     const evidence = card.evidence?.length ? '<div class="extra-block"><strong>Фрагменты доказательств:</strong><ul>' +
       card.evidence.map(item => '<li>' + (item.url ? htmlLink(item.url, item.title || item.entry || 'Источник') : htmlEscape(item.title || 'Источник')) +
