@@ -20627,19 +20627,6 @@
       "capturedAt": "2026-12-04T20:56:51.232Z"
     },
     {
-      "recordId": "src-5bd6dddf6dd323c7",
-      "sourceId": "src-5bd6dddf6dd323c7",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "download 1 file",
-      "url": "https://archive.org/download/hoch-drobn-auf-dem-berg-die-singenden-kameraden-metropol-vokalisten-kurt-bangert-orchester/__ia_thumb.jpg",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Hoch drob'n auf dem Berg - Metropol Vokalisten (Die singenden Kameraden)",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/hoch-drobn-auf-dem-berg-die-singenden-kameraden-metropol-vokalisten-kurt-bangert-orchester"
-    },
-    {
       "recordId": "src-b45547bc4160fc61",
       "sourceId": "src-b45547bc4160fc61",
       "locality": "chur",
@@ -20679,7 +20666,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T20:56:58.221Z",
+  "lastCollectionAt": "2026-12-04T20:57:03.383Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
