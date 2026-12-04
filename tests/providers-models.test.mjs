@@ -1009,7 +1009,7 @@ test('preflight rejects a manifest, nested folders, a wrapper or new top-level f
   assert.match(pf({ 'docs/archive/old.md': 'x' })[0], /nested folder/);
   assert.match(pf({ 'src/a/b.ts': 'x' })[0], /nested folder/);
   assert.deepEqual(pf({ 'server/appBuilder/index.ts': 'x', 'server/appBuilder/ir.ts': 'x' }), []);
-  assert.deepEqual(pf({ 'src/immogr/types.ts': 'x', 'server/immogr/index.ts': 'x', 'config/immogr/sources.json': 'x', 'data/immogr/README.md': 'x', 'tests/immogr/page-evidence.test.ts': 'x' }), [], 'only the owner-approved ImmoGR namespace may be nested');
+  assert.deepEqual(pf({ 'src/immogr/types.ts': 'x', 'server/immogr/index.ts': 'x', 'config/immogr/sources.json': 'x', 'data/immogr/README.md': 'x', 'tests/immogr/page-evidence.test.ts': 'x', 'data/immogr/archive/bonaduz/extracted/text/source.txt': 'x' }), [], 'only owner-approved ImmoGR namespaces, including the locality archive hierarchy, may be nested');
   assert.match(pf({ 'server/other/nested.ts': 'x' })[0], /nested folder/);
   assert.match(pf({ '.github/other/x.yml': 'x' })[0], /nested folder/);
   assert.match(pf({ '.github/other/nested.yml': 'x' })[0], /nested folder/);
@@ -1024,6 +1024,7 @@ test('preflight rejects secrets (several formats) and respects the allowlist of 
   assert.match(pf({ 'server/a.ts': '-----BEGIN RSA PRIVATE ' + 'KEY-----' })[0], /private_key/);
   assert.match(pf({ 'docs/a.md': 'postgres://admin:S3cretValue@db.example.com/x' })[0], /url_password/);
   assert.match(pf({ 'server/a.ts': 'const apiKey = "' + 'a1B2'.repeat(8) + '";' })[0], /quoted_secret/);
+  assert.match(pf({ 'data/immogr/archive/source-inventory-4localities.json': 'const apiKey = "' + 'a1B2'.repeat(8) + '";' })[0], /quoted_secret/, 'OAI-PMH cursor exception must not exempt the whole archive file');
   assert.deepEqual(pf({ 'docs/a.md': 'postgres://user:password@host/db and postgres://u:p@localhost/db and process.env.GEMINI_API_KEY' }), []);
   assert.deepEqual(pf({ 'tests/fixture.mjs': fakeKey }), []);
   assert.deepEqual(scanSecrets('plain text'), []);

@@ -1,3 +1,16 @@
+## 2026-12-04 — P133.4 — repair CI verification gates
+
+### Change record
+
+Repair the four evidenced CI regressions without weakening product or security checks: recognize the approved ImmoGR archive hierarchy, align documentation and language allowlists with AGENTS.md, document the exact shared display-model boundary, and narrow the OAI-PMH pagination-cursor false-positive exception.
+
+### Technical record
+
+- **FIXES:** Patch preflight now accepts nested `data/immogr/archive/` records; documentation checks retain both Owner-supplied audit inputs and remove two non-canonical competing documents; ImmoGR multilingual files are explicitly allowlisted; the exact server/display-model dependency is documented.
+- **SECURITY:** Gitleaks exception is restricted to `generic-api-key` matches containing `resumptionToken=` in `data/immogr/archive/source-inventory-4localities.json`; patch preflight still scans that file for secrets.
+- **VERSION:** version 133, patch 133.4; package lock synchronized.
+- **VERIFICATION:** CI rerun on this commit pending; no checks are reported as passed until observed.
+
 ## 2026-12-03 — ImmoGR external contact enrichment
 
 ### Change record

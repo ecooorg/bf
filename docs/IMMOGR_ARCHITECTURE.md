@@ -46,6 +46,8 @@ Use lawful public retrieval only. Respect robots, authentication, paywalls, CAPT
 
 ## 5. Verified implementation status (2026-12-02)
 
+Current implementation status must be verified against the current source tree and deployed commit before this table is treated as evidence. This is a dated implementation snapshot, not a runtime health assertion.
+
 | Capability | Status | Evidence / boundary |
 |---|---|---|
 | Saved-card-first locality view | IMPLEMENTED | Application startup loads a combined register from all 45 locality `properties.jsonl` archives plus the durable saved-card register, labels cards by locality, and displays them together. The locality selector filters the same view to one locality; New search remains scoped to that locality. |

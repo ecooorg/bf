@@ -60,7 +60,15 @@ const SECRET_RULES = [
 ];
 export const scanSecrets = (text) => SECRET_RULES.filter(([, re]) => re.test(text)).map(([name]) => name);
 /** Allowlisted paths of `.gitleaks.toml` (regexes in triple single quotes). */
-export const allowlistFromToml = (toml) => [...toml.matchAll(/'''(.+?)'''/g)].map((m) => new RegExp(m[1]));
+export const allowlistFromToml = (toml) => {
+  const header = '[allowlist]';
+  const start = toml.indexOf(header);
+  if (start < 0) return [];
+  const rest = toml.slice(start + header.length);
+  const nextSection = rest.search(/^\[/m);
+  const globalSection = nextSection < 0 ? rest : rest.slice(0, nextSection);
+  return [...globalSection.matchAll(/'''(.+?)'''/gs)].map((m) => new RegExp(m[1]));
+};
 const MANIFEST = /^(?:manifest|patch[-_]?manifest|file[-_]?list|files[-_]?list|changed[-_]?files|list[-_]?of[-_]?files)(?:\.(?:json|txt|md|ya?ml|csv|lst))?$/i;
 
 /** Violations of the delivery rules (AGENTS 4-5, TZ 16.3.2 item 3). Empty list = the archive may be handed over. */
@@ -75,6 +83,7 @@ export function preflight({ files, deleted = [], allowlist = [] }) {
       && !(seg.length === 3 && seg[0] === 'src' && seg[1] === 'workspace')
       && !(seg.length === 3 && seg[0] === 'server' && seg[1] === 'appBuilder')
       && !(seg.length === 3 && ['src', 'server', 'config', 'data', 'tests'].includes(seg[0]) && seg[1] === 'immogr')
+      && !(seg.length >= 4 && seg[0] === 'data' && seg[1] === 'immogr' && seg[2] === 'archive')
       && !(seg.length === 4 && seg[0] === 'docs' && /^phase\d+$/i.test(seg[1]) && seg[2] === 'generated')
       && !rel.startsWith('data/immofinder/diagnostics/'))
       v.push(`${rel}: nested folder (the structure is flat)`);

@@ -17,3 +17,18 @@ paths = [
   '''^src/utils/storage\.ts$''',
   '''^docs/DOCUMENTATION-INDEX\.md$''',
 ]
+
+
+[[rules]]
+id = "generic-api-key"
+
+  [[rules.allowlists]]
+  description = "OAI-PMH resumptionToken values in the historical source inventory are public pagination cursors, not credentials."
+  condition = "AND"
+  regexTarget = "match"
+  regexes = [
+    '''(?i)resumptionToken=[^&" ]+''',
+  ]
+  paths = [
+    '''^data/immogr/archive/source-inventory-4localities\.json$''',
+  ]

@@ -30,6 +30,10 @@ const LANGUAGE_ALLOWLIST = new Set([
   'config/eval-questions.json',
   'scripts/baseline-eval.mjs',
   'docs/EXPERIMENTS.md',
+  // ImmoGR Russian-language API messages, locality label and user-facing review labels.
+  'server/immogr/index.ts', 'server/immogr/locality-archive.ts', 'src/immogr/property-display-model.ts',
+  // Historical benchmark labels intentionally preserve source-language names and descriptions.
+  'config/immogr/tschiertschen-benchmark-targets.json',
 ]);
 const REPO_SKIP_DIRS = new Set(['.git', 'node_modules', 'dist', 'dist-server', 'artifacts', 'coverage', 'archive', 'ARCHIVE']);
 function walkRepo(dir = '.', out = []) {
