@@ -4,7 +4,7 @@ import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
 import { IMMOGR_LOCALITIES } from './localities.ts';
-import { canonicalizeResidentialProperties, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, propertyCardsArchiveMarkdownToResidentialProperties, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
+import { canonicalizeResidentialProperties, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
 import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
 
@@ -1470,16 +1470,14 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
  const existingCanonical=parseJsonl(existingText);
  const previousManifestText=Object.prototype.hasOwnProperty.call(updates,manifestPath)?String(updates[manifestPath]||''):await readExistingBlobFromTree(entries,manifestPath);
  let previousManifest:any=null;try{previousManifest=JSON.parse(previousManifestText||'{}');}catch{}
- const names=new Map(IMMOGR_LOCALITIES.map(item=>[item.id,item.name]));
- const backupText=await readExistingBlobFromTree(entries,'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md');
- const backupRecovery=propertyCardsArchiveMarkdownToResidentialProperties(backupText,names);
- const allRows=[...existingCanonical,...staged,...backupRecovery.properties];
+ const allRows=[...existingCanonical,...staged];
+ const uniqueRows=(rows:any[])=>[...new Map(rows.map(row=>[String(row.propertyId||row.displayName),row])).values()];
  const isRejected=(row:any)=>String(row.propertyId||'')==='legacy-3bf89cc2633e2fcd92' ||
   (row.localityId==='grusch' && /7215 Fanas/i.test([row.displayName,row.address].join(' '))) ||
   (/Ferienwohnung Caluori/i.test(String(row.displayName||'')) && !row.address);
- const aggregateRows=allRows.filter(isAggregateCatalogueRecord);
- const rejectedRows=allRows.filter(isRejected);
- const nonResidentialRows=allRows.filter(hasNonResidentialBuildingContext);
+ const aggregateRows=uniqueRows(allRows.filter(isAggregateCatalogueRecord));
+ const rejectedRows=uniqueRows(allRows.filter(isRejected));
+ const nonResidentialRows=uniqueRows(allRows.filter(hasNonResidentialBuildingContext));
  const excludedPath='data/immogr/registry/excluded-properties.jsonl';
  const previousExcluded=await readExistingBlobFromTree(entries,excludedPath);
  const excludedMap=new Map<string,any>(parseJsonl(previousExcluded).map((row:any)=>[String(row.propertyId||row.displayName),row]));
@@ -1498,10 +1496,12 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
   localities:IMMOGR_LOCALITIES.length,stagedPropertyRecords:staged.length,
   legacyCardsRead:previousManifest?.legacyCardsRead??0,
   legacyResidentialRecordsImported:previousManifest?.legacyResidentialRecordsImported??0,
-  backupArchiveCardsRead:backupRecovery.totalCards,
-  backupResidentialCardsRecovered:backupRecovery.properties.length,
-  backupCardsExcludedFromResidentialRegistry:backupRecovery.excluded,
-  backupArchiveSha256:createHash('sha256').update(backupText).digest('hex'),
+  backupArchiveCardsRead:previousManifest?.backupArchiveCardsRead??0,
+  backupResidentialCardsRecovered:previousManifest?.backupResidentialCardsRecovered??0,
+  backupCardsExcludedFromResidentialRegistry:previousManifest?.backupCardsExcludedFromResidentialRegistry??0,
+  backupArchivePath:'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md',
+  backupArchiveSha256:previousManifest?.backupArchiveSha256??null,
+  backupArchiveUsage:'audit-only; never read during canonical registry rebuild or runtime rendering',
   canonicalResidentialUnits:canonical.length,
   excludedAggregateCatalogueRecords:aggregateRows.length,
   excludedKnownNonResidentialBuildingRecords:nonResidentialRows.length,

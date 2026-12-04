@@ -1154,17 +1154,22 @@ test('ImmoGR UI uses the shared display model and Russian presentation labels',a
  const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  const exporter=await readFile(new URL('../scripts/immogr-property-card-export.mjs',import.meta.url),'utf8');
- assert.match(ui,/toPropertyDisplayModel\(card\)/);
- assert.doesNotMatch(ui,/card\.roles\.map\(role=>role\.name\)/);
+ const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
+ const canonical=await readFile(new URL('../server/immogr/canonical-registry.ts',import.meta.url),'utf8');
+ assert.match(ui,/toPropertyDisplayModel\\(card\\)/);
+ assert.doesNotMatch(ui,/card\\.roles\\.map\\(role=>role\\.name\\)/);
  assert.match(ui,/Адрес:/);
- assert.match(ui,/Владелец \/ арендодатель:/);
+ assert.match(ui,/Владелец \\/ арендодатель:/);
  assert.match(ui,/Проверка:/);
  assert.match(ui,/Дополнительно/);
- assert.match(exporter,/renderCanonicalPropertyCardsMarkdown\(properties\)/);
- assert.match(exporter,/data\/immogr\/registry\/properties\.jsonl/);
- assert.doesNotMatch(exporter,/data\/immogr\/archive/);
+ assert.match(exporter,/renderCanonicalPropertyCardsHtml\\(properties\\)/);
+ assert.match(exporter,/data\\/immogr-properties-compact\\.html/);
+ assert.doesNotMatch(exporter,/PROPERTY_CARDS_ARCHIVE_401\\.md|saved-cards\\.json/);
+ assert.doesNotMatch(exporter,/data\\/immogr\\/archive/);
+ assert.match(collector,/renderCanonicalPropertyCardsHtml\\(canonical\\)/);
+ assert.doesNotMatch(collector,/saved-cards\\.json|PROPERTY_CARDS_ARCHIVE_401\\.original\\.md|renderCanonicalPropertyCardsMarkdown/);
+ assert.doesNotMatch(canonical,/readFile\\(path\\.join\\(root, 'data\\/immogr\\/recovery/);
 });
-
 test('compact HTML catalogue keeps every card in one uniform primary/additional layout',async()=>{
  const {renderPropertyCardsHtml}=await import('../src/immogr/property-display-model.ts');
  const html=renderPropertyCardsHtml([
@@ -1201,9 +1206,13 @@ test('ImmoGR app groups alphabetically sorted locality sections under a four-col
 
 test('generated compact HTML file contains all canonical cards in the same six-field primary layout',async()=>{
  const {readFile}=await import('node:fs/promises');
- const html=await readFile(new URL('../data/immogr-properties-compact.html',import.meta.url),'utf8');
+ const [html,registryText]=await Promise.all([
+  readFile(new URL('../data/immogr-properties-compact.html',import.meta.url),'utf8'),
+  readFile(new URL('../data/immogr/registry/properties.jsonl',import.meta.url),'utf8')
+ ]);
+ const registryCount=registryText.split(/\\r?\\n/).filter(Boolean).length;
  const cards=html.split('<article class="card"').slice(1).map(part=>part.split('</article>')[0]);
- assert.equal(cards.length,600);
+ assert.equal(cards.length,registryCount);
  assert.equal(html.split('<a href="#locality-').length-1,45);
  const toc=html.slice(html.indexOf('<div class="toc-grid">'),html.indexOf('</div></nav>'));
  const localityNames=toc.split('<a href="#locality-').slice(1).map(part=>part.split('<span>')[1].split('</span>')[0]);
@@ -1216,3 +1225,4 @@ test('generated compact HTML file contains all canonical cards in the same six-f
  assert.ok(html.includes('grid-template-columns:repeat(4,minmax(0,1fr))'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
 });
+

@@ -28,7 +28,7 @@ function normalizedUnitType(p: Partial<CanonicalProperty>): 'apartment'|'house'|
  if(/\b(wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|maiensäss|ferienhaus|gaestehaus|gästehaus|guesthouse)\b/i.test(text))return 'house';
  return 'unknown';
 }
-export function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolean {
+export export function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolean {
   const context = (p as any).buildingContext || {};
   const text = [context.category, context.class, (p as any).buildingCategoryText, (p as any).buildingClassText].join(' ');
   const locality = String(p.localityId || '');
@@ -394,7 +394,6 @@ function completeCanonicalPropertyShape(properties: CanonicalProperty[]): string
 }
 
 export function renderCanonicalPropertyCardsMarkdown(properties: CanonicalProperty[]): string {
-  const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
   const displayCards = (Array.isArray(properties) ? properties : []).map(property => {
     const buildingContext = property.buildingContext || {};
     const buildingAreaText = String(buildingContext.buildingAreaText || '');
@@ -762,11 +761,9 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
       } catch { /* malformed staging rows are excluded and remain in source archives for repair */ }
     }
   }
-  const legacy: any[] = []; // Legacy card JSON has been retired; the canonical registry is the sole card source.
-  const importedLegacy: CanonicalProperty[] = [];
-  let backupMarkdown = ''; try { backupMarkdown = await readFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), 'utf8'); } catch {}
-  const backupRecovery = propertyCardsArchiveMarkdownToResidentialProperties(backupMarkdown, localityNames);
-  const aggregateRows = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(isAggregateCatalogueRecord);
+  const allCanonicalInputs = [...existingCanonical, ...staged];
+  const uniqueRows = (rows: CanonicalProperty[]) => [...new Map(rows.map(row => [String(row.propertyId || row.displayName), row])).values()];
+  const aggregateRows = uniqueRows(allCanonicalInputs.filter(isAggregateCatalogueRecord));
   const aggregateById = new Map<string, CanonicalProperty>();
   for (const row of aggregateRows) aggregateById.set(row.propertyId || row.displayName, row);
   const aggregateExcludedAt = new Date().toISOString();
@@ -785,12 +782,12 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
       preservedFromCanonicalRegistry: true
     }
   });
-  const knownNonResidential = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(hasNonResidentialBuildingContext);
+  const knownNonResidential = uniqueRows(allCanonicalInputs.filter(hasNonResidentialBuildingContext));
   const rejectedIds = new Set(['legacy-3bf89cc2633e2fcd92']);
   const isRejected = (row: CanonicalProperty) => rejectedIds.has(String(row.propertyId || '')) ||
     (row.localityId === 'grusch' && /7215 Fanas/i.test([row.displayName,row.address].join(' '))) ||
     (/Ferienwohnung Caluori/i.test(String(row.displayName || '')) && !row.address);
-  const knownRejected = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(isRejected);
+  const knownRejected = uniqueRows(allCanonicalInputs.filter(isRejected));
   for (const row of knownRejected) excludedById.set(String(row.propertyId || row.displayName), { ...row, exclusion: { reason: row.localityId === 'grusch' ? 'Property belongs to Fanas, outside the configured Grüsch locality section; retained for audit.' : 'Addressless duplicate accommodation row with tourism-office-only contact evidence; not a separate identified dwelling.', excludedAt: aggregateExcludedAt, preservedFromCanonicalRegistry: true } });
   for (const row of knownNonResidential) excludedById.set(String(row.propertyId || row.displayName), {
     ...row,
@@ -802,8 +799,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   });
   const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isRejected(row));
   const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isRejected(row));
-  const eligibleBackup = backupRecovery.properties.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isRejected(row));
-  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged, ...importedLegacy, ...eligibleBackup]);
+  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged]);
   // Do not infer owner/landlord from phrases such as "ownership unverified".
   // Use a named role from the card where available; otherwise keep the contact unclassified.
   for (const property of properties) {
