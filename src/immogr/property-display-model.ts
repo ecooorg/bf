@@ -142,38 +142,86 @@ export function googleMapsUrlFromSwissGrid(reference: unknown): string | null {
 
 
 function normalizedUrlMatchText(value: unknown): string {
-  return String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+  return String(value || '').normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '')
     .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
-/** Accept only stable, property-specific detail URLs whose evidence matches this card; never substitute a portal feed or agency contact page. */
+/** Accept only known object-detail routes; locality feeds and agency pages are never property links. */
 function isPropertyDetailUrl(value: unknown): boolean {
   try {
     const url = new URL(String(value || ''));
     if (!/^https?:$/.test(url.protocol)) return false;
-    const host = url.hostname.toLowerCase().replace(/^www\./, '');
-    const path = url.pathname.toLowerCase().replace(/\/+$/, '');
-    if (!path || /(?:search|suche|marktplatz|mieten|rentals?$|wohnungen?$|apartments?$|kontakt|contact|impressum|about|agency|agentur|tel|directory|category|kategorie)(?:\/|$)/i.test(path)) return false;
-    if (/^(?:google\.|maps\.|local\.ch|search\.ch)$/.test(host)) return false;
-    const segments = path.split('/').filter(Boolean);
-    const last = segments.at(-1) || '';
-    const hasStableObjectId = /(?:^|[-_])[a-f0-9]{12,}$/i.test(last) || /^\d{6,}$/.test(last);
-    const knownDetailRoute = /\/(?:rent|buy|rooms|holiday-rentals|ferienwohnung|immobilien)\//i.test(path) && last.length >= 12;
-    return hasStableObjectId || knownDetailRoute;
+    const host = url.hostname.toLowerCase().replace(/^www\\./, '');
+    const path = decodeURIComponent(url.pathname).toLowerCase().replace(/\\/+$/, '');
+    if (!path || /(?:search|suche|trefferliste|matching-list|results|liste|kontakt|contact|impressum|about|agency|agentur|directory|telefonbuch)(?:\\/|$)/i.test(path)) return false;
+
+    if (host === 'immoscout24.ch') return /^\\/(?:rent|mieten|affittare)\\/\\d{7,12}$/i.test(path);
+    if (host === 'homegate.ch') return /^\\/(?:rent|mieten)\\/\\d{7,12}$/i.test(path);
+    if (host === 'comparis.ch' || host === 'en.comparis.ch') return /^\\/immobilien\\/marktplatz\\/details\\/show\\/\\d{6,}$/i.test(path);
+    if (host === 'newhome.ch') return /\\/detail\\/\\d{6,}$/i.test(path);
+    if (host === 'chalet.myswitzerland.com') return /^\\/(?:ferienwohnung|holiday-rentals|location-vacances)\\/.+-[a-f0-9]{24,}$/i.test(path);
+    if (host === 'graubuenden.ch') return /^\\/(?:de\\/beherbergung|en\\/lodging)\\/[a-z0-9-]+$/i.test(path);
+    if (host === 'shop.churtourismus.ch') return /^\\/[^/]+\\/ukv\\/(?:house|apartment|holidayhome|ferienwohnung)\\/tds[a-z0-9]+$/i.test(path);
+    if (host === 'outdooractive.com') return /^\\/[^/]+\\/accommodation\\/.+\\/\\d{6,}$/i.test(path);
+    if (host === 'ortio.ch') return /^\\/inserat\\/[^/]+-[a-f0-9]{8,}$/i.test(path);
+    if (host === 'bestzeitferienwohnungen.ch') return /^\\/unterkuenfte\\/\\d+\\/[a-z0-9_-]+$/i.test(path);
+    return false;
   } catch { return false; }
 }
 
+function propertyDetailPriority(value: string): number {
+  const host = new URL(value).hostname.toLowerCase().replace(/^www\\./, '');
+  if (['immoscout24.ch', 'homegate.ch', 'newhome.ch'].includes(host)) return 0;
+  if (host === 'comparis.ch' || host === 'en.comparis.ch') return 2;
+  return 1;
+}
+
+function evidenceMatchesPropertyAddress(card: PropertyCardInput, item: NonNullable<PropertyCardInput['evidence']>[number]): boolean {
+  const evidenceTokens = normalizedUrlMatchText([item.title, item.entry, item.quote].join(' ')).split(/\\s+/u);
+  const addressTokens = normalizedUrlMatchText(card.address).split(/\\s+/u).filter(Boolean);
+  const houseNumberIndex = addressTokens.findIndex(token => /^\\d+[a-z]?$/i.test(token));
+  if (houseNumberIndex >= 0) {
+    const houseNumber = addressTokens[houseNumberIndex];
+    const streetTokens = addressTokens.slice(0, houseNumberIndex)
+      .filter(token => token.length >= 4 && !/^(strasse|street|road|weg|gasse|platz|via|route|rue|chemin)$/i.test(token));
+    return Boolean(streetTokens.length) && evidenceTokens.includes(houseNumber) &&
+      streetTokens.some(token => evidenceTokens.includes(token));
+  }
+  const titleTokens = normalizedUrlMatchText(card.title).split(/\\s+/u)
+    .filter(token => token.length >= 5 && !/^(wohnung|apartment|ferienwohnung|zimmer|chalet|maisonette|house|flat)$/i.test(token));
+  return titleTokens.length >= 2 && titleTokens.every(token => evidenceTokens.includes(token));
+}
+
+/** Resolve one property-specific page only when its detail URL and address evidence agree. */
 function directPropertyPage(card: PropertyCardInput): { url: string; title: string } | null {
-  const identityText = normalizedUrlMatchText([card.title, card.address, ...(card.aliases || [])].join(' '));
-  const identityTokens = identityText.split(' ').filter(token => token.length >= 4 && !/^(wohnung|apartment|ferienwohnung|house|chalet|zimmer|rooms|mieten|rent|house|flat)$/.test(token));
-  if (!identityTokens.length) return null;
-  const candidates = (card.evidence || []).filter(item => isPropertyDetailUrl(item.url)).map(item => {
-    const evidenceText = normalizedUrlMatchText([item.title, item.entry, item.quote, item.url].join(' '));
-    const matched = identityTokens.every(token => evidenceText.includes(token));
-    return matched && item.url ? { url: String(item.url), title: clean(item.title) || clean(item.entry) || 'Страница объекта' } : null;
-  }).filter((item): item is { url: string; title: string } => Boolean(item));
-  const unique = [...new Map(candidates.map(item => [item.url.replace(/\/$/, ''), { ...item, url: item.url.replace(/\/$/, '') }])).values()];
-  return unique.length === 1 ? unique[0] : null;
+  const candidates = (card.evidence || []).filter(item =>
+    Boolean(item.url) && isPropertyDetailUrl(item.url) && evidenceMatchesPropertyAddress(card, item)
+  ).map(item => {
+    const url = String(item.url).replace(/\\/$/, '');
+    return {
+      url,
+      title: clean(item.entry) || clean(item.title) || 'Страница объекта',
+      priority: propertyDetailPriority(url)
+    };
+  });
+  const unique = [...new Map(candidates.map(item => [item.url, item])).values()];
+  if (!unique.length) return null;
+  const bestPriority = Math.min(...unique.map(item => item.priority));
+  const best = unique.filter(item => item.priority === bestPriority);
+  return best.length === 1 ? { url: best[0].url, title: best[0].title } : null;
+}
+
+/** Keep the visible type/characteristics line concise and avoid repeating the separate room-count field. */
+export function compactPropertyCharacteristics(
+  model: Pick<PropertyDisplayModel, 'propertyType' | 'characteristics'>
+): string {
+  const items = [model.propertyType, ...model.characteristics.filter(item => !/^\\d+(?:[.,]\\d+)? rooms$/i.test(item))]
+    .filter((item): item is string => Boolean(item));
+  const visible = items.slice(0, PROPERTY_CARD_DISPLAY_LIMITS.characteristicItems)
+    .map(item => compactDisplayText(item, PROPERTY_CARD_DISPLAY_LIMITS.characteristicText));
+  const omitted = Math.max(0, items.length - visible.length);
+  if (omitted) visible.push('+' + omitted + ' more');
+  return visible.join(' · ');
 }
 
 export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplayModel {
@@ -354,11 +402,10 @@ export function renderPropertyCardsHtml(
       encodeURIComponent([model.address, model.locality].filter(Boolean).join(', ') || model.title));
     const contacts = model.contacts.length ? model.contacts.map(htmlContact).join(' · ') : 'Не указаны';
     const title = '';
-    const extraCharacteristics = [model.propertyType, ...model.characteristics].filter(Boolean);
-    const characteristics = extraCharacteristics.length
-      ? '<p><strong>Тип и характеристики:</strong> ' + htmlEscape(extraCharacteristics.join(' · ')) + '</p>' : '<p><strong>Тип и характеристики:</strong> Не указаны</p>';
+    const characteristicText = compactPropertyCharacteristics(model);
+    const characteristics = '<p><strong>Тип и характеристики:</strong> ' + htmlEscape(characteristicText || 'Не указаны') + '</p>';
     const propertyPage = model.propertyUrl
-      ? '<p><strong>Страница объекта:</strong> ' + htmlLink(model.propertyUrl, 'Открыть страницу объекта') + '</p>'
+      ? '<p><strong>Страница объекта:</strong> ' + htmlLink(model.propertyUrl, model.propertyUrlTitle || 'Открыть страницу объекта') + '</p>'
       : '<p><strong>Страница объекта:</strong> Прямая ссылка не найдена</p>';
     const parties = [
       model.ownerOrLandlord.length ? '<p><strong>Владелец / арендодатель:</strong> ' + htmlEscape(model.ownerOrLandlord.join('; ')) + '</p>' : '',
