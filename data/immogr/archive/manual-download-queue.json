@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:51:08.196Z",
-  "totalManualReview": 259,
+  "generatedAt": "2026-12-04T22:51:31.813Z",
+  "totalManualReview": 260,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 166,
+  "manualActionRequiredCandidates": 167,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -3342,6 +3342,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T22:51:08.196Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "untervaz",
+      "title": "Wayback snapshot candidate for Untervaz: /geschichte",
+      "url": "https://web.archive.org/web/20200804030659id_/https://www.untervaz.ch/geschichte",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:51:31.813Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
