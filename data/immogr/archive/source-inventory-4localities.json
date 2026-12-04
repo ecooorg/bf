@@ -17646,19 +17646,6 @@
       "capturedAt": "2026-12-04T13:54:56.613Z"
     },
     {
-      "recordId": "src-7ca458d6232e8c2f",
-      "sourceId": "src-7ca458d6232e8c2f",
-      "locality": "st-peter",
-      "family": "rental_portals",
-      "title": "Flumserberg",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/flumserberg",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in St. Peter | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/st-peter/"
-    },
-    {
       "recordId": "src-0b25db8257038b0d",
       "sourceId": "src-0b25db8257038b0d",
       "locality": "st-peter",
@@ -18463,7 +18450,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-04T14:33:22.115Z",
+  "lastCollectionAt": "2026-12-04T14:33:26.830Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
