@@ -140,7 +140,7 @@ Outreach priority is a hypothesis, not a fact:
 Never claim the owner is willing to switch to long-term rent; only a lawful human conversation can establish that.
 
 ### G. Deduplication
-Deduplicate physical properties separately from rental offers and source records. Multiple ads for one unit attach to one property. Separate apartments in one building remain separate. Preserve aliases, historic/current addresses, conflicting facts, and all evidence. If uncertain, keep separate provisional records and flag a possible duplicate.
+Deduplicate physical properties separately from rental offers and source records. For user-facing cards, merge records when locality, normalized full address, room count and dwelling area match exactly; title, price and portal URL do not block the merge. Union all evidence, aliases, rental episodes, roles and contacts with provenance. If room count or dwelling area is missing, do not merge by this rule; retain the records separately for review.
 
 ### H. Completeness and quality control
 Every extracted source entry must map to a property, duplicate, exclusion, or unresolved lead. A search is incomplete while high-priority historical catalogues have unprocessed pages/entries or material pending work. Report exact source/page coverage, blocked sources, unsupported PDFs, OCR gaps, unresolved identities, and address conflicts.
