@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:34:16.940Z",
+  "generatedAt": "2026-12-04T15:34:23.481Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1515,7 +1515,7 @@
       },
       "documents": 18,
       "manualDocuments": 0,
-      "propertyCandidates": 36,
+      "propertyCandidates": 35,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -1626,8 +1626,8 @@
     },
     "felsberg": {
       "queue": {
-        "total": 6,
-        "pending": 0,
+        "total": 9,
+        "pending": 3,
         "captured": 3,
         "metadata_only": 1,
         "manual_review": 2,
@@ -1654,13 +1654,13 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 0,
+          "pending": 3,
           "captured": 2,
           "metadata_only": 0,
           "manual_review": 2,
           "error": 0,
           "other": 0,
-          "total": 4
+          "total": 7
         }
       },
       "documents": 3,
@@ -1777,8 +1777,8 @@
     "haldenstein": {
       "queue": {
         "total": 8,
-        "pending": 0,
-        "captured": 6,
+        "pending": 1,
+        "captured": 5,
         "metadata_only": 1,
         "manual_review": 1,
         "error": 0,
@@ -1804,8 +1804,8 @@
           "total": 5
         },
         "rental_portals": {
-          "pending": 0,
-          "captured": 2,
+          "pending": 1,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
