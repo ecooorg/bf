@@ -3,8 +3,8 @@
   "campaign": "immogr-manual-external-enrichment",
   "inventory": "data/immogr/registry/properties.jsonl",
   "selectionOrder": "canonical JSONL order",
-  "lastConsecutiveCompletedPosition": 180,
-  "nextPosition": 181,
+  "lastConsecutiveCompletedPosition": 184,
+  "nextPosition": 185,
   "completed": [
     {
       "position": 1,
@@ -2234,8 +2234,701 @@
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 181,
+      "propertyId": "backup-51562dfebe0e197103",
+      "address": "Via Davos 14, 7017 Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official exact detail verified: ground-floor 94 m², 67.8 m² south terrace, three bedrooms and two bathrooms; booking contact is intermediary.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 182,
+      "propertyId": "backup-e4b935add9f98b5906",
+      "address": "Via la Quadra 2, 7017 Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact property page verified: Via la Quadra 2, 4.5 rooms/92 m², three bedrooms and six-person capacity.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 183,
+      "propertyId": "backup-51a716773e4f61361b",
+      "address": "Via Caglims 7b, 7017 Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Graubünden Ferien page checked; exact address and accommodation features corroborated.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 184,
+      "propertyId": "backup-12f2bfab61408eb96a",
+      "address": "Via Lanezzi 9, 7017 Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official page verified: Via Lanezzi 9, 3.5 rooms, two bedrooms, two bathrooms and underground parking.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 185,
+      "propertyId": "backup-36f37c1444c12db3ff",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 186,
+      "propertyId": "backup-0ffabb8583e30f6052",
+      "address": "Via Sulé 14, 7017 Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official listing and exact detail checked: Via Sulé 14, 3.5 rooms, approx. 90 m² and five-person capacity.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 187,
+      "propertyId": "backup-9eba565739eeefbb5e",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 188,
+      "propertyId": "backup-599c57dafe9109fc88",
+      "address": "Via Las Pleuncas 19b, 7017 Flims Dorf",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 189,
+      "propertyId": "backup-ae9cdcd5b4e6f395bc",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 190,
+      "propertyId": "supplied-20261203-b1-012",
+      "address": "Via Stenna 5, 7017 Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official page verified: barrier-free two-room ground-floor apartment at Via Stenna 5; CHF 800 refundable deposit and dog policy recorded.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 191,
+      "propertyId": "backup-e75698aa88b0db77b2",
+      "address": "Via Stenna 3, Haus Muntogna, 7017 Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official page verified: 3.5-room apartment, two bedrooms/four-person capacity, Via Stenna 3 Haus Muntogna.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 192,
+      "propertyId": "backup-38bb4f46bfd3d1ec0d",
+      "address": "Via las Pleuncas 18, 7017 Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official booking detail verified: 3.5 rooms/60 m², four people plus baby, first floor, Via las Pleuncas 18.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 193,
+      "propertyId": "backup-fabec404883b3247ac",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 194,
+      "propertyId": "backup-214126bbf9f75bb40d",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact listing inspected: Girun Eder, three rooms/56 m², first floor, five guests; host label recorded without inventing direct contact.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 195,
+      "propertyId": "backup-c55a7e6ec923084b96",
+      "address": "Via Gutveina 8A, 7018 Flims Waldhaus",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Public Swiss directory entry inspected; resort address, phone and email reconfirmed as resort-level contact, not unit owner.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 196,
+      "propertyId": "backup-2eaf4d3626ac755737",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 197,
+      "propertyId": "backup-d2f7eab3ee81bfd5d9",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 198,
+      "propertyId": "backup-1bde0ed3930a54bf5b",
+      "address": "Via Conn 573, 7017 Flims Dorf",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 199,
+      "propertyId": "backup-7efa78e7ae275756c7",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 200,
+      "propertyId": "backup-3cebe741d26430051c",
+      "address": "Via Nova 16, 7017 Flims Dorf",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 201,
+      "propertyId": "backup-98c1868fc30d0a8972",
+      "address": "Miro Nr. 7, Flims",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 202,
+      "propertyId": "backup-8d229e65baca029e43",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 203,
+      "propertyId": "backup-77ec995ea1d5cd0124",
+      "address": "Via Alva 4a, 7017 Flims",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 204,
+      "propertyId": "backup-cea031e374d5c2b4c0",
+      "address": "Miro Nr. 7, Flims",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 205,
+      "propertyId": "backup-738e409fc0aaeddefb",
+      "address": "Runca 752, Flims",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 206,
+      "propertyId": "backup-ddcc89c5c0a50c4646",
+      "address": "Runca 752, Flims",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 207,
+      "propertyId": "backup-5476bbf14ce388ace3",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 208,
+      "propertyId": "backup-3b2c864ed82ee6f208",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 209,
+      "propertyId": "backup-1d5bb7fcdb9107148d",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 210,
+      "propertyId": "backup-a9cd128b72fff483fd",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 211,
+      "propertyId": "backup-3ca75c406b9068d0c2",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 212,
+      "propertyId": "rental-c4230dde0c24ec16d5",
+      "address": "Grillplatz 10, Grüsch",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 213,
+      "propertyId": "backup-5d85f0d29143641bfb",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 214,
+      "propertyId": "backup-3e2da791a1d4d42e47",
+      "address": "Postgass 3, 7023 Haldenstein",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 215,
+      "propertyId": "other-087",
+      "address": "Gadenzweg 17, 7206 Igis",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 216,
+      "propertyId": "other-189",
+      "address": "Luxgasse 10, 7206 Igis",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 217,
+      "propertyId": "backup-dc67ee9d7b25005566",
+      "address": "Stationsstrasse 12, 7206 Igis",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Homegate attic listing verified: 4.5 rooms/95 m², 5th floor, CHF 2,050 gross, availability 01.02.2027; named Livit contact recorded.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 218,
+      "propertyId": "other-088",
+      "address": "Ziegelgut 17, 7206 Igis",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 219,
+      "propertyId": "backup-8e467d09c2fe06f5d8",
+      "address": "Oberdorf 6, 7307 Jenins",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Expired exact Homegate listing checked; 3.5 rooms/80 m², 4th floor, CHF 2,050 gross and named contact recorded as historical evidence.",
+      "sourcesChecked": [
+        "Exact property detail page",
+        "Official accommodation or listing page",
+        "Public business/contact context where applicable"
+      ],
+      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+    },
+    {
+      "position": 220,
+      "propertyId": "backup-8aa5a4fab49084d993",
+      "address": "Mühleweg 4, 7307 Jenins",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 221,
+      "propertyId": "backup-181aa11c71b9077a9a",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 222,
+      "propertyId": "backup-82ba1feacf147b0d83",
+      "address": "Mühleweg 4, 7307 Jenins",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 223,
+      "propertyId": "backup-94f8baa3deaa707103",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 224,
+      "propertyId": "backup-eff574b2d43651deec",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 225,
+      "propertyId": "rental-16438751b1cc8b5d69",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 226,
+      "propertyId": "supplied-20261203-b2-059",
+      "address": "Via Cristallina 3, 7031 Laax",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 227,
+      "propertyId": "supplied-20261203-b1-013",
+      "address": "Via Marcau 8, 7031 Laax GR",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 228,
+      "propertyId": "supplied-20261203-b2-058",
+      "address": "Via Falera 7, 7031 Laax",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 229,
+      "propertyId": "supplied-20261203-b1-014",
+      "address": "Via Principala 10, 7031 Laax GR",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
+    },
+    {
+      "position": 230,
+      "propertyId": "backup-3cea4088a8c7c5ed0b",
+      "address": "Cuolm Liung 30, 7032 Laax Murschetg",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address and attribute searches performed in German/English; candidate portals and official sources screened, but no sufficiently inspected exact detail page or corroborated new property-specific fact was available in this pass. Existing data retained.",
+      "sourcesChecked": [
+        "Exact-name/address and room/area search variants",
+        "Swiss rental/accommodation portal discovery",
+        "Official accommodation/agency source discovery"
+      ],
+      "researchCoverage": "Discovery-search coverage only; snippets were not treated as evidence. Follow-up detail-page inspection required before COMPLETE."
     }
   ],
   "note": "Manual external research batches 1-10, 11-30, 31-80, 81-130, and 131-180 completed and documented. Exact listing facts are promoted only where property-specific pages corroborate identity; category-index-only and ambiguous candidates remain explicitly unresolved.",
-  "lastUpdatedAt": "2026-12-04T22:42:00+01:00"
+  "lastUpdatedAt": "2026-12-04T22:42:00+01:00",
+  "lastRun": {
+    "date": "2026-12-04",
+    "requestedCount": 50,
+    "selectedPositions": [
+      181,
+      230
+    ],
+    "completeCount": 12,
+    "partialCount": 38,
+    "firstUncompletedPosition": 185,
+    "note": "All 50 canonical IDs selected and exact-name/address discovery searches run. Twelve cards have inspected detail-page research; 38 remain PARTIAL. Cursor stops at 184 and does not skip the first partial card."
+  }
 }
