@@ -17095,19 +17095,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-11d3ca7487e77e38",
-      "sourceId": "src-11d3ca7487e77e38",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Region Aargau – Solothurn",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/region-aargau-solothurn",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
       "recordId": "src-448b8d71dfdf022d",
       "sourceId": "src-448b8d71dfdf022d",
       "locality": "rodels",
@@ -17766,8 +17753,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-04T07:34:39.131Z",
+  "collectionCursorLocality": "rodels",
+  "lastCollectionAt": "2026-12-04T08:40:02.588Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
