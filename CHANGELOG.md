@@ -1,3 +1,11 @@
+## 2026-12-04 — P133.14d — ImmoGR manual research (next 50 not-yet-complete cards)
+
+- Selected exactly 50 next not-yet-COMPLETE canonical records after cursor 184; no cards deleted, merged or suppressed.
+- Research outcome: 25 COMPLETE, 25 PARTIAL. Cursor remains 184 because position 185 remains PARTIAL.
+- Added verified property details and contacts for Holzerheim (Guido Casty), Mühleweg 4 (Frau Hitz), Via Marcau 8 (Wincasa AG), Via Falera 7 (unnamed advertiser) and Via Principala 10 (Mathias Bundi / ADDISSA AG). No legal owner attribution newly established.
+- Sources inspected: official Graubünden/Heidiland and Flims Laax pages; Homegate, ImmoScout24, newhome, immomax, Interhome/Vrbo, Guidle and Alpine Market. Building-level and snippet-only data not promoted to unit-level evidence.
+- Version patch advanced to 133.14d; lockfile root patch synchronized. No Render configuration changed. npm tests and compact HTML export not run.
+
 ## 2026-12-04 — P133.14c — ImmoGR manual research positions 181–230 (partial)
 
 ### Change record
