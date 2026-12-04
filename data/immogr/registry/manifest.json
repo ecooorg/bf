@@ -45,6 +45,7 @@
     "nonResidentialRecordsMovedToExcluded": 6,
     "localityAssignmentsCorrected": 3,
     "dwellingAreasCleared": 17,
-    "multiFamilyBuildingTypesCorrected": 46
+    "multiFamilyBuildingTypesCorrected": 46,
+    "priceNotesLanguageNormalized": 141
   }
 }
