@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:44:52.442Z",
+  "generatedAt": "2026-12-04T14:44:58.771Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1626,8 +1626,8 @@
     },
     "felsberg": {
       "queue": {
-        "total": 13,
-        "pending": 9,
+        "total": 12,
+        "pending": 8,
         "captured": 3,
         "metadata_only": 1,
         "manual_review": 0,
@@ -1654,13 +1654,13 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 9,
+          "pending": 8,
           "captured": 2,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 11
+          "total": 10
         }
       },
       "documents": 3,
