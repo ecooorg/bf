@@ -18219,19 +18219,6 @@
       "capturedAt": "2026-12-04T14:34:16.894Z"
     },
     {
-      "recordId": "src-6ae43ee553a352e7",
-      "sourceId": "src-6ae43ee553a352e7",
-      "locality": "valbella",
-      "family": "rental_portals",
-      "title": "Urnäsch",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/urnaesch",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Valbella | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/valbella/"
-    },
-    {
       "recordId": "src-680a779aa6a0774b",
       "sourceId": "src-680a779aa6a0774b",
       "locality": "valbella",
@@ -18528,7 +18515,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "valbella",
-  "lastCollectionAt": "2026-12-04T15:29:20.617Z",
+  "lastCollectionAt": "2026-12-04T15:29:24.968Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
