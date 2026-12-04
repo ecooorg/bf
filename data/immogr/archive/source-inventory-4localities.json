@@ -17388,19 +17388,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-448b8d71dfdf022d",
-      "sourceId": "src-448b8d71dfdf022d",
-      "locality": "trin",
-      "family": "rental_portals",
-      "title": "Ostschweiz / Liechtenstein",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/ostschweiz-liechtenstein",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Trin | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trin/"
-    },
-    {
       "recordId": "src-5bac767a06793239",
       "sourceId": "src-5bac767a06793239",
       "locality": "trin",
@@ -18361,7 +18348,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-04T14:12:50.367Z",
+  "lastCollectionAt": "2026-12-04T14:12:56.258Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
