@@ -1,3 +1,7 @@
+### Progress-ledger integrity correction
+
+Deduplicated repeated ledger rows by canonical `propertyId`, retaining the latest status/outcome and unioning source-family coverage. All 242 distinct researched IDs are retained; the 525-card canonical registry is unchanged. The new 50-card run remains 25 COMPLETE / 25 PARTIAL, and the cursor correctly remains at 184 because position 185 is unresolved.
+
 ## 2026-12-04 — P133.14d — ImmoGR manual research (next 50 not-yet-complete cards)
 
 - Selected exactly 50 next not-yet-COMPLETE canonical records after cursor 184; no cards deleted, merged or suppressed.
