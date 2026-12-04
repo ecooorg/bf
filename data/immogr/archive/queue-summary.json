@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:57:56.962Z",
+  "generatedAt": "2026-12-04T13:58:02.581Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -732,8 +732,8 @@
     },
     "chur": {
       "queue": {
-        "total": 271,
-        "pending": 6,
+        "total": 270,
+        "pending": 5,
         "captured": 221,
         "metadata_only": 8,
         "manual_review": 36,
@@ -877,13 +877,13 @@
           "total": 6
         },
         "rental_portals": {
-          "pending": 4,
+          "pending": 3,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 5
+          "total": 4
         }
       },
       "documents": 207,
