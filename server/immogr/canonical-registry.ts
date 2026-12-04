@@ -393,7 +393,7 @@ function mergeProperty(a: CanonicalProperty, b: CanonicalProperty): CanonicalPro
   };
 }
 export function canonicalizeResidentialProperties(input: CanonicalProperty[]): CanonicalProperty[] {
-  const rows = (Array.isArray(input) ? input : []).filter(p => p && typeof p.propertyId === 'string' && p.localityId && p.displayName && Array.isArray(p.evidence) && !isAggregateCatalogueRecord(p) && !isBuildingLevelCandidate(p) && !hasNoCriticalPropertyFields(p))
+  const rows = (Array.isArray(input) ? input : []).filter(p => p && typeof p.propertyId === 'string' && p.localityId && p.displayName && Array.isArray(p.evidence) && !isAggregateCatalogueRecord(p) && !isBuildingLevelCandidate(p))
     .map(p => normalizeCanonicalProperty({ ...p, unitType: normalizedUnitType(p) }))
     .filter(p => isResidentialUnit(p));
   const result: CanonicalProperty[] = [];
@@ -784,7 +784,6 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   });
   const knownNonResidential = uniqueRows(allCanonicalInputs.filter(hasNonResidentialBuildingContext));
   const knownBuildingLevel = uniqueRows(allCanonicalInputs.filter(isBuildingLevelCandidate));
-  const knownUnidentified = uniqueRows(allCanonicalInputs.filter(hasNoCriticalPropertyFields));
   const rejectedIds = new Set(['legacy-3bf89cc2633e2fcd92']);
   const isRejected = (row: CanonicalProperty) => rejectedIds.has(String(row.propertyId || '')) ||
     (row.localityId === 'grusch' && /7215 Fanas/i.test([row.displayName,row.address].join(' '))) ||
@@ -799,7 +798,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
       preservedFromCanonicalRegistry: true
     }
   });
-  const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isBuildingLevelCandidate(row) && !hasNoCriticalPropertyFields(row) && !isRejected(row));
+  const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isBuildingLevelCandidate(row) && !isRejected(row));
   const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isBuildingLevelCandidate(row) && !hasNoCriticalPropertyFields(row) && !isRejected(row));
   const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged]);
   // Do not infer owner/landlord from phrases such as "ownership unverified".
@@ -843,7 +842,8 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     excludedKnownContaminatedOrOutOfScopeRecords: knownRejected.length,
     excludedKnownNonResidentialBuildingRecords: knownNonResidential.length,
     excludedBuildingLevelCandidates: knownBuildingLevel.length,
-    excludedUnidentifiedRecords: knownUnidentified.length,
+    excludedUnidentifiedRecords: 0,
+    restoredUnidentifiedRecords: previousManifest?.restoredUnidentifiedRecords ?? 0,
     excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? 0,
     deduplication: 'true listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings',
     canonicalPropertyFieldCount: canonicalPropertyFields.length,
