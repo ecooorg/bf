@@ -54,6 +54,10 @@ A property absent from current portals may be especially valuable. Current avail
 11. No automated outreach, calls, messages, enquiry submissions, or booking actions.
 12. Do not use existing property lists, benchmark manifests, or property names/URLs/addresses/contacts in `data/` as search seeds, hints, enrichment, validation, or discovery targets. Begin from the locality and independently discovered source families. Post-hoc comparison requires explicit Owner authorization after results are frozen.
 
+## Historical rental evidence is not stale evidence
+
+The research target is every independently identifiable residential unit with evidence of rental during the applicable 20-year period (default 2006–2026), whether the offer is current, expired, withdrawn, or preserved only in an archive. Current availability is not a qualification criterion. An old brochure, archived listing, historical host directory, or dated rental offer remains valid evidence of a rental episode within the period. A card's `needs_review` status describes unresolved identity, locality, unit, date, or source-confidence questions; it does not mean the property is obsolete, irrelevant, or excluded. Never prioritize current ads over historical rental evidence merely because they are current.
+
 ## 3. Geography and period
 
 - Search only the exact selected locality and approved boundary; do not silently include adjacent villages, municipalities, postal regions, or tourist regions.
