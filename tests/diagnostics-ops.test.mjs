@@ -159,7 +159,7 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       // Scheduled card extraction is part of the same ordered five-minute KeepAlive cycle.
       assert.deepEqual(events, ['workflow_dispatch']);
       assert.ok(source.includes("'scripts/immogr-archive-process.mjs'"));
-      assert.doesNotMatch(source, /'\*\/10 \* \* \* \*'/);
+      assert.ok(!source.includes("'*/10 * * * *'"));
       assert.match(source, /contents: write/);
       assert.match(source, /github\.token/);
     } else if (name === 'immogr-gwr-enrichment.yml') {
