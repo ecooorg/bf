@@ -158,8 +158,6 @@ function isPropertyDetailUrl(value: unknown): boolean {
     const segments = path.split('/').filter(Boolean);
     const last = segments.at(-1) || '';
     const hasStableObjectId = /(?:^|[-_])[a-f0-9]{12,}$/i.test(last) || /^\d{6,}$/.test(last);
-    const knownDetailRoute = /\/(?:rent|buy|rooms|holiday-rentals|ferienwohnung|immobilien)\//i.test(path) && last.length >= 12;
-    return hasStableObjectId || knownDetailRoute;
   } catch { return false; }
 }
 
