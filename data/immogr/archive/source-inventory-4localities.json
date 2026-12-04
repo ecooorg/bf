@@ -21635,11 +21635,16 @@
       "title": "Wayback snapshot candidate for Landquart: /landquart-online/online-schalter/vermieter-auszugsanzeige/",
       "url": "https://web.archive.org/web/20220319154527id_/https://www.landquart.ch/landquart-online/online-schalter/vermieter-auszugsanzeige/",
       "period": "Wayback CDX capture 2022",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:41:09.003Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-ed38a1fe95916d4f",
@@ -21693,8 +21698,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-04T22:41:03.233Z",
+  "collectionCursorLocality": "landquart",
+  "lastCollectionAt": "2026-12-04T22:41:09.003Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

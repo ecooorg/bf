@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:41:03.233Z",
-  "totalManualReview": 253,
+  "generatedAt": "2026-12-04T22:41:09.003Z",
+  "totalManualReview": 254,
   "manualDownloadCandidates": 1,
-  "manualAccessCheckCandidates": 50,
-  "manualActionRequiredCandidates": 160,
+  "manualAccessCheckCandidates": 51,
+  "manualActionRequiredCandidates": 161,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1667,6 +1667,19 @@
       "lastAttemptAt": "2026-12-04T21:04:09.326Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "landquart",
+      "title": "Wayback snapshot candidate for Landquart: /landquart-online/online-schalter/vermieter-auszugsanzeige/",
+      "url": "https://web.archive.org/web/20220319154527id_/https://www.landquart.ch/landquart-online/online-schalter/vermieter-auszugsanzeige/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: ACCESS_CHALLENGE",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:41:09.003Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": true,
       "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
