@@ -376,7 +376,7 @@ test('P133.15 restores compact characteristics and resolves only an address-matc
  const visible=compactPropertyCharacteristics(model);
  assert.match(visible,/apartment/);
  assert.match(visible,/86 m²/);
- assert.doesNotMatch(visible,/3\\.5 rooms/);
+ assert.doesNotMatch(visible,/3\.5 rooms/);
 });
 
 test('P133.15 rejects mismatched and equally ranked ambiguous object detail pages', () => {
@@ -429,14 +429,14 @@ test('compact canonical HTML export mirrors the canonical registry and has all 4
   const detailsAt=card.indexOf('<details>');
   const primary=card.slice(0,detailsAt<0?card.length:detailsAt);
   for(const field of primaryFields)assert.ok(primary.includes(field),'Card '+(index+1)+' is missing visible primary field: '+field);
-  const objectLink=primary.match(/<p><strong>Страница объекта:<\\/strong> <a href="([^"]+)"/);
+  const objectLink=primary.match(/<p><strong>Страница объекта:<\/strong> <a href="([^"]+)"/);
   if(objectLink){
    directObjectLinks++;
-   assert.doesNotMatch(objectLink[1],/matching-list|trefferliste|marktplatz\\/(?!details)|impressum|kontakt|contact/i);
+   assert.doesNotMatch(objectLink[1],/matching-list|trefferliste|marktplatz\/(?!details)|impressum|kontakt|contact/i);
   }
   assert.equal((card.match(/<details>/g)||[]).length,1);
   assert.ok(card.includes('<summary>Дополнительно</summary>'));
-  assert.equal((card.match(/<h3\\b/g)||[]).length,0);
+  assert.equal((card.match(/<h3\b/g)||[]).length,0);
  }
  assert.ok(directObjectLinks>0,'At least one card with verified property-specific detail evidence should have a direct object link');
  assert.ok(html.includes('aria-label="Оглавление"'));
