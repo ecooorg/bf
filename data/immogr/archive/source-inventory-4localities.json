@@ -20625,6 +20625,45 @@
       "finalUrl": "https://archive.org/details/hoch-drobn-auf-dem-berg-die-singenden-kameraden-metropol-vokalisten-kurt-bangert-orchester",
       "captureReason": null,
       "capturedAt": "2026-12-04T20:56:51.232Z"
+    },
+    {
+      "recordId": "src-64bd4509dc9c62ab",
+      "locality": "felsberg",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Felsberg: /_docn/1303880/Infobroschre_Waldkindergarten.pdf",
+      "url": "https://web.archive.org/web/20210617203641id_/https://www.felsberg.ch/_docn/1303880/Infobroschre_Waldkindergarten.pdf",
+      "period": "Wayback CDX capture 2021",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.felsberg.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-cb6cf26fad37a141",
+      "locality": "felsberg",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Felsberg: /de/aktuelles/publikationsorgan/",
+      "url": "https://web.archive.org/web/20111009074113id_/http://www.felsberg.ch:80/de/aktuelles/publikationsorgan/",
+      "period": "Wayback CDX capture 2011",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.felsberg.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-c561f9ff6f1a6f78",
+      "locality": "felsberg",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Felsberg: /de/aktuelles/publikationsorgan/welcome.php",
+      "url": "https://web.archive.org/web/20131021220613id_/http://www.felsberg.ch:80/de/aktuelles/publikationsorgan/welcome.php?print=print&is_pdf=1",
+      "period": "Wayback CDX capture 2013",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.felsberg.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -20748,14 +20787,14 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:18:06.692Z",
+      "lastProbedAt": "2026-12-04T21:00:26.542Z",
       "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "error:The operation was aborted due to timeout",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -20765,20 +20804,16 @@
           "error:The operation was aborted due to timeout"
         ],
         [
-          "swisscollections",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:18:06.692Z"
+      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
     },
     {
       "locality": "churwalden",
@@ -20792,14 +20827,14 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:18:06.692Z",
+      "lastProbedAt": "2026-12-04T21:00:26.542Z",
       "leadsAdded": 30,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "error:The operation was aborted due to timeout",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -20809,20 +20844,16 @@
           "error:The operation was aborted due to timeout"
         ],
         [
-          "swisscollections",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:18:06.692Z"
+      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
     },
     {
       "locality": "domat-ems",
@@ -20836,14 +20867,14 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:18:06.692Z",
+      "lastProbedAt": "2026-12-04T21:00:26.542Z",
       "leadsAdded": 37,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "error:The operation was aborted due to timeout",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -20853,20 +20884,16 @@
           "error:The operation was aborted due to timeout"
         ],
         [
-          "swisscollections",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:18:06.692Z"
+      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
     },
     {
       "locality": "felsberg",
@@ -20880,22 +20907,18 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:18:06.692Z",
-      "leadsAdded": 25,
+      "lastProbedAt": "2026-12-04T21:00:26.542Z",
+      "leadsAdded": 28,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
         [
           "swisscollections",
           "error:The operation was aborted due to timeout"
@@ -20905,12 +20928,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
+      "ePeriodicaNextPage": 3,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:18:06.692Z"
+      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
     },
     {
       "locality": "haldenstein",
@@ -20924,13 +20947,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:18:06.692Z",
+      "lastProbedAt": "2026-12-04T21:00:26.542Z",
       "leadsAdded": 25,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:fetch failed",
         "e_periodica": "no_results",
-        "swisscollections": "error:The operation was aborted due to timeout",
+        "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -20941,20 +20964,16 @@
           "error:fetch failed"
         ],
         [
-          "swisscollections",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:18:06.692Z"
+      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
     },
     {
       "locality": "igis",
@@ -22469,8 +22488,8 @@
       "lastWaybackProbedAt": "2026-12-04T20:51:21.279Z"
     }
   ],
-  "discoveryCursorLocality": "araschgen",
-  "lastDiscoveryAt": "2026-12-04T20:56:16.544Z",
+  "discoveryCursorLocality": "haldenstein",
+  "lastDiscoveryAt": "2026-12-04T21:00:26.542Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
