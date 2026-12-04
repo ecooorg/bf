@@ -17388,19 +17388,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-11d3ca7487e77e38",
-      "sourceId": "src-11d3ca7487e77e38",
-      "locality": "trin",
-      "family": "rental_portals",
-      "title": "Region Aargau – Solothurn",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/region-aargau-solothurn",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Trin | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trin/"
-    },
-    {
       "recordId": "src-14e7605d43d998ca",
       "sourceId": "src-14e7605d43d998ca",
       "locality": "trin",
@@ -18387,7 +18374,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-04T14:12:38.346Z",
+  "lastCollectionAt": "2026-12-04T14:12:44.334Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
