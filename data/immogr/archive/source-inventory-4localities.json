@@ -19978,11 +19978,17 @@
       "title": "Wayback snapshot candidate for Jenins: /leben/bildung/geschichte.html/163",
       "url": "https://web.archive.org/web/20230812134910id_/https://www.jenins.ch/leben/bildung/geschichte.html/163",
       "period": "Wayback CDX capture 2023",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.jenins.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-65efe7cb0e2112b6",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:41:54.645Z",
+      "finalUrl": "https://web.archive.org/web/20230812134910id_/https://www.jenins.ch/leben/bildung/geschichte.html/163",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:41:54.645Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -20011,7 +20017,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-04T18:41:47.891Z",
+  "lastCollectionAt": "2026-12-04T18:41:54.645Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
