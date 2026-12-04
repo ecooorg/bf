@@ -131,6 +131,18 @@
       "lastCheckedAt": "2026-12-04T17:21:37.784Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ed38a1fe95916d4f",
+      "localityId": "landquart",
+      "name": "Wayback snapshot candidate for Landquart: /landquart-online/online-schalter/vermieter-einzugsanzeige/",
+      "canonicalUrl": "https://web.archive.org/web/20240526205259id_/https://www.landquart.ch/landquart-online/online-schalter/vermieter-einzugsanzeige/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T22:41:14.714Z",
+      "lastCheckedAt": "2026-12-04T22:41:14.714Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

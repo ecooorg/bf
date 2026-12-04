@@ -21653,11 +21653,17 @@
       "title": "Wayback snapshot candidate for Landquart: /landquart-online/online-schalter/vermieter-einzugsanzeige/",
       "url": "https://web.archive.org/web/20240526205259id_/https://www.landquart.ch/landquart-online/online-schalter/vermieter-einzugsanzeige/",
       "period": "Wayback CDX capture 2024",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-ed38a1fe95916d4f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T22:41:14.714Z",
+      "finalUrl": "https://web.archive.org/web/20240526205259id_/https://www.landquart.ch/landquart-online/online-schalter/vermieter-einzugsanzeige/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T22:41:14.714Z"
     },
     {
       "recordId": "src-ae9c547f1ff4b081",
@@ -21699,7 +21705,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "landquart",
-  "lastCollectionAt": "2026-12-04T22:41:09.003Z",
+  "lastCollectionAt": "2026-12-04T22:41:14.714Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
