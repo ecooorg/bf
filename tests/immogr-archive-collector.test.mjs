@@ -791,12 +791,13 @@ test('P132.32 discovery rotates one locality per cycle without restarting at the
  assert.equal(selectNextDiscoveryLocality(targets,targets[3].id)?.id,targets[0].id);
  assert.equal(selectNextDiscoveryLocality([],' '),null);
 });
-test('P132.32 discovery cursors advance across empty pages and Wayback probes are cooled down',async()=>{
+test('P132.32 discovery cursors advance across empty pages and Wayback has no 24-hour cooldown',async()=>{
  const {readFile}=await import('node:fs/promises');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  assert.match(collector,/nextPage:page>=3\?1:page\+1/);
- assert.match(collector,/lastWaybackProbedAt.*24\*60\*60_000/);
- assert.match(collector,/selectNextDiscoveryLocality\(targets,cursor\)/);
+ assert.doesNotMatch(collector,/lastWaybackProbedAt.*24\*60\*60_000/);
+ assert.doesNotMatch(collector,/cooldown_24h/);
+ assert.match(collector,/selectDiscoveryLocalityBatch\(targets,cursor,ARCHIVE_BATCH_SIZE\)/);
  assert.doesNotMatch(collector,/length:Math\.min\(3,targets\.length\)/);
 });
 test('P132.32 unchanged archive documents are not re-parsed and saved cards load before extraction',async()=>{
