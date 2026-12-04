@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-04T16:51:37.684Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-86ecff680be0a83f",
+      "localityId": "igis",
+      "name": "Wayback snapshot candidate for Igis: /13-dezember-abend-der-offenen-tueren-altes-schulhaus-igis-und-eroeffnung-adventsfenster/",
+      "canonicalUrl": "https://web.archive.org/web/20210616171217id_/https://www.landquart.ch/13-dezember-abend-der-offenen-tueren-altes-schulhaus-igis-und-eroeffnung-adventsfenster/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T16:51:43.199Z",
+      "lastCheckedAt": "2026-12-04T16:51:43.199Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

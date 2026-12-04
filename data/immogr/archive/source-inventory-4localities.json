@@ -18742,11 +18742,17 @@
       "title": "Wayback snapshot candidate for Igis: /13-dezember-abend-der-offenen-tueren-altes-schulhaus-igis-und-eroeffnung-adventsfenster/",
       "url": "https://web.archive.org/web/20210616171217id_/https://www.landquart.ch/13-dezember-abend-der-offenen-tueren-altes-schulhaus-igis-und-eroeffnung-adventsfenster/",
       "period": "Wayback CDX capture 2021",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-86ecff680be0a83f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T16:51:43.199Z",
+      "finalUrl": "https://web.archive.org/web/20210616171217id_/https://www.landquart.ch/13-dezember-abend-der-offenen-tueren-altes-schulhaus-igis-und-eroeffnung-adventsfenster/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T16:51:43.199Z"
     },
     {
       "recordId": "src-908964eb9bd9c934",
@@ -18827,7 +18833,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-04T16:51:37.684Z",
+  "lastCollectionAt": "2026-12-04T16:51:43.199Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
