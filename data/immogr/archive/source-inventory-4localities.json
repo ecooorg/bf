@@ -17196,10 +17196,15 @@
       "title": "Swimmingpool / Hallenbad",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_schwimmbad=true&noidx=1",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Chur | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/chur/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/chur/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T13:58:32.007Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-5eea4b7102fac71f",
@@ -18190,7 +18195,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T13:58:08.218Z",
+  "lastCollectionAt": "2026-12-04T13:58:32.007Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
