@@ -3,8 +3,8 @@
   "campaign": "immogr-manual-external-enrichment",
   "inventory": "data/immogr/registry/properties.jsonl",
   "selectionOrder": "canonical JSONL order",
-  "lastConsecutiveCompletedPosition": 10,
-  "nextPosition": 11,
+  "lastConsecutiveCompletedPosition": 30,
+  "nextPosition": 31,
   "completed": [
     {
       "position": 1,
@@ -75,7 +75,266 @@
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
       "outcome": "Exact-address search performed; existing cited RealAdvisor page identified as locality mismatch; no contact transferred."
+    },
+    {
+      "position": 11,
+      "propertyId": "backup-c4416ef9ee510e1b2f",
+      "address": "Sculmserstrasse 14, Bonaduz",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome listing verified: CHF 2,290 gross (2,000 net + 290 ancillary), 95 m², 4.5 rooms, 1st floor, immediately available, renovation 2026; existing Rico Caratsch contact/phone reconfirmed.",
+      "sourcesChecked": [
+        "Newhome exact detail page",
+        "Bonaduz portal cross-checks",
+        "existing RealAdvisor/agency evidence"
+      ]
+    },
+    {
+      "position": 12,
+      "propertyId": "backup-e551edc6cb850c8478",
+      "address": "Untere Bahnhofstrasse 1, Bonaduz",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Homegate listing verified: CHF 1,930 total (1,630 net + 200 ancillary + 100 garage), 4.5 rooms/72 m², availability by arrangement; named private listing contact Pedro, no public phone/email. No ownership inference.",
+      "sourcesChecked": [
+        "Homegate exact detail page",
+        "home.ch Bonaduz listings",
+        "existing Revion official service/contact pages"
+      ]
+    },
+    {
+      "position": 13,
+      "propertyId": "backup-8e9157e11eb46b90bf",
+      "address": "Via Crusch 5, Bonaduz",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 listing verified: CHF 2,400 gross (2,150 + 250), 4.5 rooms/72 m², 2nd floor, building year 1976, renovation 2026, immediately available; ADDISSA AG/Roman Holderegger and public phone reconfirmed.",
+      "sourcesChecked": [
+        "ImmoScout24 exact detail page",
+        "Comparis/home.ch portal listings",
+        "ADDISSA agency evidence"
+      ]
+    },
+    {
+      "position": 14,
+      "propertyId": "backup-2bf810cb1e9dcc06f8",
+      "address": "3 Zimmer / 100 m², 7408 Cazis (no street address)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Comparis detail confirms CHF 1,580/month, 100 m², available by arrangement. Structured data says 3 rooms; description says 3½ rooms and ground floor. Street address and named contact not published; discrepancy preserved, not guessed.",
+      "sourcesChecked": [
+        "Comparis exact detail page",
+        "Comparis Cazis listings",
+        "ImmoScout24 Cazis listing search"
+      ]
+    },
+    {
+      "position": 15,
+      "propertyId": "backup-8a6bd84bdc94850658",
+      "address": "3.5 Zimmer / 91 m², Cazis (Luvreu)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Comparis detail and independent Erstbezug listing corroborate Luvreu, 3.5 rooms/91 m², 3rd floor, building year 2026, CHF 1,850 gross (1,700 + 150), available immediately. No street number or named contact; no false address added.",
+      "sourcesChecked": [
+        "Comparis exact detail page",
+        "Erstbezug exact listing page",
+        "RealAdvisor/ImmoMax listing evidence"
+      ]
+    },
+    {
+      "position": 16,
+      "propertyId": "other-089",
+      "address": "Cavendel 21, Cazis",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address and address/room/area searches did not produce a corroborating property-specific detail page or contact. Existing unverified rent retained; no new data added.",
+      "sourcesChecked": [
+        "Exact-address German/English searches",
+        "Comparis/Homegate/ImmoScout24 Cazis listing indexes"
+      ]
+    },
+    {
+      "position": 17,
+      "propertyId": "rental-01462953f42b5540da",
+      "address": "Bahnhofstrasse 14b, Cazis (3.5 rooms/91 m² card)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not corroborate a 3.5-room/91 m² unit at 14b. The 3.5-room/91 m² Cazis listing found is in Luvreu, not 14b, and was not transferred. Existing contacts/evidence retained; address/unit match remains unresolved.",
+      "sourcesChecked": [
+        "Exact-address and attribute searches",
+        "Comparis Cazis listing index/detail pages",
+        "Newhome/ImmoScout24 Cazis listings"
+      ]
+    },
+    {
+      "position": 18,
+      "propertyId": "backup-41749438767c0926c8",
+      "address": "4.5 Zimmer / 115 m², 7408 Cazis (no street address)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "No defensible street address or direct contact established. A separate 4.5-room/115 m² listing exists at Bahnhofstrasse 14C, but the no-address card could not be tied to that unit; no address was transferred.",
+      "sourcesChecked": [
+        "Comparis Cazis listing index",
+        "Lookmove exact Bahnhofstrasse 14C page",
+        "ImmoScout24/Homegate Cazis searches"
+      ]
+    },
+    {
+      "position": 19,
+      "propertyId": "other-091",
+      "address": "Bahnhofstrasse 14, Cazis",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Property-specific Properstar evidence confirms 4.5 rooms, 107 m², 1st floor, new-build/first occupancy autumn 2025, availability from 01.12.2026 and DEFLORIN AG as agency. Existing Fabio Deflorin contact retained; rent listing CHF 2,350/month cross-checked.",
+      "sourcesChecked": [
+        "Properstar exact property page",
+        "Comparis exact Cazis listing",
+        "DEFLORIN official contact/team evidence"
+      ]
+    },
+    {
+      "position": 20,
+      "propertyId": "other-090",
+      "address": "Bahnhofstrasse 14C, Cazis",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Lookmove listing verifies 4.5 rooms/115 m², 1st floor, building year 2025, CHF 2,200 gross (2,000 + 200), available from 02.09.2026; advertiser Claudia Bundi. Phone display is hidden.",
+      "sourcesChecked": [
+        "Lookmove exact property page",
+        "Comparis Cazis listing detail",
+        "Immomax indexed property listing"
+      ]
+    },
+    {
+      "position": 21,
+      "propertyId": "other-093",
+      "address": "Bota Münz 9, Tartar (Cazis)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Lookmove listing verifies 4.5 rooms/110 m², building year 1982, CHF 1,650/month, available from 18.11.2026; electricity charged separately; named advertiser Adrian Balzer. No public phone/email exposed.",
+      "sourcesChecked": [
+        "Lookmove exact property page",
+        "Comparis exact listing detail",
+        "Cazis/Tartar portal listings"
+      ]
+    },
+    {
+      "position": 22,
+      "propertyId": "other-092",
+      "address": "St. Martin 14, Cazis",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Dreamo listing verifies 4.5 rooms/72 m², 1st floor, building year 1966, CHF 1,540/month including ancillary costs, availability by arrangement; Wincasa AG named provider.",
+      "sourcesChecked": [
+        "Dreamo exact property page",
+        "Comparis exact listing detail",
+        "Wincasa official contact evidence"
+      ]
+    },
+    {
+      "position": 23,
+      "propertyId": "backup-0f5641729857666ddd",
+      "address": "Bahnhofstrasse 14b, Cazis (4.5 rooms; area missing)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 listing verifies CHF 2,350 gross (2,100 + 250), 1st floor, available from 01.11.2026, first occupancy autumn 2025; DEFLORIN AG/Niculin Mathis. Detail page does not publish dwelling area.",
+      "sourcesChecked": [
+        "ImmoScout24 exact detail page",
+        "Comparis/Homegate Cazis listing pages",
+        "DEFLORIN official contact page"
+      ]
+    },
+    {
+      "position": 24,
+      "propertyId": "backup-e70db0f85c94d2643c",
+      "address": "Kirchenstutz 4a, Cazis",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome listing verifies 4.5 rooms/131 m², 4th floor, building year 2025, CHF 2,420 gross (2,120 + 300), availability by agreement; project advertiser links to Berger Immobilien Treuhand AG.",
+      "sourcesChecked": [
+        "Newhome exact detail listing",
+        "Neubauprojekte Scalottasblick listing",
+        "Berger Immobilien official contact evidence"
+      ]
+    },
+    {
+      "position": 25,
+      "propertyId": "backup-475a747a289633eda1",
+      "address": "Bahnhofstrasse 14b, Cazis (4.5 rooms/115 m² card)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 listing confirms CHF 2,350 gross (2,100 + 250), 1st floor, available from 01.11.2026, first occupancy autumn 2025, DEFLORIN AG/Niculin Mathis. Listing detail does not state area; existing 115 m² value not promoted by this source.",
+      "sourcesChecked": [
+        "ImmoScout24 exact detail page",
+        "Comparis/Homegate Cazis listing pages",
+        "DEFLORIN official contact page"
+      ]
+    },
+    {
+      "position": 26,
+      "propertyId": "backup-90e362963b3aff7d25",
+      "address": "Studio in Neubau, Cazis (Bahnhofstrasse 3)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome listing resolves address to Bahnhofstrasse 3: 1 room/30 m², 2nd floor, year 2025, CHF 980 gross (830 + 150), available 01.01.2027. Provider Blaues Kreuz Chur Graubünden; named contact Rico Oswald (+41 81 252 43 41; viewing +41 79 625 66 30). Official local Brocki page confirms spelling/address and separate branch phone/email; branch contact classified address-level only.",
+      "sourcesChecked": [
+        "Newhome exact detail listing",
+        "Neubauprojekte studio listing",
+        "Official Blaukreuz-Brocki Cazis location/contact page"
+      ]
+    },
+    {
+      "position": 27,
+      "propertyId": "supplied-20261203-b1-002",
+      "address": "Reichsgasse 27, Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Existing exact Homegate listing and recapital Management AG/Selmani Muhamed contact evidence reviewed. Homegate detail page could not be reopened in this pass; exact new public data not established, existing price/contact retained.",
+      "sourcesChecked": [
+        "Homegate exact listing reference (page access limited)",
+        "Chur portal exact-address searches",
+        "existing recapital listing evidence"
+      ]
+    },
+    {
+      "position": 28,
+      "propertyId": "supplied-20261203-b2-026",
+      "address": "Pulvermühlestrasse 15, Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Existing public-directory entry for Zita Stierli at the same address remains an address-associated candidate only; no rental-unit/landlord/management relationship established. No exact listing/contact corroboration found.",
+      "sourcesChecked": [
+        "search.ch public directory reference (page access limited)",
+        "Comparis Chur listings",
+        "German/English exact-address searches"
+      ]
+    },
+    {
+      "position": 29,
+      "propertyId": "supplied-20261203-b2-018",
+      "address": "Welschdörfli 9, Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address and attribute searches across Chur rental listings did not establish a property-specific listing or public contact. Existing candidate and unverified rent retained.",
+      "sourcesChecked": [
+        "Comparis Chur listing index",
+        "German/English exact-address searches",
+        "portal result cross-checks"
+      ]
+    },
+    {
+      "position": 30,
+      "propertyId": "other-097",
+      "address": "Wiesentalstrasse 81, Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Locabilis company-register-derived page confirms BENSIN AG is registered at Wiesentalstrasse 81 and its corporate purpose includes property acquisition/holding/management; Locabilis lists no phone/email. Allbiz publishes 081 353 54 09 and classifies it as a real-estate agency. This remains an address/company candidate, not proof of mandate for the apartment.",
+      "sourcesChecked": [
+        "Locabilis company/register-derived page",
+        "Allbiz public business directory",
+        "Comparis Chur listing index"
+      ]
     }
   ],
-  "note": "Pilot research outcomes and checked source limitations are documented in data/immogr/enrichment/manual-research/pilot-first-10-2026-12-04.md. A completed research pass does not imply new fields were found."
+  "note": "Pilot positions 1-10 documented in pilot-first-10-2026-12-04.md. Positions 11-30 completed in batch-11-30-2026-12-04.md. A completed pass may have no defensible new field; candidate/role distinctions are preserved."
 }
