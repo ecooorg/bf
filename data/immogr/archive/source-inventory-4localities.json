@@ -20309,6 +20309,45 @@
       "lastError": "SOURCE_HTTP_404",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
       "failureClass": "access_restricted_or_not_found"
+    },
+    {
+      "recordId": "src-2eb464093b8ed5c0",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 8",
+      "url": "https://archive.org/details/Alpine_flora_8",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-0c664c4e2c442ac3",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 7",
+      "url": "https://archive.org/details/Alpine_flora_7",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-aecc1931b6bc4b8d",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 2",
+      "url": "https://archive.org/details/Alpine_flora_2",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -21540,7 +21579,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:25:33.800Z",
+      "lastProbedAt": "2026-12-04T20:07:05.314Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -21561,12 +21600,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:25:33.800Z"
+      "lastWaybackProbedAt": "2026-12-04T20:07:05.314Z"
     },
     {
       "locality": "maienfeld",
@@ -21580,17 +21619,17 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:25:33.800Z",
-      "leadsAdded": 51,
+      "lastProbedAt": "2026-12-04T20:07:05.314Z",
+      "leadsAdded": 54,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
+        "internet_archive": "leads_added",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
@@ -21601,12 +21640,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:25:33.800Z"
+      "lastWaybackProbedAt": "2026-12-04T20:07:05.314Z"
     },
     {
       "locality": "malans",
@@ -21620,7 +21659,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:25:33.800Z",
+      "lastProbedAt": "2026-12-04T20:07:05.314Z",
       "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -21641,12 +21680,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:25:33.800Z"
+      "lastWaybackProbedAt": "2026-12-04T20:07:05.314Z"
     },
     {
       "locality": "mastrils",
@@ -21660,7 +21699,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:25:33.800Z",
+      "lastProbedAt": "2026-12-04T20:07:05.314Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -21681,12 +21720,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:25:33.800Z"
+      "lastWaybackProbedAt": "2026-12-04T20:07:05.314Z"
     },
     {
       "locality": "parpan",
@@ -21700,7 +21739,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:25:33.800Z",
+      "lastProbedAt": "2026-12-04T20:07:05.314Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -21717,12 +21756,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:25:33.800Z"
+      "lastWaybackProbedAt": "2026-12-04T20:07:05.314Z"
     },
     {
       "locality": "pratval",
@@ -22141,8 +22180,8 @@
       "lastWaybackProbedAt": "2026-12-04T19:38:15.072Z"
     }
   ],
-  "discoveryCursorLocality": "laax",
-  "lastDiscoveryAt": "2026-12-04T20:04:33.537Z",
+  "discoveryCursorLocality": "parpan",
+  "lastDiscoveryAt": "2026-12-04T20:07:05.314Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
