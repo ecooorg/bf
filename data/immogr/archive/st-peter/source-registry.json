@@ -155,6 +155,18 @@
       "lastCheckedAt": "2026-12-04T20:14:05.397Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4d900737c57032a1",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: WIA News 2010-10-10",
+      "canonicalUrl": "https://archive.org/details/wia-news_2010-10-10",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T20:51:47.250Z",
+      "lastCheckedAt": "2026-12-04T20:51:47.250Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
