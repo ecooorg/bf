@@ -2723,6 +2723,18 @@
       "lastCheckedAt": "2026-12-04T16:16:07.886Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7c700f1218d2c5a1",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Ja, das sind halt Wiener G'schichten - Hans Moser mit Wiener Schrammelorchester",
+      "canonicalUrl": "https://archive.org/details/ja-das-sind-halt-wiener-gschichten-hans-moser-mit-wiener-schrammelorchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T16:16:23.506Z",
+      "lastCheckedAt": "2026-12-04T16:16:23.506Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
