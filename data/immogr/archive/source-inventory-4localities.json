@@ -18156,19 +18156,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-54ef25d2bb9cbf3f",
-      "sourceId": "src-54ef25d2bb9cbf3f",
-      "locality": "tschiertschen",
-      "family": "rental_portals",
-      "title": "teilweise Rollstuhlgängig",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_obstacle_reduced=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Tschiertschen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/tschiertschen/"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -18197,7 +18184,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-04T13:57:30.667Z",
+  "lastCollectionAt": "2026-12-04T13:57:38.011Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
