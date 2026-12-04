@@ -17492,32 +17492,6 @@
       "lastError": "SOURCE_HTTP_403",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_403",
       "failureClass": "access_restricted_or_not_found"
-    },
-    {
-      "recordId": "src-aae7945744c6ad82",
-      "locality": "says",
-      "family": "rental_portals",
-      "title": "Ferienwohnungen in Says, GR | Schweiz Tourismus",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/says/",
-      "period": "Current Switzerland Tourism holiday-rental catalogue for Says, GR; listing entries are checked against locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "current_tourism_catalogue_seed"
-    },
-    {
-      "recordId": "src-99faa10ef06bae34",
-      "locality": "reichenau",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Reichenau: Gerhard Richter (German, 1932 - )",
-      "url": "https://archive.org/details/1445611955Sxvefixmhsv50dybnifo_201903",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Reichenau%22%20OR%20description%3A%22Reichenau%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -17546,7 +17520,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "says",
-  "lastCollectionAt": "2026-12-04T09:13:00.452Z",
+  "lastCollectionAt": "2026-12-04T09:19:16.343Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
