@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-04T18:41:29.598Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-71c39a5d8b546df4",
+      "localityId": "grusch",
+      "name": "Wayback snapshot candidate for Grüsch: /gemeinde/newspublikationen/aktuelles.html/113/aktuelles.html/113/gemeinde/newspublikationen/newsarchive/1",
+      "canonicalUrl": "https://web.archive.org/web/20260720221926id_/https://www.gruesch.ch/gemeinde/newspublikationen/aktuelles.html/113/aktuelles.html/113/gemeinde/newspublikationen/newsarchive/1",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T18:41:36.581Z",
+      "lastCheckedAt": "2026-12-04T18:41:36.581Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

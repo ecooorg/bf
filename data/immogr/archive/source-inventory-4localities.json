@@ -19921,11 +19921,17 @@
       "title": "Wayback snapshot candidate for Grüsch: /gemeinde/newspublikationen/aktuelles.html/113/aktuelles.html/113/gemeinde/newspublikationen/newsarchive/1",
       "url": "https://web.archive.org/web/20260720221926id_/https://www.gruesch.ch/gemeinde/newspublikationen/aktuelles.html/113/aktuelles.html/113/gemeinde/newspublikationen/newsarchive/1",
       "period": "Wayback CDX capture 2026",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.gruesch.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-71c39a5d8b546df4",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:41:36.581Z",
+      "finalUrl": "https://web.archive.org/web/20260720221926id_/https://www.gruesch.ch/gemeinde/newspublikationen/aktuelles.html/113/aktuelles.html/113/gemeinde/newspublikationen/newsarchive/1",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:41:36.581Z"
     },
     {
       "recordId": "src-1379167a2beccd18",
@@ -19993,7 +19999,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "grusch",
-  "lastCollectionAt": "2026-12-04T18:41:29.598Z",
+  "lastCollectionAt": "2026-12-04T18:41:36.581Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
