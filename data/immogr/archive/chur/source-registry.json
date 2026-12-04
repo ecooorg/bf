@@ -2783,6 +2783,18 @@
       "lastCheckedAt": "2026-12-04T17:18:29.409Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-791a5dbd30e13b49",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Versuch eines bündnerischen Idiotikon: zugleich ein Beitrag zur Darstellung der mittelhochdeutschen Sprache und der Culturgeschichte von Graubünden. 4",
+      "canonicalUrl": "https://archive.org/details/11825930bsb",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T17:18:40.349Z",
+      "lastCheckedAt": "2026-12-04T17:18:40.349Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
