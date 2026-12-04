@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:13:22.851Z",
+  "generatedAt": "2026-12-04T13:13:46.624Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3022,10 +3022,10 @@
     "trimmis": {
       "queue": {
         "total": 12,
-        "pending": 4,
+        "pending": 3,
         "captured": 3,
         "metadata_only": 1,
-        "manual_review": 4,
+        "manual_review": 5,
         "error": 0,
         "other": 0
       },
@@ -3049,10 +3049,10 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 4,
+          "pending": 3,
           "captured": 2,
           "metadata_only": 0,
-          "manual_review": 4,
+          "manual_review": 5,
           "error": 0,
           "other": 0,
           "total": 10
