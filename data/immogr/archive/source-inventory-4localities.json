@@ -20832,11 +20832,16 @@
       "title": "Wayback snapshot candidate for Trin: /aktuell/publikationen/details.htm",
       "url": "https://web.archive.org/web/20160106084954id_/http://www.trin.ch:80/aktuell/publikationen/details.htm?view_RufNews_OID=173&client_request_381_embDetailView=false",
       "period": "Wayback CDX capture 2016",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.trin.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:30:49.939Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-9f453a120fabd855",
@@ -21028,7 +21033,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-04T21:30:25.774Z",
+  "lastCollectionAt": "2026-12-04T21:30:49.939Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
