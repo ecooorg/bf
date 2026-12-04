@@ -5,7 +5,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2 Zimmer — Wohnung Dorfstrasse 15, 7402 Bonaduz
 - **Locality:** Bonaduz
 - **Property address:** Dorfstrasse 15, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 2 rooms · 50 m² · Building year: 1909 · Building area: 106 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.811532%2C9.398317)
+- **Property type and characteristics:** apartment · 2 rooms · 50 m² · Building year: 1909 · Building area: 106 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -16,6 +17,74 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T10:55:30.394Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung)
+
+---
+
+## 2.5 Zimmer — Bavurtga 3, 7402 Bonaduz
+- **Locality:** Bonaduz
+- **Property address:** Bavurtga 3, 7402 Bonaduz
+- **Property type and characteristics:** apartment · 2.5 rooms · 48 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=21)
+
+---
+
+## 3 Zimmer — Porta Ginellas 5, 7402 Bonaduz
+- **Locality:** Bonaduz
+- **Property address:** Porta Ginellas 5, 7402 Bonaduz
+- **Property type and characteristics:** apartment · 3 rooms · 70 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'520 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=18)
+
+---
+
+## 3 Zimmer — Via Sogn Gieri 16, 7402 Bonaduz
+- **Locality:** Bonaduz
+- **Property address:** Via Sogn Gieri 16, 7402 Bonaduz
+- **Property type and characteristics:** apartment · 3 rooms · 76 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'530 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [3 bis 3.5 Zimmer Wohnung mieten Bonaduz — Comparis](https://www.comparis.ch/immobilien/marktplatz/bonaduz/wohnung/3-zimmer/mieten)
+
+---
+
+## 3.5 Zimmer — Am Pl. 1, 7402 Bonaduz
+- **Locality:** Bonaduz
+- **Property address:** Am Pl. 1, 7402 Bonaduz
+- **Property type and characteristics:** apartment · 3.5 rooms · 84 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'750 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [3 bis 3.5 Zimmer Wohnung mieten Bonaduz — Comparis](https://www.comparis.ch/immobilien/marktplatz/bonaduz/wohnung/3-zimmer/mieten)
 
 ---
 
@@ -36,10 +105,28 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 4.5 Zimmer — Sculmserstrasse 1, 7402 Bonaduz
+- **Locality:** Bonaduz
+- **Property address:** Sculmserstrasse 1, 7402 Bonaduz
+- **Property type and characteristics:** apartment · 4.5 rooms · 130 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'990 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=7)
+
+---
+
 ## 4.5 Zimmer — Terrassenwohnung Via Ginellas 18, 7402 Bonaduz
 - **Locality:** Bonaduz
 - **Property address:** Via Ginellas 18, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.810747%2C9.394927)
+- **Property type and characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency; Beat Caluori — public contact role unverified
 - **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency; phone: +41 79 549 02 89: public_contact_role_unverified
@@ -53,10 +140,28 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 4.5 Zimmer — Versamerstrasse 8, 7402 Bonaduz
+- **Locality:** Bonaduz
+- **Property address:** Versamerstrasse 8, 7402 Bonaduz
+- **Property type and characteristics:** apartment · 4.5 rooms · 98 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'890 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Properties for rent in Rothenbrunnen area — RealAdvisor](https://realadvisor.ch/en/rent/7405-rothenbrunnen/apartment)
+
+---
+
 ## 4.5 Zimmer — Wohnung mieten Sculmserstrasse 14, 7402 Bonaduz
 - **Locality:** Bonaduz
 - **Property address:** Dorfstrasse 34, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.811425%2C9.395562)
+- **Property type and characteristics:** apartment · 1.5 rooms · 31 m² · Building year: 2025 · Building area: 231 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency; ADDISSA AG — agency
 - **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency; phone: +41 81 925 33 55: Публичный контакт агентства/управляющей компании, у…; email: info@addissa.ch: Публичный контакт агентства/управляющей компании, у…
@@ -73,7 +178,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Sculmserstrasse 14, 7402 Bonaduz
 - **Locality:** Bonaduz
 - **Property address:** Sculmserstrasse 14, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 4.5 rooms · 95 m² · Building area: 227 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.811448%2C9.393503)
+- **Property type and characteristics:** apartment · 4.5 rooms · 95 m² · Building area: 227 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** ADDISSA AG — agency
 - **Public contact details:** email: info@addissa.ch: listing_agency; phone: +41 81 925 33 55: listing_agency
@@ -90,7 +196,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung Untere Bahnhofstrasse 1, 7402 Bonaduz
 - **Locality:** Bonaduz
 - **Property address:** Untere Bahnhofstrasse 1, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 4.5 rooms · 72 m² · Building area: 214 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.812007%2C9.398122)
+- **Property type and characteristics:** apartment · 4.5 rooms · 72 m² · Building area: 214 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -107,7 +214,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung Via Crusch 5, 7402 Bonaduz
 - **Locality:** Bonaduz
 - **Property address:** Via Crusch 5, 7402 Bonaduz
-- **Property type and characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.807672%2C9.398423)
+- **Property type and characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** ADDISSA AG — agency
 - **Public contact details:** phone: +41 81 925 33 55: agency; email: info@addissa.ch: listing_agency
@@ -121,10 +229,28 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## Mehrfamilienhaus — Via Sableun 2-10, 7402 Bonaduz
+- **Locality:** Bonaduz
+- **Property address:** Via Sableun 2-10, 7402 Bonaduz
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Privera AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
 ## 1 Zimmer — Wohnung Bahnhofstrasse 3, 7408 Cazis
 - **Locality:** Cazis
 - **Property address:** Bahnhofstrasse 3, 7408 Cazis
-- **Property type and characteristics:** apartment · 1 rooms · 30 m² · Building area: 574 m² (not dwelling area) · Building category: Gebäude ohne Wohnnutzung · Building class: Landwirtschaftliche Betriebsgebäude · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.721297%2C9.430249)
+- **Property type and characteristics:** apartment · 1 rooms · 30 m² · Building area: 574 m² (not dwelling area) · Building category: Gebäude ohne Wohnnutzung · Building class: Landwirtschaftliche Betriebsgebäude
 - **Owner / landlord:** Not recorded
 - **Other parties:** Blaues Kreuz Chur Graubünden — agency
 - **Public contact details:** email: info@blaueskreuz-gr.ch: listing_agency; phone: +41 81 252 43 41: listing_agency
@@ -172,10 +298,28 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 3.5 Zimmer — Cavendel 21, 7408 Cazis
+- **Locality:** Cazis
+- **Property address:** Cavendel 21, 7408 Cazis
+- **Property type and characteristics:** apartment · 3.5 rooms · 76 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'329 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Cazis — Comparis](https://www.comparis.ch/immobilien/marktplatz/cazis/wohnung/mieten)
+
+---
+
 ## 3.5 Zimmer — Wohnung mieten Bahnhofstrasse 14b, 7408 Cazis
 - **Locality:** Cazis
 - **Property address:** Bahnhofstrasse 14b, 7408 Cazis
-- **Property type and characteristics:** apartment · 3.5 rooms · 91 m² · LV95 entrance coordinates: 2752411.212, 1176195.742
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.719537%2C9.432346)
+- **Property type and characteristics:** apartment · 3.5 rooms · 91 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** DEFLORIN AG — agency; Berger Immobilien Treuhand AG — agency
 - **Public contact details:** phone: +41 81 377 70 12: Публичный контакт агентства/управляющей компании, у…; email: info@deflorin-ag.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 257 00 00: Публичный контакт агентства/управляющей компании, у…; email: info@bergerimmo.ch: Публичный контакт агентства/управляющей компании, у…
@@ -206,10 +350,79 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 4.5 Zimmer — Bahnhofstrasse 14, 7408 Cazis
+- **Locality:** Cazis
+- **Property address:** Bahnhofstrasse 14, 7408 Cazis
+- **Property type and characteristics:** apartment · 4.5 rooms
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'350 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Cazis — Comparis](https://www.comparis.ch/immobilien/marktplatz/cazis/mieten)
+
+---
+
+## 4.5 Zimmer — Bahnhofstrasse 14C, 7408 Cazis
+- **Locality:** Cazis
+- **Property address:** Bahnhofstrasse 14C, 7408 Cazis
+- **Property type and characteristics:** apartment · 4.5 rooms · 115 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'200 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Cazis — Comparis](https://www.comparis.ch/immobilien/marktplatz/cazis/mieten)
+
+---
+
+## 4.5 Zimmer — Bota Münz 9, 7422 Cazis
+- **Locality:** Cazis
+- **Property address:** Bota Münz 9, 7422 Cazis
+- **Property type and characteristics:** apartment · 4.5 rooms · 110 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'650 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Cazis — Comparis](https://www.comparis.ch/immobilien/marktplatz/cazis/mieten)
+
+---
+
+## 4.5 Zimmer — St. Martin 14, 7408 Cazis
+- **Locality:** Cazis
+- **Property address:** St. Martin 14, 7408 Cazis
+- **Property type and characteristics:** apartment · 4.5 rooms · 72 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'540 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Immobilien mieten in Cazis — Comparis](https://www.comparis.ch/immobilien/marktplatz/cazis/mieten)
+
+---
+
 ## 4.5 Zimmer — Wohnung Bahnhofstrasse 14b, 7408 Cazis
 - **Locality:** Cazis
 - **Property address:** Bahnhofstrasse 14b, 7408 Cazis
-- **Property type and characteristics:** apartment · 4.5 rooms · 287 m² · Building year: 2025 · Building area: 287 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.719537%2C9.432346)
+- **Property type and characteristics:** apartment · 4.5 rooms · 287 m² · Building year: 2025 · Building area: 287 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** DEFLORIN AG — agency
 - **Public contact details:** email: info@deflorin-ag.ch: listing_agency; phone: +41 81 377 70 12: listing_agency
@@ -226,7 +439,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung Kirchenstutz 4a, 7408 Cazis
 - **Locality:** Cazis
 - **Property address:** Kirchenstutz 4a, 7408 Cazis
-- **Property type and characteristics:** apartment · 4.5 rooms · 131 m² · Building year: 2025 · Building area: 396 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.722473%2C9.427711)
+- **Property type and characteristics:** apartment · 4.5 rooms · 131 m² · Building year: 2025 · Building area: 396 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Berger Immobilien Treuhand AG — agency
 - **Public contact details:** email: info@bergerimmo.ch: listing_agency; phone: +41 81 257 00 00: listing_agency
@@ -342,6 +556,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 2 Zimmer — Wiesentalstrasse 81, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Wiesentalstrasse 81, 7000 Chur
+- **Property type and characteristics:** apartment · 2 rooms
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Chur 2 to 2.5 rooms — Comparis](https://en.comparis.ch/immobilien/marktplatz/chur/wohnung/2-zimmer/mieten)
+
+---
+
 ## 2.5 Zimmer — Bahnhofplatz 7, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Bahnhofplatz 7, 7000 Chur
@@ -376,6 +607,40 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 2.5 Zimmer — Haldensteinstrasse 5, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Haldensteinstrasse 5, 7000 Chur
+- **Property type and characteristics:** apartment · 2.5 rooms · 58 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'630 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:40:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Haldensteinstrasse 5, Chur — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/35099809)
+
+---
+
+## 2.5 Zimmer — Jochstrasse 27, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Jochstrasse 27, 7000 Chur
+- **Property type and characteristics:** apartment · 2.5 rooms · 45 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Jochstrasse 27, Chur — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/37120429)
+
+---
+
 ## 2.5 Zimmer — Kasernenstrasse 25, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Kasernenstrasse 25, 7000 Chur
@@ -393,6 +658,91 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 2.5 Zimmer — Kreuzgasse 87, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Kreuzgasse 87, 7000 Chur
+- **Property type and characteristics:** apartment · 2.5 rooms · 50 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'490 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Kreuzgasse 87, Chur — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/35743251)
+
+---
+
+## 2.5 Zimmer — Masanserstrasse 183, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Masanserstrasse 183, 7000 Chur
+- **Property type and characteristics:** apartment · 2.5 rooms
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'520 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Schöne 2.5 Zimmer-Wohnung in Chur — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36137753)
+
+---
+
+## 2.5 Zimmer — Masanserstrasse 247, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Masanserstrasse 247, 7000 Chur
+- **Property type and characteristics:** apartment · 2.5 rooms · 78 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'400 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Chur 2 to 2.5 rooms — Comparis](https://en.comparis.ch/immobilien/marktplatz/chur/wohnung/2-zimmer/mieten)
+
+---
+
+## 2.5 Zimmer — Masanserstrasse 45, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Masanserstrasse 45, 7000 Chur
+- **Property type and characteristics:** apartment · 2.5 rooms · 85 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'650 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Grosszügige 2.5 Zimmer Wohnung in Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/details/show/37604500)
+
+---
+
+## 2.5 Zimmer — Ob. Gasse 5, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Ob. Gasse 5, 7000 Chur
+- **Property type and characteristics:** apartment · 2.5 rooms · 100 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'990 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Chur 2 to 2.5 rooms — Comparis](https://en.comparis.ch/immobilien/marktplatz/chur/wohnung/2-zimmer/mieten)
+
+---
+
 ## 2.5 Zimmer — Sägenstrasse 28, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Sägenstrasse 28, 7000 Chur
@@ -407,6 +757,40 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Telephone directory Sägenstrasse 28](https://www.local.ch/de/q/saegenstrasse-7000-chur/telefonbuch)
+
+---
+
+## 2.5 Zimmer — Vazerolgasse 16, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Vazerolgasse 16, 7000 Chur
+- **Property type and characteristics:** apartment · 2.5 rooms · 53 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'220 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Altbauwohnung Churer Altstadt — Comparis](https://www.comparis.ch/immobilien/marktplatz/details/show/38244319)
+
+---
+
+## 2.5 Zimmer — Weststrasse 21, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Weststrasse 21, 7000 Chur
+- **Property type and characteristics:** apartment · 2.5 rooms · 70 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'630 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Chur 2 to 2.5 rooms — Comparis](https://en.comparis.ch/immobilien/marktplatz/chur/wohnung/2-zimmer/mieten)
 
 ---
 
@@ -458,6 +842,40 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Chur Summer Guide 2023 — accommodation section, pages 48–51](https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf)
+
+---
+
+## 3.5 Zimmer — Bodmerstrasse 28, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Bodmerstrasse 28, 7000 Chur
+- **Property type and characteristics:** apartment · 3.5 rooms · 67 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'715 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:40:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Chur 3 to 3.5 rooms — Comparis](https://en.comparis.ch/immobilien/marktplatz/chur/wohnung/3-zimmer/mieten)
+
+---
+
+## 3.5 Zimmer — Engadinstrasse 8, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Engadinstrasse 8, 7000 Chur
+- **Property type and characteristics:** apartment · 3.5 rooms
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'820 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:40:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Engadinstrasse 8, Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/details/show/37637611)
 
 ---
 
@@ -546,6 +964,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 3.5 Zimmer — Lukmaniergasse 8, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Lukmaniergasse 8, 7000 Chur
+- **Property type and characteristics:** apartment · 3.5 rooms
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'940 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:40:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Chur 3 to 3.5 rooms — Comparis](https://en.comparis.ch/immobilien/marktplatz/chur/wohnung/3-zimmer/mieten)
+
+---
+
 ## 3.5 Zimmer — Masanserstrasse 45, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Masanserstrasse 45, 7000 Chur
@@ -577,6 +1012,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Rheinstrasse 64, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Rheinstrasse 64, 7000 Chur
+- **Property type and characteristics:** apartment · 3.5 rooms · 78 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'870 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:40:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Chur 3 to 3.5 rooms — Comparis](https://en.comparis.ch/immobilien/marktplatz/chur/wohnung/3-zimmer/mieten)
 
 ---
 
@@ -645,6 +1097,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Danuser Roman und Meishammer Daniela](https://www.local.ch/fr/d/coire/7000/danuser-roman-und-meishammer-daniela-DUgRVTZP9MXR5ODRJO2-yQ); [Lahl Eckhard](https://www.local.ch/en/d/chur/7000/lahl-eckhard-IfrlK9Z3E_Pv_A-NllpQfA)
+
+---
+
+## 3.5 Zimmer — Werkstrasse 4, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Werkstrasse 4, 7000 Chur
+- **Property type and characteristics:** apartment · 3.5 rooms · 78 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:40:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Werkstrasse 4, Chur — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/37045486)
 
 ---
 
@@ -781,6 +1250,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+
+---
+
+## 4.5 Zimmer — Paradiesgasse 20, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Paradiesgasse 20, 7000 Chur
+- **Property type and characteristics:** apartment · 4.5 rooms · 100 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'090 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:40:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=20)
 
 ---
 
@@ -923,7 +1409,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## David’s Appartement
 - **Locality:** Chur
 - **Property address:** Brändligasse 36, Chur
-- **Property type and characteristics:** apartment · 130 m² · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.859992%2C9.545112)
+- **Property type and characteristics:** apartment · 130 m² · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: atelier@david-barandun.ch: historic_public_listing; phone: +41 81 353 11 44: historic_public_listing
@@ -940,7 +1427,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## EH Apartments
 - **Locality:** Chur
 - **Property address:** Goldgasse 6, Chur
-- **Property type and characteristics:** apartment · 145 m² · Building area: 145 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.848724%2C9.530336)
+- **Property type and characteristics:** apartment · 145 m² · Building area: 145 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** phone: +41 76 385 00 77: historic_public_listing; email: info@eh-apartments.ch: public_contact_role_unverified
@@ -957,7 +1445,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Ferienwohnung Caluori
 - **Locality:** Chur
 - **Property address:** Kornquaderweg 23, Chur
-- **Property type and characteristics:** apartment · 127 m² · Building year: 1979 · Building area: 127 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.845236%2C9.520694)
+- **Property type and characteristics:** apartment · 127 m² · Building year: 1979 · Building area: 127 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: fam-caluori@bluewin.ch: historic_public_listing; phone: +41 81 250 70 48: historic_public_listing
@@ -971,13 +1460,643 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## Mehrfamilienhaus — Ackerbühl 12, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Ackerbühl 12, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Procura Treuhand AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Austrasse 1A/1B, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Austrasse 1A/1B, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Austrasse 3A/3B, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Austrasse 3A/3B, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Austrasse 5, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Austrasse 5, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Privera AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Austrasse 7A + 7B, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Austrasse 7A + 7B, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Privera AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Barblanstrasse 27, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Barblanstrasse 27, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Barblanstrasse 29, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Barblanstrasse 29, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Belmontstrasse 5, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Belmontstrasse 5, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Foralweg 24, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Foralweg 24, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Privera AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Giacomettistrasse 111/113/115, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Giacomettistrasse 111/113/115, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Soreina AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
+
+---
+
+## Mehrfamilienhaus — Giacomettistrasse 124, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Giacomettistrasse 124, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Giacomettistrasse 46/48, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Giacomettistrasse 46/48, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Soreina AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
+
+---
+
+## Mehrfamilienhaus — Giacomettistrasse 75/77/79, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Giacomettistrasse 75/77/79, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Soreina AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
+
+---
+
+## Mehrfamilienhaus — Hinterm Bach 31/33, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Hinterm Bach 31/33, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Hinterm Bach 37/39/41, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Hinterm Bach 37/39/41, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Huberstrasse 10/12/14/16 + Giacomettistrasse 52/54/56/58, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Huberstrasse 10/12/14/16 + Giacomettistrasse 52/54/56/58, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Wohnbaugenossenschaft Bundespersonal Chur — owner or operator per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Liegenschaft «Albula» of the Wohnbaugenossenschaft Bundespersonal Chur; 3 to 5.5-room apartments. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Wohnbaugenossenschaft Bundespersonal Chur](https://www.wbgbundespersonal-chur.ch/liegenschaften/)
+
+---
+
+## Mehrfamilienhaus — Loestrasse 2+4, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Loestrasse 2+4, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Nordstrasse 2, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Nordstrasse 2, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Rheinstrasse 17, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Rheinstrasse 17, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Ringstrasse 118-120, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Ringstrasse 118-120, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Ringstrasse 119/125/131 + Dreibündenstrasse 1, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Ringstrasse 119/125/131 + Dreibündenstrasse 1, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Wohnbaugenossenschaft Bundespersonal Chur — owner or operator per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Liegenschaft «Ringstrasse» of the Wohnbaugenossenschaft Bundespersonal Chur; 3-room (16) and 4-room (16) apartments. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Wohnbaugenossenschaft Bundespersonal Chur](https://www.wbgbundespersonal-chur.ch/liegenschaften/)
+
+---
+
+## Mehrfamilienhaus — Ringstrasse 162/164, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Ringstrasse 162/164, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Ringstrasse 166/168, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Ringstrasse 166/168, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Sägenstrasse 105/107/111/113, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sägenstrasse 105/107/111/113, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Sägenstrasse 77/79, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sägenstrasse 77/79, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Saluferstrasse 15-25, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Saluferstrasse 15-25, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Saluferstrasse 33-37, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Saluferstrasse 33-37, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Sardonastrasse 11, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sardonastrasse 11, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Sardonastrasse 3, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sardonastrasse 3, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Soreina AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Hochhaus listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
+
+---
+
+## Mehrfamilienhaus — Sardonastrasse 9, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sardonastrasse 9, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Sennensteinstrasse 17/19, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sennensteinstrasse 17/19, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Sennensteinstrasse 21/23, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Sennensteinstrasse 21/23, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Steinbruchstrasse 18/20, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Steinbruchstrasse 18/20, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Tittwiesenstrasse 38, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Tittwiesenstrasse 38, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Vogelsangweg 10/12, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Vogelsangweg 10/12, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Wiesentalstrasse 15, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Wiesentalstrasse 15, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Wiesentalstrasse 63+65, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Wiesentalstrasse 63+65, 7000 Chur
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Graphis Bau- und Wohngenossenschaft — owner or operator per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Siedlung Chur of Graphis: 2×1, 6×2, 8×3, 6×4 and 2×5-room apartments per source. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Chur — Graphis Bau- und Wohngenossenschaft](https://www.graphis.ch/siedlung/chur/)
+
+---
+
 ## Solution-Grischun Apartments
 - **Locality:** Chur
 - **Property address:** Brändligasse 36, Chur
-- **Property type and characteristics:** apartment · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei Wohnungen · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.859992%2C9.545112)
+- **Property type and characteristics:** apartment · Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
-- **Public contact details:** phone: +41 81 353 11 44: Historical public tourism-guide contact (2023/24); …; email: atelier@david-barandun.ch: Historical public tourism-guide contact (2023/24); …; website: https://david-barandun.ch: Website named in the 2023/24 tourism guide; owner r…; phone: +41 76 385 00 77: Historical public tourism-guide contact (2023/24); …; phone: +41 81 250 70 48: Historical public tourism-guide contact (2023/24); …; email: fam-caluori@bluewin.ch: Historical public tourism-guide contact (2023/24); …; +1 more (retained in source record)
+- **Public contact details:** phone: +41 81 353 11 44: Historical public tourism-guide contact (2023/24); …; email: atelier@david-barandun.ch: Historical public tourism-guide contact (2023/24); …; website: https://david-barandun.ch: Website named in the 2023/24 tourism guide; owner r…; phone: +41 76 385 00 77: Historical public tourism-guide contact (2023/24); …; phone: +41 81 250 70 48: Historical public tourism-guide contact (2023/24); …; email: fam-caluori@bluewin.ch: Historical public tourism-guide contact (2023/24); …; +33 more (retained in source record)
 - **Price / rate:** Not recorded
 - **Rental history:** 2023 — catalogue publication; exact rental dates unverified; 2024 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
@@ -1005,6 +2124,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 1 Zimmer — Dorfstrasse 4, 7074 Churwalden
+- **Locality:** Churwalden
+- **Property address:** Dorfstrasse 4, 7074 Churwalden
+- **Property type and characteristics:** apartment · 1 rooms · 27 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 885 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:40:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=10)
+
+---
+
 ## 1.5 Zimmer — Chlosterhof 1, 7075 Churwalden
 - **Locality:** Churwalden
 - **Property address:** Chlosterhof 1, 7075 Churwalden
@@ -1019,6 +2155,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Immobilien mieten in Churwalden](https://www.homegate.ch/mieten/immobilien/ort-churwalden/trefferliste); [1.5-room apartment with direct garden access](https://www.immoscout24.ch/rent/4003647464)
+
+---
+
+## 3.5 Zimmer — Grasch 14, 7075 Churwalden
+- **Locality:** Churwalden
+- **Property address:** Grasch 14, 7075 Churwalden
+- **Property type and characteristics:** apartment · 3.5 rooms · 78 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'300 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=10)
 
 ---
 
@@ -1127,7 +2280,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Ferienwohnung Grasch 14
 - **Locality:** Churwalden
 - **Property address:** Ferienwohnung Grasch 14, Ferienwohnungen in Churwalden
-- **Property type and characteristics:** apartment · 218 m² · Building year: 1973 · Building area: 218 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.784201%2C9.537982)
+- **Property type and characteristics:** apartment · 218 m² · Building year: 1973 · Building area: 218 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Geiger Immobilien — agency
 - **Public contact details:** phone: +41 76 407 46 78: agency; email: info@geigerimmobilien.ch: agency
@@ -1314,7 +2468,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Ruhige Gartenwohnung mit Bergsicht
 - **Locality:** Churwalden
 - **Property address:** Saelens Ferienwohnung Grasch 14, Churwalden
-- **Property type and characteristics:** apartment · LV95 entrance coordinates: 2760292.396, 1183592.3
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.784201%2C9.537982)
+- **Property type and characteristics:** apartment
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -1535,7 +2690,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Wohnung Frassen 14, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Frassen 14, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 2.5 rooms · 440 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.835854%2C9.442857)
+- **Property type and characteristics:** apartment · 2.5 rooms · 440 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Erni AG Immobilien und Management — agency
 - **Public contact details:** phone: +41 81 920 92 92: agency
@@ -1552,7 +2708,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Wohnung mieten Frassen 14, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Frassen 14, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 2.5 rooms · 105 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.835854%2C9.442857)
+- **Property type and characteristics:** apartment · 2.5 rooms · 105 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Privera AG — agency; Erni AG Immobilien und Management — agency
 - **Public contact details:** email: chur@privera.ch: listing_agency; phone: +41 81 258 30 80: listing_agency; phone: +41 81 920 92 92: agency
@@ -1569,7 +2726,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Wohnung Via Nova 22, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 22, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 2.5 rooms · 80 m² · LV95 entrance coordinates: 2753346.647, 1188917.21
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.83372%2C9.448842)
+- **Property type and characteristics:** apartment · 2.5 rooms · 80 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Amanda Ribeiro — public contact role unverified
 - **Public contact details:** Not recorded
@@ -1603,7 +2761,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Penthouse mieten Reichenauerstrasse 32, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Reichenauerstrasse 32, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 3.5 rooms · 68 m² · Building area: 104 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit teilweiser Wohnnutzung · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.832145%2C9.444336)
+- **Property type and characteristics:** apartment · 3.5 rooms · 68 m² · Building area: 104 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit teilweiser Wohnnutzung
 - **Owner / landlord:** Not recorded
 - **Other parties:** Treuhand Center AG — agency
 - **Public contact details:** phone: +41 81 258 50 40: agency
@@ -1637,7 +2796,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung mieten Reichenauerstrasse 32, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Reichenauerstrasse 32, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 3.5 rooms · 73 m² · Building area: 104 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit teilweiser Wohnnutzung · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.832145%2C9.444336)
+- **Property type and characteristics:** apartment · 3.5 rooms · 73 m² · Building area: 104 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit teilweiser Wohnnutzung
 - **Owner / landlord:** Not recorded
 - **Other parties:** Treuhand Center AG — agency
 - **Public contact details:** phone: +41 81 258 50 40: agency
@@ -1654,7 +2814,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Via Fravi 5, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Fravi 5, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.836017%2C9.450629)
+- **Property type and characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Pascale Stettler — public contact role unverified; Carlo Venzin — public contact role unverified
 - **Public contact details:** Not recorded
@@ -1671,7 +2832,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Via Nova 102, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 102, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.837003%2C9.453998)
+- **Property type and characteristics:** apartment · 3.5 rooms · 109 m² · Building year: 1961 · Building area: 799 m² (not dwelling area) · Building floors: 5 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Wincasa AG — agency; H.I.T. Untervaz GmbH — agency
 - **Public contact details:** email: info@wincasa.ch: listing_agency; phone: +41 58 455 77 77: listing_agency; email: info@hit-untervaz.ch: listing_agency; phone: +41 79 953 51 75: listing_agency
@@ -1688,7 +2850,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Via Padrusa 36, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Padrusa 36, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.834768%2C9.440901)
+- **Property type and characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Montana AG Liegenschaften — agency; Wincasa AG — agency
 - **Public contact details:** email: info@montana.ag: listing_agency; phone: +41 81 255 16 77: listing_agency; phone: +41 81 254 27 11: agency; email: info@wincasa.ch: listing_agency; phone: +41 58 455 77 77: listing_agency
@@ -1790,7 +2953,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Penthouse mieten Tircal 1, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Fravi 5, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 4.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.836017%2C9.450629)
+- **Property type and characteristics:** apartment · 4.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -1807,7 +2971,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Penthouse Via Concordia 2, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Concordia 2, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 4.5 rooms · 148 m² · Building year: 1946 · Building area: 139 m² (not dwelling area) · Building floors: 2 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.834424%2C9.444396)
+- **Property type and characteristics:** apartment · 4.5 rooms · 148 m² · Building year: 1946 · Building area: 139 m² (not dwelling area) · Building floors: 2 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Krättli Brigitte (-Zika) — public contact role unverified
 - **Public contact details:** Not recorded
@@ -1875,7 +3040,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Via Sogn Pieder 10, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Sogn Pieder 10, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 4.5 rooms · 105 m² · Building year: 1996 · Building area: 300 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.835592%2C9.449749)
+- **Property type and characteristics:** apartment · 4.5 rooms · 105 m² · Building year: 1996 · Building area: 300 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Montana AG Liegenschaften — agency
 - **Public contact details:** email: info@montana.ag: listing_agency; phone: +41 81 255 16 77: listing_agency
@@ -1892,7 +3058,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Scherrat 20, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Tircal 1, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 4.5 rooms · 111 m² · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.834793%2C9.451196)
+- **Property type and characteristics:** apartment · 4.5 rooms · 111 m² · Building year: 1900 · Building area: 111 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** phone: 081 632 82 00: public_contact_role_unverified; email: info@domat-ems.ch: public_contact_role_unverified
@@ -1909,7 +3076,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung Scherrat 20, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Scherrat 20, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 4.5 rooms · 278 m² · Building year: 1974 · Building area: 225 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.833707%2C9.449356)
+- **Property type and characteristics:** apartment · 4.5 rooms · 278 m² · Building year: 1974 · Building area: 225 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Vontobel Rageth Immobilien — agency
 - **Public contact details:** email: info@vr-immobilien.ch: listing_agency; phone: +41 81 633 40 00: listing_agency
@@ -1926,7 +3094,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung Via Nova 44, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 44, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.834466%2C9.450373)
+- **Property type and characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Berger Immobilien Treuhand AG — agency
 - **Public contact details:** phone: +41 81 257 00 00: agency; email: info@bergerimmo.ch: listing_agency
@@ -1943,7 +3112,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 5.5 Zimmer — Maisonette Via Padrusa 7, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Padrusa 7, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 5.5 rooms · 162 m² · Building year: 1962 · Building area: 153 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.832611%2C9.441338)
+- **Property type and characteristics:** apartment · 5.5 rooms · 162 m² · Building year: 1962 · Building area: 153 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** DEFLORIN AG — agency
 - **Public contact details:** email: info@deflorin-ag.ch: listing_agency; phone: +41 81 377 70 12: listing_agency; email: fabio.deflorin@deflorin-ag.ch: agency
@@ -1960,7 +3130,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 5.5 Zimmer — Penthouse Via Nova 63, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 63, 7013 Domat/Ems
-- **Property type and characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.835732%2C9.450628)
+- **Property type and characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** H.I.T. Untervaz GmbH — agency; Sergio Maissen — public contact role unverified
 - **Public contact details:** email: info@hit-untervaz.ch: listing_agency; phone: +41 79 953 51 75: listing_agency; phone: +41 79 476 33 15: public_contact_role_unverified
@@ -1971,6 +3142,91 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.hitverwaltung.ch/kontakt); [Sehr helle Dachwohnung mit grosser Terrasse und Balkon](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-domatems/5.5-zimmer/detail/6125921)
+
+---
+
+## Mehrfamilienhaus — Via Burgaisa 3, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via Burgaisa 3, 7013 Domat/Ems
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Privera AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Via Burgaisa 5, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via Burgaisa 5, 7013 Domat/Ems
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Conrad + Magnin AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Via Caguils 26, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via Caguils 26, 7013 Domat/Ems
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Via da Munt, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via da Munt, 7013 Domat/Ems
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Privera AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Via Nova 42/44, 7013 Domat/Ems
+- **Locality:** Domat/Ems
+- **Property address:** Via Nova 42/44, 7013 Domat/Ems
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Soreina AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
 
 ---
 
@@ -2008,10 +3264,28 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 2.5 Zimmer — Schulstrasse 7, 7012 Felsberg
+- **Locality:** Felsberg
+- **Property address:** Schulstrasse 7, 7012 Felsberg
+- **Property type and characteristics:** apartment · 2.5 rooms · 56 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'570 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=18)
+
+---
+
 ## 3 Zimmer — Penthouse Bahnhofstrasse 4, 7012 Felsberg
 - **Locality:** Felsberg
 - **Property address:** Bahnhofstrasse 4, 7012 Felsberg
-- **Property type and characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.845123%2C9.481282)
+- **Property type and characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Sascha Beckmann — public contact role unverified; Dorli Hauser-Nold — public contact role unverified
 - **Public contact details:** phone: +41 79 859 95 31: public_contact_role_unverified; phone: +41 79 261 14 60: public_contact_role_unverified
@@ -2028,7 +3302,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3 Zimmer — Penthouse Bahnhofstrasse 4, 7012 Felsberg
 - **Locality:** Felsberg
 - **Property address:** CHF 915, 7012 Felsberg
-- **Property type and characteristics:** apartment · 1 rooms · 120 m² · LV95 entrance coordinates: 2755787.765, 1190248.323
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.845123%2C9.481282)
+- **Property type and characteristics:** apartment · 1 rooms · 120 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Sascha Beckmann — public contact role unverified; Dorli Hauser-Nold — public contact role unverified
 - **Public contact details:** phone: +41 79 859 95 31: public_contact_role_unverified; phone: +41 79 261 14 60: public_contact_role_unverified
@@ -2045,7 +3320,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — mieten Vordere Gasse 49, 7012 Felsberg
 - **Locality:** Felsberg
 - **Property address:** Vordere Gasse 49, 7012 Felsberg
-- **Property type and characteristics:** apartment · 3.5 rooms · 95 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.846743%2C9.481256)
+- **Property type and characteristics:** apartment · 3.5 rooms · 95 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** 6193 Immo AG — agency
 - **Public contact details:** phone: +41 81 650 30 39: agency
@@ -2062,7 +3338,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Vordere Gasse 49, 7012 Felsberg
 - **Locality:** Felsberg
 - **Property address:** Vordere Gasse 49, 7012 Felsberg
-- **Property type and characteristics:** apartment · 3.5 rooms · 280 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.846743%2C9.481256)
+- **Property type and characteristics:** apartment · 3.5 rooms · 280 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** 6193 Immo AG — agency
 - **Public contact details:** phone: +41 81 650 30 39: agency
@@ -2093,10 +3370,28 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## Mehrfamilienhaus — Burgstrasse 3/5/7/9/11/13, 7012 Felsberg
+- **Locality:** Felsberg
+- **Property address:** Burgstrasse 3/5/7/9/11/13, 7012 Felsberg
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
 ## 1 Zimmer — Wohnung Ausserdorf 1, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
-- **Property type and characteristics:** apartment · 1 rooms · 234 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.024862%2C9.511441)
+- **Property type and characteristics:** apartment · 1 rooms · 234 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency
 - **Public contact details:** email: info@hagenbuch-immobilien.ch: listing_agency; phone: +41 81 286 67 67: listing_agency
@@ -2113,7 +3408,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1.5 Zimmer — Möblierte Wohnung Ausserdorf 1, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
-- **Property type and characteristics:** apartment · 1.5 rooms · 307 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.024862%2C9.511441)
+- **Property type and characteristics:** apartment · 1.5 rooms · 307 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency
 - **Public contact details:** email: info@hagenbuch-immobilien.ch: listing_agency; phone: +41 81 286 67 67: listing_agency
@@ -2130,7 +3426,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1.5 Zimmer — Möblierte Wohnung Ausserdorf 1, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
-- **Property type and characteristics:** apartment · 1 rooms · 149 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.024862%2C9.511441)
+- **Property type and characteristics:** apartment · 1 rooms · 149 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency; BHP Immobilien AG — agency; Properti AG — agency; RIVAG Immobilien AG — agency
 - **Public contact details:** phone: +41 81 286 67 67: Публичный контакт агентства/управляющей компании, у…; email: info@hagenbuch-immobilien.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 552 80 80: Публичный контакт агентства/управляющей компании, у…; email: info@bhp-immo.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 44 244 32 00: Публичный контакт агентства/управляющей компании, у…; email: info@properti.com: Публичный контакт агентства/управляющей компании, у…; +2 more (retained in source record)
@@ -2147,7 +3444,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1.5 Zimmer — Wohnung mieten Ausserdorf 1, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Ausserdorf 1, 7306 Fläsch
-- **Property type and characteristics:** apartment · 1.5 rooms · 271 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.024862%2C9.511441)
+- **Property type and characteristics:** apartment · 1.5 rooms · 271 m² · Building year: 2016 · Building area: 271 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Properti AG — agency
 - **Public contact details:** email: info@properti.com: listing_agency; phone: +41 44 244 32 00: listing_agency
@@ -2164,7 +3462,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, 7306 Fläsch
-- **Property type and characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.026865%2C9.511869)
+- **Property type and characteristics:** apartment · 2.5 rooms · 56.8 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** BHP Immobilien AG — agency
 - **Public contact details:** email: info@bhp-immo.ch: listing_agency; phone: +41 81 552 80 80: listing_agency
@@ -2181,7 +3480,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Krüzgass 9, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Krüzgass 9, 7306 Fläsch
-- **Property type and characteristics:** apartment · 3.5 rooms · 96 m² · Building area: 211 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.027103%2C9.513139)
+- **Property type and characteristics:** apartment · 3.5 rooms · 96 m² · Building area: 211 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** BHP Immobilien AG — agency
 - **Public contact details:** email: info@bhp-immo.ch: listing_agency; phone: +41 81 552 80 80: listing_agency
@@ -2198,7 +3498,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, 7306 Fläsch
-- **Property type and characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.026865%2C9.511869)
+- **Property type and characteristics:** apartment · 3.5 rooms · 73.6 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency; BHP Immobilien AG — agency
 - **Public contact details:** email: info@hagenbuch-immobilien.ch: listing_agency; phone: +41 81 286 67 67: listing_agency; email: info@bhp-immo.ch: listing_agency; phone: +41 81 552 80 80: listing_agency
@@ -2232,7 +3533,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Steigstrasse 46, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Steigstrasse 46, 7306 Fläsch
-- **Property type and characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.024334%2C9.516801)
+- **Property type and characteristics:** apartment · 4.5 rooms · 124 m² · Building year: 2019 · Building area: 195 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Hagenbuch Immobilien & Treuhand GmbH — agency; RIVAG Immobilien AG — agency
 - **Public contact details:** email: info@hagenbuch-immobilien.ch: listing_agency; phone: +41 81 286 67 67: listing_agency; email: vermietung@rivag.ch: listing_agency; phone: +41 71 595 11 00: listing_agency
@@ -2266,7 +3568,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 6.5 Zimmer — Wohnung mieten Unterdorf 12a, 7306 Fläsch
 - **Locality:** Fläsch
 - **Property address:** Unterdorf 12a, 7306 Fläsch
-- **Property type and characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.026865%2C9.511869)
+- **Property type and characteristics:** apartment · 6.5 rooms · 149 m² · Building area: 297 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** BHP Immobilien AG — agency
 - **Public contact details:** email: info@bhp-immo.ch: listing_agency; phone: +41 81 552 80 80: listing_agency
@@ -2504,7 +3807,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Arcula
 - **Locality:** Flims
 - **Property address:** Via La Quadra 6, 7017 Flims Dorf
-- **Property type and characteristics:** apartment · 281 m² · Building area: 281 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.835643%2C9.286643)
+- **Property type and characteristics:** apartment · 281 m² · Building area: 281 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: reservation@flimslaax.com: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified
@@ -2572,7 +3876,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Casa Ariana
 - **Locality:** Flims
 - **Property address:** Via las Pleuncas 7, 7017 Flims Dorf
-- **Property type and characteristics:** apartment · 149 m² · Building year: 1966 · Building area: 149 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.836587%2C9.294637)
+- **Property type and characteristics:** apartment · 149 m² · Building year: 1966 · Building area: 149 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: reservation@flimslaax.com: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified
@@ -2589,7 +3894,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Casa Daida
 - **Locality:** Flims
 - **Property address:** Via Prau Curtgin 1, 7017 Flims Dorf
-- **Property type and characteristics:** apartment · 78 m² · Building area: 78 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.834297%2C9.284033)
+- **Property type and characteristics:** apartment · 78 m² · Building area: 78 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung
 - **Owner / landlord:** Not recorded
 - **Other parties:** Flims Laax Falera Management AG — agency
 - **Public contact details:** phone: +41 81 927 77 11: agency; email: reservation@flimslaax.com: agency
@@ -2606,7 +3912,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Casa Jettli
 - **Locality:** Flims
 - **Property address:** Via Davos 14, 7017 Flims Dorf
-- **Property type and characteristics:** apartment · 130 m² · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei Wohnungen · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.836705%2C9.282603)
+- **Property type and characteristics:** apartment · 130 m² · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: reservation@flimslaax.com: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified
@@ -2776,7 +4083,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Ferienwohnung Stenna, Ski-in/Ski-out, Haus Muntogna
 - **Locality:** Flims
 - **Property address:** Via La Quadra 6, 7017 Flims Dorf
-- **Property type and characteristics:** apartment · Building area: 281 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2740970.829, 1188826.68
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.835643%2C9.286643)
+- **Property type and characteristics:** apartment · Building area: 281 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного ра…; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного ра…; phone: +41 79 337 07 23: Публичный контакт конкретного объекта/курортного ра…; email: casa.admisa@gmail.com: Публичный контакт конкретного объекта/курортного ра…; phone: +41 81 928 11 11: Публичный контакт конкретного объекта/курортного ра…; email: flims@hapimag.com: Публичный контакт конкретного объекта/курортного ра…; +2 more (retained in source record)
@@ -2957,6 +4265,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/holiday-rentals/flims/mandola-695463c5bca44561890eb6f47f0a19d8)
+
+---
+
+## Mehrfamilienhaus — Via la Quadra, 7017 Flims
+- **Locality:** Flims
+- **Property address:** Via la Quadra, 7017 Flims
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Confidar Treuhand AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
 
 ---
 
@@ -3218,7 +4543,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Penthouse mieten Postgass 3, 7023 Haldenstein
 - **Locality:** Haldenstein
 - **Property address:** Postgass 3, 7023 Haldenstein
-- **Property type and characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.87898%2C9.527271)
+- **Property type and characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Anonymous Newhome advertiser — public contact role unverified
 - **Public contact details:** Not recorded
@@ -3232,10 +4558,62 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## Mehrfamilienhaus — Bahnhofstrasse 15, 7023 Haldenstein
+- **Locality:** Haldenstein
+- **Property address:** Bahnhofstrasse 15, 7023 Haldenstein
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Wohnbaugenossenschaft Bundespersonal Chur — owner or operator per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Liegenschaft «Calanda» in Haldenstein of the Wohnbaugenossenschaft Bundespersonal Chur; 3.5 to 5.5-room apartments. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Wohnbaugenossenschaft Bundespersonal Chur](https://www.wbgbundespersonal-chur.ch/liegenschaften/)
+
+---
+
+## 3.5 Zimmer — Gadenzweg 17, 7206 Igis
+- **Locality:** Igis
+- **Property address:** Gadenzweg 17, 7206 Igis
+- **Property type and characteristics:** apartment · 3.5 rooms · 88 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'843 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten)
+
+---
+
+## 4.5 Zimmer — Luxgasse 10, 7206 Igis
+- **Locality:** Igis
+- **Property address:** Luxgasse 10, 7206 Igis
+- **Property type and characteristics:** apartment · 4.5 rooms · 100 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'150 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:58:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Mastrils - Apartment for rent (Igis listing) — Homegate](https://www.homegate.ch/rent/apartment/city-mastrils/matching-list)
+
+---
+
 ## 4.5 Zimmer — Penthouse mieten Stationsstrasse 12, 7206 Igis
 - **Locality:** Igis
 - **Property address:** Stationsstrasse 12, 7206 Igis
-- **Property type and characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.949791%2C9.565957)
+- **Property type and characteristics:** apartment · 4.5 rooms · 95 m² · Building year: 1983 · Building area: 237 m² (not dwelling area) · Building floors: 7 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Livit AG — agency
 - **Public contact details:** email: info@livit.ch: listing_agency; phone: +41 58 360 33 33: listing_agency
@@ -3249,10 +4627,45 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 4.5 Zimmer — Ziegelgut 17, 7206 Igis
+- **Locality:** Igis
+- **Property address:** Ziegelgut 17, 7206 Igis
+- **Property type and characteristics:** apartment · 4.5 rooms · 88 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'810 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=22)
+
+---
+
+## Mehrfamilienhaus — Eichhofweg 3/5/7, 7206 Igis
+- **Locality:** Igis
+- **Property address:** Eichhofweg 3/5/7, 7206 Igis
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
 ## 3.5 Zimmer — Dachgeschosswohnung mieten Oberdorf 6, 7307 Jenins
 - **Locality:** Jenins
 - **Property address:** Oberdorf 6, 7307 Jenins
-- **Property type and characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.002175%2C9.556717)
+- **Property type and characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Arno Poltera — public contact role unverified
 - **Public contact details:** phone: +41 79 619 27 76: public_contact_role_unverified
@@ -3286,7 +4699,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Mühleweg 4, 7307 Jenins
 - **Locality:** Jenins
 - **Property address:** Mühleweg 4, 7307 Jenins
-- **Property type and characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.003122%2C9.560839)
+- **Property type and characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -3320,7 +4734,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Maisonette mieten Mühleweg 4, 7307 Jenins
 - **Locality:** Jenins
 - **Property address:** Maisonette mieten Mühleweg 4, 7307 Jenins
-- **Property type and characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=47.003122%2C9.560839)
+- **Property type and characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Frau Hitz — public contact role unverified
 - **Public contact details:** phone: +41 78 880 05 99: public_contact_role_unverified
@@ -3507,7 +4922,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Baumann Laax Riva
 - **Locality:** Laax
 - **Property address:** Via Principala 67, 7031 Laax GR
-- **Property type and characteristics:** apartment · 832 m² · Building area: 832 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · Building class: Gebäude mit drei oder mehr Wohnungen · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.806476%2C9.257941)
+- **Property type and characteristics:** apartment · 832 m² · Building area: 832 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: reservation@flimslaax.com: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified
@@ -3541,7 +4957,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## BlackSummit Wohnungen
 - **Locality:** Laax
 - **Property address:** Via Cons 2-6, 7031 Laax
-- **Property type and characteristics:** apartment · 383 m² · Building area: 383 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.81303%2C9.263562)
+- **Property type and characteristics:** apartment · 383 m² · Building area: 383 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: reservation@flimslaax.com: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified
@@ -3592,7 +5009,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Casa Ual / Capaul
 - **Locality:** Laax
 - **Property address:** Via Fraissen 2a, 7031 Laax Dorf
-- **Property type and characteristics:** apartment · 177 m² · Building area: 177 m² (not dwelling area) · Building floors: 2 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · Building class: Gebäude mit drei oder mehr Wohnungen · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.809595%2C9.254687)
+- **Property type and characteristics:** apartment · 177 m² · Building area: 177 m² (not dwelling area) · Building floors: 2 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: reservation@flimslaax.com: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified
@@ -3609,7 +5027,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Casa Zappaterra
 - **Locality:** Laax
 - **Property address:** Via Maghers 13, 7032 Laax Murschetg
-- **Property type and characteristics:** apartment · 103 m² · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.811049%2C9.257935)
+- **Property type and characteristics:** apartment · 103 m² · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: reservation@flimslaax.com: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified
@@ -3711,7 +5130,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Curnera I/6
 - **Locality:** Laax
 - **Property address:** Via Prada 15, 7032 Laax Murschetg
-- **Property type and characteristics:** apartment · 1303 m² · Building area: 1303 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude ohne Wohnnutzung · Building class: Andere Gebäude für die kollektive Unterkunft · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.819008%2C9.265042)
+- **Property type and characteristics:** apartment · 1303 m² · Building area: 1303 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude ohne Wohnnutzung · Building class: Andere Gebäude für die kollektive Unterkunft
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: reservation@flimslaax.com: public_contact_role_unverified; phone: +41 81 927 77 11: public_contact_role_unverified
@@ -3728,7 +5148,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Darschalè 11
 - **Locality:** Laax
 - **Property address:** Darschalè 11, Laax
-- **Property type and characteristics:** apartment · 103 m² · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.811049%2C9.257935)
+- **Property type and characteristics:** apartment · 103 m² · Building year: 1986 · Building area: 103 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -3762,7 +5183,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Ferienwohnung, Laret 6/1 - Ski-In-Out -Defoer
 - **Locality:** Laax
 - **Property address:** Cuolm Liung 30, 7032 Laax Murschetg
-- **Property type and characteristics:** apartment · LV95 entrance coordinates: 2738856.986, 1185533.977
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.806476%2C9.257941)
+- **Property type and characteristics:** apartment
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** phone: +41 81 927 77 11: Публичный контакт конкретного объекта/курортного ра…; email: reservation@flimslaax.com: Публичный контакт конкретного объекта/курортного ра…; phone: +41 81 927 14 14: Публичный контакт конкретного объекта/курортного ра…; email: reception@peaks-place.com: Публичный контакт конкретного объекта/курортного ра…
@@ -3847,7 +5269,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Peaks Place
 - **Locality:** Laax
 - **Property address:** Via Uletsch 1, 7031 Laax
-- **Property type and characteristics:** apartment · 1528 m² · Building year: 2016 · Building area: 1528 m² (not dwelling area) · Building floors: 1 · Building category: Gebäude mit teilweiser Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.816786%2C9.267622)
+- **Property type and characteristics:** apartment · 1528 m² · Building year: 2016 · Building area: 1528 m² (not dwelling area) · Building floors: 1 · Building category: Gebäude mit teilweiser Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** email: reception@peaks-place.com: public_contact_role_unverified; phone: +41 81 927 14 14: public_contact_role_unverified
@@ -4000,7 +5423,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1.5 Zimmer — Wohnung mieten Sonnenheimstrasse 3, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Wohnung mieten Bahnhofstrasse 3, 7302 Landquart
-- **Property type and characteristics:** apartment · 1.5 rooms · 24 m² · LV95 entrance coordinates: 2761043.429, 1204093.14
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.968365%2C9.555058)
+- **Property type and characteristics:** apartment · 1.5 rooms · 24 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Hans-Peter and Linda Abegglen — public contact role unverified; Pensionskasse Graubünden — agency; Th. Coray AG — agency
 - **Public contact details:** phone: +41 79 611 04 83: public_contact_role_unverified; phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 925 22 22: Публичный контакт агентства/управляющей компании, у…; email: info@thcoray.ch: Публичный контакт агентства/управляющей компании, у…
@@ -4017,7 +5441,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1.5 Zimmer — Wohnung mieten Sonnenheimstrasse 3, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Sonnenheimstrasse 3, 7302 Landquart
-- **Property type and characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.967445%2C9.559608)
+- **Property type and characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Pensionskasse Graubünden — agency; Peter Hermann — public contact role unverified
 - **Public contact details:** email: immo@pkgr.ch: listing_agency; phone: +41 81 257 35 75: listing_agency; phone: +41 81 322 27 20: public_contact_role_unverified
@@ -4068,7 +5493,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Möblierte Wohnung Schulstrasse 53, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Schulstrasse 53, 7302 Landquart
-- **Property type and characteristics:** apartment · 3.5 rooms · 75 m² · Building area: 176 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.961776%2C9.560249)
+- **Property type and characteristics:** apartment · 3.5 rooms · 75 m² · Building area: 176 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Matea Josic — public contact role unverified
 - **Public contact details:** Not recorded
@@ -4136,7 +5562,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung Bahnhofstrasse 7, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Bahnhofstrasse 7, 7302 Landquart
-- **Property type and characteristics:** apartment · 4.5 rooms · 105 m² · Building area: 375 m² (not dwelling area) · Building floors: 6 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.968477%2C9.5559)
+- **Property type and characteristics:** apartment · 4.5 rooms · 105 m² · Building area: 375 m² (not dwelling area) · Building floors: 6 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Th. Coray AG — agency
 - **Public contact details:** email: info@thcoray.ch: listing_agency; phone: +41 81 925 22 22: listing_agency
@@ -4153,7 +5580,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Vilanstrasse 13, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Vilanstrasse 13, 7302 Landquart
-- **Property type and characteristics:** apartment · 4.5 rooms · 110 m² · LV95 entrance coordinates: 2761433.296, 1203795.557
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.965594%2C9.560073)
+- **Property type and characteristics:** apartment · 4.5 rooms · 110 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Th. Coray AG — agency; Pensionskasse Graubünden — agency
 - **Public contact details:** email: info@thcoray.ch: listing_agency; phone: +41 81 925 22 22: listing_agency; email: immo@pkgr.ch: listing_agency; phone: +41 81 257 35 75: listing_agency
@@ -4164,6 +5592,159 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Wohnung mieten in Landquart - 8 Angebote](https://www.thcoray.ch/kontakt.html); [Wohnung mieten in Landquart - 8 Angebote](https://www.pkgr.ch/kontakt)
+
+---
+
+## Mehrfamilienhaus — Bahnhofstrasse 28/28A/30, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Bahnhofstrasse 28/28A/30, 7302 Landquart
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Bahnhofstrasse 32/34, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Bahnhofstrasse 32/34, 7302 Landquart
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Bahnhofstrasse 45/47, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Bahnhofstrasse 45/47, 7302 Landquart
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Im Park B, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Im Park B, 7302 Landquart
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Rheinstrasse 36, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Rheinstrasse 36, 7302 Landquart
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Rheinstrasse 38, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Rheinstrasse 38, 7302 Landquart
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Seilbruckstrasse 2-6, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Seilbruckstrasse 2-6, 7302 Landquart
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Privera AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Vilanstrasse 11/13, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Vilanstrasse 11/13, 7302 Landquart
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Vilanstrasse 9, 7302 Landquart
+- **Locality:** Landquart
+- **Property address:** Vilanstrasse 9, 7302 Landquart
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
 
 ---
 
@@ -4184,6 +5765,40 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 2.5 Zimmer — Im Clois 6, 7078 Lenzerheide
+- **Locality:** Lenzerheide
+- **Property address:** Im Clois 6, 7078 Lenzerheide
+- **Property type and characteristics:** apartment · 2.5 rooms · 50 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Vaz/Obervaz - Property for rent — Homegate](https://www.homegate.ch/rent/real-estate/city-vaz-obervaz/matching-list)
+
+---
+
+## 3.5 Zimmer — Voa Garner 9, 7082 Lenzerheide
+- **Locality:** Lenzerheide
+- **Property address:** Voa Garner 9, 7082 Lenzerheide
+- **Property type and characteristics:** apartment · 3.5 rooms · 95 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'600 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Voa Garner 9 — Homegate](https://www.homegate.ch/mieten/4003365271)
+
+---
+
 ## 4.5 Zimmer — Voa Tgantieni 7, 7078 Lenzerheide/Lai
 - **Locality:** Lenzerheide
 - **Property address:** Voa Tgantieni 7, 7078 Lenzerheide
@@ -4198,6 +5813,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Immobilien mieten in Lenzerheide/Lai](https://www.homegate.ch/mieten/immobilien/ort-lenzerheide-lai/trefferliste); [Holiday home for rent from early April to mid-December](https://immomax.ch/en/listing/ferienhaus-von-anfang-april-bis-mitte-dezember-zu-vermieten-be7f8875f9); [Arosa Lenzerheide official directory — Theo Hemmi](https://arosalenzerheide.swiss/en/daten-elements/development/al-digital/Mountain-restaurants-huts/Sunna-Bar_isd_12347669)
+
+---
+
+## 5.5 Zimmer — Penasch Sot 15, 7078 Lenzerheide
+- **Locality:** Lenzerheide
+- **Property address:** Penasch Sot 15, 7078 Lenzerheide
+- **Property type and characteristics:** apartment · 5.5 rooms · 192 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Lenzerheide/Lai — Comparis](https://www.comparis.ch/immobilien/marktplatz/vaz-obervaz/lenzerheide-lai/wohnung/mieten)
 
 ---
 
@@ -4779,6 +6411,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 3.5 Zimmer — Aeuli 3, 7304 Maienfeld
+- **Locality:** Maienfeld
+- **Property address:** Aeuli 3, 7304 Maienfeld
+- **Property type and characteristics:** apartment · 3.5 rooms · 93 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'840 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Moderne 3.5 Zimmer-Wohnung in Maienfeld — Comparis](https://www.comparis.ch/immobilien/marktplatz/details/show/37611178)
+
+---
+
 ## 3.5 Zimmer — Vorderwinkel 2, 7304 Maienfeld
 - **Locality:** Maienfeld
 - **Property address:** Vorderwinkel 2, 7304 Maienfeld
@@ -4810,6 +6459,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Wohnung mieten in Maienfeld (7304) - 6 Angebote](https://realadvisor.ch/de/mieten/7304-maienfeld/wohnung)
+
+---
+
+## 4.5 Zimmer — Landstrasse 15, 7304 Maienfeld
+- **Locality:** Maienfeld
+- **Property address:** Landstrasse 15, 7304 Maienfeld
+- **Property type and characteristics:** apartment · 4.5 rooms · 105 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'980 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Maienfeld 4.5 Zimmer — Comparis](https://www.comparis.ch/immobilien/marktplatz/details/show/37625880)
 
 ---
 
@@ -4918,7 +6584,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2 Zimmer — Wohnung mieten Wingertweg 18, 7026 Maladers
 - **Locality:** Maladers
 - **Property address:** Wingertweg 18, 7026 Maladers
-- **Property type and characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.835604%2C9.559894)
+- **Property type and characteristics:** apartment · 2 rooms · 65 m² · Building area: 131 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -4935,7 +6602,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2 Zimmer — Wohnung mieten Löwengasse 1, 7208 Malans
 - **Locality:** Malans
 - **Property address:** Löwengasse 1, 7208 Malans
-- **Property type and characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.981697%2C9.576135)
+- **Property type and characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -4949,10 +6617,45 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 3.5 Zimmer — Dorfplatz 2, 7208 Malans
+- **Locality:** Malans
+- **Property address:** Dorfplatz 2, 7208 Malans
+- **Property type and characteristics:** apartment · 3.5 rooms · 66 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'245 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Malans — Comparis](https://en.comparis.ch/immobilien/marktplatz/malans/wohnung/mieten)
+
+---
+
+## 3.5 Zimmer — Rüfegasse 12, 7208 Malans
+- **Locality:** Malans
+- **Property address:** Rüfegasse 12, 7208 Malans
+- **Property type and characteristics:** apartment · 3.5 rooms · 81 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'850 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Malans — Comparis](https://en.comparis.ch/immobilien/marktplatz/malans/wohnung/mieten)
+
+---
+
 ## 3.5 Zimmer — Wohnung mieten Unterdorfstrasse 19, 7208 Malans
 - **Locality:** Malans
 - **Property address:** Unterdorfstrasse 19, 7208 Malans
-- **Property type and characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.981121%2C9.573142)
+- **Property type and characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Thöny-Treuhand — property manager
 - **Public contact details:** phone: +41 81 330 64 91: property_manager
@@ -4969,7 +6672,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Unterdorfstrasse 19, 7208 Malans
 - **Locality:** Malans
 - **Property address:** Unterdorfstrasse 19, 7208 Malans GR
-- **Property type and characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.981121%2C9.573142)
+- **Property type and characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Thöny-Treuhand — agency
 - **Public contact details:** email: thoeny.treuhand@bluewin.ch: listing_agency; phone: +41 81 330 64 91: listing_agency
@@ -4986,7 +6690,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans
 - **Locality:** Malans
 - **Property address:** Löwengasse 1, 7208 Malans GR
-- **Property type and characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.981697%2C9.576135)
+- **Property type and characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Nobilis-Estate AG — agency; Thöny-Treuhand — agency
 - **Public contact details:** phone: +41 81 632 30 20: Публичный контакт агентства/управляющей компании, у…; email: desk@nobilis-estate.com: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 330 64 91: Публичный контакт агентства/управляющей компании, у…; email: thoeny.treuhand@bluewin.ch: Публичный контакт агентства/управляющей компании, у…
@@ -5003,7 +6708,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans
 - **Locality:** Malans
 - **Property address:** Jeninserstrasse 41, 7208 Malans GR
-- **Property type and characteristics:** house · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.986121%2C9.568125)
+- **Property type and characteristics:** house · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Jasmin Gschwend — public contact role unverified
 - **Public contact details:** phone: +41 78 915 42 13: public_contact_role_unverified
@@ -5020,7 +6726,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung Broggerweg 1, 7208 Malans
 - **Locality:** Malans
 - **Property address:** Broggerweg 1, 7208 Malans GR
-- **Property type and characteristics:** apartment · 4.5 rooms · 90 m² · Building year: 1995 · Building area: 281 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.981851%2C9.572955)
+- **Property type and characteristics:** apartment · 4.5 rooms · 90 m² · Building year: 1995 · Building area: 281 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Andrea Gartmann — public contact role unverified
 - **Public contact details:** Not recorded
@@ -5071,7 +6778,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1 Zimmer · 23 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
-- **Property type and characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.825594%2C9.539951)
+- **Property type and characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
 - **Public contact details:** phone: +41 81 286 73 16: property_manager; phone: +41 81 286 73 10: property_manager
@@ -5088,7 +6796,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1 Zimmer · 23 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
-- **Property type and characteristics:** apartment · 1 rooms · 23 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.825594%2C9.539951)
+- **Property type and characteristics:** apartment · 1 rooms · 23 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
 - **Public contact details:** phone: +41 81 286 73 16: property_manager; phone: +41 81 286 73 10: property_manager
@@ -5105,7 +6814,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1 Zimmer · 29 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix
 - **Locality:** Malix
 - **Property address:** Hauptstrasse 4, 7074 Malix
-- **Property type and characteristics:** apartment · 1 rooms · 29 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.825594%2C9.539951)
+- **Property type and characteristics:** apartment · 1 rooms · 29 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
 - **Public contact details:** phone: +41 81 286 73 16: property_manager; phone: +41 81 286 73 10: property_manager
@@ -5156,7 +6866,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Wohnung mieten Dorfstrasse 4, 7074 Malix
 - **Locality:** Malix
 - **Property address:** Dorfstrasse 4, 7074 Malix
-- **Property type and characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.816759%2C9.535114)
+- **Property type and characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Eva Hürlimann — public contact role unverified
 - **Public contact details:** Not recorded
@@ -5198,7 +6909,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:49:32.435Z
+- **Last checked:** 2026-12-04T14:07:36.615Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix/); [Bergsicht Malix](https://www.graubuenden.ch/de/beherbergung/bergsicht-malix)
 
@@ -5235,6 +6946,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T07:49:32.435Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix); [Freude am Berg](https://www.graubuenden.ch/en/lodging/freude-am-berg?nordic-app=1)
+
+---
+
+## 3.5 Zimmer — Töbeli 8, 7303 Mastrils
+- **Locality:** Mastrils
+- **Property address:** Töbeli 8, 7303 Mastrils
+- **Property type and characteristics:** apartment · 3.5 rooms · 80 m² · Dwelling floor: ground floor
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'600 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:58:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Landquart/Mastrils — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten)
 
 ---
 
@@ -5669,7 +7397,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** apartment
 - **Owner / landlord:** Not recorded
 - **Other parties:** Geben Sie einfach den Ort ein — host
-- **Public contact details:** phone: +41 (0)76 380 06 58: Public listing contact; legal ownership unverified
+- **Public contact details:** phone: +41 (0)76 380 06 58: Public listing contact; legal ownership unverified; phone: +41 (0)79 352 69 01: host; phone: +41 81 302 32 89: host; phone: +41 79 337 72 20: host; phone: +41 (0) 79 385 11 74: host
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
@@ -5717,7 +7445,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Liliane's Walserhaus
 - **Locality:** Praden
 - **Property address:** Inner Praden 30, Praden
-- **Property type and characteristics:** house · 6 rooms · 120 m² · Building area: 93 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.824341%2C9.581834)
+- **Property type and characteristics:** house · 6 rooms · 120 m² · Building area: 93 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** phone: +41 78 794 42 81: public_contact_role_unverified; phone: +41 (0)78 794 42 81: public_contact_role_unverified
@@ -5765,10 +7494,28 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 2.5 Zimmer — Via Suro 29, 7403 Rhäzüns
+- **Locality:** Rhäzüns
+- **Property address:** Via Suro 29, 7403 Rhäzüns
+- **Property type and characteristics:** apartment · 2.5 rooms · 40 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 990 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=5)
+
+---
+
 ## 3.5 Zimmer — mieten Via Nova 2, 7403 Rhäzüns
 - **Locality:** Rhäzüns
 - **Property address:** Via Nova 2, 7403 Rhäzüns
-- **Property type and characteristics:** apartment · 3.5 rooms · 355 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.804749%2C9.398653)
+- **Property type and characteristics:** apartment · 3.5 rooms · 355 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Dersim Demir / Pizzeria Bonazüns — public contact role unverified
 - **Public contact details:** phone: +41 81 525 86 08: public_contact_role_unverified; email: demir603@hotmail.com: public_contact_role_unverified
@@ -5785,7 +7532,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Via Nova 2, 7403 Rhäzüns
 - **Locality:** Rhäzüns
 - **Property address:** Via Nova 2, 7403 Rhäzüns
-- **Property type and characteristics:** apartment · 3.5 rooms · 112 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.804749%2C9.398653)
+- **Property type and characteristics:** apartment · 3.5 rooms · 112 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Dersim Demir / Pizzeria Bonazüns — public contact role unverified
 - **Public contact details:** phone: +41 81 525 86 08: public_contact_role_unverified; email: demir603@hotmail.com: public_contact_role_unverified
@@ -5802,7 +7550,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Via Nova 2, 7403 Rhäzüns
 - **Locality:** Rhäzüns
 - **Property address:** Via Nova 2, 7403 Rhäzüns
-- **Property type and characteristics:** apartment · 3.5 rooms · 191 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.804749%2C9.398653)
+- **Property type and characteristics:** apartment · 3.5 rooms · 191 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Dersim Demir / Pizzeria Bonazüns — public contact role unverified
 - **Public contact details:** phone: +41 81 525 86 08: public_contact_role_unverified; email: demir603@hotmail.com: public_contact_role_unverified
@@ -5850,10 +7599,28 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## Mehrfamilienhaus — Via Suro 7, 7403 Rhäzüns
+- **Locality:** Rhäzüns
+- **Property address:** Via Suro 7, 7403 Rhäzüns
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Soreina AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:53:00Z
+- **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
+- **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
+
+---
+
 ## 4.5 Zimmer — Wohnung mieten Domleschgerstrasse 59, 7415 Rodels
 - **Locality:** Rodels
 - **Property address:** Domleschgerstrasse 59, 7415 Rodels
-- **Property type and characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.737855%2C9.443648)
+- **Property type and characteristics:** apartment · 4.5 rooms · 118 m² · Building year: 2026 · Building area: 403 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Nocasa Partner AG — agency
 - **Public contact details:** email: info@nocasa.ch: listing_agency; phone: +41 81 252 90 62: listing_agency
@@ -5901,10 +7668,45 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 2 Zimmer — Dorfstrasse 15, 7405 Rothenbrunnen
+- **Locality:** Rothenbrunnen
+- **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
+- **Property type and characteristics:** apartment · 2 rooms · 60 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'350 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Properties for rent in Rothenbrunnen — RealAdvisor](https://realadvisor.ch/en/rent/7405-rothenbrunnen)
+
+---
+
+## 2.5 Zimmer — Dorfstrasse 15, 7405 Rothenbrunnen
+- **Locality:** Rothenbrunnen
+- **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
+- **Property type and characteristics:** apartment · 2.5 rooms · 71 m² · Building year: 1888
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'620 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Dorfstrasse 15, Rothenbrunnen — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/35434999)
+
+---
+
 ## 3.5 Zimmer — Wohnung mieten Dorfstrasse 15, 7405 Rothenbrunnen
 - **Locality:** Rothenbrunnen
 - **Property address:** Dorfstrasse 15, 7405 Rothenbrunnen
-- **Property type and characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.770079%2C9.426108)
+- **Property type and characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Marina Marugg — public contact role unverified
 - **Public contact details:** phone: +41 78 601 85 75: public_contact_role_unverified
@@ -6040,7 +7842,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Penthouse mieten Heinzenbergstrasse 22, 7421 Summaprada
 - **Locality:** Summaprada
 - **Property address:** Penthouse Heinzenbergstrasse 22, 7421 Summaprada
-- **Property type and characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.712788%2C9.431734)
+- **Property type and characteristics:** apartment · 4.5 rooms · 92 m² · Building year: 1949 · Building area: 213 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -6054,10 +7857,45 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 1.5 Zimmer — Aussergasse 5 (Bündte 5a), 7015 Tamins
+- **Locality:** Tamins
+- **Property address:** Aussergasse 5 (Bündte 5a), 7015 Tamins
+- **Property type and characteristics:** apartment · 1.5 rooms · 35 m² · Building year: 1920
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 950 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Aussergasse 5, Tamins — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36134837)
+
+---
+
+## 2.5 Zimmer — Bündte 5a, 7015 Tamins
+- **Locality:** Tamins
+- **Property address:** Bündte 5a, 7015 Tamins
+- **Property type and characteristics:** apartment · 2.5 rooms · 56 m² · Building year: 1920
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'300 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Neu sanierte 2.5 Zimmer Wohnung, Tamins — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36594066)
+
+---
+
 ## 3 Zimmer — Dachgeschosswohnung mieten Aussergasse 6, 7015 Tamins
 - **Locality:** Tamins
 - **Property address:** Aussergasse 6, 7015 Tamins
-- **Property type and characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.829544%2C9.406365)
+- **Property type and characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** City Tower GmbH — agency; UMS AG — agency
 - **Public contact details:** email: info@c-tower.ch: listing_agency; phone: +41 43 234 91 61: listing_agency; phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, у…; email: service@ums.ch: Публичный контакт агентства/управляющей компании, у…
@@ -6074,7 +7912,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3 Zimmer — Dachgeschosswohnung mieten Aussergasse 6, 7015 Tamins
 - **Locality:** Tamins
 - **Property address:** Dachgeschosswohnung mieten Aussergasse 6, 7015 Tamins
-- **Property type and characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.829544%2C9.406365)
+- **Property type and characteristics:** apartment · 3 rooms · 86 m² · Building year: 1900 · Building area: 269 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** UMS AG — agency
 - **Public contact details:** email: service@ums.ch: listing_agency; phone: +41 31 381 00 01: listing_agency
@@ -6085,6 +7924,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Tamins (7015)](https://realadvisor.ch/de/mieten/7015-tamins/wohnung); [Wohnung mieten in Tamins (7015)](https://www.ums.ch/ueber-uns/kontakt)
+
+---
+
+## 3 Zimmer — Reichenauerstrasse 32, 7015 Tamins
+- **Locality:** Tamins
+- **Property address:** Reichenauerstrasse 32, 7015 Tamins
+- **Property type and characteristics:** apartment · 3 rooms · 86 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'380 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Reichenauerstrasse 32, Tamins — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/35202572)
 
 ---
 
@@ -6102,6 +7958,125 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Tamins (7015)](https://realadvisor.ch/de/mieten/7015-tamins/wohnung); [Wohnung mieten in Tamins (7015)](https://www.ums.ch/ueber-uns/kontakt)
+
+---
+
+## 5.5 Zimmer — Im Winkel 5, 7015 Tamins
+- **Locality:** Tamins
+- **Property address:** Im Winkel 5, 7015 Tamins
+- **Property type and characteristics:** apartment · 5.5 rooms · 124 m² · Building year: 1900
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'600 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Im Winkel 5, Tamins — Homegate](https://www.homegate.ch/rent/4003298709)
+
+---
+
+## 6.5 Zimmer — Aligstrasse 2, 7015 Tamins
+- **Locality:** Tamins
+- **Property address:** Aligstrasse 2, 7015 Tamins
+- **Property type and characteristics:** apartment · 6.5 rooms · Dwelling floor: Dachwohnung
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'860 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Aligstrasse 2, Tamins — Immoscout24](https://www.immoscout24.ch/rent/4003346312)
+
+---
+
+## 1 Zimmer — Altdorfstrasse 6, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Altdorfstrasse 6, 7430 Thusis
+- **Property type and characteristics:** apartment · 1 rooms · 23 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Thusis — Comparis](https://en.comparis.ch/immobilien/marktplatz/thusis/wohnung/mieten)
+
+---
+
+## 1.5 Zimmer — Altdorfstrasse 49, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Altdorfstrasse 49, 7430 Thusis
+- **Property type and characteristics:** apartment · 1.5 rooms · 60 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 975 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Thusis — Comparis](https://en.comparis.ch/immobilien/marktplatz/thusis/wohnung/mieten)
+
+---
+
+## 2.5 Zimmer — Altdorfstrasse 13, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Altdorfstrasse 13, 7430 Thusis
+- **Property type and characteristics:** apartment · 2.5 rooms · 70 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'400 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Altdorfstrasse 13, Thusis — Comparis](https://www.comparis.ch/immobilien/marktplatz/details/show/38236004)
+
+---
+
+## 2.5 Zimmer — Äussere Bahnhofstrasse 3, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Äussere Bahnhofstrasse 3, 7430 Thusis
+- **Property type and characteristics:** apartment · 2.5 rooms · 51 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'270 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Thusis — Comparis](https://en.comparis.ch/immobilien/marktplatz/thusis/wohnung/mieten)
+
+---
+
+## 2.5 Zimmer — Compognaparkweg 1, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Compognaparkweg 1, 7430 Thusis
+- **Property type and characteristics:** apartment · 2.5 rooms · 59 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'370 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Thusis — Comparis](https://en.comparis.ch/immobilien/marktplatz/thusis/wohnung/mieten)
 
 ---
 
@@ -6156,6 +8131,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 4.5 Zimmer — Schulweg 7, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Schulweg 7, 7430 Thusis
+- **Property type and characteristics:** apartment · 4.5 rooms · 102 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'875 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Thusis — Comparis](https://en.comparis.ch/immobilien/marktplatz/thusis/wohnung/mieten)
+
+---
+
 ## 5.5 Zimmer — Compognaparkweg 1, 7430 Thusis
 - **Locality:** Thusis
 - **Property address:** Compognaparkweg 1, 7430 Thusis
@@ -6173,37 +8165,20 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
-## Ferienwohnung Löserweg
-- **Locality:** Thusis
-- **Property address:** Not recorded
-- **Property type and characteristics:** apartment
-- **Owner / landlord:** Not recorded
-- **Other parties:** Thusis — historical contact or party unverified; legal ownership unverified — historical contact or party unverified
-- **Public contact details:** Not recorded
-- **Price / rate:** Not recorded
-- **Rental history:** Not recorded
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T08:01:11.828Z
-- **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Thusis | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/thusis)
-
----
-
 ## Ferienwohnung Viamalablick
 - **Locality:** Thusis
 - **Property address:** Not recorded
 - **Property type and characteristics:** apartment
 - **Owner / landlord:** Not recorded
-- **Other parties:** Thusis — historical catalogue contact; legal ownership unverified
+- **Other parties:** Thusis — historical contact or party unverified; legal ownership unverified — historical contact or party unverified; Thusis — historical catalogue contact; legal ownership unverified
 - **Public contact details:** Not recorded
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T08:01:11.828Z
+- **Last checked:** 2026-12-04T13:54:41.411Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Thusis | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/thusis/)
+- **Sources:** [Ferienwohnungen in Thusis | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/thusis); [Ferienwohnungen in Thusis | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/thusis/)
 
 ---
 
@@ -6221,6 +8196,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T08:01:11.828Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Thusis | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/thusis)
+
+---
+
+## Mehrfamilienhaus — Schulweg 7/7A, Silserweg 4, 7430 Thusis
+- **Locality:** Thusis
+- **Property address:** Schulweg 7/7A, Silserweg 4, 7430 Thusis
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
 
 ---
 
@@ -6295,7 +8287,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis
 - **Locality:** Trimmis
 - **Property address:** Galbutz 13, 7203 Trimmis
-- **Property type and characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.897137%2C9.563506)
+- **Property type and characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Nadia Kocher — public contact role unverified
 - **Public contact details:** phone: +41 79 763 60 08: public_contact_role_unverified
@@ -6312,7 +8305,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis
 - **Locality:** Trimmis
 - **Property address:** Montalinstrass 31, 7203 Trimmis
-- **Property type and characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.897137%2C9.563506)
+- **Property type and characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -6329,7 +8323,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis
 - **Locality:** Trimmis
 - **Property address:** Montalinstrass 31, 7203 Trimmis
-- **Property type and characteristics:** apartment · 4.5 rooms · 100 m² · Building year: 1991 · Building area: 233 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.89637%2C9.558956)
+- **Property type and characteristics:** apartment · 4.5 rooms · 100 m² · Building year: 1991 · Building area: 233 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -6346,7 +8341,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Rüfiwisweg 4A, 7203 Trimmis
 - **Locality:** Trimmis
 - **Property address:** Rüfiwisweg 4a, 7203 Trimmis
-- **Property type and characteristics:** apartment · 4.5 rooms · 408 m² · Building area: 265 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.901493%2C9.559837)
+- **Property type and characteristics:** apartment · 4.5 rooms · 408 m² · Building area: 265 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Robert Heeb — public contact role unverified; BST International — public contact role unverified; Rubina GmbH / Urs Hofer — public contact role unverified
 - **Public contact details:** phone: +41 81 353 73 57: public_contact_role_unverified; phone: +41 81 353 73 58: public_contact_role_unverified; email: bst@sanitaerzellen.ch: public_contact_role_unverified; phone: +41 81 353 66 55: public_contact_role_unverified
@@ -6357,6 +8353,40 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T07:53:43.758Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung); [Heeb Robert (-Dickenmann)](https://www.local.ch/en/d/trimmis/7203/heeb-robert-dickenmann-nyDksTRhV1_MQ3sm_wWA0Q); [BST International](https://www.local.ch/fr/d/trimmis/7203/entreprise-de-construction/bst-international-EPlJ_WRNLlKxmCnBXVPZXw); [Rubina GmbH](https://www.allbiz.ch/fr/rubina-gmbh-081-353-66-55)
+
+---
+
+## Mehrfamilienhaus — Gartaweg 17/19/19A, 7203 Trimmis
+- **Locality:** Trimmis
+- **Property address:** Gartaweg 17/19/19A, 7203 Trimmis
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+
+---
+
+## Mehrfamilienhaus — Gartaweg 18, 7203 Trimmis
+- **Locality:** Trimmis
+- **Property address:** Gartaweg 18, 7203 Trimmis
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
 
 ---
 
@@ -6374,6 +8404,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
 - **Sources:** [Wohnung mieten in 7418 (Tumegl/Tomils) - Homegate](https://www.homegate.ch/mieten/wohnung/plz-7418/trefferliste); [Studio/Loft in Trin Dorf](https://www.homegate.ch/mieten/4003647635)
+
+---
+
+## 2.5 Zimmer — Visut 33, 7014 Trin
+- **Locality:** Trin
+- **Property address:** Visut 33, 7014 Trin
+- **Property type and characteristics:** apartment · 2.5 rooms · 50 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'690 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:40:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Wohnung mieten Trin — Comparis](https://www.comparis.ch/immobilien/marktplatz/trin/wohnung/mieten)
 
 ---
 
@@ -6476,6 +8523,40 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T07:53:35.218Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Trin | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/trin)
+
+---
+
+## 4.5 Zimmer — Via Ruegna 6, 7016 Trin Mulin
+- **Locality:** Trin Mulin
+- **Property address:** Via Ruegna 6, 7016 Trin Mulin
+- **Property type and characteristics:** apartment · 4.5 rooms · 120 m² · Dwelling floor: Dachwohnung
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'030 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Charmante Dachwohnung an Toplage, Trin Mulin — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/35566210)
+
+---
+
+## 6.5 Zimmer — Via dil Mulin 11, 7016 Trin Mulin
+- **Locality:** Trin Mulin
+- **Property address:** Via dil Mulin 11, 7016 Trin Mulin
+- **Property type and characteristics:** apartment · 6.5 rooms · 180 m² · Dwelling register status: Maisonette / Duplex
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'780 CHF / month (unverified; requires confirmation)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T13:57:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Rent duplex Trin Mulin — Dreamo](https://www.dreamo.ch/en/o/rent-apartment-trin-mulin-5871261)
 
 ---
 
@@ -7261,10 +9342,28 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ---
 
+## 3.5 Zimmer — Cosenzstrasse 18, 7204 Untervaz
+- **Locality:** Untervaz
+- **Property address:** Cosenzstrasse 18, 7204 Untervaz
+- **Property type and characteristics:** apartment · 3.5 rooms · 78 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'860 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Untervaz — Comparis](https://en.comparis.ch/immobilien/marktplatz/untervaz/wohnung/mieten)
+
+---
+
 ## 3.5 Zimmer — Wohnung Hintergasse 3, 7204 Untervaz
 - **Locality:** Untervaz
 - **Property address:** Hintergasse 3, 7204 Untervaz
-- **Property type and characteristics:** apartment · 3.5 rooms · 198 m² · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.928107%2C9.534391)
+- **Property type and characteristics:** apartment · 3.5 rooms · 198 m² · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Milena Zingg — public contact role unverified
 - **Public contact details:** phone: +41 75 412 04 41: public_contact_role_unverified
@@ -7298,7 +9397,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung Cosenzstrasse 2, 7204 Untervaz
 - **Locality:** Untervaz
 - **Property address:** Cosenzstrasse 2, 7204 Untervaz
-- **Property type and characteristics:** apartment · 4.5 rooms · 207 m² · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.925662%2C9.538009)
+- **Property type and characteristics:** apartment · 4.5 rooms · 207 m² · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -7315,7 +9415,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung mieten Cosenzstrasse 2, 7204 Untervaz
 - **Locality:** Untervaz
 - **Property address:** Cosenzstrasse 2, 7204 Untervaz
-- **Property type and characteristics:** apartment · 4.5 rooms · 197 m² · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.925662%2C9.538009)
+- **Property type and characteristics:** apartment · 4.5 rooms · 197 m² · Building year: 1986 · Building area: 197 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -7332,7 +9433,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer · 104 m² — Wohnung mieten Quadergasse 26, 7204 Untervaz
 - **Locality:** Untervaz
 - **Property address:** Hintergasse 3, 7204 Untervaz
-- **Property type and characteristics:** apartment · 3.5 rooms · 104 m² · LV95 entrance coordinates: 2759590.788, 1199577.045
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.928107%2C9.534391)
+- **Property type and characteristics:** apartment · 3.5 rooms · 104 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency
 - **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency
@@ -7349,7 +9451,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer · 104 m² — Wohnung mieten Quadergasse 26, 7204 Untervaz
 - **Locality:** Untervaz
 - **Property address:** Quadergasse 26, 7204 Untervaz
-- **Property type and characteristics:** apartment · 4.5 rooms · 104 m² · Building year: 2020 · Building area: 320 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.927855%2C9.539375)
+- **Property type and characteristics:** apartment · 4.5 rooms · 104 m² · Building year: 2020 · Building area: 320 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Conrad + Magnin AG — agency
 - **Public contact details:** email: info@cmimmo.ch: listing_agency; phone: +41 81 533 05 05: listing_agency
@@ -7366,7 +9469,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 5.5 Zimmer · 110 m² — Wohnung Hintergasse 27, 7204 Untervaz
 - **Locality:** Untervaz
 - **Property address:** Hintergasse 27, 7204 Untervaz
-- **Property type and characteristics:** apartment · 5.5 rooms · 110 m² · Building year: 1900 · Building area: 84 m² (not dwelling area) · Building floors: 3 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.926906%2C9.532659)
+- **Property type and characteristics:** apartment · 5.5 rooms · 110 m² · Building year: 1900 · Building area: 84 m² (not dwelling area) · Building floors: 3 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -7377,6 +9481,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T11:44:03.340Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung)
+
+---
+
+## 7.5 Zimmer — Claraweg 10, 7204 Untervaz
+- **Locality:** Untervaz
+- **Property address:** Claraweg 10, 7204 Untervaz
+- **Property type and characteristics:** apartment · 7.5 rooms · 166 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 2'650 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Apartment to rent Untervaz — Comparis](https://en.comparis.ch/immobilien/marktplatz/untervaz/wohnung/mieten)
 
 ---
 
@@ -7411,6 +9532,23 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T07:55:45.178Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Ferienwohnungen in Untervaz | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/untervaz); [Maiensäss Chlara](https://chalet.myswitzerland.com/ferienwohnung/untervaz/maiensaess-chlara-533d7005869e4db09d0a1113f866a592/)
+
+---
+
+## 1.5 Zimmer — Voa Selva 1, 7077 Valbella
+- **Locality:** Valbella
+- **Property address:** Voa Selva 1, 7077 Valbella
+- **Property type and characteristics:** apartment · 1.5 rooms
+- **Owner / landlord:** Not recorded
+- **Other parties:** Not recorded
+- **Public contact details:** Not recorded
+- **Price / rate:** 1'250 CHF / month (unverified; требует подтверждение)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:39:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [Vaz/Obervaz - Property for rent — Homegate](https://www.homegate.ch/rent/real-estate/city-vaz-obervaz/matching-list)
 
 ---
 
@@ -7910,7 +10048,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2 Zimmer — Wohnung Kantonsstrasse 31, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 31, 7205 Zizers
-- **Property type and characteristics:** apartment · 2 rooms · 260 m² · Building area: 324 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung · +1 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.93727%2C9.566351)
+- **Property type and characteristics:** apartment · 2 rooms · 260 m² · Building area: 324 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -7978,7 +10117,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 21, 7205 Zizers
-- **Property type and characteristics:** apartment · 2.5 rooms · 63 m² · Building area: 210 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.938341%2C9.56689)
+- **Property type and characteristics:** apartment · 2.5 rooms · 63 m² · Building area: 210 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -7995,7 +10135,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Wohnung Kantonsstrasse 38, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 38, 7205 Zizers
-- **Property type and characteristics:** apartment · 2.5 rooms · 49 m² · Building area: 203 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.937787%2C9.566307)
+- **Property type and characteristics:** apartment · 2.5 rooms · 49 m² · Building area: 203 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -8012,7 +10153,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Wohnung mieten Vialstrasse 15, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Vialstrasse 15, 7205 Zizers
-- **Property type and characteristics:** apartment · 2.5 rooms · 36 m² · LV95 entrance coordinates: 2761964.238, 1200363.516
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.934604%2C9.565824)
+- **Property type and characteristics:** apartment · 2.5 rooms · 36 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Gricon Treuhand & Immobilien AG — property manager; RE/MAX Immobilien in Zizers — agency
 - **Public contact details:** phone: +41 81 300 07 50: property_manager; email: verwaltung@gricon.ch: property_manager; phone: +41 78 617 76 62: agency; phone: +41 81 300 07 54: agency; email: zizers@remax.ch: listing_agency
@@ -8063,7 +10205,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Bildgasse 2, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Bildgasse 2, 7205 Zizers
-- **Property type and characteristics:** apartment · 3.5 rooms · 347 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.940946%2C9.56855)
+- **Property type and characteristics:** apartment · 3.5 rooms · 347 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Auwiesen Immobilien AG — agency
 - **Public contact details:** email: info@auwiesen.ch: listing_agency; phone: +41 52 260 33 00: listing_agency
@@ -8080,7 +10223,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 21, 7205 Zizers
-- **Property type and characteristics:** apartment · 3.5 rooms · 84.5 m² · Building area: 210 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.938341%2C9.56689)
+- **Property type and characteristics:** apartment · 3.5 rooms · 84.5 m² · Building area: 210 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -8097,7 +10241,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Wohnung mieten Bildgasse 2, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Bildgasse 2, 7205 Zizers
-- **Property type and characteristics:** apartment · 3.5 rooms · 63 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.940946%2C9.56855)
+- **Property type and characteristics:** apartment · 3.5 rooms · 63 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Auwiesen Immobilien AG — agency
 - **Public contact details:** phone: +41 52 260 33 67: agency; phone: +41 52 260 33 75: agency
@@ -8165,7 +10310,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Wohnung Kantonsstrasse 21, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Kantonsstrasse 21, 7205 Zizers
-- **Property type and characteristics:** apartment · 4.5 rooms · 121.5 m² · Building area: 210 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.938341%2C9.56689)
+- **Property type and characteristics:** apartment · 4.5 rooms · 121.5 m² · Building area: 210 m² (not dwelling area) · Building floors: 4 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennut… · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
 - **Public contact details:** Not recorded
@@ -8182,7 +10328,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 5.5 Zimmer — Wohnung mieten Plätzlistrasse 12, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Vialstrasse 15, 7205 Zizers
-- **Property type and characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +2 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.934604%2C9.565824)
+- **Property type and characteristics:** apartment · 1.5 rooms · 25 m² · Building area: 204 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · +1 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** RE/MAX Immobilien in Zizers — agency; UMS AG — agency; Auwiesen Immobilien AG — agency
 - **Public contact details:** email: zizers@remax.ch: listing_agency; phone: +41 81 300 07 54: listing_agency; phone: +41 31 381 00 01: Публичный контакт агентства/управляющей компании, у…; email: service@ums.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 52 260 33 00: Публичный контакт агентства/управляющей компании, у…; email: info@auwiesen.ch: Публичный контакт агентства/управляющей компании, у…
@@ -8199,7 +10346,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 5.5 Zimmer — Wohnung mieten Plätzlistrasse 12, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Plätzlistrasse 12, 7205 Zizers
-- **Property type and characteristics:** apartment · 5.5 rooms · 121 m² · Building year: 2026 · Building area: 414 m² (not dwelling area) · Building floors: 4 · +3 more (retained in source record)
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.932924%2C9.560265)
+- **Property type and characteristics:** apartment · 5.5 rooms · 121 m² · Building year: 2026 · Building area: 414 m² (not dwelling area) · Building floors: 4 · +2 more (retained in source record)
 - **Owner / landlord:** Not recorded
 - **Other parties:** UMS AG — agency
 - **Public contact details:** email: service@ums.ch: listing_agency; phone: +41 31 381 00 01: listing_agency
@@ -8210,3 +10358,54 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
 - **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [Wohnung mieten in Zizers (7205) - 11 Angebote](https://www.ums.ch/ueber-uns/kontakt)
+
+---
+
+## Mehrfamilienhaus — Rangsstrasse 29-43, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Rangsstrasse 29-43, 7205 Zizers
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Privera AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Rosgartenstrasse 29, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Rosgartenstrasse 29, 7205 Zizers
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Conrad + Magnin AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
+
+---
+
+## Mehrfamilienhaus — Rosgartenstrasse 33, 7205 Zizers
+- **Locality:** Zizers
+- **Property address:** Rosgartenstrasse 33, 7205 Zizers
+- **Property type and characteristics:** house
+- **Owner / landlord:** Not recorded
+- **Other parties:** Conrad + Magnin AG — property manager
+- **Public contact details:** Not recorded
+- **Price / rate:** Not recorded
+- **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review
+- **Last checked:** 2026-12-04T08:44:00Z
+- **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
+- **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)

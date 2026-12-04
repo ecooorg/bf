@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T08:45:56.323Z",
+  "generatedAt": "2026-12-04T14:35:11.372Z",
   "localities": 45,
-  "stagedPropertyRecords": 40,
+  "stagedPropertyRecords": 427,
   "legacyCardsRead": 28,
   "legacyResidentialRecordsImported": 20,
   "backupArchiveCardsRead": 401,
@@ -28,11 +28,9 @@
       "reason": "unit_type_unidentified_preserved_in_original_backup"
     }
   ],
-  "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 483,
-  "excludedAggregateCatalogueRecords": 1,
+  "canonicalResidentialUnits": 606,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
-  "deduplication": "true listing URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; if room/area values are missing, address merges require an explicit unit reference",
-  "contactPolicy": "union of unique public contacts, preserving role, source and review status"
+  "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
+  "contactPolicy": "union unique public contacts with source, role, directness and review provenance"
 }
