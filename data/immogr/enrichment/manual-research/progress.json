@@ -1873,10 +1873,11 @@
       "address": "Ausserdorf 1, Fläsch",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact immomax listing verifies furnished 1.5-room attic apartment, CHF 1,243 gross (1,143 + 100), availability by arrangement; lift and parking, optional outdoor parking CHF 52.",
+      "outcome": "Exact RealAdvisor detail confirms 1.5-room furnished attic at Ausserdorf 1, CHF 1,243 displayed, Tamara Hagenbuch/Hagenbuch Immobilien. Date 01.01.1970 is invalid; immomax mirror says by arrangement. Cost total inconsistent.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1899,10 +1900,11 @@
       "address": "Unterdorf 12a, Fläsch",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "RealAdvisor index lists a 2.5-room/56.8 m² unit at CHF 1,550 under BHP/newhome; detail page not independently opened, so index-only evidence retained and no further fields promoted.",
+      "outcome": "Exact RealAdvisor detail confirms Unterdorf 12a, 2.5 rooms/56.8 m², ground floor, CHF 1,550 displayed, new-build 2027, BHP; advertised 01.07.2027. Additional-cost total inconsistent.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1925,10 +1927,11 @@
       "address": "Unterdorf 12a, Fläsch",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Erstbezug project detail verifies 3.5 rooms, 73 m², CHF 1,880 gross (1,700 + 180), ground floor, new-build 2027 and 1 July 2027 start; existing 73.6 m² preserved due source discrepancy.",
+      "outcome": "Exact RealAdvisor detail confirms Unterdorf 12a, 3.5 rooms/73.6 m², ground floor, CHF 1,880 displayed, new-build 2027, BHP. RealAdvisor by-arrangement vs Erstbezug 01.07.2027; cost total inconsistent.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1977,10 +1980,11 @@
       "address": "Unterdorf 12a, Fläsch",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact RealAdvisor/project pages verify 6.5 rooms/149 m², CHF 3,450 gross (3,200 + 250), new-build 2027 and BHP agency; project availability 1 July 2027 vs RealAdvisor by-arrangement retained.",
+      "outcome": "Exact RealAdvisor detail confirms Unterdorf 12a, 6.5 rooms/149 m², CHF 3,450 displayed, new-build 2027, BHP. RealAdvisor by-arrangement vs project 01.07.2027; its ninth-floor label conflicts with four-floor building metadata.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -2233,5 +2237,5 @@
     }
   ],
   "note": "Manual external research batches 1-10, 11-30, 31-80, 81-130, and 131-180 completed and documented. Exact listing facts are promoted only where property-specific pages corroborate identity; category-index-only and ambiguous candidates remain explicitly unresolved.",
-  "lastUpdatedAt": "2026-12-04T22:30:00+01:00"
+  "lastUpdatedAt": "2026-12-04T22:42:00+01:00"
 }
