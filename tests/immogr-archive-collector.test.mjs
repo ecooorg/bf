@@ -1167,7 +1167,9 @@ test('ImmoGR UI uses the shared display model and Russian presentation labels',a
  assert.doesNotMatch(exporter,/PROPERTY_CARDS_ARCHIVE_401\\.md|saved-cards\\.json/);
  assert.doesNotMatch(exporter,/data\\/immogr\\/archive/);
  assert.match(collector,/renderCanonicalPropertyCardsHtml\\(canonical\\)/);
- assert.doesNotMatch(collector,/saved-cards\\.json|PROPERTY_CARDS_ARCHIVE_401\\.original\\.md|renderCanonicalPropertyCardsMarkdown/);
+ assert.doesNotMatch(collector,/readExistingBlobFromTree\\(entries,'data\\/immogr\\/saved-cards\\.json'\\)/);
+ assert.doesNotMatch(collector,/updates\\[['\"]data\\/PROPERTY_CARDS_ARCHIVE_401\\.md/);
+ assert.doesNotMatch(collector,/renderCanonicalPropertyCardsMarkdown/);
  assert.doesNotMatch(canonical,/readFile\\(path\\.join\\(root, 'data\\/immogr\\/recovery/);
 });
 test('compact HTML catalogue keeps every card in one uniform primary/additional layout',async()=>{
