@@ -660,11 +660,12 @@ async function fetchOfficialTourismCatalogueSeed(locality:any,knownUrls:Set<stri
   // The archive worker immediately fetches these direct catalogue URLs and retains only
   // entries with explicit locality/property evidence.
   const leads:Lead[]=[];const seen=new Set(knownUrls);
+  const localityLabel=locality.id==='says'?'Says, GR':locality.canonicalName;
   const portalUrl='https://chalet.myswitzerland.com/ferienwohnung/'+locality.id+'/';
   if(!seen.has(portalUrl)){
     leads.push({recordId:stableArchiveId(locality.id+'|'+portalUrl),locality:locality.id,family:'rental_portals',
-      title:'Ferienwohnungen in '+locality.canonicalName+' | Schweiz Tourismus',url:portalUrl,
-      period:'Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.',
+      title:'Ferienwohnungen in '+localityLabel+' | Schweiz Tourismus',url:portalUrl,
+      period:'Current Switzerland Tourism holiday-rental catalogue for '+localityLabel+'; listing entries are checked against locality evidence.',
       discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',
       discoveredFrom:'deterministic_switzerland_tourism_locality_catalogue',sourceType:'current_tourism_catalogue_seed'} as Lead);
     seen.add(portalUrl);
