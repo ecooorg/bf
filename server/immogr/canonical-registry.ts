@@ -102,7 +102,7 @@ function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty
     'backup-b4bc1950e34472ccd7','backup-49a062dc4f35686782','rental-32d9be308680234615',
     'backup-3787c41fa250995299','backup-99a0699ea9c3961821','backup-9bc98b3e95598330e4',
     'backup-3aeb7ae4ce9c031768','backup-f98f9c4e5a85ce638b',
-    'backup-922241355c206f00cf','backup-926dc298a2312546d0','backup-24e3da6c7cfdd500d5'
+    'backup-922241355c206f00cf','backup-926dc298a2312546d0','backup-24e3da6c7cfdd500d5',\n    'backup-08c03a29053d992583','backup-b6281dc10b4b6c1b6a'
   ]);
   const rawAddress = String(p.address || '').trim();
   if (/^CHF\s*\d/i.test(rawAddress)) {
