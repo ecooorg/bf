@@ -83,7 +83,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
    <summary>Дополнительно</summary>
    <div style={{paddingTop:8}}>
     {([model.propertyType,...model.characteristics].filter(Boolean).length>0)&&<p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics].filter(Boolean).join(' · ')}</p>}
-    {model.ownerOrLandlord.length>0&&<p style={rowStyle}><strong>Подтверждённый владелец / арендодатель:</strong> {model.ownerOrLandlord.join('; ')}</p>}
+    {model.ownerOrLandlord.length>0&&<p style={rowStyle}><strong>Владелец / арендодатель:</strong> {model.ownerOrLandlord.join('; ')}</p>}
     {model.ownerPostalAddresses.length>0&&<p style={rowStyle}><strong>Почтовый адрес владельца:</strong> {model.ownerPostalAddresses.map(item=>item.name+': '+item.address).join('; ')}</p>}
     {model.otherParties.length>0&&<p style={rowStyle}><strong>Другие лица и организации:</strong> {model.otherParties.map(item=>[item.name,item.role,item.postalAddress].filter(Boolean).join(' — ')).join('; ')}</p>}
     {model.rentalHistory.length>0&&<p style={rowStyle}><strong>История аренды:</strong> {model.rentalHistory.join('; ')}</p>}
@@ -92,6 +92,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
     <p style={rowStyle}><strong>Последняя проверка:</strong> {model.lastChecked||'Не указана'}</p>
     {sources.length>0&&<div style={rowStyle}><strong>Источники:</strong><ul style={{margin:'4px 0',paddingLeft:20}}>{sources.map(source=><li key={source.url} style={{margin:'4px 0'}}><a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}} >{source.title}</a></li>)}</ul></div>}
     {card.supportingDocuments?.length ? <details data-testid="immogr-manual-supporting-documents"><summary>Документы ({card.supportingDocuments.length})</summary>{card.supportingDocuments.map(doc=><p key={doc.id} style={rowStyle}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(doc.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></p>)}</details> : null}
+    {card.supportingDocuments?.length ? <details data-testid="immogr-manual-supporting-documents"><summary>Документы ({card.supportingDocuments.length})</summary>{card.supportingDocuments.map(doc=><p key={doc.id}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(doc.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></p>)}</details> : null}
     {Boolean(card.aliases?.length)&&<p style={rowStyle}><strong>Другие названия объекта:</strong> {card.aliases.join('; ')}</p>}
     {card.contacts.length>0&&<div style={rowStyle}><strong>Роли и происхождение контактов:</strong> {card.contacts.map((item,index)=><p key={item.type+item.value+index}>{[item.type,item.value,item.role,item.directness].filter(Boolean).join(' — ')} {[...(item.sources||[]),...(item.source?[item.source]:[])].map((source,sourceIndex)=>source.url?<a key={source.url+sourceIndex} href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}> · {source.title||'Источник'}</a>:null)}</p>)}</div>}
     {Boolean(card.reviewFlags?.length)&&<p style={rowStyle}><strong>Флаги проверки:</strong> {card.reviewFlags.join('; ')}</p>}
