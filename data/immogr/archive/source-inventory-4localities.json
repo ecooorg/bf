@@ -17711,11 +17711,16 @@
       "title": "Immobilien mieten in Jenins - Homegate",
       "url": "https://www.homegate.ch/mieten/immobilien/ort-jenins/trefferliste",
       "period": "Current rental/accommodation listing result for jenins; verify the exact unit from captured page text.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "https://html.duckduckgo.com/html/?q=Jenins%20Graub%C3%BCnden%20Wohnung%20mieten%20Ferienwohnung%20Unterkunft",
-      "sourceType": "public_property_portal_search_result"
+      "sourceType": "public_property_portal_search_result",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T07:34:35.491Z",
+      "lastError": "SOURCE_HTTP_403",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_403",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-aa9f9ba9b6d5b29f",
@@ -17756,8 +17761,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domleschg",
-  "lastCollectionAt": "2026-12-04T07:01:49.532Z",
+  "collectionCursorLocality": "jenins",
+  "lastCollectionAt": "2026-12-04T07:34:35.491Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

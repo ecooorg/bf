@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:34:30.403Z",
-  "totalManualReview": 119,
+  "generatedAt": "2026-12-04T07:34:35.491Z",
+  "totalManualReview": 120,
   "manualDownloadCandidates": 1,
-  "manualAccessCheckCandidates": 44,
-  "manualActionRequiredCandidates": 27,
+  "manualAccessCheckCandidates": 45,
+  "manualActionRequiredCandidates": 28,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -784,6 +784,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "jenins",
+      "title": "Immobilien mieten in Jenins - Homegate",
+      "url": "https://www.homegate.ch/mieten/immobilien/ort-jenins/trefferliste",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_403",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T07:34:35.491Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": true,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
