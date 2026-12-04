@@ -21747,13 +21747,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T18:58:44.104Z",
+      "lastProbedAt": "2026-12-04T19:38:15.072Z",
       "leadsAdded": 35,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -21764,16 +21764,20 @@
           "error:The operation was aborted due to timeout"
         ],
         [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T18:58:44.104Z"
+      "lastWaybackProbedAt": "2026-12-04T19:38:15.072Z"
     },
     {
       "locality": "st-peter",
@@ -21787,29 +21791,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T18:58:44.104Z",
+      "lastProbedAt": "2026-12-04T19:38:15.072Z",
       "leadsAdded": 57,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "no_candidates",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "leads_added",
+        "swisscollections": "error:The operation was aborted due to timeout",
+        "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "provider_error",
       "lastErrorProviders": [
+        [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "Ils0LjUzNjczNjUsIDExOTkxNDU2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMzEyMjI5Mzg5NSddIg==",
       "openAlexPages": 1,
-      "lastWaybackProbedAt": "2026-12-04T18:58:44.104Z"
+      "lastWaybackProbedAt": "2026-12-04T19:38:15.072Z"
     },
     {
       "locality": "summaprada",
@@ -21823,29 +21831,37 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T18:58:44.104Z",
+      "lastProbedAt": "2026-12-04T19:38:15.072Z",
       "leadsAdded": 13,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "no_candidates",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T18:58:44.104Z"
+      "lastWaybackProbedAt": "2026-12-04T19:38:15.072Z"
     },
     {
       "locality": "thusis",
@@ -21859,13 +21875,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T18:58:44.104Z",
+      "lastProbedAt": "2026-12-04T19:38:15.072Z",
       "leadsAdded": 35,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "error:fetch failed",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -21873,6 +21889,10 @@
       "lastErrorProviders": [
         [
           "wayback",
+          "error:fetch failed"
+        ],
+        [
+          "swisscollections",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -21880,12 +21900,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T18:58:44.104Z"
+      "lastWaybackProbedAt": "2026-12-04T19:38:15.072Z"
     },
     {
       "locality": "valbella",
@@ -21899,13 +21919,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T18:58:44.104Z",
+      "lastProbedAt": "2026-12-04T19:38:15.072Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -21916,20 +21936,24 @@
           "error:The operation was aborted due to timeout"
         ],
         [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T18:58:44.104Z"
+      "lastWaybackProbedAt": "2026-12-04T19:38:15.072Z"
     }
   ],
-  "discoveryCursorLocality": "scharans",
-  "lastDiscoveryAt": "2026-12-04T19:30:34.198Z",
+  "discoveryCursorLocality": "valbella",
+  "lastDiscoveryAt": "2026-12-04T19:38:15.072Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
