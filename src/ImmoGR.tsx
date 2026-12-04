@@ -57,9 +57,8 @@ const LOCALITIES = [
  ['valbella','Valbella'],
  ['zizers','Zizers']
 ] as const;
-const red = '#cc0000';
 const rowStyle = { margin: '5px 0', lineHeight: 1.5, fontSize: 14, overflowWrap: 'anywhere' as const } as const;
-function Missing({children}:{children:string}) { return <span style={{color:red}}>{children}</span>; }
+function Missing({children}:{children:string}) { return <span>{children}</span>; }
 function PropertyCard({card}:{card:ArchiveCard}) {
  const model=toPropertyDisplayModel(card);
  const contacts=model.contacts;
