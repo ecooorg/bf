@@ -142,7 +142,7 @@ export function googleMapsUrlFromSwissGrid(reference: unknown): string | null {
 
 
 function normalizedUrlMatchText(value: unknown): string {
-  return String(value || '').normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '')
+  return String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
@@ -151,14 +151,14 @@ function isPropertyDetailUrl(value: unknown): boolean {
   try {
     const url = new URL(String(value || ''));
     if (!/^https?:$/.test(url.protocol)) return false;
-    const host = url.hostname.toLowerCase().replace(/^www\\./, '');
-    const path = url.pathname.toLowerCase().replace(/\\/+$/, '');
-    if (!path || /(?:search|suche|marktplatz|mieten|rentals?$|wohnungen?$|apartments?$|kontakt|contact|impressum|about|agency|agentur|tel|directory|category|kategorie)(?:\\/|$)/i.test(path)) return false;
-    if (/^(?:google\\.|maps\\.|local\\.ch|search\\.ch)$/.test(host)) return false;
+    const host = url.hostname.toLowerCase().replace(/^www\./, '');
+    const path = url.pathname.toLowerCase().replace(/\/+$/, '');
+    if (!path || /(?:search|suche|marktplatz|mieten|rentals?$|wohnungen?$|apartments?$|kontakt|contact|impressum|about|agency|agentur|tel|directory|category|kategorie)(?:\/|$)/i.test(path)) return false;
+    if (/^(?:google\.|maps\.|local\.ch|search\.ch)$/.test(host)) return false;
     const segments = path.split('/').filter(Boolean);
     const last = segments.at(-1) || '';
-    const hasStableObjectId = /(?:^|[-_])[a-f0-9]{12,}$/i.test(last) || /^\\d{6,}$/.test(last);
-    const knownDetailRoute = /\\/(?:rent|buy|rooms|holiday-rentals|ferienwohnung|immobilien)\\//i.test(path) && last.length >= 12;
+    const hasStableObjectId = /(?:^|[-_])[a-f0-9]{12,}$/i.test(last) || /^\d{6,}$/.test(last);
+    const knownDetailRoute = /\/(?:rent|buy|rooms|holiday-rentals|ferienwohnung|immobilien)\//i.test(path) && last.length >= 12;
     return hasStableObjectId || knownDetailRoute;
   } catch { return false; }
 }
@@ -172,7 +172,7 @@ function directPropertyPage(card: PropertyCardInput): { url: string; title: stri
     const matched = identityTokens.some(token => evidenceText.includes(token));
     return matched && item.url ? { url: String(item.url), title: clean(item.title) || clean(item.entry) || 'Страница объекта' } : null;
   }).filter((item): item is { url: string; title: string } => Boolean(item));
-  const unique = [...new Map(candidates.map(item => [item.url.replace(/\\/$/, ''), { ...item, url: item.url.replace(/\\/$/, '') }])).values()];
+  const unique = [...new Map(candidates.map(item => [item.url.replace(/\/$/, ''), { ...item, url: item.url.replace(/\/$/, '') }])).values()];
   return unique.length === 1 ? unique[0] : null;
 }
 
