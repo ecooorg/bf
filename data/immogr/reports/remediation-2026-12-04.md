@@ -24,6 +24,18 @@ The audit report's main corruption findings were confirmed in the persisted cano
 - Retired `data/PROPERTY_CARDS_ARCHIVE_401.md`, `data/immogr-properties-607.html` and `data/immogr/saved-cards.json`.
 - Render PostgreSQL ImmoGR card tables were empty at inspection; no production data was migrated or deleted there.
 
+## Additional full-registry audit
+
+The uploaded report covers only the available catalogue excerpt from Araschgen to Laax. A separate pass over the complete canonical registry found additional structural defects outside that excerpt:
+
+- Excluded 63 whole multi-unit building-level candidates that do not identify a specific rental dwelling. Their source records remain in the exclusion ledger.
+- Excluded 164 title-only records with no postal address, room count, rent/price or dwelling area. This includes under-specified accommodation names; they remain available for manual review, not as live cards.
+- Normalized review metadata from `требует подтверждение` to `требует подтверждения`. The schema has one consistent `reviewStatusRaw` key; no alternate misspelled key was found.
+- Removed GWR default year `1900` from the verified building-year field for Domat/Ems/Tircal 1, preserving the source evidence and adding an explicit review flag.
+- Added review flags for Domat/Ems/Via Concordia 2 and Via Padrusa 7 because the GWR single-dwelling building class conflicts with the apartment-style listing description. The records were not silently merged or reclassified.
+
+Final counts after this pass: **365 canonical residential cards**, **246 unique exclusion-audit records**, and **365 cards in the compact HTML across all 45 locality sections**.
+
 ## Remaining review cases
 
 - Domat/Ems Via Nitscholas and Felsberg's addressless one-room candidates remain separate because a full address/unit identity is missing.

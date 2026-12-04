@@ -9,3 +9,8 @@ After every extraction/enrichment cycle, rebuild and persist `properties.jsonl`,
 Do not hand-edit generated files in routine work. Correct source evidence or canonicalization rules, run the registry builder, inspect the manifest and audit exclusions, regenerate the compact HTML, and commit the resulting canonical registry plus its one derived view.
 
 All canonical rows share the field set declared in `manifest.json`. Missing arrays are `[]`; missing scalar/object values are `null`. GWR building area and price per square metre per year must never be represented as dwelling area. Contacts from phonebooks, business directories, parking facilities, municipal footers or locality-wide catalogue pages are not property contacts without a property-specific relationship.
+
+
+## Additional exclusion rules
+
+The runtime registry excludes 63 multi-unit building-level candidates without a specific rental unit and 164 title-only candidates missing all of postal address, room count, rent/price and dwelling area. These 227 records are preserved in `excluded-properties.jsonl`. The Russian review metadata is normalized to `требует подтверждения`; the single canonical field name is `reviewStatusRaw`. GWR year 1900 on Tircal 1 is not treated as a verified construction year.
