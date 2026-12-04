@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-04T20:33:12.199Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-57c39a581956904c",
+      "localityId": "untervaz",
+      "name": "Wayback snapshot candidate for Untervaz: /de/toolbar/suchen/welcome.php",
+      "canonicalUrl": "https://web.archive.org/web/20090530213641id_/http://www.untervaz.ch:80/de/toolbar/suchen/welcome.php?sl_q=&all_words=&any_word=&sl_l=2&sl_s=1&sl_ls=0&sl_ll=10&doc_restriction=&page_restriction=icms_page&newsarchiv=&searchstyle=&help=1&dz=1243503824",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T20:33:16.833Z",
+      "lastCheckedAt": "2026-12-04T20:33:16.833Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
