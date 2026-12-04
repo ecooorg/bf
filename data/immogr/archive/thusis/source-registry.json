@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-04T13:54:41.411Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b79e6e9fec1ca115",
+      "localityId": "thusis",
+      "name": "Wayback snapshot candidate for Thusis: /archive/",
+      "canonicalUrl": "https://web.archive.org/web/20150204075116id_/http://www.thusis.ch:80/archive/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T13:54:46.000Z",
+      "lastCheckedAt": "2026-12-04T13:54:46.000Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

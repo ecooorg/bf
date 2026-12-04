@@ -17688,11 +17688,17 @@
       "title": "Wayback snapshot candidate for Thusis: /archive/",
       "url": "https://web.archive.org/web/20150204075116id_/http://www.thusis.ch:80/archive/",
       "period": "Wayback CDX capture 2015",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.thusis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-b79e6e9fec1ca115",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T13:54:46.000Z",
+      "finalUrl": "https://web.archive.org/web/20150204075116id_/http://www.thusis.ch:80/archive/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T13:54:46.000Z"
     },
     {
       "recordId": "src-a087187260b1a9cb",
@@ -18179,7 +18185,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "thusis",
-  "lastCollectionAt": "2026-12-04T13:54:41.411Z",
+  "lastCollectionAt": "2026-12-04T13:54:46.000Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
