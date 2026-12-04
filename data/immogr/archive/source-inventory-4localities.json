@@ -17449,10 +17449,15 @@
       "title": "Bike freundlich",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_bike=true&noidx=1",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Trin | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trin/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trin/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T14:13:52.390Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-4a1cf1531658857f",
@@ -18358,7 +18363,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-04T14:13:27.333Z",
+  "lastCollectionAt": "2026-12-04T14:13:52.390Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
