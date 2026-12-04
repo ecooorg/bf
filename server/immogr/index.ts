@@ -1,5 +1,5 @@
 import { invalidateLocalityArchiveCache, readLocalityArchiveStatus, searchAllLocalitiesArchive, searchLocalityArchive } from './locality-archive.ts';
-import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle, runArchiveSearchCycle } from './archive-collector.ts';
+import { runArchiveCollectionCycle, runArchivePropertyProcessingCycle, runArchiveSearchCycle, runArchiveScheduledCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
 import { timingSafeEqual } from 'node:crypto';
@@ -35,36 +35,9 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     batchAutoStartTimer.unref?.();
   }
 
-  // Keep the local property-card processor independent from the five-minute source collector.
-  if (process.env.NODE_ENV === 'production' && process.env.IMMOGR_GITHUB_TOKEN) {
-    let propertyProcessorInFlight = false;
-    let propertyRetryTimer: ReturnType<typeof setTimeout> | null = null;
-    const processArchivedProperties = async () => {
-      if (propertyProcessorInFlight) return;
-      propertyProcessorInFlight = true;
-      try {
-        const result = await runArchivePropertyProcessingCycle();
-        console.info('[ImmoGRDiagnostics]', JSON.stringify({ schemaVersion: 1, module: 'property-card-processor', event: 'scheduled_cycle_result', ...result }));
-        if (result.status === 'skipped' && result.reason === 'archive_collection_in_flight' && !propertyRetryTimer) {
-          propertyRetryTimer = setTimeout(() => {
-            propertyRetryTimer = null;
-            void processArchivedProperties();
-          }, 45_000);
-          propertyRetryTimer.unref?.();
-          console.info('[ImmoGRArchive] property processing deferred while archive batch is running; retry in 45s');
-        }
-      } catch (error) {
-        console.error('[ImmoGRArchive] scheduled property processing failed', String((error as Error)?.message || error).slice(0, 220));
-      } finally {
-        propertyProcessorInFlight = false;
-      }
-    };
-    const initialProcessing = setTimeout(() => { void processArchivedProperties(); }, 5 * 60_000);
-    initialProcessing.unref?.();
-    const processingInterval = setInterval(() => { void processArchivedProperties(); }, 10 * 60_000);
-    processingInterval.unref?.();
-    console.info('[ImmoGRArchive] property-card processing starts after the initial 5-minute source-collection window, then repeats every 10 minutes');
-  }
+  // The five-minute KeepAlive callback now performs discovery -> source capture -> card extraction
+  // as one strictly ordered cycle. Do not run a competing independent extraction timer.
+
 
   const retiredForegroundPaths = [
     /^\/api\/immogr\/localities$/,
@@ -489,5 +462,5 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   // Temporary owner-token pilot: four localities × four selected sources, sequentially.
   // It uses search-engine grounding only; it never fetches source listing pages.
   app.post('/api/immogr/pilot', (req, res) => { if (!requireOwner(req, res)) return; return res.status(410).json({ success: false, code: 'LEGACY_SEARCH_DISABLED', error: 'Provider-based pilot search is disabled.' }); });
-  return async () => { const result = await runArchiveCollectionCycle(); console.info('[ImmoGRArchive] scheduled collection cycle', result); }; // Reuses the existing five-minute Render KeepAlive callback.
+  return async () => { const result = await runArchiveScheduledCycle(); console.info('[ImmoGRArchive] scheduled discovery-capture-extraction cycle', result); }; // Required five-minute sequence: discover, capture to GitHub, then extract cards.
 }
