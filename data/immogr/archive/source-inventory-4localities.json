@@ -19400,6 +19400,45 @@
       "lastError": "fetch failed",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "failureClass": "transient"
+    },
+    {
+      "recordId": "src-fad3a8ac2180aa21",
+      "locality": "st-peter",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for St. Peter: /news/archiv/gemeindevorstand/news-archiv-detail-gemeindevorstand/news/oeffentliche-auflage-aenderung-des-auflageprojekts-gesamtmelioration-st-peter-pagigpeist.html",
+      "url": "https://web.archive.org/web/20201020003315id_/https://www.gemeindearosa.ch/news/archiv/gemeindevorstand/news-archiv-detail-gemeindevorstand/news/oeffentliche-auflage-aenderung-des-auflageprojekts-gesamtmelioration-st-peter-pagigpeist.html",
+      "period": "Wayback CDX capture 2020",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.gemeindearosa.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-05626163ba7a77f3",
+      "locality": "st-peter",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for St. Peter: /news/immobilien/news-detail-immobilien/news/zu-vermieten-per-1-november-2019-4-12-zimmer-wohnung-im-1-og-haus-mesmeta-st-peter.html",
+      "url": "https://web.archive.org/web/20200805012455id_/https://www.gemeindearosa.ch/news/immobilien/news-detail-immobilien/news/zu-vermieten-per-1-november-2019-4-12-zimmer-wohnung-im-1-og-haus-mesmeta-st-peter.html",
+      "period": "Wayback CDX capture 2020",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.gemeindearosa.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-fa257477a6ab18a2",
+      "locality": "st-peter",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for St. Peter: /news/jobs/news-detail-stellen/news/stelleninserate-lehrpersonen-schule-st-peter-pagig.html",
+      "url": "https://web.archive.org/web/20230602214506id_/https://www.gemeindearosa.ch/news/jobs/news-detail-stellen/news/stelleninserate-lehrpersonen-schule-st-peter-pagig.html",
+      "period": "Wayback CDX capture 2023",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.gemeindearosa.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -21071,29 +21110,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:13:23.443Z",
+      "lastProbedAt": "2026-12-04T17:36:43.692Z",
       "leadsAdded": 33,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "leads_added",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "provider_error",
       "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T17:13:23.443Z"
+      "lastWaybackProbedAt": "2026-12-04T17:36:43.692Z"
     },
     {
       "locality": "st-peter",
@@ -21107,33 +21150,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:13:23.443Z",
-      "leadsAdded": 48,
+      "lastProbedAt": "2026-12-04T17:36:43.692Z",
+      "leadsAdded": 51,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "leads_added",
+        "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "Ils0LjUzNjczNjUsIDExOTkxNDU2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMzEyMjI5Mzg5NSddIg==",
       "openAlexPages": 1,
-      "lastWaybackProbedAt": "2026-12-04T17:13:23.443Z"
+      "lastWaybackProbedAt": "2026-12-04T17:36:43.692Z"
     },
     {
       "locality": "summaprada",
@@ -21147,7 +21186,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:13:23.443Z",
+      "lastProbedAt": "2026-12-04T17:36:43.692Z",
       "leadsAdded": 13,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -21168,12 +21207,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T17:13:23.443Z"
+      "lastWaybackProbedAt": "2026-12-04T17:36:43.692Z"
     },
     {
       "locality": "thusis",
@@ -21187,29 +21226,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:13:23.443Z",
+      "lastProbedAt": "2026-12-04T17:36:43.692Z",
       "leadsAdded": 35,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "leads_added",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "provider_error",
       "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T17:13:23.443Z"
+      "lastWaybackProbedAt": "2026-12-04T17:36:43.692Z"
     },
     {
       "locality": "valbella",
@@ -21223,7 +21266,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:13:23.443Z",
+      "lastProbedAt": "2026-12-04T17:36:43.692Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -21244,16 +21287,16 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T17:13:23.443Z"
+      "lastWaybackProbedAt": "2026-12-04T17:36:43.692Z"
     }
   ],
-  "discoveryCursorLocality": "scharans",
-  "lastDiscoveryAt": "2026-12-04T17:35:08.640Z",
+  "discoveryCursorLocality": "valbella",
+  "lastDiscoveryAt": "2026-12-04T17:36:43.692Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
