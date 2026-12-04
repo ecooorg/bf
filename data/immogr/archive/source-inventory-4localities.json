@@ -19427,11 +19427,17 @@
       "title": "Wayback snapshot candidate for St. Peter: /news/immobilien/news-detail-immobilien/news/zu-vermieten-per-1-november-2019-4-12-zimmer-wohnung-im-1-og-haus-mesmeta-st-peter.html",
       "url": "https://web.archive.org/web/20200805012455id_/https://www.gemeindearosa.ch/news/immobilien/news-detail-immobilien/news/zu-vermieten-per-1-november-2019-4-12-zimmer-wohnung-im-1-og-haus-mesmeta-st-peter.html",
       "period": "Wayback CDX capture 2020",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.gemeindearosa.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-05626163ba7a77f3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T17:36:57.667Z",
+      "finalUrl": "https://web.archive.org/web/20200805012455id_/https://www.gemeindearosa.ch/news/immobilien/news-detail-immobilien/news/zu-vermieten-per-1-november-2019-4-12-zimmer-wohnung-im-1-og-haus-mesmeta-st-peter.html",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T17:36:57.667Z"
     },
     {
       "recordId": "src-fa257477a6ab18a2",
@@ -19473,7 +19479,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-04T17:36:52.610Z",
+  "lastCollectionAt": "2026-12-04T17:36:57.667Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

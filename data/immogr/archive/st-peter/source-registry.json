@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-04T17:36:52.610Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-05626163ba7a77f3",
+      "localityId": "st-peter",
+      "name": "Wayback snapshot candidate for St. Peter: /news/immobilien/news-detail-immobilien/news/zu-vermieten-per-1-november-2019-4-12-zimmer-wohnung-im-1-og-haus-mesmeta-st-peter.html",
+      "canonicalUrl": "https://web.archive.org/web/20200805012455id_/https://www.gemeindearosa.ch/news/immobilien/news-detail-immobilien/news/zu-vermieten-per-1-november-2019-4-12-zimmer-wohnung-im-1-og-haus-mesmeta-st-peter.html",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:36:57.667Z",
+      "lastCheckedAt": "2026-12-04T17:36:57.667Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
