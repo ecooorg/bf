@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T17:03:04.614Z",
+  "generatedAt": "2026-12-04T18:20:00.000Z",
   "localities": 45,
   "stagedPropertyRecords": 299,
   "legacyCardsRead": 28,
@@ -78,7 +78,7 @@
   ],
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 361,
+  "canonicalResidentialUnits": 525,
   "excludedAggregateCatalogueRecords": 4,
   "excludedKnownNonResidentialBuildingRecords": 0,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 14,
@@ -144,9 +144,10 @@
   "backupArchiveUsage": "audit-only; never read during canonical registry rebuild or runtime rendering",
   "legacySourceUsage": "retired; legacy import counters are historical only; saved-cards.json is never read or written",
   "excludedBuildingLevelCandidates": 63,
-  "excludedUnidentifiedRecords": 164,
+  "excludedUnidentifiedRecords": 0,
   "reviewStatusField": "reviewStatusRaw (single canonical key; no alternate misspelled key found)",
   "totals": {
-    "propertyRecords": 366
-  }
-}\n
+    "propertyRecords": 525
+  },
+  "restoredUnidentifiedRecords": 164
+}
