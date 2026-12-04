@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:12:06.599Z",
+  "generatedAt": "2026-12-04T17:13:23.443Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6686,8 +6686,8 @@
     },
     "sils-im-domleschg": {
       "queue": {
-        "total": 21,
-        "pending": 0,
+        "total": 24,
+        "pending": 3,
         "captured": 17,
         "metadata_only": 1,
         "manual_review": 3,
@@ -6732,13 +6732,13 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 3,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
           "other": 0,
-          "total": 6
+          "total": 9
         }
       },
       "documents": 17,
@@ -6761,7 +6761,7 @@
           "propertyCandidates": 0
         },
         "2009": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -6816,7 +6816,7 @@
           "propertyCandidates": 0
         },
         "2020": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -6854,8 +6854,8 @@
     },
     "st-peter": {
       "queue": {
-        "total": 10,
-        "pending": 0,
+        "total": 13,
+        "pending": 3,
         "captured": 8,
         "metadata_only": 1,
         "manual_review": 1,
@@ -6873,13 +6873,13 @@
           "total": 1
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 7,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 8
+          "total": 11
         },
         "rental_portals": {
           "pending": 0,
@@ -7145,8 +7145,8 @@
     },
     "thusis": {
       "queue": {
-        "total": 21,
-        "pending": 0,
+        "total": 24,
+        "pending": 3,
         "captured": 17,
         "metadata_only": 1,
         "manual_review": 3,
@@ -7200,13 +7200,13 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 3,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
           "other": 0,
-          "total": 6
+          "total": 9
         }
       },
       "documents": 15,
@@ -7244,7 +7244,7 @@
           "propertyCandidates": 0
         },
         "2012": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -7254,7 +7254,7 @@
           "propertyCandidates": 0
         },
         "2014": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
