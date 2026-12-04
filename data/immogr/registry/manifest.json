@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T07:56:18.778Z",
+  "generatedAt": "2026-12-04T07:57:55.462Z",
   "localities": 45,
   "stagedPropertyRecords": 40,
   "legacyCardsRead": 28,
@@ -30,8 +30,8 @@
   ],
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 498,
-  "excludedAggregateCatalogueRecords": 0,
+  "canonicalResidentialUnits": 483,
+  "excludedAggregateCatalogueRecords": 1,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
   "deduplication": "true listing URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; if room/area values are missing, address merges require an explicit unit reference",
   "contactPolicy": "union of unique public contacts, preserving role, source and review status"
