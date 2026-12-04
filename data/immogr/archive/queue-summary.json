@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:23:11.579Z",
+  "generatedAt": "2026-12-04T15:23:32.147Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4907,7 +4907,7 @@
         "2021": {
           "sourcePeriodClaims": 0,
           "publishedDocuments": 0,
-          "propertyCandidates": 1
+          "propertyCandidates": 0
         },
         "2022": {
           "sourcePeriodClaims": 0,

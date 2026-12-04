@@ -1,18 +1,66 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T00:00:00.000Z",
+  "generatedAt": "2026-12-04T15:24:01.261Z",
   "localities": 45,
-  "stagedPropertyRecords": 427,
+  "stagedPropertyRecords": 424,
   "legacyCardsRead": 28,
   "legacyResidentialRecordsImported": 20,
   "backupArchiveCardsRead": 401,
-  "backupResidentialCardsRecovered": 398,
+  "backupResidentialCardsRecovered": 390,
   "backupCardsExcludedFromResidentialRegistry": [
+    {
+      "sectionIndex": 11,
+      "title": "1 Zimmer — Wohnung Bahnhofstrasse 3, 7408 Cazis",
+      "localityId": "cazis",
+      "reason": "non_residential_or_not_an_independent_dwelling"
+    },
     {
       "sectionIndex": 18,
       "title": "Liftzugang zum Studio",
       "localityId": "cazis",
+      "reason": "non_residential_or_not_an_independent_dwelling"
+    },
+    {
+      "sectionIndex": 175,
+      "title": "Curnera I/6",
+      "localityId": "laax",
+      "reason": "non_residential_or_not_an_independent_dwelling"
+    },
+    {
+      "sectionIndex": 181,
+      "title": "Peaks Place",
+      "localityId": "laax",
+      "reason": "non_residential_or_not_an_independent_dwelling"
+    },
+    {
+      "sectionIndex": 249,
+      "title": "1 Zimmer — Möblierte Wohnung Hauptstrasse 4, 7074 Malix",
+      "localityId": "malix",
+      "reason": "non_residential_or_not_an_independent_dwelling"
+    },
+    {
+      "sectionIndex": 250,
+      "title": "1 Zimmer — Wohnung mieten Hauptstrasse 4, 7074 Malix",
+      "localityId": "malix",
+      "reason": "non_residential_or_not_an_independent_dwelling"
+    },
+    {
+      "sectionIndex": 251,
+      "title": "1 Zimmer · 23 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix",
+      "localityId": "malix",
+      "reason": "non_residential_or_not_an_independent_dwelling"
+    },
+    {
+      "sectionIndex": 252,
+      "title": "1 Zimmer · 23 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix",
+      "localityId": "malix",
+      "reason": "non_residential_or_not_an_independent_dwelling"
+    },
+    {
+      "sectionIndex": 253,
+      "title": "1 Zimmer · 29 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix",
+      "localityId": "malix",
       "reason": "non_residential_or_not_an_independent_dwelling"
     },
     {
@@ -31,21 +79,6 @@
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
   "canonicalResidentialUnits": 600,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 14,
-  "deduplication": "true listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area never merges by address alone",
-  "contactPolicy": "union unique public contacts with source, role, directness and review provenance",
-  "excludedKnownNonResidentialBuildingRecords": 6,
-  "dataQualityCorrections": {
-    "auditedAt": "2026-12-04T00:00:00.000Z",
-    "invalidAddressesCorrected": 49,
-    "browserDescriptionsCleared": 12,
-    "ocrPhoneFragmentsRemoved": 12,
-    "placeholderRolesRemoved": 1,
-    "duplicateSourceRowsConsolidated": 65,
-    "rentalMetadataDeduplicated": 41,
-    "nonResidentialRecordsMovedToExcluded": 6,
-    "localityAssignmentsCorrected": 3,
-    "dwellingAreasCleared": 17,
-    "multiFamilyBuildingTypesCorrected": 46,
-    "priceNotesLanguageNormalized": 141
-  }
+  "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
+  "contactPolicy": "union unique public contacts with source, role, directness and review provenance"
 }
