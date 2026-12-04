@@ -21571,19 +21571,6 @@
       "finalUrl": "https://archive.org/details/10454520bsb",
       "captureReason": null,
       "capturedAt": "2026-12-04T22:31:34.655Z"
-    },
-    {
-      "recordId": "src-49f2acd06f2ba11a",
-      "sourceId": "src-49f2acd06f2ba11a",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Graphic Violence",
-      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2F10454520bsb",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Gründliche Darstellung der Landesherrlichen Rechtsamen der hohen und Souverainen Republik Graubünden, über die Provinzen Veltlin und Clefen: als eine Beleuchtung des \"Raggionamento giuridico politico sopra la Constituzione della Valltellina e del Contado di Chiavenna e sopra i loro rispettivi diritti fissati, e garantiti dal Capitolato di Milano, 3. Settembre 1639\"",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/10454520bsb"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -21612,7 +21599,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T22:31:34.655Z",
+  "lastCollectionAt": "2026-12-04T22:31:41.119Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
