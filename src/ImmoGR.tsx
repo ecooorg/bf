@@ -96,7 +96,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
   <p style={{...rowStyle,marginTop:0,marginBottom:5,fontWeight:700,color:'#526b83'}}>Locality: {model.locality}</p>
   <h3 style={{fontSize:17,fontWeight:700,margin:'0 0 9px',lineHeight:1.3,display:'-webkit-box',WebkitLineClamp:2,WebkitBoxOrient:'vertical',overflow:'hidden',overflowWrap:'anywhere'}}>{model.title}</h3>
   <p style={rowStyle}><strong>Property address:</strong> {model.address?<Value>{compactDisplayText(model.address,PROPERTY_CARD_DISPLAY_LIMITS.address)}</Value>:<Missing>Not recorded</Missing>}</p>
-  {model.mapUrl&&<p style={rowStyle}><strong>Google Maps:</strong> <a href={model.mapUrl} target="_blank" rel="noopener noreferrer" style={{color:blue}}>Open property location</a></p>}
+  {model.mapUrl&&<p style={rowStyle}><strong>Building entrance:</strong> <a href={model.mapUrl} target="_blank" rel="noopener noreferrer" style={{color:blue}}>Open in Google Maps</a></p>}
   <p style={rowStyle}><strong>Property type and characteristics:</strong> {visibleCharacteristics.length?<Value>{visibleCharacteristics.map((item,index)=><span key={item}>{index?' · ':''}{compactDisplayText(item,PROPERTY_CARD_DISPLAY_LIMITS.characteristicText)}</span>)}</Value>:<Missing>Not recorded</Missing>}
    {extraCharacteristics.length>0&&<details><summary>+{extraCharacteristics.length} more characteristics</summary><Value>{extraCharacteristics.map((item,index)=><span key={item}>{index?' · ':''}{item}</span>)}</Value></details>}
   </p>
