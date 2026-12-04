@@ -86,6 +86,7 @@ export function visibleTexts(src) {
   for (const m of src.matchAll(/>([^<>{}]*[A-Za-z][^<>{}]*)</g)) {
     const t = m[1].replace(/\s+/g, ' ').trim();
     if (/=>|;|\/\/|\)\s*\{/.test(t)) continue; // code, not text
+    if (/(?:htmlLink|htmlEscape)\s*\(/.test(t)) continue; // HTML template expression, not visible copy
     out.push(t);
   }
   for (const m of src.matchAll(/(?<![\w$])(?:'((?:[^'\\\n]|\\.)*)'|"((?:[^"\\\n]|\\.)*)")/g)) {
