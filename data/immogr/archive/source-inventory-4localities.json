@@ -22091,11 +22091,16 @@
       "title": "Wayback snapshot candidate for Flims: /de/portrait/geschichtefs/",
       "url": "https://web.archive.org/web/20191122144923id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.gemeindeflims.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:41:42.486Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-5291910cfa5c40fa",
@@ -22137,7 +22142,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-04T23:41:19.133Z",
+  "lastCollectionAt": "2026-12-04T23:41:42.486Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

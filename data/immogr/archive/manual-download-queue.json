@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:41:19.133Z",
-  "totalManualReview": 272,
+  "generatedAt": "2026-12-04T23:41:42.486Z",
+  "totalManualReview": 273,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 179,
+  "manualActionRequiredCandidates": 180,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1379,6 +1379,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T21:14:25.554Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "flims",
+      "title": "Wayback snapshot candidate for Flims: /de/portrait/geschichtefs/",
+      "url": "https://web.archive.org/web/20191122144923id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:41:42.486Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
