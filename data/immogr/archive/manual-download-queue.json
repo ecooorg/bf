@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:35:10.536Z",
-  "totalManualReview": 153,
+  "generatedAt": "2026-12-04T16:35:18.804Z",
+  "totalManualReview": 154,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 46,
-  "manualActionRequiredCandidates": 61,
+  "manualActionRequiredCandidates": 62,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1054,6 +1054,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-03T11:58:42.085Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "maienfeld",
+      "title": "Wayback snapshot candidate for Maienfeld: /de/portrait/geschichtefs/",
+      "url": "https://web.archive.org/web/20100413112009id_/http://www.maienfeld.ch:80/de/portrait/geschichtefs/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_503",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T16:35:18.804Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,

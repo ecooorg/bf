@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:35:10.536Z",
+  "generatedAt": "2026-12-04T16:35:18.804Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5266,10 +5266,10 @@
     "maienfeld": {
       "queue": {
         "total": 14,
-        "pending": 6,
+        "pending": 5,
         "captured": 6,
         "metadata_only": 1,
-        "manual_review": 1,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -5320,10 +5320,10 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 3,
+          "pending": 2,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 0,
+          "manual_review": 1,
           "error": 0,
           "other": 0,
           "total": 3
