@@ -17316,19 +17316,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-7964286930eea422",
-      "sourceId": "src-7964286930eea422",
-      "locality": "trimmis",
-      "family": "rental_portals",
-      "title": "Bettmeralp",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/bettmeralp",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Trimmis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trimmis/"
-    },
-    {
       "recordId": "src-7aa89d5b4eb6a20d",
       "sourceId": "src-7aa89d5b4eb6a20d",
       "locality": "trimmis",
@@ -18438,8 +18425,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malix",
-  "lastCollectionAt": "2026-12-04T14:07:36.615Z",
+  "collectionCursorLocality": "trimmis",
+  "lastCollectionAt": "2026-12-04T14:12:19.830Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
