@@ -1,3 +1,17 @@
+## 2026-12-04 — P133.15 — restore compact property details and direct object links
+
+### Change record
+
+ImmoGR cards now show a bounded type-and-characteristics summary and a direct link to the matching property detail page when the recorded address is confirmed by its evidence. Locality feeds, agency pages, mismatched addresses and ambiguous detail pages are not presented as object links.
+
+### Technical record
+
+- **CODE:** Align the screen and shared HTML renderer on the compact characteristics budget; classify known property-detail URL routes and require address evidence before linking.
+- **HTML:** Regenerated the single compact catalogue from the canonical registry: 365 cards, with visible characteristics on all cards and 113 verified direct object links.
+- **TESTS:** Add regression coverage for detail-route classification, address matching, ambiguity rejection and visible primary fields.
+- **VERSION:** version 133, patch 133.15; package-lock metadata synchronized.
+- **VERIFICATION:** NOT_RUN in this branch; GitHub Actions checks and production deployment remain pending.
+
 ## 2026-12-04 — P133.14 — compact and alphabetise all ImmoGR property cards
 
 ### Change record
