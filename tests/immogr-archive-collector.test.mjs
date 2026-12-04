@@ -370,7 +370,7 @@ test('archive cards expose supporting manual upload documents in the user interf
  assert.match(archive, /const supportingDocuments = documentIndex\.filter/);
  assert.match(ui, /card\.supportingDocuments\?\.length/);
  assert.match(ui, /immogr-manual-supporting-documents/);
- assert.match(ui, /Supporting documents/);
+ assert.match(ui, /Документы/);
 });
 
 test('archive admission rejects known noise and requires whole-phrase locality signals',()=>{
@@ -519,9 +519,9 @@ test('ImmoGR property cards retain contact postal-address data while hiding the 
  const model=await readFile(new URL('../src/immogr/property-display-model.ts',import.meta.url),'utf8');
  assert.match(model,/contactAddress\?: string \| null/);
  assert.doesNotMatch(ui,/Owner \/ landlord postal address:/);
- assert.match(ui,/visibleParties\.map/);
- assert.match(ui,/extraParties\.map/);
- assert.match(ui,/PROPERTY_CARD_DISPLAY_LIMITS\.otherParties/);
+ assert.match(ui,/model\.otherParties\.map/);
+ assert.match(ui,/data-testid="immogr-additional-details"/);
+ assert.match(ui,/model\.ownerOrLandlord/);
 });
 test('contact coverage audit flags source contact details omitted from a card',async()=>{
  const {auditPropertyContactCoverage}=await import('../scripts/immogr-contact-audit.mjs');
@@ -1155,9 +1155,10 @@ test('P133.1 ImmoGR UI uses the shared display model and English presentation la
  const exporter=await readFile(new URL('../scripts/immogr-property-card-export.mjs',import.meta.url),'utf8');
  assert.match(ui,/toPropertyDisplayModel\(card\)/);
  assert.doesNotMatch(ui,/card\.roles\.map\(role=>role\.name\)/);
- assert.match(ui,/Property address:/);
- assert.match(ui,/Owner \/ landlord:/);
- assert.match(ui,/Research review status:/);
+ assert.match(ui,/Адрес:/);
+ assert.match(ui,/Владелец \/ арендодатель:/);
+ assert.match(ui,/Проверка:/);
+ assert.match(ui,/Дополнительно/);
  assert.match(exporter,/renderCanonicalPropertyCardsMarkdown\(properties\)/);
  assert.match(exporter,/data\/immogr\/registry\/properties\.jsonl/);
  assert.doesNotMatch(exporter,/data\/immogr\/archive/);
