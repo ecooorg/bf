@@ -31,7 +31,21 @@ function normalizedUnitType(p: Partial<CanonicalProperty>): 'apartment'|'house'|
 function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolean {
   const context = (p as any).buildingContext || {};
   const text = [context.category, context.class, (p as any).buildingCategoryText, (p as any).buildingClassText].join(' ');
-  return nonResidentialWords.test(text);
+  const locality = String(p.localityId || '');
+  const address = fold(p.address);
+  const title = fold(p.displayName);
+  const aliases = fold((p.aliases || []).join(' '));
+  const evidence = fold((p.evidence || []).map(item => [item.title, item.entry, item.quote].join(' ')).join(' '));
+  const knownHotelRoom = locality === 'malix' && address.includes('hauptstrasse 4') &&
+    (title.includes('moeblierte wohnung') || aliases.includes('moebliertes zimmer 4') || evidence.includes('moebliertes zimmer 4'));
+  const knownCollectiveAccommodation = locality === 'laax' &&
+    (address.includes('via prada 15') || title.includes('curnera i 6'));
+  const knownHotelComplex = locality === 'laax' &&
+    (address.includes('via uletsch 1') || title.includes('peaks place'));
+  const knownAgriculturalBuilding = locality === 'cazis' &&
+    (address.includes('bahnhofstrasse 3') || title.includes('bahnhofstrasse 3')) &&
+    /landwirtschaftliche betriebsgebaeude|gebaeude ohne wohnnutzung/i.test(text + ' ' + evidence);
+  return nonResidentialWords.test(text) || knownHotelRoom || knownCollectiveAccommodation || knownHotelComplex || knownAgriculturalBuilding;
 }
 export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
   const context = (p as any).buildingContext || {};
@@ -689,7 +703,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
       preservedFromCanonicalRegistry: true
     }
   });
-  const knownNonResidential = [...existingCanonical, ...staged].filter(hasNonResidentialBuildingContext);
+  const knownNonResidential = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(hasNonResidentialBuildingContext);
   for (const row of knownNonResidential) excludedById.set(String(row.propertyId || row.displayName), {
     ...row,
     exclusion: {
@@ -700,7 +714,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   });
   const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row));
   const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row));
-  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged, ...importedLegacy, ...backupRecovery.properties]);
+  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged, ...importedLegacy, ...backupRecovery.properties.filter(row => !hasNonResidentialBuildingContext(row))]);
   // Do not infer owner/landlord from phrases such as "ownership unverified".
   // Use a named role from the card where available; otherwise keep the contact unclassified.
   for (const property of properties) {
