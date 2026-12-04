@@ -1127,7 +1127,7 @@ test('P133.1 screen and Markdown exports share one display model and never infer
   ],
   contacts:[{type:'email',value:'host@example.org',role:'host',directness:'intermediary'}],
   rentalEpisodes:[{from:'2018',to:'2020',format:'seasonal rental'}],
-  evidence:[{url:'https://example.org/property/ferienwohnung-bergblick-1234567890abcdef',title:'Ferienwohnung Bergblick',quote:'Ferienwohnung Bergblick at Examplegasse 4',retrievedAt:'2026-12-03T10:00:00.000Z'},{url:'https://example.org/ferienwohnungen/chur',title:'Ferienwohnungen in Chur',quote:'Ferienwohnung Bergblick at Examplegasse 4'}]
+  evidence:[{url:'https://example.org/property/ferienwohnung-bergblick-1234567890abcdef',title:'Ferienwohnung Bergblick',quote:'Ferienwohnung Bergblick at Examplegasse 4',retrievedAt:'2026-12-03T10:00:00.000Z'},{url:'https://example.org/ferienwohnungen/chur',title:'Ferienwohnungen in Chur',quote:'Ferienwohnung Bergblick at Examplegasse 4'},{url:'https://www.homegate.ch/rent/apartment/city-chur/matching-list',title:'Wohnung mieten in Chur',quote:'Ferienwohnung Bergblick at Examplegasse 4'}]
  };
  const model=toPropertyDisplayModel(card);
  assert.deepEqual(model.ownerOrLandlord,['Confirmed Landlord']);
