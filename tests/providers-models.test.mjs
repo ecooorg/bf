@@ -978,6 +978,7 @@ const B = (s) => Buffer.from(s);
 const tree = (o) => new Map(Object.entries(o).map(([k, v]) => [k, B(v)]));
 const pf = (o, deleted = []) => preflight({ files: tree(o), deleted, allowlist: allowlistFromToml(fs.readFileSync(path.join(root, '.gitleaks.toml'), 'utf8')) });
 const fakeKey = 'gh' + 'p_' + 'a'.repeat(36); // built at run time: no secret literal in the repository
+const { assertUnicodeText, normalizeUnicodeText, unicodeSearchKey, unicodeLooseSearchKey, encodeUtf8, decodeUtf8 } = await import('../server/unicodeText.ts');
 
 test('diff: changed files are replaced, new files added, missing files listed for deletion', () => {
   const d = diffTrees(tree({ 'a.md': '1', 'b.md': '2', 'c.md': '3' }), tree({ 'a.md': '1', 'b.md': '22', 'd.md': '4' }));
@@ -1015,14 +1016,35 @@ test('preflight rejects manifests, disallowed top-level folders and unsafe paths
   for (const bad of ['../x.md', '/abs.md', 'docs\\a.md', 'docs//a.md']) assert.match(pf({ [bad]: 'x' })[0], /unsafe path/, bad);
 });
 
-test('preflight permits non-English text only under data/ and accepts English Unicode punctuation elsewhere', () => {
+test('repository language preflight is path-scoped and never governs runtime payloads', () => {
   const russian = String.fromCodePoint(0x041f, 0x0440, 0x0438, 0x0432, 0x0435, 0x0442);
   assert.match(pf({ 'docs/foreign.md': russian })[0], /non-English letters are allowed only under data/);
   assert.deepEqual(pf({ 'data/notes/foreign.md': russian }), []);
+  const swiss = ['Zürich', 'Genève', 'Neuchâtel', 'Biel/Bienne', 'Disentis/Mustér'];
+  for (const name of swiss) assert.deepEqual(pf({ 'data/ch/municipalities.json': JSON.stringify({ name }) }), []);
   const accented = String.fromCodePoint(0x00e9, 0x00e8, 0x00fc);
   assert.match(pf({ 'README.md': accented })[0], /non-English letters are allowed only under data/);
   assert.deepEqual(pf({ 'data/notes/accented.txt': accented }), []);
   assert.deepEqual(pf({ 'docs/english.md': 'English prose — with an em dash.' }), []);
+  assert.deepEqual(pf({ 'data/ch/municipalities/2026/names.json': JSON.stringify(swiss) }), []);
+});
+
+test('runtime Unicode helpers preserve Swiss names, support canonical and accent-insensitive search, and round-trip UTF-8', () => {
+  const names = ['Zürich', 'Genève', 'Neuchâtel', 'Biel/Bienne', 'Disentis/Mustér', "L'Abbaye", 'La Chaux-de-Fonds'];
+  for (const name of names) {
+    const normalized = normalizeUnicodeText(name);
+    assert.equal(normalized, name.normalize('NFC'));
+    assert.equal(decodeUtf8(encodeUtf8(name)), name);
+    assertUnicodeText(name);
+  }
+  assert.equal(unicodeSearchKey('ZÜRICH'), unicodeSearchKey('Zürich'));
+  assert.equal(unicodeLooseSearchKey('Zurich'), unicodeLooseSearchKey('Zürich'));
+  assert.equal(unicodeLooseSearchKey('Geneve'), unicodeLooseSearchKey('Genève'));
+  assert.equal(unicodeLooseSearchKey('Neuchatel'), unicodeLooseSearchKey('Neuchâtel'));
+  assert.equal(normalizeUnicodeText('Zu\u0308rich'), 'Zürich');
+  assert.throws(() => assertUnicodeText(42), /must be a string/);
+  assert.throws(() => decodeUtf8(new Uint8Array([0xc3, 0x28])), TypeError);
+  assert.equal(decodeUtf8(encodeUtf8('Русский / العربية / 日本語')), 'Русский / العربية / 日本語');
 });
 test('preflight rejects secrets (several formats) and respects the allowlist of .gitleaks.toml', () => {
   assert.match(pf({ 'docs/a.md': `token ${fakeKey}` })[0], /github_token/);

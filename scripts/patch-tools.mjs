@@ -9,6 +9,8 @@ import { parsePatch, comparePatch, versionErrors } from './check-version.mjs';
 export const ALLOWED_TOP = ['server', 'src', 'tests', 'scripts', 'docs', 'migrations', 'public', 'archive', 'ARCHIVE', 'CONCEPTS', 'appBuilder', 'config', '.github', 'data'];
 const IGNORED = [/^node_modules\//, /^dist\//, /^dist-server\//, /^\.git\//, /^artifacts\//, /^perf-report\.json$/, /^[^/]+\.zip$/, /^patch-report\.md$/, /^patch-logs\//, /^ci-[a-z]+\.log$/, /\.tsbuildinfo$/];
 export const isIgnored = (rel) => IGNORED.some((re) => re.test(rel));
+/** Repository data files are payloads, not language-governed source artifacts. */
+export const isRepositoryDataPath = (rel) => rel.split('/')[0] === 'data' && rel.includes('/');
 const sha = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 const posix = (p) => p.split(path.sep).join('/');
 
@@ -85,7 +87,9 @@ export function preflight({ files, deleted = [], allowlist = [], validateLanguag
     // This gate runs on the changed-file set supplied by patch-pack, not untouched legacy files.
     // Non-English letters belong only in the repository-level data/ tree.
     // Unicode punctuation (for example em dashes) remains valid in English prose.
-    if (validateLanguage && !rel.startsWith('data/') && !buf.includes(0)) {
+    // This check governs repository artifacts only. Runtime strings, imported payloads, API responses,
+    // database values and user input are never passed through this repository-language gate.
+    if (validateLanguage && !isRepositoryDataPath(rel) && !buf.includes(0)) {
       const text = buf.toString('utf8');
       if ([...text].some((ch) => ch.codePointAt(0) > 127 && /\p{L}/u.test(ch))) {
         v.push(`${rel}: non-English letters are allowed only under data/`);

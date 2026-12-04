@@ -47,6 +47,7 @@ These are imported by category suites; they are not run directly.
 
 ## Repository path and language policy
 
-- New or modified repository text outside the top-level `data/` directory must be written in English. Non-English letters and multilingual source material are permitted only under `data/`.
-- Nested directories are permitted at any depth beneath approved top-level project directories; the patch preflight still rejects unsafe paths and unapproved top-level directories.
-- Regression coverage lives in `tests/providers-models.test.mjs` (patch preflight contract). It verifies English-only content outside `data/`, multilingual data under `data/`, arbitrary allowed nesting, and unsafe-path rejection.
+- New or modified source code, tests, scripts, configuration, and maintained technical documentation outside top-level `data/` must use English. This repository-artifact check must never be applied to runtime values, uploaded/imported data, external API responses, database contents, or user input.
+- Runtime text is multilingual Unicode. Preserve diacritics and punctuation; test NFC normalization, case-insensitive and optional accent-insensitive search keys, and strict UTF-8 round trips. Search keys must not replace source/display values.
+- Nested directories are permitted at any depth beneath approved top-level project directories; patch preflight still rejects unsafe paths and unapproved top-level directories.
+- Regression coverage lives in `tests/providers-models.test.mjs`. It verifies repository path/language enforcement, Swiss geographic names, multilingual runtime text, Unicode normalization/search, UTF-8 round-tripping, arbitrary allowed nesting, and unsafe-path rejection. Runtime helpers are in `server/unicodeText.ts.

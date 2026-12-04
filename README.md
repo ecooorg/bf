@@ -25,6 +25,7 @@ Historical crawler reports, old prompts, benchmark files, portal registries, and
 
 ## Repository conventions
 
-- New and modified repository files outside the top-level `data/` directory use English only. Non-English and multilingual source content belongs under `data/`.
+- New and modified source code, tests, scripts, configuration, and maintained technical documentation outside the top-level `data/` directory use English. This is a repository-artifact rule only; it does not restrict runtime text.
+- Runtime data from user input, APIs, databases, uploads, and import/export formats may contain any language and valid Unicode, regardless of its storage location. Preserve original spelling, diacritics, and punctuation; use NFC normalization and optional accent-insensitive search keys without changing stored/display values.
 - Nested directories are allowed at any depth within approved top-level project directories. Unsafe paths and unapproved top-level directories remain prohibited.
-- These conventions are enforced by patch preflight and regression tests in `tests/providers-models.test.mjs`.
+- Repository preflight and runtime Unicode behavior are covered by regression tests in `tests/providers-models.test.mjs`; reusable runtime helpers are in `server/unicodeText.ts.

@@ -1,3 +1,18 @@
+## 2026-12-04 — P133.6 — runtime Unicode boundary and Swiss locality names
+
+### Change record
+
+Separate the English-only repository-artifact convention from runtime data handling. Runtime text is multilingual Unicode regardless of source or storage location; preserve official geographic names, diacritics and punctuation. Add reusable Unicode normalization, search-key and strict UTF-8 helpers, with Swiss locality regression coverage.
+
+### Technical record
+
+- **CODE:** Added `server/unicodeText.ts` with type validation, NFC normalization, case-insensitive and optional accent-insensitive search keys, UTF-8 encoding, and strict UTF-8 decoding. Search keys are derived values and must not replace original display/storage values.
+- **PREFLIGHT:** `scripts/patch-tools.mjs` explicitly scopes language validation to changed repository artifacts; runtime inputs, API responses, database values and user payloads are outside this gate. The repository-level `data/` path remains exempt.
+- **TESTS:** Expanded `tests/providers-models.test.mjs` with Zürich, Genève, Neuchâtel, Biel/Bienne, Disentis/Mustér, multilingual-script, NFC/NFD, accent-insensitive search and UTF-8 round-trip cases.
+- **DOCS:** Updated `AGENTS.md`, `README.md` and `docs/TEST_MAP.md` to distinguish repository policy from runtime data policy.
+- **VERSION:** version 133, patch 133.6; package-lock metadata synchronized.
+- **VERIFICATION:** Local test execution and commit CI are pending; no pass or deployment is claimed before observation.
+
 ## 2026-12-04 — P133.5 — repository language and directory policy
 
 ### Change record
