@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:22:39.300Z",
+  "generatedAt": "2026-12-04T17:24:06.162Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -2898,8 +2898,8 @@
     },
     "tamins": {
       "queue": {
-        "total": 4,
-        "pending": 0,
+        "total": 7,
+        "pending": 3,
         "captured": 2,
         "metadata_only": 1,
         "manual_review": 1,
@@ -2933,6 +2933,15 @@
           "error": 0,
           "other": 0,
           "total": 2
+        },
+        "wayback_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 2,
@@ -3025,7 +3034,7 @@
           "propertyCandidates": 0
         },
         "2023": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 3,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
