@@ -326,6 +326,9 @@ export function renderPropertyCardsHtml(
     const sources = model.sources.length ? '<div class="extra-block"><strong>Источники:</strong><ul>' +
       model.sources.map(source => '<li>' + htmlLink(source.url, source.title) + '</li>').join('') + '</ul></div>' : '';
     const flags = card.reviewFlags?.length ? '<p><strong>Флаги проверки:</strong> ' + htmlEscape(card.reviewFlags.join('; ')) + '</p>' : '';
+    const primaryFields = new Set(['id', 'propertyId', 'localityId', 'title', 'displayName', 'locality', 'unitType',
+      'address', 'rooms', 'areaSqm', 'priceText', 'askingRentCHF', 'askingRentPeriod', 'description', 'excerpt', 'mapReference']);
+    const additionalRecord = Object.fromEntries(Object.entries(card).filter(([key]) => !primaryFields.has(key)));
     const evidence = card.evidence?.length ? '<div class="extra-block"><strong>Фрагменты доказательств:</strong><ul>' +
       card.evidence.map(item => '<li>' + (item.url ? htmlLink(item.url, item.title || item.entry || 'Источник') : htmlEscape(item.title || 'Источник')) +
       (item.page != null ? ' · стр. ' + htmlEscape(item.page) : '') +
@@ -345,7 +348,7 @@ export function renderPropertyCardsHtml(
       '<p><strong>Проверка:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
       '<p><strong>Последняя проверка:</strong> ' + htmlEscape(model.lastChecked || 'Не указана') + '</p>' +
       flags + sources + evidence +
-      '<details class="raw"><summary>Полная исходная запись</summary><pre>' + htmlEscape(JSON.stringify(card, null, 2)) + '</pre></details>' +
+      '<details class="raw"><summary>Полная дополнительная информация</summary><pre>' + htmlEscape(JSON.stringify(additionalRecord)) + '</pre></details>' +
       '</div></details></article>';
   };
   const sections = groups.map(group => '<section class="locality" id="locality-' + htmlEscape(group.id) + '">' +
