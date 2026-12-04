@@ -20341,6 +20341,45 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-4cd01f823a5ed21f",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Oh Madonna - Jan Kiepura & Dr. Weissmann Odeon-Künstler Orchester",
+      "url": "https://archive.org/details/oh-madonna-jan-kiepura-dr.-weissmann-odeon-kunstler-orchester",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-38e51195dfc81c84",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Taschen-Worterbuch der rhaetoromanischen Sprache in Graubunden. Besonders der Oberlander und Engadiner Dialekte",
+      "url": "https://archive.org/details/Taschen-Worterbuch-der-rhaetoromanischen-Sprache-in-Graubunden-Besonders-der-Ober-PHAIDRA_o_100246",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-b5cab5669324a2c1",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Ninon - Jan Kiepura & Dr. Weissmann Odeon-Künstler Orchester",
+      "url": "https://archive.org/details/ninon-jan-kiepura-dr.-weissmann-odeon-kunstler-orchester",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -20384,11 +20423,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:39:51.500Z",
-      "leadsAdded": 73,
+      "lastProbedAt": "2026-12-04T20:15:54.687Z",
+      "leadsAdded": 76,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "error:fetch failed",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "leads_added",
@@ -20398,19 +20437,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "error:fetch failed"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:39:51.500Z"
+      "lastWaybackProbedAt": "2026-12-04T20:15:54.687Z"
     },
     {
       "locality": "araschgen",
@@ -20424,12 +20463,12 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:39:51.500Z",
+      "lastProbedAt": "2026-12-04T20:15:54.687Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "error:fetch failed",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -20438,19 +20477,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "error:fetch failed"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:39:51.500Z"
+      "lastWaybackProbedAt": "2026-12-04T20:15:54.687Z"
     },
     {
       "locality": "bonaduz",
@@ -20824,11 +20863,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:39:51.500Z",
+      "lastProbedAt": "2026-12-04T20:15:54.687Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:fetch failed",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -20838,19 +20877,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:fetch failed"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:39:51.500Z"
+      "lastWaybackProbedAt": "2026-12-04T20:15:54.687Z"
     },
     {
       "locality": "praden",
@@ -20864,11 +20903,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:39:51.500Z",
+      "lastProbedAt": "2026-12-04T20:15:54.687Z",
       "leadsAdded": 21,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "error:fetch failed",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -20878,19 +20917,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "error:fetch failed"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:39:51.500Z"
+      "lastWaybackProbedAt": "2026-12-04T20:15:54.687Z"
     },
     {
       "locality": "reichenau",
@@ -21180,11 +21219,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:39:51.500Z",
+      "lastProbedAt": "2026-12-04T20:15:54.687Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "error:fetch failed",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -21194,19 +21233,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "error:fetch failed"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:39:51.500Z"
+      "lastWaybackProbedAt": "2026-12-04T20:15:54.687Z"
     },
     {
       "locality": "untervaz",
@@ -22149,8 +22188,8 @@
       "lastWaybackProbedAt": "2026-12-04T20:13:41.488Z"
     }
   ],
-  "discoveryCursorLocality": "valbella",
-  "lastDiscoveryAt": "2026-12-04T20:13:41.488Z",
+  "discoveryCursorLocality": "araschgen",
+  "lastDiscoveryAt": "2026-12-04T20:15:54.687Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
