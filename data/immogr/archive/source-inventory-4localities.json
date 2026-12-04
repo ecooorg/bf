@@ -18512,19 +18512,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-8e609ab1165fa2cc",
-      "sourceId": "src-8e609ab1165fa2cc",
-      "locality": "felsberg",
-      "family": "rental_portals",
-      "title": "Blatten-Belalp",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/blatten-belalp",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Felsberg | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/felsberg/"
-    },
-    {
       "recordId": "src-722dab2e68470613",
       "sourceId": "src-722dab2e68470613",
       "locality": "felsberg",
@@ -18668,7 +18655,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "felsberg",
-  "lastCollectionAt": "2026-12-04T14:44:46.321Z",
+  "lastCollectionAt": "2026-12-04T14:44:52.442Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
