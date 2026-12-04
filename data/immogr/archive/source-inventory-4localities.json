@@ -17646,19 +17646,6 @@
       "capturedAt": "2026-12-04T13:54:56.613Z"
     },
     {
-      "recordId": "src-0b25db8257038b0d",
-      "sourceId": "src-0b25db8257038b0d",
-      "locality": "st-peter",
-      "family": "rental_portals",
-      "title": "Les Collons Thyon",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/les-collons-thyon",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in St. Peter | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/st-peter/"
-    },
-    {
       "recordId": "src-6ae43ee553a352e7",
       "sourceId": "src-6ae43ee553a352e7",
       "locality": "st-peter",
@@ -18450,7 +18437,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-04T14:33:26.830Z",
+  "lastCollectionAt": "2026-12-04T14:33:31.526Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
