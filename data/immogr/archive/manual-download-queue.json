@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:13:38.211Z",
-  "totalManualReview": 173,
+  "generatedAt": "2026-12-04T17:14:02.572Z",
+  "totalManualReview": 174,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 48,
-  "manualActionRequiredCandidates": 81,
+  "manualActionRequiredCandidates": 82,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1743,6 +1743,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T17:13:38.211Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "sils-im-domleschg",
+      "title": "Wayback snapshot candidate for Sils im Domleschg: /ferienplan/",
+      "url": "https://web.archive.org/web/20200610133115id_/https://www.sils-id.ch/ferienplan/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:14:02.572Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
