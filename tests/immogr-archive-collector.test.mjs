@@ -1160,11 +1160,11 @@ test('ImmoGR UI uses the shared display model and Russian presentation labels',a
  assert.match(ui,/Адрес:/);
  assert.match(ui,/Тип и характеристики:/);
  assert.match(ui,/Страница объекта:/);
- assert.match(ui,/model\\.propertyUrl/);
+ assert.match(ui,/model\.propertyUrl/);
  assert.match(ui,/Владелец \/ арендодатель:/);
  assert.match(ui,/Проверка:/);
  assert.match(ui,/Дополнительно/);
- assert.doesNotMatch(ui,/Дополнительно[\\s\\S]{0,200}Тип и характеристики:/);
+ assert.doesNotMatch(ui,/Дополнительно[\s\S]{0,200}Тип и характеристики:/);
  assert.match(exporter,/renderCanonicalPropertyCardsHtml\(properties\)/);
  assert.match(exporter,/data\/immogr-properties-compact\.html/);
  assert.doesNotMatch(exporter,/PROPERTY_CARDS_ARCHIVE_401\.md|saved-cards\.json/);
