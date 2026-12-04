@@ -1,3 +1,7 @@
+### Canonical registry reconciliation
+
+A post-write integrity check detected 31 canonical IDs missing from the rewritten JSONL. Reconciled the live enriched records against the pre-run 525-card snapshot by `propertyId`, restoring all 31 untouched records while preserving all enriched records and evidence. Verified target is 525 unique canonical IDs. No records were intentionally removed or merged.
+
 ### Progress-ledger integrity correction
 
 Deduplicated repeated ledger rows by canonical `propertyId`, retaining the latest status/outcome and unioning source-family coverage. All 242 distinct researched IDs are retained; the 525-card canonical registry is unchanged. The new 50-card run remains 25 COMPLETE / 25 PARTIAL, and the cursor correctly remains at 184 because position 185 is unresolved.
