@@ -53,3 +53,8 @@ A live rental inventory; a general property portal; an agency directory; a month
 ## Archive-first execution contract (Owner decision 2026-12-01)
 
 The ImmoGR button searches only the selected locality's GitHub archive under `data/immogr/archive/<locality-id>/`. It does not call external search engines, grounding providers or the shared BiForge search carousel, and it never falls back to remote search. The archive manifest reports source-family coverage and unresolved work. Search returns only evidence-backed independent residential-unit records from the archive. Collection, archival-index queries, PDF/OCR extraction and property resolution are separate workflows. Large originals may be referenced by stable URLs and checksums rather than stored as Git blobs. Simple Direct, Expert and Project Mode remain unchanged.
+
+
+## 10. Compact property-card presentation (Owner directive 2026-12-04)
+
+The full HTML archive is retained unchanged as a backup. The compact HTML export and application screen share a uniform card contract. The first visible content is an alphabetical four-column locality index with per-locality object counts, including zero-count target localities. Property cards are grouped by locality and sorted alphabetically by title. The visible card contains only a distinct property title where useful, locality through the group heading, address, room count, price, Google Maps link, contact information and a short description. All supplementary property, contact-role, rental-history, review and source-provenance information remains inside a collapsed “Дополнительно” section. All links use standard blue link styling. Presentation-only compaction must not mutate the canonical registry.
