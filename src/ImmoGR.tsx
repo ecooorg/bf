@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { PROPERTY_CARD_DISPLAY_LIMITS, compactDisplayText, toPropertyDisplayModel, type PropertyCardInput } from './immogr/property-display-model';
 type ArchiveCard = PropertyCardInput & {
   supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt?: string; sourceFamily?: string; pageCount?: number; sha256?: string }>;
@@ -57,68 +57,48 @@ const LOCALITIES = [
  ['valbella','Valbella'],
  ['zizers','Zizers']
 ] as const;
-const blue = '#0b5394';
 const red = '#cc0000';
 const rowStyle = { margin: '6px 0', lineHeight: 1.42, fontSize: 13, overflowWrap: 'anywhere' as const } as const;
 function Missing({children}:{children:string}) { return <span style={{color:red}}>{children}</span>; }
-function Value({children}:{children:ReactNode}) { return <span style={{color:blue}}>{children}</span>; }
 function PropertyCard({card}:{card:ArchiveCard}) {
  const model=toPropertyDisplayModel(card);
- const contactsByType=(type:string)=>type==='other'?model.contacts.filter(item=>!['phone','email','website'].includes(item.type)):model.contacts.filter(item=>item.type===type);
- const contactLimit=(type:string)=>type==='phone'?3:type==='email'?2:type==='other'?2:1;
- const renderContactItem=(item:typeof model.contacts[number])=><span key={item.type+item.value}>
-  {item.type==='email'?<a href={'mailto:'+item.value} style={{color:blue}}>{compactDisplayText(item.value,PROPERTY_CARD_DISPLAY_LIMITS.contactValue)}</a>:item.type==='phone'?<a href={'tel:'+item.value.replace(/[^+\d]/g,'')} style={{color:blue}}>{compactDisplayText(item.value,PROPERTY_CARD_DISPLAY_LIMITS.contactValue)}</a>:<a href={item.value} target="_blank" rel="noopener noreferrer" style={{color:blue}}>{compactDisplayText(item.value,PROPERTY_CARD_DISPLAY_LIMITS.contactValue)}</a>}
-  <small> ({compactDisplayText(item.role,PROPERTY_CARD_DISPLAY_LIMITS.contactRole)}; {compactDisplayText(item.directness,PROPERTY_CARD_DISPLAY_LIMITS.contactRole)})</small>
- </span>;
- const renderContacts=(type:string,label:string)=> {
-  const items=contactsByType(type),limit=contactLimit(type),visible=items.slice(0,limit),extra=items.slice(limit);
-  return <span>{label}: {visible.length?<Value>{visible.map((item,index)=><span key={item.type+item.value}>{index?'; ':''}{renderContactItem(item)}</span>)}</Value>:<Missing>Not recorded</Missing>}
-   {extra.length>0&&<details data-testid="immogr-more-contacts"><summary>+{extra.length} more {label.toLowerCase()}</summary><Value>{extra.map((item,index)=><span key={item.type+item.value}>{index?'; ':''}{renderContactItem(item)}</span>)}</Value></details>}
-  </span>;
+ const contacts=model.contacts.filter(item=>['phone','email','website'].includes(item.type));
+ const renderContact=(item:typeof contacts[number])=>{
+  const value=compactDisplayText(item.value,PROPERTY_CARD_DISPLAY_LIMITS.contactValue);
+  if(item.type==='email')return <a href={'mailto:'+item.value} style={{color:'#0000ee'}}>{value}</a>;
+  if(item.type==='phone')return <a href={'tel:'+item.value.replace(/[^+\\d]/g,'')} style={{color:'#0000ee'}}>{value}</a>;
+  if(item.type==='website'&&item.value.startsWith('http'))return <a href={item.value} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{value}</a>;
+  return <span>{value}</span>;
  };
- const visibleParties=model.otherParties.slice(0,PROPERTY_CARD_DISPLAY_LIMITS.otherParties);
- const extraParties=model.otherParties.slice(PROPERTY_CARD_DISPLAY_LIMITS.otherParties);
- const visibleSources=model.sources.slice(0,PROPERTY_CARD_DISPLAY_LIMITS.sources);
+ const sources=model.sources.slice(0,PROPERTY_CARD_DISPLAY_LIMITS.sources);
  const extraSources=model.sources.slice(PROPERTY_CARD_DISPLAY_LIMITS.sources);
- const visibleCharacteristics=model.characteristics.slice(0,PROPERTY_CARD_DISPLAY_LIMITS.characteristicItems);
- const extraCharacteristics=model.characteristics.slice(PROPERTY_CARD_DISPLAY_LIMITS.characteristicItems);
- const visibleHistory=model.rentalHistory.slice(0,PROPERTY_CARD_DISPLAY_LIMITS.rentalHistory);
- const extraHistory=model.rentalHistory.slice(PROPERTY_CARD_DISPLAY_LIMITS.rentalHistory);
- const renderParty=(item:typeof model.otherParties[number],compact:boolean)=><span key={item.name+item.role+String(item.postalAddress)}>
-  {compact?compactDisplayText(item.name,PROPERTY_CARD_DISPLAY_LIMITS.partyName):item.name}
-  ({compact?compactDisplayText(item.role,PROPERTY_CARD_DISPLAY_LIMITS.partyRole):item.role})
-  {item.postalAddress?' — postal address: '+(compact?compactDisplayText(item.postalAddress,PROPERTY_CARD_DISPLAY_LIMITS.partyAddress):item.postalAddress):''}
- </span>;
- const renderSource=(source:typeof model.sources[number],compact:boolean)=><span key={source.url}>
-  <a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:blue}}>{compact?compactDisplayText(source.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle):source.title}</a>
- </span>;
+ const extraContacts=model.contacts.filter(item=>!['phone','email','website'].includes(item.type));
  return <article data-testid="immogr-property-card" style={{border:'1px solid #d6dce3',borderRadius:8,background:'#fff',color:'#202124',padding:'13px 15px',minWidth:0,width:'100%',maxWidth:560,boxShadow:'0 1px 3px rgba(0,0,0,.08)',overflowWrap:'anywhere'}}>
-  <p style={{...rowStyle,marginTop:0,marginBottom:5,fontWeight:700,color:'#526b83'}}>Locality: {model.locality}</p>
+  <p style={{...rowStyle,marginTop:0,marginBottom:5,fontWeight:700,color:'#526b83'}}>{model.locality}</p>
   <h3 style={{fontSize:17,fontWeight:700,margin:'0 0 9px',lineHeight:1.3,display:'-webkit-box',WebkitLineClamp:2,WebkitBoxOrient:'vertical',overflow:'hidden',overflowWrap:'anywhere'}}>{model.title}</h3>
-  <p style={rowStyle}><strong>Property address:</strong> {model.address?<Value>{compactDisplayText(model.address,PROPERTY_CARD_DISPLAY_LIMITS.address)}</Value>:<Missing>Not recorded</Missing>}</p>
-  {model.mapUrl&&<p style={rowStyle}><strong>Building entrance:</strong> <a href={model.mapUrl} target="_blank" rel="noopener noreferrer" style={{color:blue}}>Open in Google Maps</a></p>}
-  <p style={rowStyle}><strong>Property type and characteristics:</strong> {visibleCharacteristics.length?<Value>{visibleCharacteristics.map((item,index)=><span key={item}>{index?' · ':''}{compactDisplayText(item,PROPERTY_CARD_DISPLAY_LIMITS.characteristicText)}</span>)}</Value>:<Missing>Not recorded</Missing>}
-   {extraCharacteristics.length>0&&<details><summary>+{extraCharacteristics.length} more characteristics</summary><Value>{extraCharacteristics.map((item,index)=><span key={item}>{index?' · ':''}{item}</span>)}</Value></details>}
-  </p>
-  <p style={rowStyle}><strong>Owner / landlord:</strong> {model.ownerOrLandlord.length?<Value>{model.ownerOrLandlord.slice(0,PROPERTY_CARD_DISPLAY_LIMITS.ownerNames).map((name,index)=><span key={name}>{index?'; ':''}{compactDisplayText(name,PROPERTY_CARD_DISPLAY_LIMITS.partyName)}</span>)}</Value>:<Missing>Not established</Missing>}</p>
-  <p style={rowStyle}><strong>Other parties:</strong> {visibleParties.length?<Value>{visibleParties.map((item,index)=><span key={item.name+item.role+String(item.postalAddress)}>{index?'; ':''}{renderParty(item,true)}</span>)}</Value>:<Missing>Not recorded</Missing>}
-   {extraParties.length>0&&<details data-testid="immogr-more-parties"><summary>+{extraParties.length} more parties</summary><Value>{extraParties.map((item,index)=><span key={item.name+item.role+String(item.postalAddress)}>{index?'; ':''}{renderParty(item,false)}</span>)}</Value></details>}
-  </p>
-  <p style={rowStyle}><strong>Public contact details:</strong> {renderContacts('phone','Phone')}; {renderContacts('email','Email')}; {renderContacts('website','Website')}; {renderContacts('other','Other')}</p>
-  <p style={rowStyle}><strong>Price / rate:</strong> {model.price?<Value>{compactDisplayText(model.price,80)}</Value>:<Missing>Not recorded</Missing>}</p>
-  <p style={rowStyle}><strong>Rental history:</strong> {visibleHistory.length?<Value>{visibleHistory.map((item,index)=><span key={item}>{index?'; ':''}{compactDisplayText(item,PROPERTY_CARD_DISPLAY_LIMITS.rentalHistoryText)}</span>)}</Value>:<Missing>Not recorded</Missing>}
-   {extraHistory.length>0&&<details><summary>+{extraHistory.length} more rental records</summary><Value>{extraHistory.join('; ')}</Value></details>}
-  </p>
-  <p style={rowStyle}><strong>Current marketing status:</strong> {compactDisplayText(model.marketingStatus,PROPERTY_CARD_DISPLAY_LIMITS.status)}</p>
-  <p style={rowStyle}><strong>Research review status:</strong> {model.reviewStatus}</p>
-  <p style={rowStyle}><strong>Last checked:</strong> {model.lastChecked||'Not recorded'}</p>
-  <p style={rowStyle}><strong>Description:</strong> {model.description?<Value>{compactDisplayText(model.description,PROPERTY_CARD_DISPLAY_LIMITS.description)}</Value>:<Missing>Not recorded</Missing>}
-   {model.description&&model.description.length>PROPERTY_CARD_DISPLAY_LIMITS.description&&<details><summary>Full description</summary><Value>{model.description}</Value></details>}
-  </p>
-  <p style={{...rowStyle,marginBottom:0}}><strong>Sources:</strong> {visibleSources.length?<Value>{visibleSources.map((source,index)=><span key={source.url}>{index?'; ':''}{renderSource(source,true)}</span>)}</Value>:<Missing>Not recorded</Missing>}
-   {extraSources.length>0&&<details data-testid="immogr-more-sources"><summary>+{extraSources.length} more sources</summary><Value>{extraSources.map((source,index)=><span key={source.url}>{index?'; ':''}{renderSource(source,false)}</span>)}</Value></details>}
-   {card.supportingDocuments?.length ? <details data-testid="immogr-manual-supporting-documents"><summary>Supporting documents ({card.supportingDocuments.length})</summary>{card.supportingDocuments.slice(0,5).map(doc=><p key={doc.id}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:blue}}>{compactDisplayText(doc.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></p>)}</details> : null}
-  </p>
+  <p style={rowStyle}><strong>Адрес:</strong> {model.address||<Missing>Не указан</Missing>}</p>
+  <p style={rowStyle}><strong>Комнат:</strong> {model.rooms==null?<Missing>Не указано</Missing>:model.rooms}</p>
+  <p style={rowStyle}><strong>Цена:</strong> {model.price||<Missing>Не указана</Missing>}</p>
+  {model.mapUrl&&<p style={rowStyle}><a href={model.mapUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>Открыть в Google Maps</a></p>}
+  <p style={rowStyle}><strong>Контакты:</strong> {contacts.length?contacts.map((item,index)=><span key={item.type+item.value}>{index?'; ':''}{item.type==='phone'?'Тел. ':item.type==='email'?'Email ':'Сайт '}{renderContact(item)}</span>):<Missing>Не указаны</Missing>}</p>
+  <p style={{...rowStyle,marginBottom:8}}><strong>Описание:</strong> {model.description?compactDisplayText(model.description,PROPERTY_CARD_DISPLAY_LIMITS.description):<Missing>Описание отсутствует</Missing>}</p>
+  <details data-testid="immogr-additional-details">
+   <summary>Дополнительно</summary>
+   <div style={{paddingTop:8}}>
+    <p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics.filter(value=>!value.toLowerCase().endsWith(' rooms'))].filter(Boolean).join(' · ')||'Не указано'}</p>
+    <p style={rowStyle}><strong>Владелец / арендодатель:</strong> {model.ownerOrLandlord.length?model.ownerOrLandlord.join('; '):'Не установлен'}</p>
+    <p style={rowStyle}><strong>Другие лица и организации:</strong> {model.otherParties.length?model.otherParties.map(item=>[item.name,item.role,item.postalAddress].filter(Boolean).join(' — ')).join('; '):'Не указаны'}</p>
+    {extraContacts.length>0&&<p style={rowStyle}><strong>Другие контакты:</strong> {extraContacts.map(item=>item.type+': '+item.value).join('; ')}</p>}
+    <p style={rowStyle}><strong>История аренды:</strong> {model.rentalHistory.length?model.rentalHistory.join('; '):'Не указана'}</p>
+    <p style={rowStyle}><strong>Статус:</strong> {model.marketingStatus}</p>
+    <p style={rowStyle}><strong>Проверка:</strong> {model.reviewStatus}</p>
+    <p style={rowStyle}><strong>Последняя проверка:</strong> {model.lastChecked||'Не указана'}</p>
+    <p style={{...rowStyle,marginBottom:0}}><strong>Источники:</strong> {sources.length?sources.map((source,index)=><span key={source.url}>{index?'; ':''}<a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(source.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></span>):'Не указаны'}
+     {extraSources.length>0&&<details data-testid="immogr-more-sources"><summary>Ещё источники ({extraSources.length})</summary>{extraSources.map(source=><p key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{source.title}</a></p>)}</details>}
+     {card.supportingDocuments?.length ? <details data-testid="immogr-manual-supporting-documents"><summary>Документы ({card.supportingDocuments.length})</summary>{card.supportingDocuments.slice(0,5).map(doc=><p key={doc.id}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(doc.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></p>)}</details> : null}
+    </p>
+   </div>
+  </details>
  </article>;
 }
 export default function ImmoGR() {

@@ -24,6 +24,7 @@ export type PropertyCardInput = {
   mapReference?: string | null;
   reviewFlags?: string[];
   excerpt?: string | null;
+  description?: string | null;
   status?: string | null;
   evidence?: Array<{ url?: string; title?: string; entry?: string | null; retrievedAt?: string | null; publishedAt?: string | null }>;
   rentalEpisodes?: Array<{ from?: string | null; to?: string | null; format?: string | null }>;
@@ -37,6 +38,7 @@ export type PropertyDisplayModel = {
   title: string;
   locality: string;
   address: string | null;
+  rooms: number | null;
   propertyType: string | null;
   characteristics: string[];
   price: string | null;
@@ -193,6 +195,7 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     title: cleanPropertyTitle(clean(card.title) || 'Untitled property'),
     locality: compactDisplayText(clean(card.locality) || 'Unknown locality', 64),
     address: clean(card.address),
+    rooms: card.rooms == null || !Number.isFinite(Number(card.rooms)) ? null : Number(card.rooms),
     propertyType: clean(card.unitType),
     characteristics,
     price,
@@ -204,7 +207,7 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     marketingStatus,
     reviewStatus: compactDisplayText(reviewStatus, PROPERTY_CARD_DISPLAY_LIMITS.status),
     lastChecked: lastCheckedValues.at(-1) || null,
-    description: clean(card.excerpt),
+    description: clean(card.description) || clean(card.excerpt),
     sources: [...sourceMap.values()],
     mapUrl: googleMapsUrlFromSwissGrid(card.mapReference)
   };

@@ -352,3 +352,21 @@ test('saved ImmoGR cards render a direct Google Maps link for valid Swiss coordi
  assert.match(ui,/href=\{model\.mapUrl\}/);
  assert.match(ui,/Open in Google Maps/);
 });
+
+test('compact application cards show only essential fields before the additional disclosure and use standard blue links',async()=>{
+ const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ assert.match(ui,/data-testid="immogr-additional-details"/);
+ assert.match(ui,/<summary>Дополнительно<\\/summary>/);
+ assert.match(ui,/<strong>Адрес:<\\/strong>/);
+ assert.match(ui,/<strong>Комнат:<\\/strong>/);
+ assert.match(ui,/<strong>Цена:<\\/strong>/);
+ assert.match(ui,/model\\.mapUrl/);
+ assert.match(ui,/href=\\{'mailto:'\\+item\\.value\\}/);
+ assert.match(ui,/color:'#0000ee'/);
+ assert.match(ui,/model\\.description/);
+});
+test('display model keeps rooms and a dedicated short description separate from the evidence excerpt',()=>{
+ const model=toPropertyDisplayModel({id:'compact',title:'Flat',locality:'Chur',rooms:3.5,excerpt:'Address · verbose evidence quote',description:'Bright apartment near the centre'});
+ assert.equal(model.rooms,3.5);
+ assert.equal(model.description,'Bright apartment near the centre');
+});
