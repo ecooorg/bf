@@ -363,14 +363,20 @@ test('display model keeps rooms and a dedicated short description separate from 
  assert.equal(model.rooms,3.5);
  assert.equal(model.description,'Bright apartment near the centre');
 });
-test('compact canonical HTML export has 600 cards, a locality contents index and blue links',async()=>{
+test('compact canonical HTML export has 600 uniform cards and all 45 locality sections',async()=>{
  const html=await readFile(new URL('../data/immogr-properties-compact.html',import.meta.url),'utf8');
- assert.equal((html.match(/<article class="card"/g)||[]).length,600);
+ const cards=[...html.matchAll(/<article class="card"[\\s\\S]*?<\\/article>/g)].map(match=>match[0]);
+ assert.equal(cards.length,600);
  assert.equal((html.match(/<section class="locality"/g)||[]).length,45);
+ assert.equal((html.match(/<a href="#locality-/g)||[]).length,45);
+ const primaryFields=['Адрес:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'];
+ for(const [index,card] of cards.entries()){
+  for(const field of primaryFields)assert.ok(card.includes(field),`Card ${index+1} is missing primary field: ${field}`);
+  assert.equal((card.match(/<details>/g)||[]).length,1,`Card ${index+1} must have one collapsed additional-details section`);
+  assert.ok(card.includes('<summary>Дополнительно</summary>'),`Card ${index+1} is missing the Дополнительно disclosure`);
+ }
  assert.ok(html.includes('aria-label="Оглавление"'));
- assert.ok(html.includes('<summary>Дополнительно</summary>'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
- 
 });
 
 test('canonicalizer repairs audited address, OCR contact, browser-banner, duplicate-source and rental metadata defects',()=>{
