@@ -21925,11 +21925,56 @@
       "title": "Internet Archive record for Chur: Hoch drob'n auf dem Berg - Erich Heyn & Eugen Jahn Kapelle mit Chor",
       "url": "https://archive.org/details/hoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin",
       "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-76a94342395f8b52",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T23:16:20.609Z",
+      "finalUrl": "https://archive.org/details/hoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T23:16:20.609Z"
+    },
+    {
+      "recordId": "src-30a8f8cbf679978a",
+      "sourceId": "src-30a8f8cbf679978a",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Graphic Violence",
+      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2Fhoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Hoch drob'n auf dem Berg - Erich Heyn & Eugen Jahn Kapelle mit Chor",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "discoveredFrom": "https://archive.org/details/hoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin"
+    },
+    {
+      "recordId": "src-5030bd95c82a9a44",
+      "sourceId": "src-5030bd95c82a9a44",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "download 1 file",
+      "url": "https://archive.org/download/hoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin/__ia_thumb.jpg",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Hoch drob'n auf dem Berg - Erich Heyn & Eugen Jahn Kapelle mit Chor",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/details/hoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin"
+    },
+    {
+      "recordId": "src-87deae0e371d09db",
+      "sourceId": "src-87deae0e371d09db",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "download 1 file",
+      "url": "https://archive.org/download/hoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin/Hoch%20drob%27n%20auf%20dem%20Berg%20-%20Erich%20Heyn%20%26%20Eugen%20Jahn%20Kapelle%20mit%20Chor%20Deutsches%20Opernhaus%20Berlin.jpg",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Hoch drob'n auf dem Berg - Erich Heyn & Eugen Jahn Kapelle mit Chor",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/details/hoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -21957,8 +22002,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "mastrils",
-  "lastCollectionAt": "2026-12-04T23:03:12.739Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-04T23:16:20.609Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

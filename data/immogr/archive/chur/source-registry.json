@@ -3035,6 +3035,18 @@
       "lastCheckedAt": "2026-12-04T22:31:34.655Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-76a94342395f8b52",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Hoch drob'n auf dem Berg - Erich Heyn & Eugen Jahn Kapelle mit Chor",
+      "canonicalUrl": "https://archive.org/details/hoch-drobn-auf-dem-berg-erich-heyn-eugen-jahn-kapelle-mit-chor-deutsches-opernhaus-berlin",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T23:16:20.609Z",
+      "lastCheckedAt": "2026-12-04T23:16:20.609Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
