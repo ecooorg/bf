@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:06:52.515Z",
-  "totalManualReview": 217,
+  "generatedAt": "2026-12-04T21:07:16.886Z",
+  "totalManualReview": 218,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 124,
+  "manualActionRequiredCandidates": 125,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2406,6 +2406,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T21:06:52.515Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "trimmis",
+      "title": "Wayback snapshot candidate for Trimmis: /de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php",
+      "url": "https://web.archive.org/web/20190918071308id_/http://www.trimmis.ch/de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php?print=print&is_pdf=1",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:07:16.886Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
