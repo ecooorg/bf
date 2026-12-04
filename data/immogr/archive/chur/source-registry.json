@@ -2663,6 +2663,18 @@
       "lastCheckedAt": "2026-12-03T18:23:02.839Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e2480e8f8c68a691",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Pedro Meier Besucht Dieter Roth Bündner Kunstmuseum Chur. Foto Selfie Art Project By Pedro Meier Multimedia Artist Schriftsteller, SIKART Zürich",
+      "canonicalUrl": "https://archive.org/details/pedro-meier-besucht-dieter-roth-bundner-kunstmuseum-chur.-foto-selfie-art-projec",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T13:59:23.818Z",
+      "lastCheckedAt": "2026-12-04T13:59:23.818Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
