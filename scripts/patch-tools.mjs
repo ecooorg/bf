@@ -82,6 +82,7 @@ export function preflight({ files, deleted = [], allowlist = [], validateLanguag
     } else if (!ALLOWED_TOP.includes(seg[0])) {
       v.push(`${rel}: new or wrapper top-level folder "${seg[0]}" (top-level folder is not allowed)`);
     }
+    // This gate runs on the changed-file set supplied by patch-pack, not untouched legacy files.
     // Non-English letters belong only in the repository-level data/ tree.
     // Unicode punctuation (for example em dashes) remains valid in English prose.
     if (validateLanguage && !rel.startsWith('data/') && !buf.includes(0)) {
