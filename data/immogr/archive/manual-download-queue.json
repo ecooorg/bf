@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:59:40.616Z",
-  "totalManualReview": 164,
+  "generatedAt": "2026-12-04T16:59:48.398Z",
+  "totalManualReview": 165,
   "manualDownloadCandidates": 1,
-  "manualAccessCheckCandidates": 46,
-  "manualActionRequiredCandidates": 72,
+  "manualAccessCheckCandidates": 47,
+  "manualActionRequiredCandidates": 73,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1902,6 +1902,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "trin-mulin",
+      "title": "Wayback snapshot candidate for Trin Mulin: /news/fussballplatz-in-trin-mulin-zu-vermieten/",
+      "url": "https://web.archive.org/web/20260722165104id_/https://www.trin.ch/news/fussballplatz-in-trin-mulin-zu-vermieten/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: ACCESS_CHALLENGE",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T16:59:48.398Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": true,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
