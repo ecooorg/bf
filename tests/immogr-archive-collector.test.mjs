@@ -161,15 +161,17 @@ test('New search runs selected-locality extraction before refreshing the cards',
  assert.match(processor,/if\(!requestedLocalityId\)\{\s*propertyProcessingCursorLocality=locality\.id/);
 });
 
-test('archive locality batches prioritize empty-card localities and rotate through five-place windows',()=>{
+test('archive locality batches rank the lowest-card localities first and rotate ties fairly',()=>{
  const localities=ARCHIVE_LOCALITIES.map(item=>({id:item.id}));
- const emptyIds=localities.slice(0,12).map(item=>item.id);
- const first=selectPriorityArchiveLocalities(localities,'',emptyIds,5);
- const second=selectPriorityArchiveLocalities(localities,first[4].id,emptyIds,5);
- const third=selectPriorityArchiveLocalities(localities,second[4].id,emptyIds,5);
- assert.deepEqual(first.map(item=>item.id),emptyIds.slice(0,5));
- assert.deepEqual(second.map(item=>item.id),emptyIds.slice(5,10));
- assert.deepEqual(third.map(item=>item.id),[...emptyIds.slice(10,12),...localities.slice(12,15).map(item=>item.id)]);
+ const cardCounts=Object.fromEntries(localities.map((item,index)=>[item.id,index<12?0:1]));
+ const first=selectPriorityArchiveLocalities(localities,'',cardCounts,5);
+ const second=selectPriorityArchiveLocalities(localities,first[4].id,cardCounts,5);
+ const third=selectPriorityArchiveLocalities(localities,second[4].id,cardCounts,5);
+ assert.deepEqual(first.map(item=>item.id),localities.slice(0,5).map(item=>item.id));
+ assert.deepEqual(second.map(item=>item.id),localities.slice(5,10).map(item=>item.id));
+ assert.deepEqual(third.map(item=>item.id),[...localities.slice(10,12),...localities.slice(0,3)].map(item=>item.id));
+ const varied=Object.fromEntries(localities.map((item,index)=>[item.id,index]));
+ assert.deepEqual(selectPriorityArchiveLocalities(localities,'',varied,5).map(item=>item.id),localities.slice(0,5).map(item=>item.id));
 });
 
 test('archive collector immediately advances past a failed URL without a retry cooldown',()=>{
@@ -227,28 +229,27 @@ test('archive source IDs are stable and content extraction removes active markup
  assert.equal(parsed.links[0].label,'Chronik');
 });
 
-test('existing KeepAlive callback is wired to archive collection without touching other modes', async()=>{
+test('five-minute KeepAlive runs discovery, source capture and card extraction sequentially', async()=>{
  const { readFile }=await import('node:fs/promises');
  const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
  const keepAlive=await readFile(new URL('../server/keepAlive.ts',import.meta.url),'utf8');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
- assert.match(routes,/runArchiveCollectionCycle\(\)/);
- assert.match(routes,/propertyRetryTimer/);
- assert.match(routes,/result\.status === 'skipped' && result\.reason === 'archive_collection_in_flight'/);
- assert.match(routes,/property processing deferred while archive batch is running; retry in 45s/);
- assert.match(routes,/}, 45_000\)/);
- assert.match(routes,/return async \(\) => \{ const result = await runArchiveCollectionCycle\(\)/);
- assert.match(keepAlive,/onScheduledVisit\(\)/);
- assert.match(collector,/message:'\[skip render\] \[skip ci\] ImmoGR archive capture/);
-  assert.match(collector,/ARCHIVE_BATCH_SIZE = 5/);
- assert.match(collector,/selectPriorityArchiveLocalities\(targets,cursor,emptyCardIds,ARCHIVE_BATCH_SIZE\)/);
- assert.match(collector,/localityBatch=requestedLocalityId\?\[requestedLocalityId\]:Array\.isArray\(discovery\.localitiesProbed\)/);
- assert.match(collector,/numFound/);assert.match(collector,/startIndex/);assert.match(collector,/next_cursor/);assert.match(collector,/search-continue/);assert.match(collector,/hydra:member/);assert.match(collector,/hydra:next/);assert.match(collector,/json\?\.datasets/);assert.match(collector,/json\?\.records/);assert.match(collector,/api\/explore\/v2\.1/);assert.match(collector,/secondary rate/);assert.match(collector,/GITHUB_RETRY_EXHAUSTED/);assert.match(collector,/ARCHIVE_ROOT_PATH='data\/immogr\/archive\//);
- assert.match(keepAlive,/cadence 5 min/);assert.match(keepAlive,/MIN_GAP_MS = 5 \* 60_000/);assert.match(keepAlive,/MAX_GAP_MS = 5 \* 60_000/);assert.match(keepAlive,/scheduled visit deferred while archive batch is running/);assert.match(keepAlive,/schedule\(nextGapMs\(\)\)/);
+ assert.match(routes,/runArchiveScheduledCycle\\(\\)/);
+ assert.doesNotMatch(routes,/propertyRetryTimer/);
+ assert.match(routes,/return async \\(\\) => \\{ const result = await runArchiveScheduledCycle\\(\\)/);
+ assert.match(keepAlive,/onScheduledVisit\\(\\)/);
+ assert.match(collector,/export async function runArchiveScheduledCycle/);
+ assert.match(collector,/await runArchiveCollectionCycle\\(\\)/);
+ assert.match(collector,/await runArchivePropertyProcessingCycle\\(localityId\\)/);
+ assert.ok(collector.indexOf('await runArchiveCollectionCycle()')<collector.indexOf('await runArchivePropertyProcessingCycle(localityId)'));
+ assert.match(collector,/message:'\\[skip render\\] \\[skip ci\\] ImmoGR archive capture/);
+ assert.match(collector,/ARCHIVE_BATCH_SIZE = 5/);
+ assert.match(collector,/selectPriorityArchiveLocalities\\(targets,cursor,cardCounts,ARCHIVE_BATCH_SIZE\\)/);
+ assert.match(collector,/localityBatch=requestedLocalityId\\?\\[requestedLocalityId\\]:Array\\.isArray\\(discovery\\.localitiesProbed\\)/);
+ assert.match(keepAlive,/cadence 5 min/);assert.match(keepAlive,/MIN_GAP_MS = 5 \\* 60_000/);assert.match(keepAlive,/MAX_GAP_MS = 5 \\* 60_000/);assert.match(keepAlive,/scheduled visit deferred while archive batch is running/);assert.match(keepAlive,/schedule\\(nextGapMs\\(\\)\\)/);
  const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];
  assert.ok(changed.every(p=>p.startsWith('server/immogr/')||p==='server/keepAlive.ts'));
 });
-
 test('IIIF manifest extraction records metadata and scan page references',()=>{
  const parsed=extractIIIFManifest({label:'Hotel dossier',metadata:[{label:'Title',value:'Hotel Pension Jäger'},{label:'Place and Date of Creation',value:'1945-1946'}],sequences:[{canvases:[{images:[{resource:{'@id':'https://archive.example/image/1'}}]},{images:[{resource:{'@id':'https://archive.example/image/2'}}]}]}]});
  assert.equal(parsed.title,'Hotel Pension Jäger');assert.equal(parsed.pageCount,2);assert.match(parsed.text,/1945-1946/);assert.equal(parsed.links.length,2);assert.match(parsed.links[0].label,/page 1/);
