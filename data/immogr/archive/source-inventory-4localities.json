@@ -18219,19 +18219,6 @@
       "capturedAt": "2026-12-04T14:34:16.894Z"
     },
     {
-      "recordId": "src-ca4cb6eea1b4814a",
-      "sourceId": "src-ca4cb6eea1b4814a",
-      "locality": "valbella",
-      "family": "rental_portals",
-      "title": "Hasliberg",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/hasliberg",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Valbella | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/valbella/"
-    },
-    {
       "recordId": "src-8a8bf109d0809efb",
       "sourceId": "src-8a8bf109d0809efb",
       "locality": "valbella",
@@ -18580,7 +18567,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "valbella",
-  "lastCollectionAt": "2026-12-04T15:29:00.965Z",
+  "lastCollectionAt": "2026-12-04T15:29:05.496Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
