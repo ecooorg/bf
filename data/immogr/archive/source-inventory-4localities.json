@@ -17113,19 +17113,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-0b25db8257038b0d",
-      "sourceId": "src-0b25db8257038b0d",
-      "locality": "sils-im-domleschg",
-      "family": "rental_portals",
-      "title": "Les Collons Thyon",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/les-collons-thyon",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Sils im Domleschg | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/sils-im-domleschg/"
-    },
-    {
       "recordId": "src-6ae43ee553a352e7",
       "sourceId": "src-6ae43ee553a352e7",
       "locality": "sils-im-domleschg",
@@ -17820,7 +17807,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-04T13:52:32.791Z",
+  "lastCollectionAt": "2026-12-04T13:52:37.356Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
