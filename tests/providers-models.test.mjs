@@ -1019,6 +1019,9 @@ test('preflight permits non-English text only under data/ and accepts English Un
   const russian = String.fromCodePoint(0x041f, 0x0440, 0x0438, 0x0432, 0x0435, 0x0442);
   assert.match(pf({ 'docs/foreign.md': russian })[0], /non-English letters are allowed only under data/);
   assert.deepEqual(pf({ 'data/notes/foreign.md': russian }), []);
+  const accented = String.fromCodePoint(0x00e9, 0x00e8, 0x00fc);
+  assert.match(pf({ 'README.md': accented })[0], /non-English letters are allowed only under data/);
+  assert.deepEqual(pf({ 'data/notes/accented.txt': accented }), []);
   assert.deepEqual(pf({ 'docs/english.md': 'English prose — with an em dash.' }), []);
 });
 test('preflight rejects secrets (several formats) and respects the allowlist of .gitleaks.toml', () => {
