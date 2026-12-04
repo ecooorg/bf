@@ -18799,11 +18799,17 @@
       "title": "Wayback snapshot candidate for Landquart: /amtsferien-des-gemeindevorstandes-und-der-baukommission/",
       "url": "https://web.archive.org/web/20200918163807id_/https://www.landquart.ch/amtsferien-des-gemeindevorstandes-und-der-baukommission/",
       "period": "Wayback CDX capture 2020",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-7cbd04260bb57080",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T16:52:03.526Z",
+      "finalUrl": "https://web.archive.org/web/20200918163807id_/https://www.landquart.ch/amtsferien-des-gemeindevorstandes-und-der-baukommission/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T16:52:03.526Z"
     },
     {
       "recordId": "src-c861c207aa0d85b2",
@@ -18845,7 +18851,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "landquart",
-  "lastCollectionAt": "2026-12-04T16:51:55.088Z",
+  "lastCollectionAt": "2026-12-04T16:52:03.526Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
