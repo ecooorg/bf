@@ -3,8 +3,8 @@
   "campaign": "immogr-manual-external-enrichment",
   "inventory": "data/immogr/registry/properties.jsonl",
   "selectionOrder": "canonical JSONL order",
-  "lastConsecutiveCompletedPosition": 80,
-  "nextPosition": 81,
+  "lastConsecutiveCompletedPosition": 130,
+  "nextPosition": 131,
   "completed": [
     {
       "position": 1,
@@ -965,7 +965,615 @@
         "Homegate original listing link",
         "named on-site caretaker/viewing-contact statement in the exact listing"
       ]
+    },
+    {
+      "position": 81,
+      "propertyId": "backup-56192840fe6ea432bd",
+      "address": "Brändligasse 36, Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Checked the official 2023 Chur accommodation guide and exact-name/address variants; the guide confirms the published phone and email, but no current property-specific rental detail or owner/landlord relationship was corroborated.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 82,
+      "propertyId": "backup-154961b60e9af030b1",
+      "address": "Goldgasse 6, Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Checked the official 2023 Chur accommodation guide and exact-name/address variants; historic phone/email retained, but no current property-specific listing or additional role evidence corroborated.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 83,
+      "propertyId": "backup-6e365b0f6cc8828279",
+      "address": "Kornquaderweg 23, Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Chur Tourism property page confirms a two-room ground-floor apartment for up to two guests, nightly CHF 80 and weekly CHF 560; host Beat Caluori and published phone reconfirmed.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 84,
+      "propertyId": "backup-c2998d44af52186ea9",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Chur Tourism page confirms Solution-Grischun GmbH operates centrally located holiday apartments in Chur and publishes info@solution-grischun.ch; no exact unit address was established.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 85,
+      "propertyId": "other-114",
+      "address": "Dorfstrasse 4, 7074 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact address/room/area searches and Churwalden rental indexes checked; current Dorfstrasse 4 results refer to different Malix units (2.5 rooms/59 m²), not this 1-room/27 m² candidate. No details transferred.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index",
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 86,
+      "propertyId": "supplied-20261203-b1-008",
+      "address": "Chlosterhof 1, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 listing confirms 1.5 rooms/40 m², gross CHF 1,290 (net CHF 1,140 + CHF 150), renovated two years before listing and available 01.04.2027; named contact Fabienne.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 87,
+      "propertyId": "other-074",
+      "address": "Grasch 14, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Switzerland Tourism accommodation page confirms Grasch 14, max. 8 adults, parking, cable TV, dishwasher and Wi-Fi; published booking contact Geiger Immobilien, phone and email.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 88,
+      "propertyId": "backup-9becb9c438b33a36a9",
+      "address": "Rüschigerwäg 6, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Graubünden Ferien listing confirms Rüschigerwäg 6, apartment in a two-family house, garden seating and free parking; published host email and phone reconfirmed.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 89,
+      "propertyId": "backup-3bb5dd940c656791df",
+      "address": "Wiherwäg 3b, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Graubünden Tourism page confirms 2.5-room holiday apartment with gallery at Wiherwäg 3b; Bestzeit/Bosshard publishes guest contact email and phone. No ownership claim.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 90,
+      "propertyId": "backup-9937eeac3a23c7fddc",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Opened the exact Switzerland Tourism Chalet Heidi detail page; confirms a detached house with three bedrooms, two bathrooms, garden and parking, comprehensive renovation in 2023. No address/contact verified in page excerpt.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 91,
+      "propertyId": "backup-6127ff01a5427d1f35",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Searched exact property name and Churwalden holiday accommodation listings; only the locality catalogue was corroborated, with no defensible exact address or contact beyond the named candidate.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 92,
+      "propertyId": "backup-bb2bade07a55b3bc58",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Switzerland Tourism detail page confirms a 3-room, 90 m² apartment on the second floor, sleeping capacity up to eight adults; street address and named contact not published.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 93,
+      "propertyId": "backup-4fd29828edaa014fe8",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Generic name/address searches and the Churwalden accommodation directory checked; no property-specific detail page or contact could be distinguished from other listings.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 94,
+      "propertyId": "backup-08c03a29053d992583",
+      "address": "Grasch 14, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Switzerland Tourism detail page confirms Ferienwohnung Grasch 14, max. 8 adults, parking, cable TV, dishwasher and Wi-Fi; Geiger Immobilien is the published booking contact. Separate long-term 3.5-room listing not merged.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 95,
+      "propertyId": "backup-f06b64ef7b537427ac",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Searched exact name and the official Churwalden holiday catalogue; catalogue entry exists but did not expose a defensible exact address, unit characteristics or direct contact.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 96,
+      "propertyId": "backup-b125479ad9b03c9955",
+      "address": "Bärgliwäg 17, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Graubünden Ferien page confirms Haus Lara Gauder is a 4.5-room holiday apartment; address Bärgliwäg 17 and phone +41 81 382 13 60 are published. No owner role inferred.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 97,
+      "propertyId": "backup-48c83fc425bdcc2b4a",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Chur Tourism page confirms Hemmadi is a central 3.5-room holiday apartment with two bedrooms; Bestzeit/Bosshard booking contact already captured, no owner inference.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 98,
+      "propertyId": "backup-3dceba20fea635d1de",
+      "address": "Wiherwäg 5, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Graubünden Ferien page confirms ground-floor apartment at Wiherwäg 5 with seating area and mountain views; E. Wellauer email and phone published.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 99,
+      "propertyId": "backup-b0b378f86d6c7215a9",
+      "address": "Girabodawäg 5, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Bestzeit listing confirms Lang at Girabodawäg 5, 3.5 rooms/102 m², first floor, two bedrooms and four-person capacity; published Bosshard guest contact.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 100,
+      "propertyId": "backup-ae9a7a7faba997d6c2",
+      "address": "Delawäg 4, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Bestzeit listing confirms Liebrand at Delawäg 4, 4.5 rooms/100 m², first floor, six-person capacity; Bestzeit booking intermediary retained, no owner attribution.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 101,
+      "propertyId": "backup-345cdb39b617b8ece3",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name search and Switzerland Tourism locality index checked; no unique property-specific detail page or contact corroborated.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 102,
+      "propertyId": "backup-a79686f07e57ced11d",
+      "address": "Pradafenzerwäg 2, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Graubünden Ferien page confirms Moser at Pradafenzerwäg 2, 4.5 rooms; official Bestzeit source details 130 m², second floor and six-person capacity. Bosshard booking contact published.",
+      "sourcesChecked": [
+        "official tourism detail page",
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 103,
+      "propertyId": "backup-aadc3778f1479f6124",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Graubünden accommodation listing confirms Raber as a 4.5-room holiday apartment in Churwalden; no exact street address was published. Existing Bestzeit booking contact retained as intermediary.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 104,
+      "propertyId": "backup-7ed9a773143fab6e99",
+      "address": "Girabodawäg 2, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Graubünden Tourism page confirms Ruggli is a 4.5-room holiday apartment near the lift stations; exact address Girabodawäg 2 and Bestzeit/Bosshard guest contact published.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 105,
+      "propertyId": "backup-14165a67930b374f94",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name and locality searches checked; no property-specific detail page or defensible address/contact corroborated.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 106,
+      "propertyId": "backup-a841d407a1ca45ec6c",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Graubünden Tourism listing confirms Saelens is a 3.5-room maisonette with two bedrooms, terrace and separate WC; Bestzeit booking contact retained as intermediary.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 107,
+      "propertyId": "backup-5e8ed8f48cc5ce1fe9",
+      "address": "Girabodawäg 5, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Chur Tourism page confirms Seeli is a spacious 4.5-room apartment with three bedrooms in the same building as Lang; Girabodawäg 5 and Bestzeit guest contact published.",
+      "sourcesChecked": [
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 108,
+      "propertyId": "backup-f503a39b4493596f96",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name search and Switzerland Tourism directory checked; only a locality catalogue entry was corroborated, with no property-specific address or contact.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 109,
+      "propertyId": "backup-d3c5a2fd9157c7a64f",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name search and Churwalden accommodation directory checked; no property-specific detail page or additional public contact corroborated.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 110,
+      "propertyId": "backup-0580b31d573f9a71ca",
+      "address": "Girabodawäg 2, 7075 Churwalden",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official host website confirms Stätzer Lift SO NAH at Girabodawäg 2, hosted by Ute and Markus; phone +41 79 347 43 03 and info@staetzerlift.ch published.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 111,
+      "propertyId": "backup-be2f098bd6ef92efa4",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name and official regional accommodation pages checked; the existing regional directory entry identifies van der Meij as a Churwalden holiday apartment, but no additional address/unit detail was corroborated.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index",
+        "official tourism detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 112,
+      "propertyId": "backup-c8778cb931348695b8",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome listing confirms 1.5 rooms/30 m², ground floor, building year 1990, renovated 2026, CHF 1,100/month including ancillary costs; one-person occupancy and two-year minimum. Address and advertiser identity withheld.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 113,
+      "propertyId": "backup-9415b585e3a5657a52",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name and attribute search matched the anonymous Via Nitscholas 1.5-room/30 m² listing; no street number or named contact is published. Kept distinct from adjacent no-address card.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 114,
+      "propertyId": "backup-e08f9f28d3d5ae11aa",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Searched 2-room/80 m² Domat/Ems variants and the RealAdvisor rental index; no exact property detail, address or contact was corroborated.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 115,
+      "propertyId": "supplied-20261203-b2-043",
+      "address": "Reichenauerstrasse 11, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact address/room/area searches and Comparis Domat/Ems index checked; no matching 2-room/47 m² detail page or contact corroborated.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 116,
+      "propertyId": "backup-55d445a498d464b101",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Searched 2.5-room/80 m² Domat/Ems variants and RealAdvisor index; no exact unit detail or contact corroborated.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 117,
+      "propertyId": "backup-37d26e1aef778c8873",
+      "address": "Frassen 14, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome listing confirms Frassen 14, 2.5 rooms, first floor, CHF 1,200 gross (CHF 1,130 net + CHF 70), available 01.02.2027; provider Erni AG and contact Elin Galliard, +41 81 920 92 92. Area not published.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 118,
+      "propertyId": "backup-6f82884d2e35d912df",
+      "address": "Frassen 14, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Same Frassen 14 listing shows 2.5 rooms/CHF 1,200 but does not publish 105 m²; the 105 m² candidate is not corroborated by this unit detail and was not transferred. Elin Galliard/Erni AG contact confirmed.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 119,
+      "propertyId": "backup-7c370f44ba1bf5f0da",
+      "address": "Via Nova 22, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome listing confirms Via Nova 22, 2.5 rooms/80 m², ground-floor maisonette, CHF 1,490/month and availability 01.01.2027; advertiser Amanda Ribeiro.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 120,
+      "propertyId": "supplied-20261203-b2-044",
+      "address": "Frassen 6, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Frassen 6 address searches and local.ch directory pages checked; directory entries are residents at the address, not evidenced rental contacts. No contacts transferred.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index",
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 121,
+      "propertyId": "backup-462f834fe48e169719",
+      "address": "Reichenauerstrasse 32, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome detail for the penthouse confirms Reichenauerstrasse 32, 3.5 rooms/68 m², attic floor, CHF 1,590/month, renovated 2026; Treuhand Center AG and Gina Maria Bardill, +41 81 258 50 40.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 122,
+      "propertyId": "supplied-20261203-b2-046",
+      "address": "Via da Munt 19c, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 detail confirms Via da Munt 19c, 3.5 rooms/85 m², second floor, CHF 1,750 gross (CHF 1,550 + CHF 200), built 2000/renovated 2020, available 01.09.2026; Privera AG contacts.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 123,
+      "propertyId": "backup-7f7469282d470a63a6",
+      "address": "Reichenauerstrasse 32, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome detail confirms Reichenauerstrasse 32, 3.5 rooms/73 m², first floor, CHF 1,650/month, renovated 2026; Treuhand Center AG and Gina Maria Bardill, +41 81 258 50 40.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 124,
+      "propertyId": "backup-f350fcb08af94fe132",
+      "address": "Via Fravi 5, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Homegate detail confirms Via Fravi 5, 3.5 rooms/84 m², attic/third floor, CHF 1,910/month, available 15.01.2027, renovated 2019; named advertiser Pascale Stettler and viewing contact Carlo Venzin.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 125,
+      "propertyId": "backup-0fbd6bd7d0aa6e30d5",
+      "address": "Via Nova 102, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Via Nova 102 search and RealAdvisor index checked; no exact 3.5-room/109 m² property detail was corroborated. Existing agency contacts remain unverified candidates.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 126,
+      "propertyId": "backup-44c9ec221abe648df6",
+      "address": "Via Padrusa 36, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 listing confirms Via Padrusa 36, 3.5 rooms/69 m², second floor, CHF 1,631 gross (CHF 1,401 + CHF 230), built 1983, immediately available; Wincasa AG contact +41 81 254 27 11.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 127,
+      "propertyId": "supplied-20261203-b2-042",
+      "address": "Via Caguils 16 AB, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact address and 4-room Domat/Ems searches plus Comparis and public-directory checks; directory names at Via Caguils 16 are not linked to this unit or a rental role, so no contacts transferred.",
+      "sourcesChecked": [
+        "exact-name/address search and relevant public directory/index",
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 128,
+      "propertyId": "backup-f3f3ff0bcfbe7cbb4b",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Via Ardisla search found a 4.5-room/118 m² listing at CHF 2,730 but it does not establish this no-address 4-room card's identity; conflicting room count and absent unit match mean no details transferred.",
+      "sourcesChecked": [
+        "exact listing detail page",
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 129,
+      "propertyId": "backup-be507cd7bff78d3079",
+      "address": "Via Nova 95, 7013 Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Properstar listing confirms Via Nova 95, 4.5 rooms/105 m², third floor, CHF 1,959 gross (CHF 1,630 net + CHF 329), advertised availability 01.07.2026; Privera AG is the letting intermediary.",
+      "sourcesChecked": [
+        "exact listing detail page"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 130,
+      "propertyId": "backup-39c2915dba718b3dc9",
+      "address": null,
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Searched Via Ardisla/4.5-room/118 m² and official provider sources; found a distinct Ardislapark unit at Via Ardisla 3 (4.5 rooms/118 m², CHF 2,800), but no exact identity match to this no-address card, so no transfer.",
+      "sourcesChecked": [
+        "exact listing detail page",
+        "exact-name/address search and relevant public directory/index"
+      ],
+      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
     }
   ],
-  "note": "Manual external research batches 1-10, 11-30, and 31-80 completed and documented in the corresponding batch reports. The canonical inventory order is the sole cursor basis."
+  "note": "Manual external research batches 1-10, 11-30, and 31-80 completed and documented in the corresponding batch reports. The canonical inventory order is the sole cursor basis.",
+  "lastUpdatedAt": "2026-12-04T21:20:00+01:00"
 }
