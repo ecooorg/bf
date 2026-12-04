@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-04T18:58:59.525Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5d9122fe22c7cf52",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: WIA News 2012-09-09",
+      "canonicalUrl": "https://archive.org/details/wia-news_2012-09-09",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T20:10:57.970Z",
+      "lastCheckedAt": "2026-12-04T20:10:57.970Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
