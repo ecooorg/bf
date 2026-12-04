@@ -2999,6 +2999,18 @@
       "lastCheckedAt": "2026-12-04T21:52:29.544Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e4904c640a6f0c1d",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Chur, Graubünden, Schweiz - Traffic noise with train",
+      "canonicalUrl": "https://archive.org/details/aporee_72902_85114",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T21:52:36.317Z",
+      "lastCheckedAt": "2026-12-04T21:52:36.317Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
