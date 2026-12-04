@@ -17573,7 +17573,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T11:52:16.751Z",
+      "lastProbedAt": "2026-12-04T12:02:10.364Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_official_tourism_catalogue_seed_swiss_newspapers",
       "lastStatus": "provider_error",
@@ -17592,9 +17592,9 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:01:13.591Z"
@@ -17916,7 +17916,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T11:52:16.751Z",
+      "lastProbedAt": "2026-12-04T12:02:10.364Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_official_tourism_catalogue_seed_swiss_newspapers",
       "lastProviderStatuses": {
@@ -17935,9 +17935,9 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T08:46:24.810Z"
@@ -17991,7 +17991,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T11:52:16.751Z",
+      "lastProbedAt": "2026-12-04T12:02:10.364Z",
       "leadsAdded": 42,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_official_tourism_catalogue_seed_swiss_newspapers",
       "lastProviderStatuses": {
@@ -18010,9 +18010,9 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:01:13.591Z"
@@ -18157,7 +18157,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T11:57:10.249Z",
+      "lastProbedAt": "2026-12-04T12:02:10.364Z",
       "leadsAdded": 16,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_official_tourism_catalogue_seed_swiss_newspapers",
       "lastProviderStatuses": {
@@ -18176,9 +18176,9 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:01:13.591Z"
@@ -18195,7 +18195,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T11:57:10.249Z",
+      "lastProbedAt": "2026-12-04T12:02:10.364Z",
       "leadsAdded": 19,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_official_tourism_catalogue_seed_swiss_newspapers",
       "lastProviderStatuses": {
@@ -18214,9 +18214,9 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:01:13.591Z"
@@ -19144,8 +19144,8 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "says",
-  "lastDiscoveryAt": "2026-12-04T11:57:10.249Z",
+  "discoveryCursorLocality": "trin-mulin",
+  "lastDiscoveryAt": "2026-12-04T12:02:10.364Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
