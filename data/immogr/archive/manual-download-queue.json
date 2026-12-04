@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:12:59.285Z",
-  "totalManualReview": 122,
+  "generatedAt": "2026-12-04T13:13:22.851Z",
+  "totalManualReview": 123,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 46,
-  "manualActionRequiredCandidates": 30,
+  "manualActionRequiredCandidates": 31,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1353,6 +1353,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T13:12:59.285Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "trimmis",
+      "title": "Zürich Region",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/zuerich-region",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T13:13:22.851Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
