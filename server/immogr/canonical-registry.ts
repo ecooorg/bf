@@ -45,7 +45,7 @@ function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolea
   const knownAgriculturalBuilding = locality === 'cazis' &&
     (address.includes('bahnhofstrasse 3') || title.includes('bahnhofstrasse 3')) &&
     /landwirtschaftliche betriebsgebaeude|gebaeude ohne wohnnutzung/i.test(text + ' ' + evidence);
-  return nonResidentialWords.test(text + ' ' + evidence) || knownHotelRoom || knownCollectiveAccommodation || knownHotelComplex || knownAgriculturalBuilding;
+  return nonResidentialWords.test(text) || knownHotelRoom || knownCollectiveAccommodation || knownHotelComplex || knownAgriculturalBuilding;
 }
 export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
   const context = (p as any).buildingContext || {};
@@ -199,10 +199,13 @@ function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty
     const prior = evidenceMap.get(key);
     const occurrence = { sourceId: item.sourceId || null, documentId: item.documentId || null, entry: item.entry || null,
       quote: item.quote || null, page: item.page ?? null, retrievedAt: item.retrievedAt || null };
-    if (!prior) evidenceMap.set(key, { ...item, sourceIds: item.sourceId ? [item.sourceId] : [], evidenceOccurrences: [occurrence] } as Evidence);
+    const sourceIds = [...new Set([...(Array.isArray((item as any).sourceIds) ? (item as any).sourceIds : []), item.sourceId].filter(Boolean))];
+    const occurrences = Array.isArray((item as any).evidenceOccurrences) && (item as any).evidenceOccurrences.length
+      ? (item as any).evidenceOccurrences : [occurrence];
+    if (!prior) evidenceMap.set(key, { ...item, sourceIds, evidenceOccurrences: occurrences } as Evidence);
     else {
-      (prior as any).sourceIds = [...new Set([...(Array.isArray((prior as any).sourceIds) ? (prior as any).sourceIds : []), prior.sourceId, item.sourceId].filter(Boolean))];
-      (prior as any).evidenceOccurrences = [...((prior as any).evidenceOccurrences || []), occurrence];
+      (prior as any).sourceIds = [...new Set([...(Array.isArray((prior as any).sourceIds) ? (prior as any).sourceIds : []), ...sourceIds, prior.sourceId, item.sourceId].filter(Boolean))];
+      (prior as any).evidenceOccurrences = [...((prior as any).evidenceOccurrences || []), ...occurrences];
       if (!prior.quote && item.quote) prior.quote = item.quote;
     }
   }
