@@ -20387,11 +20387,17 @@
       "title": "Internet Archive record for Chur: Ninon - Jan Kiepura & Dr. Weissmann Odeon-Künstler Orchester",
       "url": "https://archive.org/details/ninon-jan-kiepura-dr.-weissmann-odeon-kunstler-orchester",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-b5cab5669324a2c1",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T20:16:19.199Z",
+      "finalUrl": "https://archive.org/details/ninon-jan-kiepura-dr.-weissmann-odeon-kunstler-orchester",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T20:16:19.199Z"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -20420,7 +20426,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T20:16:11.532Z",
+  "lastCollectionAt": "2026-12-04T20:16:19.199Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

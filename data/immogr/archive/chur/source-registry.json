@@ -2939,6 +2939,18 @@
       "lastCheckedAt": "2026-12-04T20:16:11.532Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-b5cab5669324a2c1",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Ninon - Jan Kiepura & Dr. Weissmann Odeon-Künstler Orchester",
+      "canonicalUrl": "https://archive.org/details/ninon-jan-kiepura-dr.-weissmann-odeon-kunstler-orchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T20:16:19.199Z",
+      "lastCheckedAt": "2026-12-04T20:16:19.199Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
