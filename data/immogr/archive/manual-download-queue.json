@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:36:49.461Z",
-  "totalManualReview": 236,
+  "generatedAt": "2026-12-04T21:36:53.549Z",
+  "totalManualReview": 237,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 143,
+  "manualActionRequiredCandidates": 144,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -157,6 +157,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-03T11:49:02.702Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "cazis",
+      "title": "Verein - Mitgliedschaft",
+      "url": "https://web.archive.org/Direktlinks/Kulturarchiv/Kulturarchiv/Verein-Mitgliedschaft",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:36:53.549Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
