@@ -345,3 +345,10 @@ test('property display exposes a Google Maps link but does not show raw national
  const markdown=renderPropertyCardMarkdown(model);
  assert.match(markdown,/Google Maps.*Open property location/);
 });
+
+test('saved ImmoGR cards render a direct Google Maps link for valid Swiss coordinates', async () => {
+ const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ assert.match(ui,/model\.mapUrl&&<p/);
+ assert.match(ui,/href=\{model\.mapUrl\}/);
+ assert.match(ui,/Open property location/);
+});
