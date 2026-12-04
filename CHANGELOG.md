@@ -1,3 +1,15 @@
+## 2026-12-04 — P133.11 — align legacy card contracts with bounded presentation
+
+### Change record
+
+Update the existing ImmoGR UI regression contracts for the verified-owner display and the new compact/expandable other-party presentation. This is a test and release-metadata follow-up to P133.10.
+
+### Technical record
+
+- **TESTS:** Assert that only verified owner/landlord names appear in the card; verify bounded visible parties and expandable overflow. Keep unverified owner labels under other parties.
+- **VERSION:** version 133, patch 133.11; package-lock metadata synchronized.
+- **VERIFICATION:** P133.10 CI identified stale UI assertions from the previous card layout; the updated suites are queued for rerun.
+
 ## 2026-12-04 — P133.10 — standardise ImmoGR cards and reject catalogue aggregates
 
 ### Change record

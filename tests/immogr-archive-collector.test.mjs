@@ -510,7 +510,9 @@ test('ImmoGR property cards retain contact postal-address data while hiding the 
  const model=await readFile(new URL('../src/immogr/property-display-model.ts',import.meta.url),'utf8');
  assert.match(model,/contactAddress\?: string \| null/);
  assert.doesNotMatch(ui,/Owner \/ landlord postal address:/);
- assert.match(ui,/model\.otherParties\.map/);
+ assert.match(ui,/visibleParties\.map/);
+ assert.match(ui,/extraParties\.map/);
+ assert.match(ui,/PROPERTY_CARD_DISPLAY_LIMITS\.otherParties/);
 });
 test('contact coverage audit flags source contact details omitted from a card',async()=>{
  const {auditPropertyContactCoverage}=await import('../scripts/immogr-contact-audit.mjs');
@@ -1136,7 +1138,8 @@ test('P133.1 screen and Markdown exports share one display model and never infer
  assert.equal(model.reviewStatus,'needs_review');
  assert.match(model.rentalHistory[0],/2018–2020/);
  const markdown=renderPropertyCardsMarkdown([card]);
- assert.doesNotMatch(markdown,/Owner \/ landlord:/);
+ assert.match(markdown,/Owner \/ landlord: Confirmed Landlord/);
+ assert.doesNotMatch(markdown,/Unverified owner label/);
  assert.match(markdown,/host@example.org/);
  assert.doesNotMatch(markdown,/Owner \/ landlord postal address:/);
  assert.doesNotMatch(markdown,/internal-property-1|Property ID|Aliases|Map reference|sha256/i);
@@ -1149,7 +1152,7 @@ test('P133.1 ImmoGR UI uses the shared display model and English presentation la
  assert.match(ui,/toPropertyDisplayModel\(card\)/);
  assert.doesNotMatch(ui,/card\.roles\.map\(role=>role\.name\)/);
  assert.match(ui,/Property address:/);
- assert.doesNotMatch(ui,/Owner \/ landlord:/);
+ assert.match(ui,/Owner \/ landlord:/);
  assert.match(ui,/Research review status:/);
  assert.match(exporter,/renderCanonicalPropertyCardsMarkdown\(properties\)/);
  assert.match(exporter,/data\/immogr\/registry\/properties\.jsonl/);
