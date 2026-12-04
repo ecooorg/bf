@@ -167,6 +167,18 @@
       "lastCheckedAt": "2026-12-03T17:54:09.627Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-45ecfac5770e79ad",
+      "localityId": "sils-im-domleschg",
+      "name": "Wayback snapshot candidate for Sils im Domleschg: /2025/05/27/publikation-poeschtli-vom-30-mai-2025/",
+      "canonicalUrl": "https://web.archive.org/web/20250527082524id_/https://www.sils-id.ch/2025/05/27/publikation-poeschtli-vom-30-mai-2025/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T13:53:11.597Z",
+      "lastCheckedAt": "2026-12-04T13:53:11.597Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
