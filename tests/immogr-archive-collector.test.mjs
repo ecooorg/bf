@@ -229,25 +229,25 @@ test('archive source IDs are stable and content extraction removes active markup
  assert.equal(parsed.links[0].label,'Chronik');
 });
 
-test('five-minute KeepAlive runs discovery, source capture and card extraction sequentially', async()=>{
+test('five-minute KeepAlive dispatches the ordered write-scoped discovery, capture and extraction worker', async()=>{
  const { readFile }=await import('node:fs/promises');
  const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
  const keepAlive=await readFile(new URL('../server/keepAlive.ts',import.meta.url),'utf8');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
- assert.ok(routes.includes('runArchiveScheduledCycle'));
+ const script=await readFile(new URL('../scripts/immogr-archive-collect.mjs',import.meta.url),'utf8');
+ assert.ok(routes.includes('dispatchArchiveScheduledWorkflow'));
  assert.doesNotMatch(routes,/propertyRetryTimer/);
- assert.ok(routes.includes('return async () => { const result = await runArchiveScheduledCycle()'));
+ assert.ok(routes.includes('return async () => { const result = await dispatchArchiveScheduledWorkflow()'));
  assert.ok(keepAlive.includes('onScheduledVisit()'));
+ assert.ok(collector.includes('export async function dispatchArchiveScheduledWorkflow'));
  assert.ok(collector.includes('export async function runArchiveScheduledCycle'));
  assert.ok(collector.includes('await runArchiveCollectionCycle()'));
  assert.ok(collector.includes('await runArchivePropertyProcessingCycle(localityId)'));
  assert.ok(collector.indexOf('await runArchiveCollectionCycle()')<collector.indexOf('await runArchivePropertyProcessingCycle(localityId)'));
+ assert.ok(script.includes('runArchiveScheduledCycle'));
  assert.ok(collector.includes("selectPriorityArchiveLocalities(targets,cursor,cardCounts,ARCHIVE_BATCH_SIZE)"));
  assert.ok(collector.includes('ARCHIVE_BATCH_SIZE = 5'));
- assert.ok(collector.includes("localityBatch=requestedLocalityId?[requestedLocalityId]:Array.isArray(discovery.localitiesProbed)"));
  assert.match(keepAlive,/cadence 5 min/);assert.match(keepAlive,/MIN_GAP_MS = 5 \* 60_000/);assert.match(keepAlive,/MAX_GAP_MS = 5 \* 60_000/);assert.match(keepAlive,/scheduled visit deferred while archive batch is running/);assert.match(keepAlive,/schedule\(nextGapMs\(\)\)/);
- const changed=['server/immogr/archive-collector.ts','server/immogr/index.ts','server/keepAlive.ts'];
- assert.ok(changed.every(p=>p.startsWith('server/immogr/')||p==='server/keepAlive.ts'));
 });
 test('IIIF manifest extraction records metadata and scan page references',()=>{
  const parsed=extractIIIFManifest({label:'Hotel dossier',metadata:[{label:'Title',value:'Hotel Pension Jäger'},{label:'Place and Date of Creation',value:'1945-1946'}],sequences:[{canvases:[{images:[{resource:{'@id':'https://archive.example/image/1'}}]},{images:[{resource:{'@id':'https://archive.example/image/2'}}]}]}]});
