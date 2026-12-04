@@ -365,7 +365,7 @@ test('display model keeps rooms and a dedicated short description separate from 
 });
 test('compact canonical HTML export has 600 uniform cards and all 45 locality sections',async()=>{
  const html=await readFile(new URL('../data/immogr-properties-compact.html',import.meta.url),'utf8');
- const cards=[...html.matchAll(/<article class="card"[\\s\\S]*?<\\/article>/g)].map(match=>match[0]);
+ const cards=[...html.matchAll(/<article class="card"[\s\S]*?<\/article>/g)].map(match=>match[0]);
  assert.equal(cards.length,600);
  assert.equal((html.match(/<section class="locality"/g)||[]).length,45);
  assert.equal((html.match(/<a href="#locality-/g)||[]).length,45);
