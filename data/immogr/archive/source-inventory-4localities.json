@@ -21963,11 +21963,17 @@
       "title": "Wayback snapshot candidate for Tamins: /baupublikationen/2043991",
       "url": "https://web.archive.org/web/20240119114309id_/https://www.tamins.ch/baupublikationen/2043991",
       "period": "Wayback CDX capture 2024",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.tamins.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-97cee903dbc6d12b",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T23:31:14.145Z",
+      "finalUrl": "https://web.archive.org/web/20240119114309id_/https://www.tamins.ch/baupublikationen/2043991",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T23:31:14.145Z"
     },
     {
       "recordId": "src-b04aeb16ef66b042",
@@ -22009,7 +22015,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "tamins",
-  "lastCollectionAt": "2026-12-04T23:31:09.547Z",
+  "lastCollectionAt": "2026-12-04T23:31:14.145Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
