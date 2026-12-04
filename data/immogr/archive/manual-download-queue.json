@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:12:52.659Z",
-  "totalManualReview": 248,
+  "generatedAt": "2026-12-04T22:13:16.854Z",
+  "totalManualReview": 249,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 155,
+  "manualActionRequiredCandidates": 156,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1496,6 +1496,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T22:12:52.659Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "jenins",
+      "title": "Wayback snapshot candidate for Jenins: /leben/tourismus/heidiland-tourismus.html/55",
+      "url": "https://web.archive.org/web/20260312171414id_/https://www.jenins.ch/leben/tourismus/heidiland-tourismus.html/55",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:13:16.854Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
