@@ -799,7 +799,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     }
   });
   const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isBuildingLevelCandidate(row) && !isRejected(row));
-  const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isBuildingLevelCandidate(row) && !hasNoCriticalPropertyFields(row) && !isRejected(row));
+  const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isBuildingLevelCandidate(row) && !isRejected(row));
   const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged]);
   // Do not infer owner/landlord from phrases such as "ownership unverified".
   // Use a named role from the card where available; otherwise keep the contact unclassified.
