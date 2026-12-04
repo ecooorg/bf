@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:31:27.819Z",
-  "totalManualReview": 269,
+  "generatedAt": "2026-12-04T23:31:31.600Z",
+  "totalManualReview": 270,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 176,
+  "manualActionRequiredCandidates": 177,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2630,6 +2630,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "tamins",
+      "title": "Tamins in Bilder",
+      "url": "https://web.archive.org/fotoalbum",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:31:31.600Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
