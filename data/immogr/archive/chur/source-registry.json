@@ -2855,6 +2855,18 @@
       "lastCheckedAt": "2026-12-04T18:21:56.339Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1fe4f4b4bacae91f",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Ich sing' mein Lied heut' nur für Dich - Max Mensing & Egon Kaiser Tanzorchester",
+      "canonicalUrl": "https://archive.org/details/ich-sing-mein-lied-heut-nur-fur-dich-max-mensing-egon-kaiser-tanzorchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T18:22:04.434Z",
+      "lastCheckedAt": "2026-12-04T18:22:04.434Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

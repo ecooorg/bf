@@ -19832,11 +19832,17 @@
       "title": "Internet Archive record for Chur: Ich sing' mein Lied heut' nur für Dich - Max Mensing & Egon Kaiser Tanzorchester",
       "url": "https://archive.org/details/ich-sing-mein-lied-heut-nur-fur-dich-max-mensing-egon-kaiser-tanzorchester",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-1fe4f4b4bacae91f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:22:04.434Z",
+      "finalUrl": "https://archive.org/details/ich-sing-mein-lied-heut-nur-fur-dich-max-mensing-egon-kaiser-tanzorchester",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:22:04.434Z"
     },
     {
       "recordId": "src-9743f0efd183ffe1",
@@ -19878,7 +19884,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T18:21:56.339Z",
+  "lastCollectionAt": "2026-12-04T18:22:04.434Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
