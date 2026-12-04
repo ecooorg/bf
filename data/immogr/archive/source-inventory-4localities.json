@@ -18506,11 +18506,17 @@
       "title": "Wayback snapshot candidate for Malans: /de/portrait/geschichtefs/welcome.php",
       "url": "https://web.archive.org/web/20220319193714id_/https://www.malans.ch/de/portrait/geschichtefs/welcome.php",
       "period": "Wayback CDX capture 2022",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.malans.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-2f3d05ee7214c031",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T17:07:40.075Z",
+      "finalUrl": "https://web.archive.org/web/20220319193714id_/https://www.malans.ch/de/portrait/geschichtefs/welcome.php",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T17:07:40.075Z"
     },
     {
       "recordId": "src-aeb25c24d676a306",
@@ -18918,8 +18924,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "untervaz",
-  "lastCollectionAt": "2026-12-04T17:00:04.549Z",
+  "collectionCursorLocality": "malans",
+  "lastCollectionAt": "2026-12-04T17:07:40.075Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

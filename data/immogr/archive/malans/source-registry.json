@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-03T07:21:59.000Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2f3d05ee7214c031",
+      "localityId": "malans",
+      "name": "Wayback snapshot candidate for Malans: /de/portrait/geschichtefs/welcome.php",
+      "canonicalUrl": "https://web.archive.org/web/20220319193714id_/https://www.malans.ch/de/portrait/geschichtefs/welcome.php",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:07:40.075Z",
+      "lastCheckedAt": "2026-12-04T17:07:40.075Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
