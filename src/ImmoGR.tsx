@@ -84,15 +84,15 @@ function PropertyCard({card}:{card:ArchiveCard}) {
   <details data-testid="immogr-additional-details" style={{marginTop:8,borderTop:'1px solid #e4e8ec',paddingTop:7}}>
    <summary>Дополнительно</summary>
    <div style={{paddingTop:8}}>
-    <p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics].filter(Boolean).join(' · ')||'Не указаны'}</p>
-    <p style={rowStyle}><strong>Владелец / арендодатель:</strong> {model.ownerOrLandlord.length?model.ownerOrLandlord.join('; '):'Не установлен'}</p>
+    {([model.propertyType,...model.characteristics].filter(Boolean).length>0)&&<p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics].filter(Boolean).join(' · ')}</p>}
+    {model.ownerOrLandlord.length>0&&<p style={rowStyle}><strong>Владелец / арендодатель:</strong> {model.ownerOrLandlord.join('; ')}</p>}
     {model.ownerPostalAddresses.length>0&&<p style={rowStyle}><strong>Почтовый адрес владельца:</strong> {model.ownerPostalAddresses.map(item=>item.name+': '+item.address).join('; ')}</p>}
-    <p style={rowStyle}><strong>Другие лица и организации:</strong> {model.otherParties.length?model.otherParties.map(item=>[item.name,item.role,item.postalAddress].filter(Boolean).join(' — ')).join('; '):'Не указаны'}</p>
-    <p style={rowStyle}><strong>История аренды:</strong> {model.rentalHistory.length?model.rentalHistory.join('; '):'Не указана'}</p>
+    {model.otherParties.length>0&&<p style={rowStyle}><strong>Другие лица и организации:</strong> {model.otherParties.map(item=>[item.name,item.role,item.postalAddress].filter(Boolean).join(' — ')).join('; ')}</p>}
+    {model.rentalHistory.length>0&&<p style={rowStyle}><strong>История аренды:</strong> {model.rentalHistory.join('; ')}</p>}
     <p style={rowStyle}><strong>Статус:</strong> {model.marketingStatus}</p>
     <p style={rowStyle}><strong>Проверка:</strong> {model.reviewStatus}</p>
     <p style={rowStyle}><strong>Последняя проверка:</strong> {model.lastChecked||'Не указана'}</p>
-    <p style={rowStyle}><strong>Источники:</strong> {sources.length?sources.map((source,index)=><span key={source.url}>{index?'; ':''}<a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(source.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></span>):'Не указаны'}</p>
+    {sources.length>0&&<div style={rowStyle}><strong>Источники:</strong><ul style={{margin:'4px 0',paddingLeft:20}}>{sources.map(source=><li key={source.url} style={{margin:'4px 0'}}><a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(source.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></li>)}</ul></div>}
     {card.supportingDocuments?.length ? <details data-testid="immogr-manual-supporting-documents"><summary>Документы ({card.supportingDocuments.length})</summary>{card.supportingDocuments.map(doc=><p key={doc.id}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(doc.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></p>)}</details> : null}
     {card.supportingDocuments?.length ? <p style={rowStyle}><strong>Дополнительные документы:</strong> {card.supportingDocuments.map((doc,index)=><span key={doc.id}>{index?'; ':''}<a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(doc.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></span>)}</p> : null}
     {Boolean(card.aliases?.length)&&<p style={rowStyle}><strong>Другие названия объекта:</strong> {card.aliases.join('; ')}</p>}
