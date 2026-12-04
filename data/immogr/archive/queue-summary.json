@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:09:10.647Z",
+  "generatedAt": "2026-12-04T20:10:38.708Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6908,8 +6908,8 @@
     },
     "st-peter": {
       "queue": {
-        "total": 15,
-        "pending": 0,
+        "total": 18,
+        "pending": 3,
         "captured": 12,
         "metadata_only": 1,
         "manual_review": 2,
@@ -6927,13 +6927,13 @@
           "total": 1
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 9,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 10
+          "total": 13
         },
         "rental_portals": {
           "pending": 0,
@@ -7208,8 +7208,8 @@
     },
     "thusis": {
       "queue": {
-        "total": 24,
-        "pending": 0,
+        "total": 27,
+        "pending": 3,
         "captured": 19,
         "metadata_only": 1,
         "manual_review": 4,
@@ -7263,13 +7263,13 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 5,
           "metadata_only": 0,
           "manual_review": 4,
           "error": 0,
           "other": 0,
-          "total": 9
+          "total": 12
         }
       },
       "documents": 17,
@@ -7302,12 +7302,12 @@
           "propertyCandidates": 0
         },
         "2011": {
-          "sourcePeriodClaims": 2,
+          "sourcePeriodClaims": 3,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2012": {
-          "sourcePeriodClaims": 2,
+          "sourcePeriodClaims": 3,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -7317,7 +7317,7 @@
           "propertyCandidates": 0
         },
         "2014": {
-          "sourcePeriodClaims": 2,
+          "sourcePeriodClaims": 3,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
