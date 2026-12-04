@@ -375,10 +375,10 @@ test('compact canonical HTML export has 600 cards, a locality contents index and
 test('canonicalizer repairs audited address, OCR contact, browser-banner, duplicate-source and rental metadata defects',()=>{
  const rows=canonicalizeResidentialProperties([
   property('audit-address',{address:'CHF 915, 7012 Felsberg'}),
-  property('audit-phone',{contacts:[{type:'phone',value:'026-12-01)'},{type:'email',value:'valid@example.test'}]}),
-  property('audit-banner',{description:'Sie verwenden einen veralteten Browser. Please update.'}),
-  property('audit-source',{evidence:[{sourceId:'a',url:'https://example.test/catalogue',title:'Catalogue',quote:'first unit'},{sourceId:'b',url:'https://example.test/catalogue',title:'Catalogue',quote:'second unit'}]}),
-  property('audit-rental',{rentalEpisodes:[{period:'2026 — catalogue publication; exact rental dates unverified',format:'2026 — catalogue publication; exact rental dates unverified',evidenceIds:['a','a']},{period:'2026 — catalogue publication; exact rental dates unverified',format:'2026 — catalogue publication; exact rental dates unverified',evidenceIds:['b']}]})
+  property('audit-phone',{address:'Phone Street 2, 7206 Igis',contacts:[{type:'phone',value:'026-12-01)'},{type:'email',value:'valid@example.test'}]}),
+  property('audit-banner',{address:'Banner Street 3, 7206 Igis',description:'Sie verwenden einen veralteten Browser. Please update.'}),
+  property('audit-source',{address:'Source Street 4, 7206 Igis',evidence:[{sourceId:'a',url:'https://example.test/catalogue',title:'Catalogue',quote:'first unit'},{sourceId:'b',url:'https://example.test/catalogue',title:'Catalogue',quote:'second unit'}]}),
+  property('audit-rental',{address:'Rental Street 5, 7206 Igis',rentalEpisodes:[{period:'2026 — catalogue publication; exact rental dates unverified',format:'2026 — catalogue publication; exact rental dates unverified',evidenceIds:['a','a']},{period:'2026 — catalogue publication; exact rental dates unverified',format:'2026 — catalogue publication; exact rental dates unverified',evidenceIds:['b']}]})
  ]);
  const address=rows.find(x=>x.propertyId==='audit-address');
  assert.equal(address.address,null);
