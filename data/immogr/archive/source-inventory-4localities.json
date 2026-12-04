@@ -18600,7 +18600,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "maladers",
-  "lastCollectionAt": "2026-12-04T15:12:48.035Z",
+  "lastCollectionAt": "2026-12-04T15:12:53.661Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
