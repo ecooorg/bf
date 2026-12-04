@@ -131,6 +131,18 @@
       "lastCheckedAt": "2026-12-04T18:48:52.447Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a579458e53894551",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: Amateur Radio Newsline 1822",
+      "canonicalUrl": "https://archive.org/details/Newsline_1822",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T18:48:58.696Z",
+      "lastCheckedAt": "2026-12-04T18:48:58.696Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
