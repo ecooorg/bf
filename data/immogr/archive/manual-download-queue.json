@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:50:57.036Z",
-  "totalManualReview": 258,
+  "generatedAt": "2026-12-04T22:51:08.196Z",
+  "totalManualReview": 259,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 165,
+  "manualActionRequiredCandidates": 166,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -3329,6 +3329,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T21:10:43.377Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "untervaz",
+      "title": "Wayback snapshot candidate for Untervaz: /ferienpl-ne",
+      "url": "https://web.archive.org/web/20230927013711id_/https://www.untervaz.ch/ferienpl-ne",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:51:08.196Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
