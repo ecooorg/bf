@@ -18550,6 +18550,123 @@
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
       "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-69bf1260dd3b602f",
+      "locality": "sils-im-domleschg",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Sils im Domleschg: /de/portrait/geschichte/welcome.php",
+      "url": "https://web.archive.org/web/20160326175202id_/http://www.sils-id.ch/de/portrait/geschichte/welcome.php?action=showinfo&info_id=1095&print=print",
+      "period": "Wayback CDX capture 2016",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.sils-id.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-4e2810b6de98b497",
+      "locality": "sils-im-domleschg",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Sils im Domleschg: /de/portrait/geschichte/welcome.php",
+      "url": "https://web.archive.org/web/20160813164823id_/http://www.sils-id.ch/de/portrait/geschichte/welcome.php?print=print",
+      "period": "Wayback CDX capture 2016",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.sils-id.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-1e6dde4fe7b600c5",
+      "locality": "sils-im-domleschg",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Sils im Domleschg: /de/toolbar/suchen/welcome.php",
+      "url": "https://web.archive.org/web/20091106183726id_/http://www.sils-id.ch:80/de/toolbar/suchen/welcome.php?sl_q=&all_words=&any_word=&sl_l=2&sl_s=1&sl_ls=0&sl_ll=10&doc_restriction=&page_restriction=icms_page&newsarchiv=&searchstyle=&help=1&dz=1257400792",
+      "period": "Wayback CDX capture 2009",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.sils-id.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-6a0fbc14d10174ee",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for St. Peter: DE LA RUE 1852 Classic Bridge Size, THE QUEEN' S FINEST Lord Henfield 2022, Demo Averse",
+      "url": "https://archive.org/details/de-la-rue-1852-classic-bridge-size-the-queen-s-finest-lord-henfield-2022-demo-averse",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-0c40ce18f6124b95",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for St. Peter: DE LA RUE 1860 Crown Classic Poker Size, THE QUEEN' S FINEST Lord Henfield 2022, Demo Averse",
+      "url": "https://archive.org/details/de-la-rue-1860-crown-classic-poker-size-the-queen-s-finest-lord-henfield-2022-demo-averse",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-0925c144a9c4680a",
+      "locality": "st-peter",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for St. Peter: WINDSOR PLATINUM JUBILEE, Bridge Size, THE QUEEN' S FINEST Lord Henfield 2022, Demo Averse",
+      "url": "https://archive.org/details/windsor-platinum-jubilee-bridge-size-the-queen-s-finest-lord-henfield-2022-demo-averse",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-abe19cb35c19b7ab",
+      "locality": "thusis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/&sid=ac65bdff7ae0a9aa42d603c864eed840",
+      "url": "https://web.archive.org/web/20150203063412id_/http://www.thusis.ch:80/gewerbe-tourismus/&sid=ac65bdff7ae0a9aa42d603c864eed840",
+      "period": "Wayback CDX capture 2015",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.thusis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-90052d97103c53a5",
+      "locality": "thusis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/&sid=c472328faf186d610bcc6eac2a5e332f",
+      "url": "https://web.archive.org/web/20110721102357id_/http://www.thusis.ch/gewerbe-tourismus/&sid=c472328faf186d610bcc6eac2a5e332f",
+      "period": "Wayback CDX capture 2011",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.thusis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-58022e98d127ad71",
+      "locality": "thusis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/&sid=f5116082620434b8cb42c59bad0bb530",
+      "url": "https://web.archive.org/web/20110707004547id_/http://www.thusis.ch/gewerbe-tourismus/&sid=f5116082620434b8cb42c59bad0bb530",
+      "period": "Wayback CDX capture 2011",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.thusis.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -20321,28 +20438,20 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:10:40.187Z",
-      "leadsAdded": 27,
+      "lastProbedAt": "2026-12-04T16:42:41.609Z",
+      "leadsAdded": 30,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "error:The operation was aborted due to timeout",
-        "internet_archive": "error:The operation was aborted due to timeout",
+        "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_503"
-        ],
-        [
           "swisscollections",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
-          "internet_archive",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -20350,12 +20459,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
+      "ePeriodicaNextPage": 1,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:10:40.187Z"
+      "lastWaybackProbedAt": "2026-12-04T16:42:41.609Z"
     },
     {
       "locality": "st-peter",
@@ -20369,21 +20478,21 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:10:40.187Z",
-      "leadsAdded": 42,
+      "lastProbedAt": "2026-12-04T16:42:41.609Z",
+      "leadsAdded": 45,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "error:The operation was aborted due to timeout",
-        "internet_archive": "no_local_matches",
+        "internet_archive": "leads_added",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swisscollections",
@@ -20394,12 +20503,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "Ils0LjUzNjczNjUsIDExOTkxNDU2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMzEyMjI5Mzg5NSddIg==",
       "openAlexPages": 1,
-      "lastWaybackProbedAt": "2026-12-04T16:10:40.187Z"
+      "lastWaybackProbedAt": "2026-12-04T16:42:41.609Z"
     },
     {
       "locality": "summaprada",
@@ -20413,11 +20522,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:10:40.187Z",
+      "lastProbedAt": "2026-12-04T16:42:41.609Z",
       "leadsAdded": 13,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
@@ -20427,7 +20536,7 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swisscollections",
@@ -20438,12 +20547,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:10:40.187Z"
+      "lastWaybackProbedAt": "2026-12-04T16:42:41.609Z"
     },
     {
       "locality": "thusis",
@@ -20457,22 +20566,18 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:10:40.187Z",
-      "leadsAdded": 29,
+      "lastProbedAt": "2026-12-04T16:42:41.609Z",
+      "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "http_503"
-        ],
         [
           "swisscollections",
           "error:The operation was aborted due to timeout"
@@ -20482,12 +20587,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:10:40.187Z"
+      "lastWaybackProbedAt": "2026-12-04T16:42:41.609Z"
     },
     {
       "locality": "valbella",
@@ -20501,11 +20606,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:10:40.187Z",
+      "lastProbedAt": "2026-12-04T16:42:41.609Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_local_matches",
@@ -20515,7 +20620,7 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swisscollections",
@@ -20526,16 +20631,16 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:10:40.187Z"
+      "lastWaybackProbedAt": "2026-12-04T16:42:41.609Z"
     }
   ],
-  "discoveryCursorLocality": "scharans",
-  "lastDiscoveryAt": "2026-12-04T16:39:33.485Z",
+  "discoveryCursorLocality": "valbella",
+  "lastDiscoveryAt": "2026-12-04T16:42:41.609Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
