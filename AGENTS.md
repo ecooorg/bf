@@ -535,3 +535,8 @@ For every ImmoGR task:
 The detailed mandatory workflow, field schema, scoring, privacy rules, and acceptance conditions are in `docs/IMMOGR_MISSION_AND_METHOD.md`. If an implementation does not support a phase, state NOT_IMPLEMENTED or PARTIAL; do not quietly replace the method with the existing crawler.
 
 The latest Owner task supersedes older conflicting ImmoGR instructions. Keep unrelated repository hard gates in force.
+
+
+### ImmoGR compact HTML synchronization (mandatory)
+
+After every manual or automated enrichment that changes `data/immogr/registry/properties.jsonl`, regenerate `data/immogr-properties-compact.html` from the complete canonical registry in the same delivery/commit sequence using `npm run immogr:export-cards`. Never hand-edit the compact HTML as an independent data source. Before finishing, verify that the export contains the same canonical card count and that the updated card IDs, primary fields, links, contacts and supplementary evidence match the registry. If the export command cannot be run, do not claim the compact view is synchronized; record the limitation and keep the registry as the sole source of truth.
