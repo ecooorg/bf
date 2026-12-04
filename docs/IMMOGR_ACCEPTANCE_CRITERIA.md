@@ -79,7 +79,7 @@
 - [ ] The compact HTML file is generated from the canonical JSONL registry.
 - [ ] The locality index appears before any explanatory copy, has four desktop columns, is alphabetically sorted and shows counts for all 45 target localities, including zero counts.
 - [ ] Cards are grouped by locality and alphabetically sorted within each locality.
-- [ ] Every card uses the same visible field order: address, room count, price, Google Maps link, contact information and short description; a distinct property title may appear once.
+- [ ] Every card uses the same visible field order: address, room count, price, Google Maps link, contact information and short description; no additional title or duplicate locality field appears.
 - [ ] All supplementary information and provenance are hidden in a collapsed “Дополнительно” section.
 - [ ] Every card has the same primary field structure even when values are missing or source metadata varies.
 - [ ] Application screen and compact HTML export use the same presentation contract.
