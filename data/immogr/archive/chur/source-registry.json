@@ -2891,6 +2891,18 @@
       "lastCheckedAt": "2026-12-04T19:03:54.960Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-865f831a478e7630",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Naturbilder aus den Rhätischen Alpen: Ein Führer durch Graubünden",
+      "canonicalUrl": "https://archive.org/details/10454478bsb",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T19:04:11.557Z",
+      "lastCheckedAt": "2026-12-04T19:04:11.557Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

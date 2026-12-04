@@ -20041,11 +20041,30 @@
       "title": "Internet Archive record for Chur: Naturbilder aus den Rhätischen Alpen: Ein Führer durch Graubünden",
       "url": "https://archive.org/details/10454478bsb",
       "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-865f831a478e7630",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T19:04:11.557Z",
+      "finalUrl": "https://archive.org/details/10454478bsb",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T19:04:11.557Z"
+    },
+    {
+      "recordId": "src-ae4f72f285e1e322",
+      "sourceId": "src-ae4f72f285e1e322",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Graphic Violence",
+      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2F10454478bsb",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Naturbilder aus den Rhätischen Alpen: Ein Führer durch Graubünden",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "discoveredFrom": "https://archive.org/details/10454478bsb"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -20074,7 +20093,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T19:04:06.336Z",
+  "lastCollectionAt": "2026-12-04T19:04:11.557Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
