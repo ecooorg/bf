@@ -17956,10 +17956,15 @@
       "title": "中文简体",
       "url": "https://chalet.myswitzerland.com/holiday-rentals-zh/summaprada",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Summaprada | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/summaprada/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/summaprada/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T13:54:03.742Z",
+      "finalUrl": "https://chalet.myswitzerland.com/holiday-rentals-zh/summaprada/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T13:54:03.742Z"
     },
     {
       "recordId": "src-106a76651361d033",
@@ -18079,7 +18084,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "summaprada",
-  "lastCollectionAt": "2026-12-04T13:53:58.786Z",
+  "lastCollectionAt": "2026-12-04T13:54:03.742Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
