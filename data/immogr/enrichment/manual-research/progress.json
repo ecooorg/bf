@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "campaign": "immogr-manual-external-enrichment",
+  "inventory": "data/immogr/registry/properties.jsonl",
+  "selectionOrder": "canonical JSONL order",
+  "lastConsecutiveCompletedPosition": 10,
+  "nextPosition": 11,
+  "completed": [
+    {
+      "position": 1,
+      "propertyId": "backup-54e37c9540c46802a4",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome listing and official agency contact verified; canonical card enriched. See pilot report."
+    },
+    {
+      "position": 2,
+      "propertyId": "backup-fb13bab89fe0b2ba85",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 listing/contact name checked; no public direct phone/email available. Existing contact evidence retained."
+    },
+    {
+      "position": 3,
+      "propertyId": "other-096",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Existing exact Homegate listing and Wincasa agency contact evidence reviewed; no additional defensible data."
+    },
+    {
+      "position": 4,
+      "propertyId": "other-073",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Existing exact ImmoScout24 listing and Rickys AG/Nadine Blatter contact evidence reviewed; no additional defensible data."
+    },
+    {
+      "position": 5,
+      "propertyId": "other-084",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address search performed; no exact property/contact match corroborated. Adjacent house number not transferred."
+    },
+    {
+      "position": 6,
+      "propertyId": "other-083",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address search performed; no exact property/contact match corroborated."
+    },
+    {
+      "position": 7,
+      "propertyId": "backup-49dc0a4a975e74879e",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Existing exact FHGR housing-board listing and public contact reviewed; role remains unverified."
+    },
+    {
+      "position": 8,
+      "propertyId": "other-085",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Existing exact listing and commercial-register-derived historical address association reviewed; current mandate unconfirmed."
+    },
+    {
+      "position": 9,
+      "propertyId": "backup-2e4bd4ff59e11b63e1",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Existing exact Newhome listing and named public contact reviewed; role remains unverified."
+    },
+    {
+      "position": 10,
+      "propertyId": "other-180",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address search performed; existing cited RealAdvisor page identified as locality mismatch; no contact transferred."
+    }
+  ],
+  "note": "Pilot research outcomes and checked source limitations are documented in data/immogr/enrichment/manual-research/pilot-first-10-2026-12-04.md. A completed research pass does not imply new fields were found."
+}
