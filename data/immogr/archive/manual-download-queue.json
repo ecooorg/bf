@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:02:49.163Z",
-  "totalManualReview": 266,
+  "generatedAt": "2026-12-04T23:03:12.739Z",
+  "totalManualReview": 267,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 173,
+  "manualActionRequiredCandidates": 174,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2003,6 +2003,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T23:02:49.163Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "mastrils",
+      "title": "Wayback snapshot candidate for Mastrils: /kultur-freizeit/natur/mastrilser-rheinauen/",
+      "url": "https://web.archive.org/web/20140330184031id_/http://www.landquart.ch/kultur-freizeit/natur/mastrilser-rheinauen/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:03:12.739Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
