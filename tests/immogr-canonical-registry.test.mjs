@@ -131,12 +131,24 @@ test('does not treat a locality rental search page as one property listing',()=>
  ]);
  assert.equal(rows.length,2);
 });
-test('does not merge same-address same-size apartments without a unit identifier',()=>{
+test('merges same locality, normalized address, rooms and dwelling area regardless of title or price',()=>{
  const rows=canonicalizeResidentialProperties([
-  property('a',{displayName:'4.5 Zimmer Wohnung Stationsstrasse 12'}),
-  property('b',{displayName:'4.5 Zimmer Wohnung Stationsstrasse 12'})
+  property('a',{displayName:'4.5 Zimmer Wohnung Stationsstrasse 12',priceText:'CHF 1,850'}),
+  property('b',{displayName:'Wohnung TOP B mieten',address:'stationsstrasse 12 / 7206 IGIS',priceText:'CHF 2,100',
+    evidence:[{sourceId:'second-source',url:'https://second.example/listing',quote:'4.5 rooms, 95 m²'}]})
  ]);
- assert.equal(rows.length,2);
+ assert.equal(rows.length,1);
+ assert.equal(rows[0].evidence.length,2);
+ assert.equal(rows[0].aliases.includes('Wohnung TOP B mieten'),true);
+});
+test('does not merge same-address records when rooms or dwelling area are missing or different',()=>{
+ const rows=canonicalizeResidentialProperties([
+  property('a'),
+  property('missing-area',{areaSqm:null}),
+  property('different-area',{areaSqm:96}),
+  property('different-rooms',{rooms:3.5})
+ ]);
+ assert.equal(rows.length,4);
 });
 test('filters non-residential objects',()=>{
  const rows=canonicalizeResidentialProperties([
