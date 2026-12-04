@@ -2915,6 +2915,18 @@
       "lastCheckedAt": "2026-12-04T19:40:06.172Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4cd01f823a5ed21f",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Oh Madonna - Jan Kiepura & Dr. Weissmann Odeon-Künstler Orchester",
+      "canonicalUrl": "https://archive.org/details/oh-madonna-jan-kiepura-dr.-weissmann-odeon-kunstler-orchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T20:16:06.053Z",
+      "lastCheckedAt": "2026-12-04T20:16:06.053Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
