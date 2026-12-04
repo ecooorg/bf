@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:01:13.591Z",
-  "totalManualReview": 116,
+  "generatedAt": "2026-12-04T07:01:20.857Z",
+  "totalManualReview": 117,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 44,
-  "manualActionRequiredCandidates": 24,
+  "manualActionRequiredCandidates": 25,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -667,6 +667,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "domleschg",
+      "title": "Wayback snapshot candidate for Domleschg: /pdfdateien/276/rz_neuzuz%C3%BCgerbrosch%C3%BCre_gemeinde-domleschg_doppelseiten.pdf",
+      "url": "https://web.archive.org/web/20230530175349id_/http://www.domleschg.ch/pdfdateien/276/rz_neuzuz%C3%BCgerbrosch%C3%BCre_gemeinde-domleschg_doppelseiten.pdf",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: Invalid PDF structure.",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T07:01:20.857Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
