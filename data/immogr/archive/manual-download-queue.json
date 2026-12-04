@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:05:25.832Z",
-  "totalManualReview": 202,
+  "generatedAt": "2026-12-04T20:05:30.275Z",
+  "totalManualReview": 203,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 109,
+  "manualActionRequiredCandidates": 110,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1031,6 +1031,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "flims",
+      "title": "Nationalratswahlen 2019",
+      "url": "https://web.archive.org/de/politik/abstimmungsresultate/vorlagenarchiv/welcome.php?action=showobject&object_id=5221&title=&descr=&date_f=21.05.2019&date_u=21.11.2019&typ=&niveau=&inst=",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T20:05:30.275Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
