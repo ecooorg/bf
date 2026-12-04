@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:58:24.543Z",
-  "totalManualReview": 189,
+  "generatedAt": "2026-12-04T17:58:41.904Z",
+  "totalManualReview": 190,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 96,
+  "manualActionRequiredCandidates": 97,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1941,6 +1941,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "tamins",
+      "title": "Wayback snapshot candidate for Tamins: /baupublikationen/2001868",
+      "url": "https://web.archive.org/web/20231117140507id_/https://www.tamins.ch/baupublikationen/2001868",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:58:41.904Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
