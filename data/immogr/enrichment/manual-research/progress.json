@@ -1579,10 +1579,11 @@
       "address": "Tircal 1, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address and attribute searches found no independently corroborated 4.5-room dwelling detail. The municipal contact and archive brochure are not property contacts; no transfer.",
+      "outcome": "Exact RealAdvisor detail now verifies 4.5-room maisonette, CHF 1,590 displayed, two-level layout and included outdoor parking; listing cost total is internally inconsistent. Carmen, Beivi is named contact.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1592,10 +1593,11 @@
       "address": "Via Concordia 2, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Newhome search result describes a 4.5-room/148 m² attic listing at CHF 2,770; detail page is JavaScript-only and contact/availability not independently verified, so no new facts transferred.",
+      "outcome": "Exact RealAdvisor detail verifies 4.5 rooms/148 m², CHF 2,770 displayed, building year 2018, three floors and 01.04.2027 availability; Katia Godenzi named contact. Additional-cost total is inconsistent.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1644,10 +1646,11 @@
       "address": "Via Sogn Pieder 10, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Newhome exact listing result supports 4.5 rooms/105 m² and Montana AG, but the detail page is JavaScript-only; existing contact evidence retained without new assertions.",
+      "outcome": "Exact RealAdvisor detail verifies 4.5 rooms/105 m², CHF 1,840 displayed, building year 1996/renovated 2025 and Montana AG. Floor label conflicts with building floor count; additional-cost total inconsistent.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1657,10 +1660,11 @@
       "address": "Scherrat 20, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Search did not corroborate an exact apartment listing or dwelling area; brochure and municipality pages do not establish a rental contact.",
+      "outcome": "Exact RealAdvisor detail verifies 4.5 rooms, third floor, CHF 1,940 displayed, 01.04.2027 availability; Siria Wilhelm and Vontobel Rageth Immobilien GmbH named. Cost total inconsistent.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1670,10 +1674,11 @@
       "address": "Via Fravi 5, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Same-address search surfaced other 4.5-room listings at 86/89 m², not the candidate 84 m² unit; no area or rent transfer.",
+      "outcome": "RealAdvisor locality index shows a 3.5-room/84 m² Via Fravi 5 listing, conflicting with this card's 4.5-room/84 m². Treated as a different/unresolved unit; no details transferred.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1683,10 +1688,11 @@
       "address": "Via Nova 44, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Newhome search result supports a 4.5-room/120.5 m² listing, but detail page is JavaScript-only; existing Berger Immobilien contact retained.",
+      "outcome": "Exact RealAdvisor detail verifies 4.5 rooms/120.5 m², CHF 2,180 displayed, Alessia Vitalini and Berger Immobilien Treuhand AG. Availability date 01.01.1970 is invalid; cost total inconsistent.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1696,10 +1702,11 @@
       "address": "Via Padrusa 7, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 detail verified 5.5 rooms/162 m², first floor, CHF 3,280 gross (2,950 + 330), availability by arrangement; DEFLORIN AG and Fabio Deflorin role corroborated.",
+      "outcome": "Second exact RealAdvisor detail independently confirms 5.5 rooms/162 m², CHF 3,280/month, first floor, Fabio Deflorin and DEFLORIN AG.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -1709,10 +1716,11 @@
       "address": "Via Nova 63, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact immomax listing verified 5.5 rooms/115 m², CHF 2,270/month, second floor, built 1977/renovated 2026, garage included; existing named private advertiser retained.",
+      "outcome": "Exact RealAdvisor detail confirms CHF 2,270/month including ancillary costs and garage, second floor, 5.5 rooms/115 m², by arrangement, built 1977/renovated 2026; Maissen Sergio named contact.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
-        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
+        "exact RealAdvisor property detail page"
       ],
       "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     },
@@ -2225,5 +2233,5 @@
     }
   ],
   "note": "Manual external research batches 1-10, 11-30, 31-80, 81-130, and 131-180 completed and documented. Exact listing facts are promoted only where property-specific pages corroborate identity; category-index-only and ambiguous candidates remain explicitly unresolved.",
-  "lastUpdatedAt": "2026-12-04T22:15:00+01:00"
+  "lastUpdatedAt": "2026-12-04T22:30:00+01:00"
 }
