@@ -862,8 +862,9 @@ export async function runArchiveScheduledCycle():Promise<Record<string,unknown>>
   // into GitHub, then immediately extract the captured archive into property cards.
   const collection=await runArchiveCollectionCycle();
   const discovery=(collection.discovery||{}) as Record<string,any>;
-  if(discovery.status==='blocked'||discovery.status==='rate_limited'||discovery.status==='error'){
-    return {status:String(discovery.status),collection,propertyProcessing:[]};
+  if(['blocked','rate_limited','skipped','error'].includes(String(collection.status))||
+     ['blocked','rate_limited','error'].includes(String(discovery.status))){
+    return {status:String(discovery.status||collection.status),collection,propertyProcessing:[]};
   }
   const localityIds=Array.isArray(collection.localitiesProcessed)?collection.localitiesProcessed.map(String):[];
   const propertyProcessing:Record<string,unknown>[]=[];
