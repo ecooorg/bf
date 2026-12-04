@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:09:35.051Z",
-  "totalManualReview": 244,
+  "generatedAt": "2026-12-04T22:09:59.812Z",
+  "totalManualReview": 245,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 151,
+  "manualActionRequiredCandidates": 152,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -43,6 +43,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "cazis",
+      "title": "Führungen",
+      "url": "https://web.archive.org/Direktlinks/Kulturarchiv/Kulturarchiv/Fuehrungen",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:09:59.812Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
