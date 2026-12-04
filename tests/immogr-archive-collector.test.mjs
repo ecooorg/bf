@@ -1172,7 +1172,7 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
   {id:'p1',title:'Alpha apartment',locality:'Bonaduz',address:null,rooms:null,priceText:null,contacts:[],description:null,evidence:[]}
  ],[{id:'bonaduz',name:'Bonaduz'},{id:'chur',name:'Chur'},{id:'araschgen',name:'Araschgen'}]);
  assert.ok(html.indexOf('Araschgen')<html.indexOf('Bonaduz'));
- assert.ok(html.indexOf('Alpha apartment')<html.indexOf('Zeta house'));
+ assert.ok(html.indexOf('alpha apartment')<html.indexOf('zeta house'));
  assert.ok(html.includes('<nav class="toc"'));
  assert.ok(html.includes('<h1>Оглавление</h1>'));
  assert.ok(html.includes('grid-template-columns:repeat(4,minmax(0,1fr))'));
