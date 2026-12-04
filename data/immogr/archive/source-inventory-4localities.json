@@ -19851,11 +19851,30 @@
       "title": "Internet Archive record for Chur: Chur - Swiss Army Rossboden",
       "url": "https://archive.org/details/Flickr-33663865462",
       "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-9743f0efd183ffe1",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:22:11.618Z",
+      "finalUrl": "https://archive.org/details/Flickr-33663865462",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:22:11.618Z"
+    },
+    {
+      "recordId": "src-d2bc0669970f785e",
+      "sourceId": "src-d2bc0669970f785e",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Graphic Violence",
+      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2FFlickr-33663865462",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Chur - Swiss Army Rossboden",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "discoveredFrom": "https://archive.org/details/Flickr-33663865462"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19884,7 +19903,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T18:22:04.434Z",
+  "lastCollectionAt": "2026-12-04T18:22:11.618Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

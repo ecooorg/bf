@@ -2867,6 +2867,18 @@
       "lastCheckedAt": "2026-12-04T18:22:04.434Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9743f0efd183ffe1",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Chur - Swiss Army Rossboden",
+      "canonicalUrl": "https://archive.org/details/Flickr-33663865462",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T18:22:11.618Z",
+      "lastCheckedAt": "2026-12-04T18:22:11.618Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

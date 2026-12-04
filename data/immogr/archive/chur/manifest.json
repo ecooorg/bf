@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-04T18:22:04.434Z",
+  "updatedAt": "2026-12-04T18:22:11.618Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -209,8 +209,8 @@
       "label": "internet_archive_discovery",
       "priority": 1,
       "status": "partially_collected",
-      "sourceCount": 45,
-      "documentCount": 45
+      "sourceCount": 46,
+      "documentCount": 46
     },
     {
       "id": "porta_cultura_discovery",
@@ -254,8 +254,8 @@
     }
   ],
   "totals": {
-    "sources": 239,
-    "documents": 224,
+    "sources": 240,
+    "documents": 225,
     "pages": 180,
     "entries": 0,
     "propertyRecords": 53
