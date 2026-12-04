@@ -2927,6 +2927,18 @@
       "lastCheckedAt": "2026-12-04T20:16:06.053Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-38e51195dfc81c84",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Taschen-Worterbuch der rhaetoromanischen Sprache in Graubunden. Besonders der Oberlander und Engadiner Dialekte",
+      "canonicalUrl": "https://archive.org/details/Taschen-Worterbuch-der-rhaetoromanischen-Sprache-in-Graubunden-Besonders-der-Ober-PHAIDRA_o_100246",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T20:16:11.532Z",
+      "lastCheckedAt": "2026-12-04T20:16:11.532Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
