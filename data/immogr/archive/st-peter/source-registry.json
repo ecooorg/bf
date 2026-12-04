@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-04T14:34:16.894Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4a1e28b464031499",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: WIA News 2012-08-05",
+      "canonicalUrl": "https://archive.org/details/wia-news_2012-08-05",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T15:28:49.833Z",
+      "lastCheckedAt": "2026-12-04T15:28:49.833Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
