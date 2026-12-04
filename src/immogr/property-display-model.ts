@@ -28,11 +28,15 @@ export type PropertyCardInput = {
   excerpt?: string | null;
   description?: string | null;
   status?: string | null;
-  evidence?: Array<{ url?: string; title?: string; entry?: string | null; retrievedAt?: string | null; publishedAt?: string | null }>;
+  evidence?: Array<{ sourceId?: string; documentId?: string; url?: string; title?: string; entry?: string | null; quote?: string | null; page?: number | null; confidence?: string | null; retrievedAt?: string | null; publishedAt?: string | null }>;
   rentalEpisodes?: Array<{ from?: string | null; to?: string | null; format?: string | null }>;
   roles?: Array<{ name?: string | null; role: string; confidence?: string | null; contactAddress?: string | null }>;
   contacts?: Array<{ type: string; value: string; role?: string | null; directness?: string | null }>;
   supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt?: string; sourceFamily?: string; pageCount?: number; sha256?: string }>;
+  aliases?: string[];
+  propertyId?: string;
+  localityId?: string;
+  [key: string]: any;
 };
 
 export type DisplayContact = { type: string; value: string; role: string; directness: string };
