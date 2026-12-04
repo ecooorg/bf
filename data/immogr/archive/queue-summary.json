@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:09:47.965Z",
+  "generatedAt": "2026-12-04T17:10:12.785Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6229,10 +6229,10 @@
     "rothenbrunnen": {
       "queue": {
         "total": 18,
-        "pending": 1,
+        "pending": 0,
         "captured": 15,
         "metadata_only": 1,
-        "manual_review": 1,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -6274,10 +6274,10 @@
           "total": 2
         },
         "wayback_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 2,
           "error": 0,
           "other": 0,
           "total": 2

@@ -18940,11 +18940,16 @@
       "title": "Wayback snapshot candidate for Rothenbrunnen: /meldung/kanzleimitteilung-sommerferien2026",
       "url": "https://web.archive.org/web/20260613130919id_/https://www.rothenbrunnen.ch/meldung/kanzleimitteilung-sommerferien2026",
       "period": "Wayback CDX capture 2026",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.rothenbrunnen.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:10:12.785Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-0b93e0dd2342ba38",
@@ -19012,7 +19017,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-04T17:09:47.965Z",
+  "lastCollectionAt": "2026-12-04T17:10:12.785Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
