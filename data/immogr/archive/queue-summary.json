@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:33:31.526Z",
+  "generatedAt": "2026-12-04T14:33:36.825Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6800,8 +6800,8 @@
     },
     "st-peter": {
       "queue": {
-        "total": 17,
-        "pending": 9,
+        "total": 16,
+        "pending": 8,
         "captured": 6,
         "metadata_only": 1,
         "manual_review": 1,
@@ -6828,13 +6828,13 @@
           "total": 9
         },
         "rental_portals": {
-          "pending": 6,
+          "pending": 5,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 7
+          "total": 6
         }
       },
       "documents": 6,
