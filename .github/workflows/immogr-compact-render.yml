@@ -1,10 +1,6 @@
 name: Regenerate ImmoGR compact cards
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - data/immogr/registry/properties.jsonl
 
 permissions:
   contents: write
