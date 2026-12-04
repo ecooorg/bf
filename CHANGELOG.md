@@ -1,3 +1,16 @@
+## 2026-12-04 — P133.14a — ImmoGR next-50 manual enrichment and compact-view synchronization
+
+### Change record
+
+Researched canonical cards 81–130, added property-specific facts and public contact provenance where corroborated, and recorded bounded negative findings without inferring ownership. The compact HTML remains a derived view of the canonical registry; the mandatory regeneration rule is now explicit in AGENTS.md.
+
+### Technical record
+
+- **DATA:** Added source-backed apartment characteristics, prices, availability, addresses and host/agency contacts where exact property pages supported them; preserved unresolved units and all existing cards/evidence. Progress ledger advanced from 80 to 130.
+- **DOCS:** Added the required compact-export synchronization and verification rule to AGENTS.md.
+- **VERSION:** Non-product patch advanced to 133.14a; package-lock root metadata synchronized.
+- **VERIFY:** Registry has 525 JSONL records; selected IDs are positions 81–130. Live Render service was inspected read-only; no service settings or deployments changed.
+
 ## 2026-12-04 — ImmoGR public listing enrichment — Tschiertschen/Praden
 
 ### Change record
