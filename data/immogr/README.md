@@ -17,7 +17,7 @@ The recovery manifest records source-section counts, recovered residential recor
 ## Identity and residential admission rules
 
 - Do not show whole multi-unit building-level candidates as apartment cards unless a specific dwelling unit is identified.
-- Exclude title-only records with no postal address, room count, rent/price or dwelling area from the user-facing registry; retain them in `excluded-properties.jsonl` for manual review.
+- Retain plausible residential leads even when address, room count, rent/price or dwelling area is missing. Mark `needs_review` and investigate missing data; missing information alone is not an exclusion criterion.
 - Normalize review metadata wording to `требует подтверждения`; `reviewStatusRaw` is the single canonical field name.
 
 - Admit only independently identifiable apartments, houses and chalets. Reject hotel rooms, parking, garages, lift access, offices, commercial premises, generic accommodation search results and other non-dwellings.
