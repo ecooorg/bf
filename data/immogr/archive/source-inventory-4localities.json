@@ -21541,11 +21541,17 @@
       "title": "Wayback snapshot candidate for Scharans: /aktuelles/amtliche-publikationen.php",
       "url": "https://web.archive.org/web/20100213064719id_/http://www.scharans.ch:80/aktuelles/amtliche-publikationen.php",
       "period": "Wayback CDX capture 2010",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.scharans.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-693eca21d456470c",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T22:17:53.700Z",
+      "finalUrl": "https://web.archive.org/web/20100213064719id_/http://www.scharans.ch:80/aktuelles/amtliche-publikationen.php",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T22:17:53.700Z"
     },
     {
       "recordId": "src-8e6589233ffbbf9c",
@@ -21599,8 +21605,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-04T22:14:28.809Z",
+  "collectionCursorLocality": "scharans",
+  "lastCollectionAt": "2026-12-04T22:17:53.700Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

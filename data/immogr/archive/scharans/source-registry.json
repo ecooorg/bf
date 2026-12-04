@@ -167,6 +167,18 @@
       "lastCheckedAt": "2026-12-04T18:16:37.207Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-693eca21d456470c",
+      "localityId": "scharans",
+      "name": "Wayback snapshot candidate for Scharans: /aktuelles/amtliche-publikationen.php",
+      "canonicalUrl": "https://web.archive.org/web/20100213064719id_/http://www.scharans.ch:80/aktuelles/amtliche-publikationen.php",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T22:17:53.700Z",
+      "lastCheckedAt": "2026-12-04T22:17:53.700Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
