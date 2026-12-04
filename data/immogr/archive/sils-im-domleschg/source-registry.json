@@ -191,6 +191,18 @@
       "lastCheckedAt": "2026-12-04T13:53:16.238Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-da255703f031a42e",
+      "localityId": "sils-im-domleschg",
+      "name": "Wayback snapshot candidate for Sils im Domleschg: /de/portrait/geschichte/welcome.php",
+      "canonicalUrl": "https://web.archive.org/web/20160604210142id_/http://www.sils-id.ch/de/portrait/geschichte/welcome.php?action=showinfo&info_id=1095&print=print&is_pdf=1",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T13:53:28.791Z",
+      "lastCheckedAt": "2026-12-04T13:53:28.791Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
