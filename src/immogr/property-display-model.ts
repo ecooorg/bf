@@ -142,7 +142,7 @@ export function googleMapsUrlFromSwissGrid(reference: unknown): string | null {
 
 
 function normalizedUrlMatchText(value: unknown): string {
-  return String(value || '').normalize('NFKD').replace(/[\\u0300-\\u036f]/g, '')
+  return String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
@@ -151,35 +151,35 @@ function isPropertyDetailUrl(value: unknown): boolean {
   try {
     const url = new URL(String(value || ''));
     if (!/^https?:$/.test(url.protocol)) return false;
-    const host = url.hostname.toLowerCase().replace(/^www\\./, '');
-    const path = decodeURIComponent(url.pathname).toLowerCase().replace(/\\/+$/, '');
-    if (!path || /(?:search|suche|trefferliste|matching-list|results|liste|kontakt|contact|impressum|about|agency|agentur|directory|telefonbuch)(?:\\/|$)/i.test(path)) return false;
+    const host = url.hostname.toLowerCase().replace(/^www\./, '');
+    const path = decodeURIComponent(url.pathname).toLowerCase().replace(/\/+$/, '');
+    if (!path || /(?:search|suche|trefferliste|matching-list|results|liste|kontakt|contact|impressum|about|agency|agentur|directory|telefonbuch)(?:\/|$)/i.test(path)) return false;
 
-    if (host === 'immoscout24.ch') return /^\\/(?:rent|mieten|affittare)\\/\\d{7,12}$/i.test(path);
-    if (host === 'homegate.ch') return /^\\/(?:rent|mieten)\\/\\d{7,12}$/i.test(path);
-    if (host === 'comparis.ch' || host === 'en.comparis.ch') return /^\\/immobilien\\/marktplatz\\/details\\/show\\/\\d{6,}$/i.test(path);
-    if (host === 'newhome.ch') return /\\/detail\\/\\d{6,}$/i.test(path);
-    if (host === 'chalet.myswitzerland.com') return /^\\/(?:ferienwohnung|holiday-rentals|location-vacances)\\/.+-[a-f0-9]{24,}$/i.test(path);
-    if (host === 'graubuenden.ch') return /^\\/(?:de\\/beherbergung|en\\/lodging)\\/[a-z0-9-]+$/i.test(path);
-    if (host === 'shop.churtourismus.ch') return /^\\/[^/]+\\/ukv\\/(?:house|apartment|holidayhome|ferienwohnung)\\/tds[a-z0-9]+$/i.test(path);
-    if (host === 'outdooractive.com') return /^\\/[^/]+\\/accommodation\\/.+\\/\\d{6,}$/i.test(path);
-    if (host === 'ortio.ch') return /^\\/inserat\\/[^/]+-[a-f0-9]{8,}$/i.test(path);
-    if (host === 'bestzeitferienwohnungen.ch') return /^\\/unterkuenfte\\/\\d+\\/[a-z0-9_-]+$/i.test(path);
+    if (host === 'immoscout24.ch') return /^\/(?:rent|mieten|affittare)\/\d{7,12}$/i.test(path);
+    if (host === 'homegate.ch') return /^\/(?:rent|mieten)\/\d{7,12}$/i.test(path);
+    if (host === 'comparis.ch' || host === 'en.comparis.ch') return /^\/immobilien\/marktplatz\/details\/show\/\d{6,}$/i.test(path);
+    if (host === 'newhome.ch') return /\/detail\/\d{6,}$/i.test(path);
+    if (host === 'chalet.myswitzerland.com') return /^\/(?:ferienwohnung|holiday-rentals|location-vacances)\/.+-[a-f0-9]{24,}$/i.test(path);
+    if (host === 'graubuenden.ch') return /^\/(?:de\/beherbergung|en\/lodging)\/[a-z0-9-]+$/i.test(path);
+    if (host === 'shop.churtourismus.ch') return /^\/[^/]+\/ukv\/(?:house|apartment|holidayhome|ferienwohnung)\/tds[a-z0-9]+$/i.test(path);
+    if (host === 'outdooractive.com') return /^\/[^/]+\/accommodation\/.+\/\d{6,}$/i.test(path);
+    if (host === 'ortio.ch') return /^\/inserat\/[^/]+-[a-f0-9]{8,}$/i.test(path);
+    if (host === 'bestzeitferienwohnungen.ch') return /^\/unterkuenfte\/\d+\/[a-z0-9_-]+$/i.test(path);
     return false;
   } catch { return false; }
 }
 
 function propertyDetailPriority(value: string): number {
-  const host = new URL(value).hostname.toLowerCase().replace(/^www\\./, '');
+  const host = new URL(value).hostname.toLowerCase().replace(/^www\./, '');
   if (['immoscout24.ch', 'homegate.ch', 'newhome.ch'].includes(host)) return 0;
   if (host === 'comparis.ch' || host === 'en.comparis.ch') return 2;
   return 1;
 }
 
 function evidenceMatchesPropertyAddress(card: PropertyCardInput, item: NonNullable<PropertyCardInput['evidence']>[number]): boolean {
-  const evidenceTokens = normalizedUrlMatchText([item.title, item.entry, item.quote].join(' ')).split(/\\s+/u);
-  const addressTokens = normalizedUrlMatchText(card.address).split(/\\s+/u).filter(Boolean);
-  const houseNumberIndex = addressTokens.findIndex(token => /^\\d+[a-z]?$/i.test(token));
+  const evidenceTokens = normalizedUrlMatchText([item.title, item.entry, item.quote].join(' ')).split(/\s+/u);
+  const addressTokens = normalizedUrlMatchText(card.address).split(/\s+/u).filter(Boolean);
+  const houseNumberIndex = addressTokens.findIndex(token => /^\d+[a-z]?$/i.test(token));
   if (houseNumberIndex >= 0) {
     const houseNumber = addressTokens[houseNumberIndex];
     const streetTokens = addressTokens.slice(0, houseNumberIndex)
@@ -187,7 +187,7 @@ function evidenceMatchesPropertyAddress(card: PropertyCardInput, item: NonNullab
     return Boolean(streetTokens.length) && evidenceTokens.includes(houseNumber) &&
       streetTokens.some(token => evidenceTokens.includes(token));
   }
-  const titleTokens = normalizedUrlMatchText(card.title).split(/\\s+/u)
+  const titleTokens = normalizedUrlMatchText(card.title).split(/\s+/u)
     .filter(token => token.length >= 5 && !/^(wohnung|apartment|ferienwohnung|zimmer|chalet|maisonette|house|flat)$/i.test(token));
   return titleTokens.length >= 2 && titleTokens.every(token => evidenceTokens.includes(token));
 }
@@ -197,7 +197,7 @@ function directPropertyPage(card: PropertyCardInput): { url: string; title: stri
   const candidates = (card.evidence || []).filter(item =>
     Boolean(item.url) && isPropertyDetailUrl(item.url) && evidenceMatchesPropertyAddress(card, item)
   ).map(item => {
-    const url = String(item.url).replace(/\\/$/, '');
+    const url = String(item.url).replace(/\/$/, '');
     return {
       url,
       title: clean(item.entry) || clean(item.title) || 'Страница объекта',
@@ -215,7 +215,7 @@ function directPropertyPage(card: PropertyCardInput): { url: string; title: stri
 export function compactPropertyCharacteristics(
   model: Pick<PropertyDisplayModel, 'propertyType' | 'characteristics'>
 ): string {
-  const items = [model.propertyType, ...model.characteristics.filter(item => !/^\\d+(?:[.,]\\d+)? rooms$/i.test(item))]
+  const items = [model.propertyType, ...model.characteristics.filter(item => !/^\d+(?:[.,]\d+)? rooms$/i.test(item))]
     .filter((item): item is string => Boolean(item));
   const visible = items.slice(0, PROPERTY_CARD_DISPLAY_LIMITS.characteristicItems)
     .map(item => compactDisplayText(item, PROPERTY_CARD_DISPLAY_LIMITS.characteristicText));
