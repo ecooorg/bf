@@ -18855,11 +18855,16 @@
       "title": "Wayback snapshot candidate for Untervaz: /de/portrait/geschichte/welcome.php",
       "url": "https://web.archive.org/web/20110501015857id_/http://www.untervaz.ch:80/de/portrait/geschichte/welcome.php?action=showinfo&info_id=1097",
       "period": "Wayback CDX capture 2011",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.untervaz.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:00:04.549Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-e63d01cf26ae6974",
@@ -18913,8 +18918,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin-mulin",
-  "lastCollectionAt": "2026-12-04T16:59:48.398Z",
+  "collectionCursorLocality": "untervaz",
+  "lastCollectionAt": "2026-12-04T17:00:04.549Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
