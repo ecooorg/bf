@@ -163,6 +163,29 @@ function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty
   if (/Sie verwenden einen veralteten Browser/i.test(String(p.description || ''))) {
     p.description = null; flag('browser_warning_removed_from_description');
   }
+  if (typeof p.priceText === 'string') {
+    let normalizedPrice = p.priceText
+      .replace(/period unknown\s*;\s*unverified\s*;?\s*requires confirmation/ig, 'период оплаты не указан; цена требует подтверждения')
+      .replace(/period unknown\s*;\s*требует подтверждение/ig, 'период оплаты не указан; цена требует подтверждения')
+      .replace(/unverified\s*;\s*requires confirmation/ig, 'цена требует подтверждения')
+      .replace(/unverified\s*;\s*требует подтверждение/ig, 'цена требует подтверждения')
+      .replace(/period unknown/ig, 'период оплаты не указан')
+      .replace(/requires confirmation/ig, 'требует подтверждения')
+      .replace(/\bunverified\b/ig, 'не подтверждена')
+      .replace(/\s*\/\s*month\b/ig, ' / месяц')
+      .replace(/\s*\/\s*year\b/ig, ' / год')
+      .replace(/\s*\/\s*week\b/ig, ' / неделю');
+    if (normalizedPrice !== p.priceText) {
+      p.priceTextRaw = p.priceText;
+      p.priceText = normalizedPrice;
+      flag('price_note_language_normalized');
+    }
+  }
+  if (typeof p.askingRentPeriod === 'string') {
+    const period = p.askingRentPeriod.toLowerCase();
+    const russianPeriod = ({ month: 'месяц', monthly: 'месяц', year: 'год', yearly: 'год', week: 'неделю', weekly: 'неделю', day: 'день', daily: 'день' } as Record<string,string>)[period];
+    if (russianPeriod) { p.askingRentPeriodRaw = p.askingRentPeriod; p.askingRentPeriod = russianPeriod; flag('price_note_language_normalized'); }
+  }
   p.contacts = (p.contacts || []).filter(contact => !/^026-12-01\)$/i.test(String(contact.value || '').trim()));
   if ((input.contacts || []).length !== p.contacts.length) flag('invalid_ocr_phone_fragment_removed');
   p.roles = (p.roles || []).filter(role => !/Geben Sie einfach den Ort ein/i.test(String(role.name || '')));
