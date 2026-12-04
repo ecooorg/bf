@@ -22056,10 +22056,15 @@
       "title": "Ferienplan",
       "url": "https://web.archive.org/ferienplan",
       "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Tamins: /baupublikationen/2054656",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://web.archive.org/web/20240126114331id_/https://www.tamins.ch/baupublikationen/2054656"
+      "discoveredFrom": "https://web.archive.org/web/20240126114331id_/https://www.tamins.ch/baupublikationen/2054656",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:31:35.367Z",
+      "lastError": "SOURCE_HTTP_404",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -22088,7 +22093,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "tamins",
-  "lastCollectionAt": "2026-12-04T23:31:31.600Z",
+  "lastCollectionAt": "2026-12-04T23:31:35.367Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

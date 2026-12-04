@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:31:31.600Z",
-  "totalManualReview": 270,
+  "generatedAt": "2026-12-04T23:31:35.367Z",
+  "totalManualReview": 271,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 177,
+  "manualActionRequiredCandidates": 178,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2614,6 +2614,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T23:31:24.247Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "tamins",
+      "title": "Ferienplan",
+      "url": "https://web.archive.org/ferienplan",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:31:35.367Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
