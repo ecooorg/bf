@@ -28,7 +28,7 @@ function normalizedUnitType(p: Partial<CanonicalProperty>): 'apartment'|'house'|
  if(/\b(wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|maiensäss|ferienhaus|gaestehaus|gästehaus|guesthouse)\b/i.test(text))return 'house';
  return 'unknown';
 }
-function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolean {
+export function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolean {
   const context = (p as any).buildingContext || {};
   const text = [context.category, context.class, (p as any).buildingCategoryText, (p as any).buildingClassText].join(' ');
   const locality = String(p.localityId || '');

@@ -4,7 +4,7 @@ import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
 import { IMMOGR_LOCALITIES } from './localities.ts';
-import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties, renderCanonicalPropertyCardsMarkdown } from './canonical-registry.ts';
+import { canonicalizeResidentialProperties, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, propertyCardsArchiveMarkdownToResidentialProperties, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
 import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
 
@@ -1470,33 +1470,49 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
  const existingCanonical=parseJsonl(existingText);
  const previousManifestText=Object.prototype.hasOwnProperty.call(updates,manifestPath)?String(updates[manifestPath]||''):await readExistingBlobFromTree(entries,manifestPath);
  let previousManifest:any=null;try{previousManifest=JSON.parse(previousManifestText||'{}');}catch{}
- let legacy:any[]=[];
- const migrationAlreadyCompleted=previousManifest?.registryType==='immogr-canonical-residential-property-registry';
- if(!migrationAlreadyCompleted){
-  const legacyText=await readExistingBlobFromTree(entries,'data/immogr/saved-cards.json');
-  try{const payload=JSON.parse(legacyText||'{}');legacy=Array.isArray(payload.cards)?payload.cards:[];}catch{}
- }
  const names=new Map(IMMOGR_LOCALITIES.map(item=>[item.id,item.name]));
- const importedLegacy=legacyCardsToResidentialProperties(legacy,names);
  const backupText=await readExistingBlobFromTree(entries,'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md');
  const backupRecovery=propertyCardsArchiveMarkdownToResidentialProperties(backupText,names);
- const canonical=canonicalizeResidentialProperties([...existingCanonical,...staged,...importedLegacy,...backupRecovery.properties]);
+ const allRows=[...existingCanonical,...staged,...backupRecovery.properties];
+ const isRejected=(row:any)=>String(row.propertyId||'')==='legacy-3bf89cc2633e2fcd92' ||
+  (row.localityId==='grusch' && /7215 Fanas/i.test([row.displayName,row.address].join(' '))) ||
+  (/Ferienwohnung Caluori/i.test(String(row.displayName||'')) && !row.address);
+ const aggregateRows=allRows.filter(isAggregateCatalogueRecord);
+ const rejectedRows=allRows.filter(isRejected);
+ const nonResidentialRows=allRows.filter(hasNonResidentialBuildingContext);
+ const excludedPath='data/immogr/registry/excluded-properties.jsonl';
+ const previousExcluded=await readExistingBlobFromTree(entries,excludedPath);
+ const excludedMap=new Map<string,any>(parseJsonl(previousExcluded).map((row:any)=>[String(row.propertyId||row.displayName),row]));
+ const addExcluded=(records:any[],reason:string)=>{for(const row of records)excludedMap.set(String(row.propertyId||row.displayName),{...row,exclusion:{reason,excludedAt:new Date().toISOString(),preservedFromCanonicalRegistry:true}});};
+ addExcluded(aggregateRows,'Aggregate catalogue extraction combined multiple independent properties; retained for audit and excluded from runtime cards.');
+ addExcluded(rejectedRows,'Addressless duplicate accommodation row or property outside the configured target locality; retained for audit and excluded from runtime cards.');
+ addExcluded(nonResidentialRows,'Official building category/class identifies a hotel, collective accommodation or non-residential building rather than an independent dwelling.');
+ const canonical=canonicalizeResidentialProperties(allRows.filter(row=>!isAggregateCatalogueRecord(row)&&!isRejected(row)&&!hasNonResidentialBuildingContext(row)));
  updates[registryPath]=jsonl(canonical);
- updates['data/PROPERTY_CARDS_ARCHIVE_401.md']=renderCanonicalPropertyCardsMarkdown(canonical);
+ updates[excludedPath]=jsonl([...excludedMap.values()]);
+ updates['data/immogr-properties-compact.html']=renderCanonicalPropertyCardsHtml(canonical);
+ const fields=previousManifest?.canonicalPropertyFields||[...new Set(canonical.flatMap((row:any)=>Object.keys(row)))].sort();
  updates[manifestPath]=JSON.stringify({
+  ...previousManifest,
   schemaVersion:1,registryType:'immogr-canonical-residential-property-registry',generatedAt:new Date().toISOString(),
   localities:IMMOGR_LOCALITIES.length,stagedPropertyRecords:staged.length,
-  legacyCardsRead:previousManifest?.legacyCardsRead??legacy.length,
-  legacyResidentialRecordsImported:previousManifest?.legacyResidentialRecordsImported??importedLegacy.length,
+  legacyCardsRead:previousManifest?.legacyCardsRead??0,
+  legacyResidentialRecordsImported:previousManifest?.legacyResidentialRecordsImported??0,
   backupArchiveCardsRead:backupRecovery.totalCards,
   backupResidentialCardsRecovered:backupRecovery.properties.length,
   backupCardsExcludedFromResidentialRegistry:backupRecovery.excluded,
   backupArchiveSha256:createHash('sha256').update(backupText).digest('hex'),
   canonicalResidentialUnits:canonical.length,
-  excludedNonResidentialOrUnidentifiedLegacyCards:previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards??Math.max(0,legacy.length-importedLegacy.length),
-  deduplication:'true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings',
-  contactPolicy:'union unique public contacts with source, role, directness and review provenance'
- },null,2)+'\n';
+  excludedAggregateCatalogueRecords:aggregateRows.length,
+  excludedKnownNonResidentialBuildingRecords:nonResidentialRows.length,
+  excludedKnownContaminatedOrOutOfScopeRecords:rejectedRows.length,
+  excludedRecordsAuditCount:excludedMap.size,
+  canonicalPropertyFieldCount:fields.length,canonicalPropertyFields:fields,
+  sourceOfTruth:registryPath,derivedCardOutputs:['data/immogr-properties-compact.html','ImmoGR application screen'],
+  retiredCardOutputs:['data/PROPERTY_CARDS_ARCHIVE_401.md','data/immogr-properties-607.html','data/immogr/saved-cards.json'],
+  deduplication:'true property-specific listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings',
+  contactPolicy:'unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced'
+ },null,2)+'\\n';
 }
 
 async function readExistingBlobFromTree(entries:any[],path:string):Promise<string>{
