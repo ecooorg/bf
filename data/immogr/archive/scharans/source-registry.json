@@ -155,6 +155,18 @@
       "lastCheckedAt": "2026-12-04T18:16:32.441Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-97b912ff91c7439e",
+      "localityId": "scharans",
+      "name": "Wayback snapshot candidate for Scharans: /aktuelles/aktuelle-meldungen.php&nid=96&archiv=1",
+      "canonicalUrl": "https://web.archive.org/web/20190724074642id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&nid=96&archiv=1",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T18:16:37.207Z",
+      "lastCheckedAt": "2026-12-04T18:16:37.207Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

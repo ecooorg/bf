@@ -19683,11 +19683,30 @@
       "title": "Wayback snapshot candidate for Scharans: /aktuelles/aktuelle-meldungen.php&nid=96&archiv=1",
       "url": "https://web.archive.org/web/20190724074642id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&nid=96&archiv=1",
       "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.scharans.ch",
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-97b912ff91c7439e",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:16:37.207Z",
+      "finalUrl": "https://web.archive.org/web/20190724074642id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&nid=96&archiv=1",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:16:37.207Z"
+    },
+    {
+      "recordId": "src-9f2a19a9d0c02f1b",
+      "sourceId": "src-9f2a19a9d0c02f1b",
+      "locality": "scharans",
+      "family": "wayback_discovery",
+      "title": "Amtliche Publikationen",
+      "url": "https://web.archive.org/web/20190724074642id_/http://www.scharans.ch/aktuelles/aktuelles/amtliche-publikationen.php",
+      "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Scharans: /aktuelles/aktuelle-meldungen.php&nid=96&archiv=1",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "Official municipal domain www.scharans.ch",
-      "sourceType": "public_archive_snapshot"
+      "discoveredFrom": "https://web.archive.org/web/20190724074642id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&nid=96&archiv=1"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19716,7 +19735,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-04T18:16:32.441Z",
+  "lastCollectionAt": "2026-12-04T18:16:37.207Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
