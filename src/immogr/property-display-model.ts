@@ -312,20 +312,25 @@ export function renderPropertyCardsHtml(
     const model = toPropertyDisplayModel(card);
     const mapUrl = model.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' +
       encodeURIComponent([model.address, model.locality].filter(Boolean).join(', ') || model.title));
-    const contacts = model.contacts.length ? model.contacts.map(htmlContact).join(' · ') : 'Не указаны';
+    const contacts = model.contacts.length ? model.contacts.map(item => {
+      const label = item.type === 'phone' ? 'Тел. ' : item.type === 'email' ? 'Email ' : item.type === 'website' ? 'Сайт ' : item.type + ': ';
+      return htmlEscape(label) + htmlContact(item);
+    }).join('; ') : 'Не указана';
     const titleIsAddress = Boolean(model.address && model.title.toLocaleLowerCase('de-CH').includes(model.address.toLocaleLowerCase('de-CH')));
     const title = titleIsAddress ? '' : '<h3>' + htmlEscape(model.title) + '</h3>';
     const extraCharacteristics = [model.propertyType, ...model.characteristics].filter(Boolean);
     const characteristics = extraCharacteristics.length
       ? '<p><strong>Тип и характеристики:</strong> ' + htmlEscape(extraCharacteristics.join(' · ')) + '</p>' : '';
     const parties = [
-      model.ownerOrLandlord.length ? '<p><strong>Подтверждённый владелец / арендодатель:</strong> ' + htmlEscape(model.ownerOrLandlord.join('; ')) + '</p>' : '',
+      model.ownerOrLandlord.length ? '<p><strong>Владелец / арендодатель:</strong> ' + htmlEscape(model.ownerOrLandlord.join('; ')) + '</p>' : '',
       model.ownerPostalAddresses.length ? '<p><strong>Почтовый адрес владельца:</strong> ' + htmlEscape(model.ownerPostalAddresses.map(item => item.name + ': ' + item.address).join('; ')) + '</p>' : '',
       model.otherParties.length ? '<p><strong>Другие лица и организации:</strong> ' + htmlEscape(model.otherParties.map(item => [item.name, item.role, item.postalAddress].filter(Boolean).join(' — ')).join('; ')) + '</p>' : ''
     ].join('');
     const rental = model.rentalHistory.length ? '<p><strong>История аренды:</strong> ' + htmlEscape(model.rentalHistory.join('; ')) + '</p>' : '';
     const sources = model.sources.length ? '<div class="extra-block"><strong>Источники:</strong><ul>' +
       model.sources.map(source => '<li>' + htmlLink(source.url, source.title) + '</li>').join('') + '</ul></div>' : '';
+    const supportingDocuments = card.supportingDocuments?.length ? '<p><strong>Дополнительные документы:</strong> ' +
+      card.supportingDocuments.map(document => htmlLink(document.url, compactDisplayText(document.title, PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle))).join('; ') + '</p>' : '';
     const flags = card.reviewFlags?.length ? '<p><strong>Флаги проверки:</strong> ' + htmlEscape(card.reviewFlags.join('; ')) + '</p>' : '';
     const aliases = card.aliases?.length ? '<p><strong>Другие названия объекта:</strong> ' + htmlEscape(card.aliases.join('; ')) + '</p>' : '';
     const contactProvenance = card.contacts?.length ? '<div class="extra-block"><strong>Роли и происхождение контактов:</strong><ul>' +
@@ -336,7 +341,7 @@ export function renderPropertyCardsHtml(
       }).join('') + '</ul></div>' : '';
     const backupDetails = ['backupCharacteristics', 'backupOtherParties', 'backupRentalHistory', 'buildingContext', 'contactPostalAddress',
       'originalUnitType', 'priceTextRaw', 'registryStatus', 'reviewStatusRaw', 'updatedAt', 'recoverySources', 'officialGwr', 'fieldEvidence', 'extraction']
-      .filter(key => (card as any)[key] != null)
+      .filter(key => Boolean((card as any)[key]))
       .map(key => '<p><strong>' + htmlEscape(key) + ':</strong> ' + htmlEscape(JSON.stringify((card as any)[key])) + '</p>').join('');
     const evidence = card.evidence?.length ? '<div class="extra-block"><strong>Фрагменты доказательств:</strong><ul>' +
       card.evidence.map(item => '<li>' + (item.url ? htmlLink(item.url, item.title || item.entry || 'Источник') : htmlEscape(item.title || 'Источник')) +
@@ -356,7 +361,7 @@ export function renderPropertyCardsHtml(
       '<p><strong>Статус:</strong> ' + htmlEscape(model.marketingStatus) + '</p>' +
       '<p><strong>Проверка:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
       '<p><strong>Последняя проверка:</strong> ' + htmlEscape(model.lastChecked || 'Не указана') + '</p>' +
-      aliases + contactProvenance + flags + sources + evidence + backupDetails +
+      aliases + contactProvenance + flags + sources + supportingDocuments + evidence + backupDetails +
       '</div></details></article>';
   };
   const sections = groups.map(group => '<section class="locality" id="locality-' + htmlEscape(group.id) + '">' +
