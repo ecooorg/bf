@@ -23,6 +23,18 @@
       "lastCheckedAt": "2026-12-03T07:18:59.656Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e9bd9a268bf0e3dc",
+      "localityId": "grusch",
+      "name": "Wayback snapshot candidate for Grüsch: /gemeinde/newspublikationen.html/10",
+      "canonicalUrl": "https://web.archive.org/web/20211228233729id_/https://www.gruesch.ch/gemeinde/newspublikationen.html/10",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T18:41:23.702Z",
+      "lastCheckedAt": "2026-12-04T18:41:23.702Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
