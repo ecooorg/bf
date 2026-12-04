@@ -18079,19 +18079,6 @@
       "capturedAt": "2026-12-04T14:43:07.282Z"
     },
     {
-      "recordId": "src-f7fb98944d673505",
-      "sourceId": "src-f7fb98944d673505",
-      "locality": "maladers",
-      "family": "rental_portals",
-      "title": "Grächen",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/graechen",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Maladers | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/maladers/"
-    },
-    {
       "recordId": "src-dfddbef0e3f45945",
       "locality": "untervaz",
       "family": "wayback_discovery",
@@ -18488,8 +18475,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-04T15:39:28.797Z",
+  "collectionCursorLocality": "maladers",
+  "lastCollectionAt": "2026-12-04T15:41:12.928Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
