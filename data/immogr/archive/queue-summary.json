@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:51:31.813Z",
+  "generatedAt": "2026-12-04T22:51:55.241Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3703,10 +3703,10 @@
     "untervaz": {
       "queue": {
         "total": 29,
-        "pending": 1,
+        "pending": 0,
         "captured": 11,
         "metadata_only": 1,
-        "manual_review": 16,
+        "manual_review": 17,
         "error": 0,
         "other": 0
       },
@@ -3748,10 +3748,10 @@
           "total": 6
         },
         "wayback_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 2,
           "metadata_only": 0,
-          "manual_review": 12,
+          "manual_review": 13,
           "error": 0,
           "other": 0,
           "total": 15
