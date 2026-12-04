@@ -71,3 +71,16 @@
 - [ ] The output is a numbered list of property cards with the card count in the first line, in the layout of the Owner's sample; there is no essay or overview report.
 - [ ] Homes advertised today are included and flagged; short-term and long-term rental history both qualify.
 - [ ] Output cards carry rental history, role and confidence, and marketing status in addition to the sample fields.
+
+
+## I. Compact card presentation
+
+- [ ] The original full HTML archive remains unchanged as a backup.
+- [ ] The compact HTML file is generated from the canonical JSONL registry.
+- [ ] The locality index appears before any explanatory copy, has four desktop columns, is alphabetically sorted and shows counts for all 45 target localities, including zero counts.
+- [ ] Cards are grouped by locality and alphabetically sorted within each locality.
+- [ ] Every card uses the same visible field order: address, room count, price, Google Maps link, contact information and short description; a distinct property title may appear once.
+- [ ] All supplementary information and provenance are hidden in a collapsed “Дополнительно” section.
+- [ ] Every card has the same primary field structure even when values are missing or source metadata varies.
+- [ ] Application screen and compact HTML export use the same presentation contract.
+- [ ] All links and disclosure summaries use standard blue link styling.
