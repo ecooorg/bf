@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:17:38.508Z",
-  "totalManualReview": 178,
+  "generatedAt": "2026-12-04T17:18:05.155Z",
+  "totalManualReview": 179,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 48,
-  "manualActionRequiredCandidates": 86,
+  "manualActionRequiredCandidates": 87,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -495,6 +495,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T17:17:38.508Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "chur",
+      "title": "Wayback snapshot candidate for Chur: /_docn/2736902/Wahlbroschuere_Gemeinderat_vom_27._September_2020.pdf",
+      "url": "https://web.archive.org/web/20240418105551id_/https://www.chur.ch/_docn/2736902/Wahlbroschuere_Gemeinderat_vom_27._September_2020.pdf",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:18:05.155Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,

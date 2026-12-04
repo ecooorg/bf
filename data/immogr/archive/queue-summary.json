@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:17:38.508Z",
+  "generatedAt": "2026-12-04T17:18:05.155Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -733,10 +733,10 @@
     "chur": {
       "queue": {
         "total": 282,
-        "pending": 3,
+        "pending": 2,
         "captured": 230,
         "metadata_only": 8,
-        "manual_review": 41,
+        "manual_review": 42,
         "error": 0,
         "other": 0
       },
@@ -886,10 +886,10 @@
           "total": 4
         },
         "wayback_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 2,
+          "manual_review": 3,
           "error": 0,
           "other": 0,
           "total": 3
