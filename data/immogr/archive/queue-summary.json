@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:18:32.199Z",
+  "generatedAt": "2026-12-04T18:18:41.861Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6714,8 +6714,8 @@
     "sils-im-domleschg": {
       "queue": {
         "total": 26,
-        "pending": 2,
-        "captured": 17,
+        "pending": 1,
+        "captured": 18,
         "metadata_only": 1,
         "manual_review": 6,
         "error": 0,
@@ -6759,8 +6759,8 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 2,
-          "captured": 3,
+          "pending": 1,
+          "captured": 4,
           "metadata_only": 0,
           "manual_review": 6,
           "error": 0,
@@ -6768,7 +6768,7 @@
           "total": 11
         }
       },
-      "documents": 17,
+      "documents": 18,
       "manualDocuments": 0,
       "propertyCandidates": 0,
       "yearCoverage": {
@@ -6881,8 +6881,8 @@
     },
     "st-peter": {
       "queue": {
-        "total": 16,
-        "pending": 3,
+        "total": 15,
+        "pending": 2,
         "captured": 10,
         "metadata_only": 1,
         "manual_review": 2,
@@ -6900,13 +6900,13 @@
           "total": 1
         },
         "internet_archive_discovery": {
-          "pending": 3,
+          "pending": 2,
           "captured": 7,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 11
+          "total": 10
         },
         "rental_portals": {
           "pending": 0,

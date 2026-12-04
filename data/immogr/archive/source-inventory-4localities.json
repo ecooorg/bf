@@ -19720,11 +19720,17 @@
       "title": "Wayback snapshot candidate for Sils im Domleschg: /publikationen/",
       "url": "https://web.archive.org/web/20200610133105id_/https://www.sils-id.ch/publikationen/",
       "period": "Wayback CDX capture 2020",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.sils-id.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-24fe74df403fa64d",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:18:41.861Z",
+      "finalUrl": "https://web.archive.org/web/20200610133105id_/https://www.sils-id.ch/publikationen/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:18:41.861Z"
     },
     {
       "recordId": "src-7edbea04707078e4",
@@ -19764,19 +19770,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-a7acd3e9b05c2d5c",
-      "locality": "st-peter",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for St. Peter: \" THE BELLS OF ST. PETERS \" 1950s ROME, ITALY & THE VATICAN CITY TRAVELOGUE FILM XD8640",
-      "url": "https://archive.org/details/i2vRUeJ9aLmiavtwZSli3H2UG9YbRS",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19804,8 +19797,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-04T18:16:51.875Z",
+  "collectionCursorLocality": "sils-im-domleschg",
+  "lastCollectionAt": "2026-12-04T18:18:41.861Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

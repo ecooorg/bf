@@ -203,6 +203,18 @@
       "lastCheckedAt": "2026-12-04T13:53:28.791Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-24fe74df403fa64d",
+      "localityId": "sils-im-domleschg",
+      "name": "Wayback snapshot candidate for Sils im Domleschg: /publikationen/",
+      "canonicalUrl": "https://web.archive.org/web/20200610133105id_/https://www.sils-id.ch/publikationen/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T18:18:41.861Z",
+      "lastCheckedAt": "2026-12-04T18:18:41.861Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
