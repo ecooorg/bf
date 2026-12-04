@@ -31,7 +31,7 @@ export type PropertyCardInput = {
   evidence?: Array<{ sourceId?: string; documentId?: string; url?: string; title?: string; entry?: string | null; quote?: string | null; page?: number | null; confidence?: string | null; retrievedAt?: string | null; publishedAt?: string | null }>;
   rentalEpisodes?: Array<{ from?: string | null; to?: string | null; format?: string | null }>;
   roles?: Array<{ name?: string | null; role: string; confidence?: string | null; contactAddress?: string | null }>;
-  contacts?: Array<{ type: string; value: string; role?: string | null; directness?: string | null }>;
+  contacts?: Array<{ type: string; value: string; role?: string | null; directness?: string | null; source?: { url?: string; title?: string }; sources?: Array<{ url?: string; title?: string }> }>;
   supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt?: string; sourceFamily?: string; pageCount?: number; sha256?: string }>;
   aliases?: string[];
   propertyId?: string;
