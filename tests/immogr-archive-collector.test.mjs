@@ -1190,10 +1190,11 @@ test('ImmoGR app groups alphabetically sorted locality sections under a four-col
  const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.ok(ui.includes('data-testid="immogr-locality-toc"'));
- assert.ok(ui.includes("gridTemplateColumns:'repeat(4,minmax(0,1fr))'"));
+ assert.ok(ui.includes('immogr-toc-grid'));
+ assert.ok(ui.includes('grid-template-columns:repeat(4,minmax(0,1fr))'));
  assert.ok(ui.includes('SORTED_LOCALITIES'));
  assert.ok(ui.includes('localityCounts.get(id)'));
- assert.ok(ui.includes("color:'#0000ee'"));
+ assert.ok(ui.includes('a,a:visited{color:#0000ee}'));
  assert.ok(ui.includes('Фрагменты доказательств'));
 });
 
