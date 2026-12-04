@@ -18976,11 +18976,16 @@
       "title": "Wayback snapshot candidate for Scharans: /aktuelles/aktuelle-meldungen.php&nid=115&archiv=1",
       "url": "https://web.archive.org/web/20190724074603id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&nid=115&archiv=1",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.scharans.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:11:06.829Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-2b45071a524ba89d",
@@ -19022,7 +19027,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-04T17:10:41.962Z",
+  "lastCollectionAt": "2026-12-04T17:11:06.829Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
