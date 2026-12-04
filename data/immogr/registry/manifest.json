@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T16:42:00.000Z",
+  "generatedAt": "2026-12-04T17:03:04.614Z",
   "localities": 45,
-  "stagedPropertyRecords": 421,
+  "stagedPropertyRecords": 299,
   "legacyCardsRead": 28,
   "legacyResidentialRecordsImported": 20,
   "backupArchiveCardsRead": 401,
@@ -78,11 +78,11 @@
   ],
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 365,
+  "canonicalResidentialUnits": 361,
   "excludedAggregateCatalogueRecords": 4,
-  "excludedKnownNonResidentialBuildingRecords": 4,
+  "excludedKnownNonResidentialBuildingRecords": 0,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 14,
-  "deduplication": "true property-specific listing-detail URL, unique GWR dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
+  "deduplication": "true property-specific listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
   "canonicalPropertyFieldCount": 41,
   "canonicalPropertyFields": [
     "address",
@@ -129,8 +129,8 @@
   ],
   "canonicalPropertyShape": "Every JSONL record has the same top-level key set; missing optional arrays are empty arrays and missing scalar/object fields are null.",
   "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced",
-  "excludedKnownContaminatedOrOutOfScopeRecords": 2,
-  "excludedRecordsAuditCount": 246,
+  "excludedKnownContaminatedOrOutOfScopeRecords": 0,
+  "excludedRecordsAuditCount": 251,
   "sourceOfTruth": "data/immogr/registry/properties.jsonl",
   "derivedCardOutputs": [
     "data/immogr-properties-compact.html",
@@ -141,9 +141,12 @@
     "data/immogr-properties-607.html",
     "data/immogr/saved-cards.json"
   ],
-  "backupArchiveUsage": "audit-only; one-time import completed; never read during future canonical rebuilds or runtime rendering",
+  "backupArchiveUsage": "audit-only; never read during canonical registry rebuild or runtime rendering",
   "legacySourceUsage": "retired; legacy import counters are historical only; saved-cards.json is never read or written",
   "excludedBuildingLevelCandidates": 63,
   "excludedUnidentifiedRecords": 164,
-  "reviewStatusField": "reviewStatusRaw (single canonical key; no alternate misspelled key found)"
-}
+  "reviewStatusField": "reviewStatusRaw (single canonical key; no alternate misspelled key found)",
+  "totals": {
+    "propertyRecords": 366
+  }
+}\n
