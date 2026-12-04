@@ -148,12 +148,17 @@ function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty
   if ((input.roles || []).length !== p.roles.length) flag('search_form_placeholder_removed_from_contact_roles');
   const evidenceMap = new Map<string, Evidence>();
   for (const item of p.evidence || []) {
-    const key = [canonicalUrl(item.url), fold(item.title), fold(item.entry), fold(item.quote), String(item.page ?? ''), String(item.documentId || '')].join('|');
+    const url = canonicalUrl(item.url);
+    const key = url ? [url, fold(item.title)].join('|')
+      : [fold(item.sourceId), fold(item.title), fold(item.entry), fold(item.quote), String(item.page ?? '')].join('|');
     const prior = evidenceMap.get(key);
-    if (!prior) evidenceMap.set(key, { ...item, sourceIds: item.sourceId ? [item.sourceId] : [] } as Evidence);
+    const occurrence = { sourceId: item.sourceId || null, documentId: item.documentId || null, entry: item.entry || null,
+      quote: item.quote || null, page: item.page ?? null, retrievedAt: item.retrievedAt || null };
+    if (!prior) evidenceMap.set(key, { ...item, sourceIds: item.sourceId ? [item.sourceId] : [], evidenceOccurrences: [occurrence] } as Evidence);
     else {
-      const sourceIds = new Set<string>([...(Array.isArray((prior as any).sourceIds) ? (prior as any).sourceIds : []), prior.sourceId, item.sourceId].filter(Boolean));
-      (prior as any).sourceIds = [...sourceIds];
+      (prior as any).sourceIds = [...new Set([...(Array.isArray((prior as any).sourceIds) ? (prior as any).sourceIds : []), prior.sourceId, item.sourceId].filter(Boolean))];
+      (prior as any).evidenceOccurrences = [...((prior as any).evidenceOccurrences || []), occurrence];
+      if (!prior.quote && item.quote) prior.quote = item.quote;
     }
   }
   if (evidenceMap.size < (p.evidence || []).length) flag('duplicate_evidence_rows_collapsed_with_source_provenance');
