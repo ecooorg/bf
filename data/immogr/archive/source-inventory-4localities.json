@@ -19523,9 +19523,10 @@
       "url": "https://archive.org/search.php?query=subject%3A%22brainhall+Live+Recording+Serie%22",
       "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Whale Belly > Live at \"Jazz Chur\" Chur",
       "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/whale-belly-live-at-jazz-chur-chur"
+      "discoveredFrom": "https://archive.org/details/whale-belly-live-at-jazz-chur-chur",
+      "manualReviewReason": "Capture returned an error/interstitial/search index; the page itself is not archived"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19554,7 +19555,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T17:43:35.870Z",
+  "lastCollectionAt": "2026-12-04T17:43:40.805Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
