@@ -20633,11 +20633,16 @@
       "title": "Wayback snapshot candidate for Felsberg: /_docn/1303880/Infobroschre_Waldkindergarten.pdf",
       "url": "https://web.archive.org/web/20210617203641id_/https://www.felsberg.ch/_docn/1303880/Infobroschre_Waldkindergarten.pdf",
       "period": "Wayback CDX capture 2021",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.felsberg.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:00:36.794Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-cb6cf26fad37a141",
@@ -20691,8 +20696,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T20:57:10.029Z",
+  "collectionCursorLocality": "felsberg",
+  "lastCollectionAt": "2026-12-04T21:00:36.794Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
