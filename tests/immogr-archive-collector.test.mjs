@@ -37,18 +37,6 @@ test('Veridian result parser accepts article links without DuckDuckGo-specific c
  assert.equal(isArchiveSearchListingUrl('https://www.e-newspaperarchives.ch/?a=q&txq=Chur'),true);
 });
 
-test('Swiss newspaper discovery parses Bing RSS item links into individual article permalinks',()=>{
- const query='https://www.bing.com/search?format=rss&q=site%3Ae-newspaperarchives.ch';
- const rss='<rss><channel>'+
- '<item><title>Hotel Chur eröffnet</title><link>https://www.e-newspaperarchives.ch/?a=d&amp;d=LBP18881103-01.2.1</link></item>'+
- '<item><title>Search all newspapers</title><link>https://www.e-newspaperarchives.ch/?a=q&amp;txq=Chur</link></item>'+
- '<item><title>Issue page only</title><link>https://www.e-newspaperarchives.ch/?a=d&amp;d=LBP18881103-01</link></item>'+
- '</channel></rss>';
- const leads=parseSwissNewspaperSearchResults(rss,query,'chur');
- assert.equal(leads.length,1);
- assert.match(leads[0].url,/a=d&d=LBP18881103-01.2.1/);
- assert.equal(leads[0].sourceType,'veridian_article_permalink');
-});
 
 test('Veridian article parser deduplicates www/non-www links and skips known article permalinks',()=>{
  const query='https://www.e-newspaperarchives.ch/?a=q&txq=Chur';
@@ -1030,6 +1018,7 @@ test('locality rental discovery seeds Switzerland Tourism and Flims official cat
  assert.match(collector,/fetchOfficialTourismCatalogueSeed/);
  assert.ok(collector.includes("locality.id==='says'?'Says, GR':locality.canonicalName"));
  assert.doesNotMatch(collector,/duckduckgo|public_property_search|fetchPublicPropertySearchBatch/i);
+ assert.doesNotMatch(collector,/new URL\\('https:\\/\\/www\\.bing\\.com\\/search'\\)|fallbackQueryUrl/);
  assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 25/);
 });
 
