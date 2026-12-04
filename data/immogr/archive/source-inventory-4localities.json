@@ -21364,11 +21364,16 @@
       "title": "Wayback snapshot candidate for Trimmis: /de/gesellschaftundfreizeitundwirtschaft/tourismus/restaurants/welcome.php",
       "url": "https://web.archive.org/web/20190718161552id_/http://www.trimmis.ch:80/de/gesellschaftundfreizeitundwirtschaft/tourismus/restaurants/welcome.php",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.trimmis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:06:42.638Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-07f06f1a58db154b",
@@ -21435,8 +21440,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-04T22:03:28.873Z",
+  "collectionCursorLocality": "trimmis",
+  "lastCollectionAt": "2026-12-04T22:06:42.638Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
