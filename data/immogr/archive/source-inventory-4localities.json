@@ -17492,266 +17492,6 @@
       "lastError": "SOURCE_HTTP_403",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_403",
       "failureClass": "access_restricted_or_not_found"
-    },
-    {
-      "recordId": "src-11d3ca7487e77e38",
-      "sourceId": "src-11d3ca7487e77e38",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Region Aargau – Solothurn",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/region-aargau-solothurn",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
-      "recordId": "src-448b8d71dfdf022d",
-      "sourceId": "src-448b8d71dfdf022d",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Ostschweiz / Liechtenstein",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/ostschweiz-liechtenstein",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
-      "recordId": "src-6e60c215108d7be9",
-      "sourceId": "src-6e60c215108d7be9",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Zürich Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/zuerich-region",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
-      "recordId": "src-f733712fef198648",
-      "sourceId": "src-f733712fef198648",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Wallis",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/wallis",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
-      "recordId": "src-4a3fad1a819ed127",
-      "sourceId": "src-4a3fad1a819ed127",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Genf Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/genf-region",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
-      "recordId": "src-ec953c0841fa3e64",
-      "sourceId": "src-ec953c0841fa3e64",
-      "locality": "rodels",
-      "family": "rental_portals",
-      "title": "Jura &amp; Drei-Seen-Land",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/jura-drei-seen-land",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rodels - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rodels/"
-    },
-    {
-      "recordId": "src-722dab2e68470613",
-      "sourceId": "src-722dab2e68470613",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Basel Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/basel-region",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
-      "recordId": "src-14e7605d43d998ca",
-      "sourceId": "src-14e7605d43d998ca",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Bern Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/bern-region",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
-      "recordId": "src-7aa89d5b4eb6a20d",
-      "sourceId": "src-7aa89d5b4eb6a20d",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Region Freiburg",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/region-freiburg",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
-      "recordId": "src-c5fdc047de1c0afc",
-      "sourceId": "src-c5fdc047de1c0afc",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Luzern - Vierwaldstättersee",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/luzern-vierwaldstaettersee",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
-      "recordId": "src-5bac767a06793239",
-      "sourceId": "src-5bac767a06793239",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Graubünden",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/graubuenden",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
-      "recordId": "src-42fcf2e43271b9eb",
-      "sourceId": "src-42fcf2e43271b9eb",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Kanton Waadt",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/kanton-waadt",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
-      "recordId": "src-06cb06320b53386e",
-      "sourceId": "src-06cb06320b53386e",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Bike freundlich",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_bike=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
-      "recordId": "src-6270856fd0340989",
-      "sourceId": "src-6270856fd0340989",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "familienfreundlich",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_familyfriendly=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
-      "recordId": "src-4a1cf1531658857f",
-      "sourceId": "src-4a1cf1531658857f",
-      "locality": "scharans",
-      "family": "rental_portals",
-      "title": "Haustier erlaubt",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_pets_allowed=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Scharans - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/scharans/"
-    },
-    {
-      "recordId": "src-78fc764441cd4d9f",
-      "sourceId": "src-78fc764441cd4d9f",
-      "locality": "scharans",
-      "family": "rental_portals",
-      "title": "Rollstuhlgängig",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_obstacle_free=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Scharans - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/scharans/"
-    },
-    {
-      "recordId": "src-54ef25d2bb9cbf3f",
-      "sourceId": "src-54ef25d2bb9cbf3f",
-      "locality": "scharans",
-      "family": "rental_portals",
-      "title": "teilweise Rollstuhlgängig",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_obstacle_reduced=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Scharans - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/scharans/"
-    },
-    {
-      "recordId": "src-eaa279ab4eecc23b",
-      "sourceId": "src-eaa279ab4eecc23b",
-      "locality": "scharans",
-      "family": "rental_portals",
-      "title": "Parkplatz",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_parkplatz=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Scharans - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/scharans/"
-    },
-    {
-      "recordId": "src-18577499e1d1ff67",
-      "sourceId": "src-18577499e1d1ff67",
-      "locality": "scharans",
-      "family": "rental_portals",
-      "title": "Kabel TV / Sat TV",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_tv=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Scharans - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/scharans/"
-    },
-    {
-      "recordId": "src-aae7945744c6ad82",
-      "locality": "says",
-      "family": "rental_portals",
-      "title": "Ferienwohnungen in Says | Schweiz Tourismus",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/says/",
-      "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
-      "sourceType": "public_property_portal_seed"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -17779,8 +17519,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-04T07:34:39.131Z",
+  "collectionCursorLocality": "scharans",
+  "lastCollectionAt": "2026-12-04T08:41:39.600Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -17833,12 +17573,12 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T08:44:39.919Z",
+      "lastProbedAt": "2026-12-04T07:01:13.591Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
-      "lastStatus": "probed_no_candidates",
+      "lastStatus": "provider_error",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -17846,10 +17586,15 @@
         "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "http_503"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:01:13.591Z"
@@ -18171,26 +17916,31 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T08:45:07.297Z",
+      "lastProbedAt": "2026-12-03T12:35:21.455Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
         "openalex": "no_results",
         "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T08:44:39.919Z"
+      "lastWaybackProbedAt": "2026-12-02T21:10:33.213Z"
     },
     {
       "locality": "praden",
@@ -18241,11 +17991,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T08:44:39.919Z",
+      "lastProbedAt": "2026-12-04T07:01:13.591Z",
       "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -18253,11 +18003,16 @@
         "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:01:13.591Z"
@@ -18402,11 +18157,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T08:44:39.919Z",
+      "lastProbedAt": "2026-12-04T07:01:13.591Z",
       "leadsAdded": 16,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -18414,11 +18169,16 @@
         "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:01:13.591Z"
@@ -18435,11 +18195,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T08:45:07.297Z",
+      "lastProbedAt": "2026-12-04T07:01:13.591Z",
       "leadsAdded": 19,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -18447,11 +18207,16 @@
         "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:01:13.591Z"
@@ -18609,23 +18374,28 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T08:45:07.297Z",
+      "lastProbedAt": "2026-12-04T07:01:13.591Z",
       "leadsAdded": 28,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_local_matches",
         "openalex": "no_local_matches",
         "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:01:13.591Z"
@@ -18958,7 +18728,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T08:45:07.297Z",
+      "lastProbedAt": "2026-12-04T08:34:40.649Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
@@ -18972,9 +18742,9 @@
       },
       "lastStatus": "probed_no_candidates",
       "lastErrorProviders": [],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
       "lastWaybackProbedAt": "2026-12-04T07:32:33.235Z"
@@ -19029,26 +18799,31 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T17:43:31.529Z",
+      "lastProbedAt": "2026-12-04T08:39:51.845Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "openalex": "no_results",
-        "public_property_search": "leads_added",
+        "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-02T20:25:39.050Z"
+      "lastWaybackProbedAt": "2026-12-04T08:39:51.845Z"
     },
     {
       "locality": "rodels",
@@ -19062,11 +18837,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T17:50:42.782Z",
+      "lastProbedAt": "2026-12-04T08:39:51.845Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -19074,14 +18849,19 @@
         "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-02T20:29:01.523Z"
+      "lastWaybackProbedAt": "2026-12-04T08:39:51.845Z"
     },
     {
       "locality": "rothenbrunnen",
@@ -19095,11 +18875,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T17:50:42.782Z",
+      "lastProbedAt": "2026-12-04T08:39:51.845Z",
       "leadsAdded": 25,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -19107,14 +18887,19 @@
         "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-02T20:35:54.423Z"
+      "lastWaybackProbedAt": "2026-12-04T08:39:51.845Z"
     },
     {
       "locality": "says",
@@ -19128,30 +18913,25 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T08:45:07.297Z",
-      "leadsAdded": 78,
+      "lastProbedAt": "2026-12-04T08:39:51.845Z",
+      "leadsAdded": 77,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "cooldown_24h",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "openalex": "http_401",
+        "openalex": "no_local_matches",
         "public_property_search": "leads_added",
         "swiss_newspapers": "search_no_article_permalinks"
       },
       "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "openalex",
-          "http_401"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
+      "lastErrorProviders": [],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "IlsxMy4xNzEwMjcsIDE2NzU2NDE2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDMyMTQ1MzMyNCddIg==",
+      "openAlexPages": 1,
       "lastWaybackProbedAt": "2026-12-04T07:32:33.235Z"
     },
     {
@@ -19166,11 +18946,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-03T17:50:42.782Z",
+      "lastProbedAt": "2026-12-04T08:39:51.845Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_openalex_public_property_search_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "cooldown_24h",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -19178,14 +18958,19 @@
         "public_property_search": "no_results",
         "swiss_newspapers": "search_no_article_permalinks"
       },
-      "lastStatus": "probed_no_candidates",
-      "lastErrorProviders": [],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "http_503"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-02T20:42:54.215Z"
+      "lastWaybackProbedAt": "2026-12-04T08:39:51.845Z"
     },
     {
       "locality": "sils-im-domleschg",
@@ -19349,8 +19134,8 @@
       "lastWaybackProbedAt": "2026-12-02T20:59:34.498Z"
     }
   ],
-  "discoveryCursorLocality": "passugg",
-  "lastDiscoveryAt": "2026-12-04T08:45:07.297Z",
+  "discoveryCursorLocality": "scharans",
+  "lastDiscoveryAt": "2026-12-04T08:39:51.845Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
