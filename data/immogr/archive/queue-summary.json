@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:19:11.659Z",
+  "generatedAt": "2026-12-04T18:20:36.904Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -732,8 +732,8 @@
     },
     "chur": {
       "queue": {
-        "total": 286,
-        "pending": 0,
+        "total": 292,
+        "pending": 6,
         "captured": 235,
         "metadata_only": 8,
         "manual_review": 43,
@@ -823,13 +823,13 @@
           "total": 7
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 43,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 44
+          "total": 47
         },
         "openalex_discovery": {
           "pending": 0,
@@ -886,13 +886,13 @@
           "total": 4
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 6
         }
       },
       "documents": 221,
@@ -965,7 +965,7 @@
           "propertyCandidates": 0
         },
         "2019": {
-          "sourcePeriodClaims": 2,
+          "sourcePeriodClaims": 3,
           "publishedDocuments": 3,
           "propertyCandidates": 0
         },
@@ -975,7 +975,7 @@
           "propertyCandidates": 0
         },
         "2021": {
-          "sourcePeriodClaims": 2,
+          "sourcePeriodClaims": 3,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -1000,7 +1000,7 @@
           "propertyCandidates": 0
         },
         "2026": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         }
