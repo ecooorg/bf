@@ -306,6 +306,10 @@ test('canonical registry builder writes parseable JSONL with one record per line
   assert.equal(summary.backupArchiveCardsRead, 1);
   assert.equal(summary.backupResidentialCardsRecovered, 1);
   assert.equal(rows.length, 3);
+  const canonicalFields = Object.keys(rows[0]).sort();
+  assert.equal(summary.canonicalPropertyFieldCount, canonicalFields.length);
+  assert.deepEqual(summary.canonicalPropertyFields, canonicalFields);
+  assert.ok(rows.every(row => JSON.stringify(Object.keys(row).sort()) === JSON.stringify(canonicalFields)));
   assert.ok(rows.some(row => row.propertyId === 'staged'));
   assert.ok(rows.some(row => row.contacts.some(contact => contact.value === 'legacy@example.test')));
   await rm(path.join(root, 'data/immogr/saved-cards.json'), { force:true });
