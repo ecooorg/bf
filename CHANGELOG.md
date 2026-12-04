@@ -9,6 +9,7 @@ Researched canonical cards 81–130, added property-specific facts and public co
 - **DATA:** Added source-backed apartment characteristics, prices, availability, addresses and host/agency contacts where exact property pages supported them; preserved unresolved units and all existing cards/evidence. Progress ledger advanced from 80 to 130.
 - **DOCS:** Added the required compact-export synchronization and verification rule to AGENTS.md.
 - **VERSION:** Non-product patch advanced to 133.14a; package-lock root metadata synchronized.
+- **AUTOMATION:** Fixed the compact-render workflow's duplicate YAML `run` keys so the canonical export and card-count/presentation checks execute in one step.
 - **VERIFY:** Registry has 525 JSONL records; selected IDs are positions 81–130. Live Render service was inspected read-only; no service settings or deployments changed.
 
 ## 2026-12-04 — ImmoGR public listing enrichment — Tschiertschen/Praden
