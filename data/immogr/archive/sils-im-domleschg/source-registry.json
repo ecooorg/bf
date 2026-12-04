@@ -215,6 +215,18 @@
       "lastCheckedAt": "2026-12-04T18:18:41.861Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7edbea04707078e4",
+      "localityId": "sils-im-domleschg",
+      "name": "Wayback snapshot candidate for Sils im Domleschg: /wp-content/uploads/2018/09/familiengeschichte_erbauer_des_palazzos.pdf",
+      "canonicalUrl": "https://web.archive.org/web/20200610132943id_/https://www.sils-id.ch/wp-content/uploads/2018/09/familiengeschichte_erbauer_des_palazzos.pdf",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T18:18:46.605Z",
+      "lastCheckedAt": "2026-12-04T18:18:46.605Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
