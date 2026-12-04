@@ -1181,7 +1181,7 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
  assert.ok(html.includes('Контактная информация:'));
  assert.ok(html.includes('Описание:'));
  assert.ok(html.includes('<summary>Дополнительно</summary>'));
- assert.ok(html.includes('Полная исходная запись'));
+ assert.ok(html.includes('Полная дополнительная информация'));
  assert.ok(html.includes('Объектов пока нет'));
  assert.equal((html.match(/class="card"/g)||[]).length,2);
 });
@@ -1194,5 +1194,5 @@ test('ImmoGR app groups alphabetically sorted locality sections under a four-col
  assert.ok(ui.includes('SORTED_LOCALITIES'));
  assert.ok(ui.includes('localityCounts.get(id)'));
  assert.ok(ui.includes("color:'#0000ee'"));
- assert.ok(ui.includes('Полная исходная запись'));
+ assert.ok(ui.includes('Полная дополнительная информация'));
 });
