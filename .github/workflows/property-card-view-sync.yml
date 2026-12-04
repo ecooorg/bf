@@ -1,0 +1,55 @@
+name: Sync ImmoGR compact HTML from canonical registry
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'src/immogr/**'
+      - 'src/ImmoGR.tsx'
+      - 'server/immogr/canonical-registry.ts'
+      - 'scripts/immogr-property-card-export.mjs'
+      - 'data/immogr/registry/properties.jsonl'
+      - 'tests/immogr-archive-collector.test.mjs'
+      - 'package.json'
+      - 'package-lock.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: immogr-compact-card-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - name: Install locked dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Render HTML exclusively from the canonical registry
+        run: npm run immogr:export-cards
+      - name: Verify compact HTML includes the restored primary fields
+        run: node --input-type=module -e 'import {readFileSync} from "node:fs"; const rows=readFileSync("data/immogr/registry/properties.jsonl","utf8").split(/\r?\n/).filter(Boolean); const html=readFileSync("data/immogr-properties-compact.html","utf8"); const cards=html.split(/<article class="card"/).slice(1).map(x=>x.split("</article>")[0]); if(cards.length!==rows.length) throw new Error("HTML card count differs from canonical registry"); for(const [i,card] of cards.entries()) for(const label of ["Тип и характеристики:","Страница объекта:"]) if(!card.includes("<strong>"+label+"</strong>")) throw new Error("Card "+i+" lacks "+label);'
+      - name: Test card presentation and type safety
+        run: |
+          npm run test:immogr:archive
+          npm run typecheck
+      - name: Commit the single derived HTML representation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/immogr-properties-compact.html
+          if git diff --cached --quiet; then
+            echo "Compact HTML is already up to date."
+            exit 0
+          fi
+          git commit -m "ImmoGR: regenerate compact HTML from canonical registry"
+          git push origin HEAD:main
