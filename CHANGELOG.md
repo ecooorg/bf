@@ -10,7 +10,7 @@ Make English the only permitted language outside the repository-level `data/` di
 - **TESTS:** `tests/providers-models.test.mjs` covers Cyrillic and accented Latin text rejection outside `data/`, acceptance inside `data/`, Unicode punctuation in English prose, arbitrary nesting, and unsafe paths.
 - **DOCS:** Updated `AGENTS.md`, `README.md`, and `docs/TEST_MAP.md` with the authoritative rules and regression-test location.
 - **VERSION:** version 133, patch 133.5; package-lock metadata synchronized.
-- **COMPATIBILITY:** The current repository contains pre-existing multilingual runtime literals in legacy source/test corpora. The language gate applies to changed patch files; those historical literals are not migrated by this patch.
+- **COMPATIBILITY:** The current repository contains pre-existing multilingual runtime literals in legacy source/test corpora. The language gate applies to changed patch files; those historical literals are not migrated by this patch. The full-tree baseline test disables only this new language check while retaining all existing path and secret checks.
 - **VERIFICATION:** Pending commit CI; no test or deployment result is claimed before observation.
 
 ## 2026-12-04 — P133.4 — repair CI verification gates
