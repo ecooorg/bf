@@ -19114,6 +19114,84 @@
       "finalUrl": "https://web.archive.org/web/20140722153952id_/http://www.thusis.ch:80/gewerbe-tourismus/gaesteinformation/",
       "captureReason": null,
       "capturedAt": "2026-12-04T17:15:34.433Z"
+    },
+    {
+      "recordId": "src-796d5c4f1ce8664e",
+      "locality": "chur",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Chur: /_docn/1194374/Wahlbroschuere_Gemeinderat.pdf",
+      "url": "https://web.archive.org/web/20240418100030id_/https://www.chur.ch/_docn/1194374/Wahlbroschuere_Gemeinderat.pdf",
+      "period": "Wayback CDX capture 2024",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.chur.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-440f6e45774a2894",
+      "locality": "chur",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Chur: /_docn/1351821/Stadtarchiv_Ausstellungstafeln.pdf",
+      "url": "https://web.archive.org/web/20240424121204id_/https://www.chur.ch/_docn/1351821/Stadtarchiv_Ausstellungstafeln.pdf",
+      "period": "Wayback CDX capture 2024",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.chur.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-3a0f7d1a4e7d3a03",
+      "locality": "chur",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Chur: /_docn/2736902/Wahlbroschuere_Gemeinderat_vom_27._September_2020.pdf",
+      "url": "https://web.archive.org/web/20240418105551id_/https://www.chur.ch/_docn/2736902/Wahlbroschuere_Gemeinderat_vom_27._September_2020.pdf",
+      "period": "Wayback CDX capture 2024",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.chur.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-853eeeee5d181ce6",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Mein Herz ruft immer nur nach dir, oh Marita - Jan Kiepura & Robert Stolz Original Tonfilm Orchester",
+      "url": "https://archive.org/details/mein-herz-ruft-immer-nur-nach-dir-oh-marita-jan-kiepura-robert-stolz-original-tonfilm-orchester",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-791a5dbd30e13b49",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Versuch eines bündnerischen Idiotikon: zugleich ein Beitrag zur Darstellung der mittelhochdeutschen Sprache und der Culturgeschichte von Graubünden. 4",
+      "url": "https://archive.org/details/11825930bsb",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-e34c2ab15bbf89d0",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Alberto Giacometti (1901 - 1966)",
+      "url": "https://archive.org/details/Csm_320195_Giacometti_Alberto__GS_221.19__R_6812_ba0ddb54a2",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19157,11 +19235,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:47:26.628Z",
-      "leadsAdded": 52,
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
+      "leadsAdded": 58,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "leads_added",
@@ -19170,20 +19248,16 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:47:26.628Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "araschgen",
@@ -19197,7 +19271,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:47:26.628Z",
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
@@ -19218,12 +19292,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:47:26.628Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "bonaduz",
@@ -19605,7 +19679,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:47:26.628Z",
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -19626,12 +19700,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:47:26.628Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "praden",
@@ -19645,11 +19719,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:47:26.628Z",
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
       "leadsAdded": 21,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "no_candidates",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -19658,16 +19732,20 @@
       "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
+          "wayback",
+          "http_503"
+        ],
+        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:47:26.628Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "reichenau",
@@ -19965,7 +20043,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:47:26.628Z",
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -19986,12 +20064,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:47:26.628Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "untervaz",
@@ -20950,8 +21028,8 @@
       "lastWaybackProbedAt": "2026-12-04T17:13:23.443Z"
     }
   ],
-  "discoveryCursorLocality": "valbella",
-  "lastDiscoveryAt": "2026-12-04T17:13:23.443Z",
+  "discoveryCursorLocality": "araschgen",
+  "lastDiscoveryAt": "2026-12-04T17:16:59.660Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
