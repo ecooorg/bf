@@ -72,9 +72,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  const mapUrl=model.mapUrl||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([model.address,model.locality].filter(Boolean).join(', ')||model.title));
  const sources=model.sources;
  const backupFields=['backupCharacteristics','backupOtherParties','backupRentalHistory','buildingContext','contactPostalAddress','originalUnitType','priceTextRaw','registryStatus','reviewStatusRaw','updatedAt','recoverySources','officialGwr','fieldEvidence','extraction'].filter(key=>(card as any)[key]!=null);
- const titleIsAddress=Boolean(model.address&&model.title.toLocaleLowerCase('de-CH').includes(model.address.toLocaleLowerCase('de-CH')));
  return <article className="immogr-card" data-testid="immogr-property-card" style={{border:'1px solid #d9e0e7',borderRadius:10,background:'#fff',color:'#202124',padding:'12px 14px',minWidth:0,width:'100%',maxWidth:760,boxShadow:'0 1px 3px rgba(0,0,0,.04)',overflowWrap:'anywhere'}}>
-  {!titleIsAddress&&<h3 style={{fontSize:17,fontWeight:700,margin:'0 0 8px',overflowWrap:'anywhere'}}>{model.title}</h3>}
   <p style={rowStyle}><strong>Адрес:</strong> {model.address||<Missing>Не указан</Missing>}</p>
   <p style={rowStyle}><strong>Количество комнат:</strong> {model.rooms==null?<Missing>Не указано</Missing>:model.rooms}</p>
   <p style={rowStyle}><strong>Цена:</strong> {model.price||<Missing>Не указана</Missing>}</p>
