@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:01:26.197Z",
+  "generatedAt": "2026-12-04T07:01:49.532Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4117,10 +4117,10 @@
     "domleschg": {
       "queue": {
         "total": 10,
-        "pending": 1,
+        "pending": 0,
         "captured": 3,
         "metadata_only": 1,
-        "manual_review": 5,
+        "manual_review": 6,
         "error": 0,
         "other": 0
       },
@@ -4162,10 +4162,10 @@
           "total": 4
         },
         "wayback_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 2,
+          "manual_review": 3,
           "error": 0,
           "other": 0,
           "total": 3
