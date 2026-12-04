@@ -21071,7 +21071,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T21:00:26.542Z",
+      "lastProbedAt": "2026-12-04T21:22:42.321Z",
       "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
@@ -21092,12 +21092,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
+      "lastWaybackProbedAt": "2026-12-04T21:22:42.321Z"
     },
     {
       "locality": "churwalden",
@@ -21111,7 +21111,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T21:00:26.542Z",
+      "lastProbedAt": "2026-12-04T21:22:42.321Z",
       "leadsAdded": 30,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
@@ -21132,12 +21132,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
+      "lastWaybackProbedAt": "2026-12-04T21:22:42.321Z"
     },
     {
       "locality": "domat-ems",
@@ -21151,7 +21151,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T21:00:26.542Z",
+      "lastProbedAt": "2026-12-04T21:22:42.321Z",
       "leadsAdded": 37,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
@@ -21172,12 +21172,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
+      "lastWaybackProbedAt": "2026-12-04T21:22:42.321Z"
     },
     {
       "locality": "felsberg",
@@ -21191,20 +21191,24 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T21:00:26.542Z",
+      "lastProbedAt": "2026-12-04T21:22:42.321Z",
       "leadsAdded": 28,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastStatus": "leads_added",
+      "lastStatus": "provider_error",
       "lastProviderStatuses": {
-        "wayback": "leads_added",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "error:The operation was aborted due to timeout",
-        "internet_archive": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "error:The operation was aborted due to timeout",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastErrorProviders": [
         [
-          "swisscollections",
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "internet_archive",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -21212,12 +21216,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
+      "lastWaybackProbedAt": "2026-12-04T21:22:42.321Z"
     },
     {
       "locality": "haldenstein",
@@ -21231,7 +21235,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T21:00:26.542Z",
+      "lastProbedAt": "2026-12-04T21:22:42.321Z",
       "leadsAdded": 25,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -21252,12 +21256,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T21:00:26.542Z"
+      "lastWaybackProbedAt": "2026-12-04T21:22:42.321Z"
     },
     {
       "locality": "igis",
@@ -22828,8 +22832,8 @@
       "lastWaybackProbedAt": "2026-12-04T21:19:26.797Z"
     }
   ],
-  "discoveryCursorLocality": "araschgen",
-  "lastDiscoveryAt": "2026-12-04T21:20:58.967Z",
+  "discoveryCursorLocality": "haldenstein",
+  "lastDiscoveryAt": "2026-12-04T21:22:42.321Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
