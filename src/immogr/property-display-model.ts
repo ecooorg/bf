@@ -200,7 +200,7 @@ function directPropertyPage(card: PropertyCardInput): { url: string; title: stri
     const url = String(item.url).replace(/\/$/, '');
     return {
       url,
-      title: clean(item.entry) || clean(item.title) || 'Страница объекта',
+      title: compactDisplayText(clean(item.entry) || clean(item.title) || 'Страница объекта', PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle),
       priority: propertyDetailPriority(url)
     };
   });
@@ -220,7 +220,7 @@ export function compactPropertyCharacteristics(
   const visible = items.slice(0, PROPERTY_CARD_DISPLAY_LIMITS.characteristicItems)
     .map(item => compactDisplayText(item, PROPERTY_CARD_DISPLAY_LIMITS.characteristicText));
   const omitted = Math.max(0, items.length - visible.length);
-  if (omitted) visible.push('+' + omitted + ' more');
+  if (omitted) visible.push('+ ещё ' + omitted);
   return visible.join(' · ');
 }
 
