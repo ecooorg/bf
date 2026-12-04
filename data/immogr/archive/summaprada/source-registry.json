@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-04T13:54:26.700Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ae2eac23c7f1b484",
+      "localityId": "summaprada",
+      "name": "Česky",
+      "canonicalUrl": "https://chalet.myswitzerland.com/apartmany/summaprada",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-04T13:54:31.416Z",
+      "lastCheckedAt": "2026-12-04T13:54:31.416Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
