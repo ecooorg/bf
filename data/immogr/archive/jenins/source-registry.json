@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-04T15:21:24.692Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-65efe7cb0e2112b6",
+      "localityId": "jenins",
+      "name": "Wayback snapshot candidate for Jenins: /leben/bildung/geschichte.html/163",
+      "canonicalUrl": "https://web.archive.org/web/20230812134910id_/https://www.jenins.ch/leben/bildung/geschichte.html/163",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T15:21:31.145Z",
+      "lastCheckedAt": "2026-12-04T15:21:31.145Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
