@@ -18193,10 +18193,15 @@
       "title": "Español",
       "url": "https://chalet.myswitzerland.com/apartamento/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Domat/Ems | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/domat-ems/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/domat-ems/",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T14:02:46.908Z",
+      "finalUrl": "https://chalet.myswitzerland.com/apartamento/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T14:02:46.908Z"
     },
     {
       "recordId": "src-1b06620d4a658efd",
@@ -18327,45 +18332,6 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/domat-ems/"
-    },
-    {
-      "recordId": "src-52ed0400fc9ae34e",
-      "sourceId": "src-52ed0400fc9ae34e",
-      "locality": "domat-ems",
-      "family": "rental_portals",
-      "title": "Celerina",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/celerina",
-      "period": "Discovered as a linked public archive/document from Inhalt",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F"
-    },
-    {
-      "recordId": "src-f7fb98944d673505",
-      "sourceId": "src-f7fb98944d673505",
-      "locality": "domat-ems",
-      "family": "rental_portals",
-      "title": "Grächen",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/graechen",
-      "period": "Discovered as a linked public archive/document from Inhalt",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F"
-    },
-    {
-      "recordId": "src-6309eccf75e12ab0",
-      "sourceId": "src-6309eccf75e12ab0",
-      "locality": "domat-ems",
-      "family": "rental_portals",
-      "title": "Jungfrau Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/jungfrau-region",
-      "period": "Discovered as a linked public archive/document from Inhalt",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -18394,7 +18360,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-04T14:02:42.208Z",
+  "lastCollectionAt": "2026-12-04T14:02:46.908Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
