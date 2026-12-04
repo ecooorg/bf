@@ -21013,11 +21013,17 @@
       "title": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Oeffnungszeiten/",
       "url": "https://web.archive.org/web/20200810084720id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Oeffnungszeiten/",
       "period": "Wayback CDX capture 2020",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.cazis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-1ef17e5a394e796b",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T21:34:16.693Z",
+      "finalUrl": "https://web.archive.org/web/20200810084720id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Oeffnungszeiten/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T21:34:16.693Z"
     },
     {
       "recordId": "src-9e37a671151d9005",
@@ -21071,8 +21077,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-04T21:30:49.939Z",
+  "collectionCursorLocality": "cazis",
+  "lastCollectionAt": "2026-12-04T21:34:16.693Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

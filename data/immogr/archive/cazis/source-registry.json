@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-04T20:00:09.163Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1ef17e5a394e796b",
+      "localityId": "cazis",
+      "name": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Oeffnungszeiten/",
+      "canonicalUrl": "https://web.archive.org/web/20200810084720id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Oeffnungszeiten/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T21:34:16.693Z",
+      "lastCheckedAt": "2026-12-04T21:34:16.693Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
