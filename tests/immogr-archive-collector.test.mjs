@@ -1150,14 +1150,14 @@ test('P133.1 screen and Markdown exports share one display model and never infer
  assert.doesNotMatch(markdown,/internal-property-1|Property ID|Aliases|Map reference|sha256/i);
 });
 
-test('P133.1 ImmoGR UI uses the shared display model and English presentation labels',async()=>{
+test('ImmoGR UI uses the shared display model and Russian presentation labels',async()=>{
  const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  const exporter=await readFile(new URL('../scripts/immogr-property-card-export.mjs',import.meta.url),'utf8');
  assert.match(ui,/toPropertyDisplayModel\(card\)/);
  assert.doesNotMatch(ui,/card\.roles\.map\(role=>role\.name\)/);
  assert.match(ui,/Адрес:/);
- assert.match(ui,/Владелец \/ арендодатель:/);
+ assert.match(ui,/Подтверждённый владелец \/ арендодатель:/);
  assert.match(ui,/Проверка:/);
  assert.match(ui,/Дополнительно/);
  assert.match(exporter,/renderCanonicalPropertyCardsMarkdown\(properties\)/);
