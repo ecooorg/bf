@@ -18914,6 +18914,71 @@
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.untervaz.ch",
       "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-6665d6eaedc02f55",
+      "locality": "rothenbrunnen",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Rothenbrunnen: /archiv",
+      "url": "https://web.archive.org/web/20250606063146id_/http://www.rothenbrunnen.ch/archiv",
+      "period": "Wayback CDX capture 2025",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.rothenbrunnen.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-2805fb3f7f21526e",
+      "locality": "rothenbrunnen",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Rothenbrunnen: /meldung/kanzleimitteilung-sommerferien2026",
+      "url": "https://web.archive.org/web/20260613130919id_/https://www.rothenbrunnen.ch/meldung/kanzleimitteilung-sommerferien2026",
+      "period": "Wayback CDX capture 2026",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.rothenbrunnen.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-0b93e0dd2342ba38",
+      "locality": "scharans",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Scharans: /aktuelles/aktuelle-meldungen.php&archiv=1",
+      "url": "https://web.archive.org/web/20110831003347id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&archiv=1",
+      "period": "Wayback CDX capture 2011",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.scharans.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-6fddc9505c9701a0",
+      "locality": "scharans",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Scharans: /aktuelles/aktuelle-meldungen.php&nid=115&archiv=1",
+      "url": "https://web.archive.org/web/20190724074603id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&nid=115&archiv=1",
+      "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.scharans.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-2b45071a524ba89d",
+      "locality": "scharans",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Scharans: /aktuelles/aktuelle-meldungen.php&nid=188&archiv=1",
+      "url": "https://web.archive.org/web/20190724074856id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&nid=188&archiv=1",
+      "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.scharans.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -20381,11 +20446,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:39:33.485Z",
+      "lastProbedAt": "2026-12-04T17:09:33.158Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_429",
+        "wayback": "no_candidates",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -20394,20 +20459,16 @@
       "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_429"
-        ],
-        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:39:33.485Z"
+      "lastWaybackProbedAt": "2026-12-04T17:09:33.158Z"
     },
     {
       "locality": "rodels",
@@ -20421,11 +20482,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:39:33.485Z",
+      "lastProbedAt": "2026-12-04T17:09:33.158Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_429",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -20435,19 +20496,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_429"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:39:33.485Z"
+      "lastWaybackProbedAt": "2026-12-04T17:09:33.158Z"
     },
     {
       "locality": "rothenbrunnen",
@@ -20461,33 +20522,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:39:33.485Z",
-      "leadsAdded": 25,
+      "lastProbedAt": "2026-12-04T17:09:33.158Z",
+      "leadsAdded": 27,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_429",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "http_429"
-        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:39:33.485Z"
+      "lastWaybackProbedAt": "2026-12-04T17:09:33.158Z"
     },
     {
       "locality": "says",
@@ -20501,11 +20558,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:39:33.485Z",
+      "lastProbedAt": "2026-12-04T17:09:33.158Z",
       "leadsAdded": 115,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_429",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -20515,19 +20572,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_429"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:39:33.485Z"
+      "lastWaybackProbedAt": "2026-12-04T17:09:33.158Z"
     },
     {
       "locality": "scharans",
@@ -20541,33 +20598,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:39:33.485Z",
-      "leadsAdded": 26,
+      "lastProbedAt": "2026-12-04T17:09:33.158Z",
+      "leadsAdded": 29,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_429",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "http_429"
-        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:39:33.485Z"
+      "lastWaybackProbedAt": "2026-12-04T17:09:33.158Z"
     },
     {
       "locality": "sils-im-domleschg",
@@ -20782,8 +20835,8 @@
       "lastWaybackProbedAt": "2026-12-04T16:42:41.609Z"
     }
   ],
-  "discoveryCursorLocality": "parpan",
-  "lastDiscoveryAt": "2026-12-04T17:07:23.307Z",
+  "discoveryCursorLocality": "scharans",
+  "lastDiscoveryAt": "2026-12-04T17:09:33.158Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",

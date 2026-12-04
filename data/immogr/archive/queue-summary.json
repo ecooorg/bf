@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:08:16.746Z",
+  "generatedAt": "2026-12-04T17:09:33.158Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5181,7 +5181,7 @@
       },
       "documents": 6,
       "manualDocuments": 0,
-      "propertyCandidates": 36,
+      "propertyCandidates": 15,
       "yearCoverage": {
         "2006": {
           "sourcePeriodClaims": 0,
@@ -6228,8 +6228,8 @@
     },
     "rothenbrunnen": {
       "queue": {
-        "total": 16,
-        "pending": 0,
+        "total": 18,
+        "pending": 2,
         "captured": 15,
         "metadata_only": 1,
         "manual_review": 0,
@@ -6267,6 +6267,15 @@
         "rental_portals": {
           "pending": 0,
           "captured": 2,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 2
+        },
+        "wayback_discovery": {
+          "pending": 2,
+          "captured": 0,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6374,12 +6383,12 @@
           "propertyCandidates": 0
         },
         "2025": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2026": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 1
         }
@@ -6509,8 +6518,8 @@
     },
     "scharans": {
       "queue": {
-        "total": 12,
-        "pending": 0,
+        "total": 15,
+        "pending": 3,
         "captured": 11,
         "metadata_only": 1,
         "manual_review": 0,
@@ -6553,6 +6562,15 @@
           "error": 0,
           "other": 0,
           "total": 2
+        },
+        "wayback_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 11,
@@ -6585,7 +6603,7 @@
           "propertyCandidates": 0
         },
         "2011": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -6625,7 +6643,7 @@
           "propertyCandidates": 0
         },
         "2019": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
