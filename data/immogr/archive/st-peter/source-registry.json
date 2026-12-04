@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-04T17:36:57.667Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-63453c83b415de3a",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: Vol. 7: Ten Epochs Of Church History - The Age Of The Renascence An Outline Sketch Of The History Of The Papacy From The Return From Avignon To The Sack Of Rome (1377-1527)",
+      "canonicalUrl": "https://archive.org/details/V07TenEpochsOfChurchHistory",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T18:48:52.447Z",
+      "lastCheckedAt": "2026-12-04T18:48:52.447Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

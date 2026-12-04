@@ -19984,11 +19984,17 @@
       "title": "Internet Archive record for St. Peter: Vol. 7: Ten Epochs Of Church History - The Age Of The Renascence An Outline Sketch Of The History Of The Papacy From The Return From Avignon To The Sack Of Rome (1377-1527)",
       "url": "https://archive.org/details/V07TenEpochsOfChurchHistory",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-63453c83b415de3a",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:48:52.447Z",
+      "finalUrl": "https://archive.org/details/V07TenEpochsOfChurchHistory",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:48:52.447Z"
     },
     {
       "recordId": "src-a579458e53894551",
@@ -20042,8 +20048,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-04T18:43:33.550Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-04T18:48:52.447Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
