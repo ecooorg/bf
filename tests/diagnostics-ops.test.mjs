@@ -148,11 +148,13 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.ok(source.includes("'server/immogr/**'"));
       assert.ok(source.includes("'tests/immogr-archive-collector.test.mjs'"));
     } else if (name === 'immogr-archive-collector.yml') {
-      assert.deepEqual(events, ['workflow_dispatch', 'push', 'schedule']);
-      assert.ok(source.includes("'scripts/immogr-archive-collect.mjs'"));
-      assert.ok(source.includes("'*/5 * * * *'"));
+      // Render KeepAlive is the sole five-minute scheduler; this GitHub workflow is manual fallback only.
+      assert.deepEqual(events, ['workflow_dispatch']);
+      assert.doesNotMatch(source, /'\\*\\/5 \\* \\* \\* \\*'/);
       assert.match(source, /contents: write/);
       assert.match(source, /github\.token/);
+      const collectorRoutes = readFileSync(path.join(root, 'server/immogr/index.ts'), 'utf8');
+      assert.ok(collectorRoutes.includes('runArchiveScheduledCycle'));
     } else if (name === 'immogr-archive-processing.yml') {
       assert.deepEqual(events, ['workflow_dispatch', 'push', 'schedule']);
       assert.ok(source.includes("'scripts/immogr-archive-process.mjs'"));
