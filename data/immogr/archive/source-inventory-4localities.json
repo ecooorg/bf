@@ -20741,11 +20741,17 @@
       "title": "Wayback snapshot candidate for Trimmis: /de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php",
       "url": "https://web.archive.org/web/20190918075232id_/http://www.trimmis.ch/de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php?action=showaddunternehmen",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.trimmis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-936f9d43c9b6a4e9",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T21:06:38.003Z",
+      "finalUrl": "https://web.archive.org/web/20190918075232id_/http://www.trimmis.ch/de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/welcome.php?action=showaddunternehmen",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T21:06:38.003Z"
     },
     {
       "recordId": "src-4344685f0d808ea2",
@@ -20838,8 +20844,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "landquart",
-  "lastCollectionAt": "2026-12-04T21:04:09.326Z",
+  "collectionCursorLocality": "trimmis",
+  "lastCollectionAt": "2026-12-04T21:06:38.003Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
