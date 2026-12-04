@@ -1259,6 +1259,18 @@
       "lastCheckedAt": "2026-12-02T23:50:53.444Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-860af2afd2514688",
+      "localityId": "praden",
+      "name": "Ferienwohnungen in Praden | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/praden/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-04T13:57:43.937Z",
+      "lastCheckedAt": "2026-12-04T13:57:43.937Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

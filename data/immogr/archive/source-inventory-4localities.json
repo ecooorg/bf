@@ -15808,16 +15808,17 @@
       "title": "Ferienwohnungen in Praden | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/praden/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "capture_attempted",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
       "sourceType": "public_property_portal_seed",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-03T08:01:31.175Z",
-      "lastError": "fetch failed",
-      "nextAttemptAt": "2026-12-03T08:06:51.141Z",
-      "failureClass": "transient"
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T13:57:43.937Z",
+      "sourceId": "src-860af2afd2514688",
+      "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/praden/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T13:57:43.937Z"
     },
     {
       "recordId": "src-3203d0608e76d341",
@@ -18156,6 +18157,45 @@
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
       "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-6270856fd0340989",
+      "sourceId": "src-6270856fd0340989",
+      "locality": "praden",
+      "family": "rental_portals",
+      "title": "familienfreundlich",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_familyfriendly=true&noidx=1",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Praden | Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/praden/"
+    },
+    {
+      "recordId": "src-78fc764441cd4d9f",
+      "sourceId": "src-78fc764441cd4d9f",
+      "locality": "praden",
+      "family": "rental_portals",
+      "title": "Rollstuhlgängig",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_obstacle_free=true&noidx=1",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Praden | Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/praden/"
+    },
+    {
+      "recordId": "src-54ef25d2bb9cbf3f",
+      "sourceId": "src-54ef25d2bb9cbf3f",
+      "locality": "praden",
+      "family": "rental_portals",
+      "title": "teilweise Rollstuhlgängig",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_obstacle_reduced=true&noidx=1",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Praden | Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/praden/"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -18183,8 +18223,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-04T13:57:38.011Z",
+  "collectionCursorLocality": "praden",
+  "lastCollectionAt": "2026-12-04T13:57:43.937Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
