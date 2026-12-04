@@ -18408,6 +18408,162 @@
       "finalUrl": "https://archive.org/details/ja-das-sind-halt-wiener-gschichten-hans-moser-mit-wiener-schrammelorchester",
       "captureReason": null,
       "capturedAt": "2026-12-04T16:16:23.506Z"
+    },
+    {
+      "recordId": "src-5d384f5d202f7450",
+      "locality": "maienfeld",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Maienfeld: /de/portrait/geschichtefs/",
+      "url": "https://web.archive.org/web/20100413112009id_/http://www.maienfeld.ch:80/de/portrait/geschichtefs/",
+      "period": "Wayback CDX capture 2010",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.maienfeld.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-289959d45f5f6769",
+      "locality": "maienfeld",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Maienfeld: /de/portrait/geschichtefs/",
+      "url": "https://web.archive.org/web/20160608142553id_/http://www.maienfeld.ch:80/de/portrait/geschichtefs/?print=print",
+      "period": "Wayback CDX capture 2016",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.maienfeld.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-97ff360e03c031d4",
+      "locality": "maienfeld",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Maienfeld: /de/tourismus/hotels/",
+      "url": "https://web.archive.org/web/20090419234404id_/http://www.maienfeld.ch:80/de/tourismus/hotels/",
+      "period": "Wayback CDX capture 2009",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.maienfeld.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-cb35b55b96ee375e",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 6",
+      "url": "https://archive.org/details/Alpine_flora_6",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-0c664c4e2c442ac3",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 7",
+      "url": "https://archive.org/details/Alpine_flora_7",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-2eb464093b8ed5c0",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 8",
+      "url": "https://archive.org/details/Alpine_flora_8",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-8f433a13e3cc825d",
+      "locality": "malans",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Malans: /de/bildungprojekt/ferienplan/",
+      "url": "https://web.archive.org/web/20160110215449id_/http://www.malans.ch:80/de/bildungprojekt/ferienplan/?print=print",
+      "period": "Wayback CDX capture 2016",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.malans.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-d71599c6bda4aa22",
+      "locality": "malans",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Malans: /de/portrait/geschichtefs/",
+      "url": "https://web.archive.org/web/20200925215912id_/http://www.malans.ch/de/portrait/geschichtefs/",
+      "period": "Wayback CDX capture 2020",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.malans.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-2f3d05ee7214c031",
+      "locality": "malans",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Malans: /de/portrait/geschichtefs/welcome.php",
+      "url": "https://web.archive.org/web/20220319193714id_/https://www.malans.ch/de/portrait/geschichtefs/welcome.php",
+      "period": "Wayback CDX capture 2022",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.malans.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-aeb25c24d676a306",
+      "locality": "mastrils",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Mastrils: /gesamtmelioration-mastrils/",
+      "url": "https://web.archive.org/web/20191210113732id_/https://www.landquart.ch/gesamtmelioration-mastrils/",
+      "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.landquart.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-0a243b45e169c37c",
+      "locality": "mastrils",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Mastrils: /impressionen/ortsteil-mastrils/",
+      "url": "https://web.archive.org/web/20211025205451id_/https://www.landquart.ch/impressionen/ortsteil-mastrils/",
+      "period": "Wayback CDX capture 2021",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.landquart.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-43a2f6ae2e11d762",
+      "locality": "mastrils",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Mastrils: /informationen-zur-trinkwasserqualitaet-2020-mastrils/",
+      "url": "https://web.archive.org/web/20210122115803id_/https://www.landquart.ch/informationen-zur-trinkwasserqualitaet-2020-mastrils/",
+      "period": "Wayback CDX capture 2021",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.landquart.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19779,33 +19935,37 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:00:31.693Z",
+      "lastProbedAt": "2026-12-04T16:35:10.536Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
+        "internet_archive": "error:The operation was aborted due to timeout",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "internet_archive",
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:00:31.693Z"
+      "lastWaybackProbedAt": "2026-12-04T16:35:10.536Z"
     },
     {
       "locality": "maienfeld",
@@ -19819,37 +19979,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:00:31.693Z",
-      "leadsAdded": 39,
+      "lastProbedAt": "2026-12-04T16:35:10.536Z",
+      "leadsAdded": 45,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "error:The operation was aborted due to timeout",
+        "internet_archive": "leads_added",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "http_503"
-        ],
-        [
-          "internet_archive",
-          "error:The operation was aborted due to timeout"
-        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:00:31.693Z"
+      "lastWaybackProbedAt": "2026-12-04T16:35:10.536Z"
     },
     {
       "locality": "malans",
@@ -19863,33 +20015,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:00:31.693Z",
-      "leadsAdded": 29,
+      "lastProbedAt": "2026-12-04T16:35:10.536Z",
+      "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "no_results",
+        "internet_archive": "error:The operation was aborted due to timeout",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_503"
+          "internet_archive",
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:00:31.693Z"
+      "lastWaybackProbedAt": "2026-12-04T16:35:10.536Z"
     },
     {
       "locality": "mastrils",
@@ -19903,33 +20055,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:00:31.693Z",
-      "leadsAdded": 23,
+      "lastProbedAt": "2026-12-04T16:35:10.536Z",
+      "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "no_results",
+        "internet_archive": "error:The operation was aborted due to timeout",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "http_503"
+          "internet_archive",
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:00:31.693Z"
+      "lastWaybackProbedAt": "2026-12-04T16:35:10.536Z"
     },
     {
       "locality": "parpan",
@@ -19943,24 +20095,20 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T16:00:31.693Z",
+      "lastProbedAt": "2026-12-04T16:35:10.536Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "error:The operation was aborted due to timeout",
+        "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
-        ],
-        [
-          "internet_archive",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -19968,12 +20116,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T16:00:31.693Z"
+      "lastWaybackProbedAt": "2026-12-04T16:35:10.536Z"
     },
     {
       "locality": "pratval",
@@ -20408,8 +20556,8 @@
       "lastWaybackProbedAt": "2026-12-04T16:10:40.187Z"
     }
   ],
-  "discoveryCursorLocality": "laax",
-  "lastDiscoveryAt": "2026-12-04T16:31:59.445Z",
+  "discoveryCursorLocality": "parpan",
+  "lastDiscoveryAt": "2026-12-04T16:35:10.536Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
