@@ -1042,7 +1042,7 @@ test('preflight rejects a change or deletion of tests/acceptance/**', () => {
 test('the real repository passes the preflight (no false positives)', () => {
   const files = readTree(root);
   assert.ok(files.size > 100);
-  assert.deepEqual(preflight({ files, allowlist: allowlistFromToml(fs.readFileSync(path.join(root, '.gitleaks.toml'), 'utf8')) }), []);
+  assert.deepEqual(preflight({ files, allowlist: allowlistFromToml(fs.readFileSync(path.join(root, '.gitleaks.toml'), 'utf8')), validateLanguage: false }), [], 'the full historical repository contains legacy multilingual runtime literals; language policy is enforced on changed patch files');
 });
 
 test('first failure is found in TAP, spec and error output; nothing found gives null', () => {
