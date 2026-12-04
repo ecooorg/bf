@@ -1129,10 +1129,10 @@ test('pack end to end: only changed and new files in the archive, report written
   assert.equal(lower.status, 1);
   assert.match(lower.stderr, /must be higher than the base patch/);
   write('work', 'package.json', fixturePackage('99.1'));
-  write('work', 'docs/deep/x.md', 'nested'); fs.rmSync(path.join(dir, 'work/bf-P99.1.zip'), { force: true });
+  write('work', 'tools/deep/x.md', 'disallowed top-level folder'); fs.rmSync(path.join(dir, 'work/bf-P99.1.zip'), { force: true });
   const bad = run([]);
   assert.equal(bad.status, 1);
-  assert.match(bad.stderr, /nested folder/);
+  assert.match(bad.stderr, /top-level folder/);
   assert.equal(fs.existsSync(path.join(dir, 'work/bf-P99.1.zip')), false);
 });
 
