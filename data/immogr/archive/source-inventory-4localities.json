@@ -18537,10 +18537,15 @@
       "title": "familienfreundlich",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_familyfriendly=true&noidx=1",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Felsberg | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/felsberg/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/felsberg/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T14:45:47.906Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-78fc764441cd4d9f",
@@ -18608,7 +18613,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "felsberg",
-  "lastCollectionAt": "2026-12-04T14:45:23.653Z",
+  "lastCollectionAt": "2026-12-04T14:45:47.906Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

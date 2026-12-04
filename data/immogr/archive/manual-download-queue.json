@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:45:23.653Z",
-  "totalManualReview": 152,
+  "generatedAt": "2026-12-04T14:45:47.906Z",
+  "totalManualReview": 153,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 46,
-  "manualActionRequiredCandidates": 60,
+  "manualActionRequiredCandidates": 61,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -859,6 +859,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T07:01:49.532Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "felsberg",
+      "title": "familienfreundlich",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_familyfriendly=true&noidx=1",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T14:45:47.906Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
