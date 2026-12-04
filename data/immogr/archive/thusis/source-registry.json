@@ -191,6 +191,18 @@
       "lastCheckedAt": "2026-12-04T17:15:04.626Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-efdc9d701e59965b",
+      "localityId": "thusis",
+      "name": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/gaesteinformation/",
+      "canonicalUrl": "https://web.archive.org/web/20140722153952id_/http://www.thusis.ch:80/gewerbe-tourismus/gaesteinformation/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:15:34.433Z",
+      "lastCheckedAt": "2026-12-04T17:15:34.433Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
