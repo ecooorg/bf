@@ -15,7 +15,7 @@ export type LocalityArchiveManifest = {
 export type ArchiveEvidence = { sourceId: string; documentId?: string; url: string; title?: string; page?: number | null; entry?: string | null; quote?: string; publishedAt?: string | null; retrievedAt?: string | null; confidence?: 'high' | 'medium' | 'low' | 'unassessed' };
 export type ArchiveProperty = {
  propertyId: string; localityId: string; displayName: string; unitType: 'apartment' | 'house' | 'chalet' | 'other' | 'unknown';
- address?: string | null; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; aliases?: string[]; description?: string;
+ address?: string | null; rooms?: number | null; areaSqm?: number | null; areaSqmReported?: number | null; buildingTypeLabel?: string | null; mapReference?: string | null; aliases?: string[]; description?: string;
  priceText?: string | null; askingRentCHF?: number | null; askingRentPeriod?: string | null;
  rentalEpisodes?: Array<{ from?: string | null; to?: string | null; format?: string; evidenceIds?: string[] }>;
  roles?: Array<{ name: string; role: string; confidence?: string; evidenceIds?: string[] }>;
