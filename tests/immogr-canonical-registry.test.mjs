@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
+import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, isAggregateCatalogueRecord, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
+import { PROPERTY_CARD_DISPLAY_LIMITS, renderPropertyCardMarkdown, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 
 const property = (id, overrides = {}) => ({
@@ -23,6 +24,70 @@ test('merges same residential unit and retains all distinct evidence and contact
  assert.equal(rows[0].evidence.length,2);
  assert.equal(rows[0].contacts.length,2);
  assert.equal(rows[0].aliases.includes('Loft TOP A301 mieten Stationsstrasse 12'),true);
+});
+
+test('shared brochure URLs are provenance, not proof of one dwelling identity',()=>{
+ const brochure='https://expydoc.com/doc/5573966/unterkunftsbroschüre';
+ const rows=canonicalizeResidentialProperties([
+  property('brochure-a',{address:null,displayName:'Aegerta',rooms:3,areaSqm:75,evidence:[{sourceId:'brochure',url:brochure,identityEligible:true,quote:'Aegerta'}]}),
+  property('brochure-b',{address:null,displayName:'Sunnegga',rooms:4,areaSqm:100,evidence:[{sourceId:'brochure',url:brochure,identityEligible:true,quote:'Sunnegga'}]})
+ ]);
+ assert.equal(rows.length,2);
+});
+
+test('aggregate catalogue records are excluded from runtime cards',()=>{
+ const aggregate=property('aggregate',{
+  displayName:'Haus Sunnegga 2x STANDARD-WOHNUNG Zufriedenstellende Infrastruktur Zweckmässige Ausstattung',
+  aliases:Array.from({length:58},(_,i)=>'Property '+i),
+  roles:Array.from({length:45},(_,i)=>({name:'Party '+i,role:'historic_contact'})),
+  contacts:Array.from({length:41},(_,i)=>({type:'phone',value:'+41 00 000 00 '+String(i).padStart(2,'0')}))
+ });
+ assert.equal(isAggregateCatalogueRecord(aggregate),true);
+ const rows=canonicalizeResidentialProperties([aggregate,property('valid')]);
+ assert.deepEqual(rows.map(row=>row.propertyId),['valid']);
+});
+
+test('canonical builder preserves aggregate source records outside the runtime property registry',async()=>{
+ const root=await mkdtemp(path.join(tmpdir(),'immogr-aggregate-exclusion-'));
+ try {
+  await mkdir(path.join(root,'data/immogr/registry'),{recursive:true});
+  await mkdir(path.join(root,'data/immogr/archive/igis'),{recursive:true});
+  const aggregate=property('aggregate-catalogue',{
+   displayName:'Haus Sunnegga 2x STANDARD-WOHNUNG Zufriedenstellende Infrastruktur',
+   aliases:Array.from({length:20},(_,i)=>'Unit '+i),
+   roles:Array.from({length:14},(_,i)=>({name:'Party '+i,role:'historic_contact'})),
+   contacts:Array.from({length:14},(_,i)=>({type:'phone',value:'+41 00 000 00 '+String(i).padStart(2,'0')}))
+  });
+  await writeFile(path.join(root,'data/immogr/registry/properties.jsonl'),JSON.stringify(aggregate)+'\n');
+  const summary=await buildCanonicalRegistryFromCheckout(root);
+  const runtime=await readFile(path.join(root,'data/immogr/registry/properties.jsonl'),'utf8');
+  const excluded=await readFile(path.join(root,'data/immogr/registry/excluded-properties.jsonl'),'utf8');
+  assert.equal(runtime.trim(),'');
+  assert.equal(summary.excludedAggregateCatalogueRecords,1);
+  assert.match(excluded,/Aggregate catalogue extraction combined multiple independent properties/);
+ } finally { await rm(root,{recursive:true,force:true}); }
+});
+
+test('compact display budgets keep oversized cards readable without mutating source data',()=>{
+ const card={
+  id:'large-card',title:'Haus Sunnegga 2x STANDARD-WOHNUNG Zufriedenstellende Infrastruktur Zweckmässige Ausstattung mit mittlerem Komfort Funktionalität im Vordergrund Solider Gesamteindruck Superior-Kategorie',
+  locality:'Tschiertschen',address:'A very long address '.repeat(15),unitType:'apartment',rooms:4,areaSqm:100,
+  excerpt:'Long description '.repeat(80),
+  roles:Array.from({length:12},(_,i)=>({name:'Party '+i,role:'historic contact role '.repeat(3),contactAddress:'Postal address '.repeat(8)})),
+  contacts:Array.from({length:14},(_,i)=>({type:'phone',value:'+41 00 000 00 '+String(i).padStart(2,'0'),role:'historic contact '.repeat(4),directness:'unknown'})),
+  rentalEpisodes:Array.from({length:8},(_,i)=>({from:String(2000+i),to:String(2001+i),format:'Seasonal rental '.repeat(10)})),
+  evidence:Array.from({length:10},(_,i)=>({url:'https://example.test/source/'+i,title:'A very long source title '.repeat(10),retrievedAt:'2026-12-01'}))
+ };
+ const model=toPropertyDisplayModel(card);
+ const markdown=renderPropertyCardMarkdown(model);
+ assert.ok(model.title.length<=PROPERTY_CARD_DISPLAY_LIMITS.title);
+ assert.equal(model.title,'Haus Sunnegga 2x');
+ assert.equal(model.otherParties.length,12);
+ assert.equal(model.contacts.length,14);
+ assert.equal(model.sources.length,10);
+ assert.ok(markdown.length<3600,'compact markdown should remain bounded');
+ assert.match(markdown,/more \(retained in source record\)/);
+ assert.equal(card.contacts.length,14,'canonical source object must remain unchanged');
 });
 
 test('unions source provenance for the same public contact across duplicate cards',()=>{

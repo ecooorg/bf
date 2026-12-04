@@ -1,6 +1,6 @@
 /**
  * Canonical user-facing ImmoGR property card model.
- * Internal identifiers, aliases, raw role payloads and extraction metadata stay out of exports.
+ * Full evidence remains in the registry; this module defines a compact presentation contract.
  */
 export type PropertyCardInput = {
   id: string;
@@ -52,30 +52,63 @@ export type PropertyDisplayModel = {
   sources: Array<{ title: string; url: string }>;
 };
 
+export const PROPERTY_CARD_DISPLAY_LIMITS = {
+  title: 96, address: 120, characteristicItems: 6, characteristicText: 64,
+  ownerNames: 2, otherParties: 4, partyName: 64, partyRole: 64, partyAddress: 96,
+  contacts: 6, contactValue: 96, contactRole: 52, rentalHistory: 3, rentalHistoryText: 100,
+  sources: 4, sourceTitle: 96, description: 240, status: 80
+} as const;
+
+export function compactDisplayText(value: unknown, maxLength: number): string {
+  if (typeof value !== 'string') return '';
+  const normalized = value.replace(/\s+/gu, ' ').trim();
+  const points = Array.from(normalized);
+  if (points.length <= maxLength) return normalized;
+  return points.slice(0, Math.max(0, maxLength - 1)).join('') + '…';
+}
+
 const clean = (value: unknown): string | null => {
   if (typeof value !== 'string') return null;
-  const result = value.trim();
+  const result = value.replace(/\s+/gu, ' ').trim();
   return result && !/^(none recorded|unknown|n\/?a|null|undefined)$/i.test(result) ? result : null;
 };
 const roleLabel = (role: string): string => role.trim().toLowerCase().replace(/[_-]+/g, ' ');
-const ownerRole = (role: string): boolean =>
-  /^(owner|property owner|landlord|lessor)$/.test(roleLabel(role));
+const ownerRole = (role: string): boolean => /^(owner|property owner|landlord|lessor)$/.test(roleLabel(role));
 const confirmedOwner = (item: { role: string; confidence?: string | null; name?: string | null }): boolean =>
   ownerRole(item.role) && Boolean(clean(item.name)) && ['high', 'confirmed', 'verified'].includes(String(item.confidence || '').toLowerCase());
 
+function cleanPropertyTitle(value: string): string {
+  const normalized = value.replace(/\s+/gu, ' ').trim();
+  const descriptor = /\s+(?:STANDARD[- ]WOHNUNG|KOMFORT[- ]WOHNUNG|Zufriedenstellende Infrastruktur|Zweckmässige Ausstattung|Funktionalität im Vordergrund|Solider Gesamteindruck|Superior[- ]Kategorie?).*$/iu;
+  return compactDisplayText(normalized.replace(descriptor, '').trim(), PROPERTY_CARD_DISPLAY_LIMITS.title);
+}
+
 export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplayModel {
   const roles = card.roles || [];
-  const ownerOrLandlord = [...new Set(roles
-    .filter(confirmedOwner)
-    .map(item => clean(item.name) as string))];
-  const otherParties = roles
-    .filter(item => clean(item.name) && !confirmedOwner(item))
-    .map(item => ({ name: clean(item.name) as string, role: ownerRole(item.role) ? 'unverified owner / landlord' : (roleLabel(item.role) || 'unclassified contact'), postalAddress: clean(item.contactAddress) }));
-  const contacts = (card.contacts || []).filter(item => clean(item.value)).map(item => ({
-    type: roleLabel(item.type), value: item.value.trim(), role: clean(item.role) || 'unspecified',
-    directness: clean(item.directness) || 'unknown'
-  }));
-  const characteristics = [
+  const ownerOrLandlord = [...new Set(roles.filter(confirmedOwner).map(item => clean(item.name) as string))];
+  const ownerPostalAddresses = roles.filter(confirmedOwner)
+    .map(item => ({ name: clean(item.name) as string, address: clean(item.contactAddress) }))
+    .filter(item => Boolean(item.address)) as Array<{ name: string; address: string }>;
+  const otherPartyMap = new Map<string, { name: string; role: string; postalAddress: string | null }>();
+  for (const item of roles) {
+    const name = clean(item.name);
+    if (!name || confirmedOwner(item)) continue;
+    const party = { name, role: ownerRole(item.role) ? 'unverified owner / landlord' : (roleLabel(item.role) || 'unclassified contact'), postalAddress: clean(item.contactAddress) };
+    const key = [name.toLocaleLowerCase('und'), party.role, party.postalAddress || ''].join('|');
+    if (!otherPartyMap.has(key)) otherPartyMap.set(key, party);
+  }
+  const contactMap = new Map<string, DisplayContact>();
+  for (const item of card.contacts || []) {
+    const value = clean(item.value);
+    if (!value) continue;
+    const type = roleLabel(item.type);
+    const key = [type, value.toLocaleLowerCase('und')].join('|');
+    if (!contactMap.has(key)) contactMap.set(key, {
+      type, value, role: clean(item.role) || 'unspecified',
+      directness: clean(item.directness) || 'unknown'
+    });
+  }
+  const characteristics = [...new Set([
     clean(card.unitType)?.replace(/_/g, ' '),
     card.rooms != null ? String(card.rooms) + ' rooms' : null,
     card.areaSqm != null ? String(card.areaSqm) + ' m²' : null,
@@ -88,11 +121,11 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     clean(card.dwellingFloorText) ? 'Dwelling floor: ' + String(card.dwellingFloorText) : null,
     clean(card.dwellingStatusText) ? 'Dwelling register status: ' + String(card.dwellingStatusText) : null,
     clean(card.mapReference)
-  ].filter((value): value is string => Boolean(value));
-  const rentalHistory = (card.rentalEpisodes || []).map(item => {
+  ].filter((value): value is string => Boolean(value)))];
+  const rentalHistory = [...new Set((card.rentalEpisodes || []).map(item => {
     const period = [clean(item.from), clean(item.to)].filter(Boolean).join('–');
     return [period || null, clean(item.format)].filter(Boolean).join(' — ');
-  }).filter(Boolean);
+  }).filter(Boolean))];
   const sourceMap = new Map<string, { title: string; url: string }>();
   for (const source of card.evidence || []) {
     const url = clean(source.url);
@@ -104,55 +137,74 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
   }
   const lastCheckedValues = (card.evidence || []).map(item => clean(item.retrievedAt)).filter((value): value is string => Boolean(value)).sort();
   const baseReviewStatus = clean(card.status) || 'unknown';
-  const reviewStatus = (card.reviewFlags || []).includes('требует подтверждение')
-    ? baseReviewStatus + ' · требует подтверждение'
-    : baseReviewStatus;
+  const reviewStatus = (card.reviewFlags || []).includes('требует подтверждение') ? baseReviewStatus + ' · требует подтверждение' : baseReviewStatus;
   const price = clean(card.priceText) || (card.askingRentCHF != null
-    ? String(card.askingRentCHF) + ' CHF (' + (clean(card.askingRentPeriod) || 'period unknown') + '; требует подтверждение)'
+    ? String(card.askingRentCHF) + ' CHF (' + (clean(card.askingRentPeriod) || 'period unknown') + '; requires confirmation)'
     : null);
   const knownMarketingStatuses = new Set(['CURRENT_PUBLIC_OFFER_FOUND', 'HISTORICAL_ONLY_IN_SEARCHED_SOURCES', 'CURRENT_STATUS_UNKNOWN']);
   const marketingStatus = knownMarketingStatuses.has(reviewStatus) ? reviewStatus : 'Not assessed in the available source set';
   return {
-    title: clean(card.title) || 'Untitled property',
-    locality: clean(card.locality) || 'Unknown locality',
+    title: cleanPropertyTitle(clean(card.title) || 'Untitled property'),
+    locality: compactDisplayText(clean(card.locality) || 'Unknown locality', 64),
     address: clean(card.address),
     propertyType: clean(card.unitType),
     characteristics,
     price,
     ownerOrLandlord,
-    ownerPostalAddresses: roles.filter(confirmedOwner).map(item => ({ name: clean(item.name) as string, address: clean(item.contactAddress) })).filter(item => Boolean(item.address)) as Array<{ name: string; address: string }>,
-    otherParties,
-    contacts,
+    ownerPostalAddresses,
+    otherParties: [...otherPartyMap.values()],
+    contacts: [...contactMap.values()],
     rentalHistory,
     marketingStatus,
-    reviewStatus,
+    reviewStatus: compactDisplayText(reviewStatus, PROPERTY_CARD_DISPLAY_LIMITS.status),
     lastChecked: lastCheckedValues.at(-1) || null,
     description: clean(card.excerpt),
     sources: [...sourceMap.values()]
   };
 }
 
+function listText<T>(items: T[], limit: number, format: (item: T) => string, separator = '; '): string {
+  const visible = items.slice(0, limit).map(format);
+  const omitted = Math.max(0, items.length - visible.length);
+  if (omitted) visible.push('+' + omitted + ' more (retained in source record)');
+  return visible.join(separator);
+}
+
 export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string {
+  const limits = PROPERTY_CARD_DISPLAY_LIMITS;
   const lines = [
-    '## ' + model.title,
-    '- **Locality:** ' + model.locality,
-    '- **Property address:** ' + (model.address || 'Not recorded'),
-    '- **Property type:** ' + (model.propertyType || 'Not recorded'),
-    '- **Characteristics:** ' + (model.characteristics.join(' · ') || 'Not recorded'),
-    '- **Price / rate:** ' + (model.price || 'Not recorded'),
-    '- **Other parties:** ' + (model.otherParties.map(item => [item.name, item.role, item.postalAddress].filter(Boolean).join(' — ')).join('; ') || 'Not recorded'),
-    '- **Public contacts:** ' + (model.contacts.map(item => [item.type, item.value, item.role, item.directness].join(': ')).join('; ') || 'Not recorded'),
-    '- **Rental history:** ' + (model.rentalHistory.join('; ') || 'Not recorded'),
-    '- **Research review status:** ' + model.reviewStatus,
+    '## ' + compactDisplayText(model.title, limits.title),
+    '- **Locality:** ' + compactDisplayText(model.locality, 64),
+    '- **Property address:** ' + (model.address ? compactDisplayText(model.address, limits.address) : 'Not recorded'),
+    '- **Property type and characteristics:** ' + (model.characteristics.length
+      ? listText(model.characteristics, limits.characteristicItems, item => compactDisplayText(item, limits.characteristicText), ' · ')
+      : 'Not recorded'),
+    '- **Owner / landlord:** ' + (model.ownerOrLandlord.length
+      ? listText(model.ownerOrLandlord, limits.ownerNames, item => compactDisplayText(item, limits.partyName))
+      : 'Not recorded'),
+    '- **Other parties:** ' + (model.otherParties.length
+      ? listText(model.otherParties, limits.otherParties, item => [compactDisplayText(item.name, limits.partyName), compactDisplayText(item.role, limits.partyRole), item.postalAddress ? compactDisplayText(item.postalAddress, limits.partyAddress) : null].filter(Boolean).join(' — '))
+      : 'Not recorded'),
+    '- **Public contact details:** ' + (model.contacts.length
+      ? listText(model.contacts, limits.contacts, item => [item.type, compactDisplayText(item.value, limits.contactValue), compactDisplayText(item.role, limits.contactRole)].join(': '))
+      : 'Not recorded'),
+    '- **Price / rate:** ' + (model.price ? compactDisplayText(model.price, 80) : 'Not recorded'),
+    '- **Rental history:** ' + (model.rentalHistory.length
+      ? listText(model.rentalHistory, limits.rentalHistory, item => compactDisplayText(item, limits.rentalHistoryText))
+      : 'Not recorded'),
+    '- **Current marketing status:** ' + compactDisplayText(model.marketingStatus, limits.status),
+    '- **Research review status:** ' + compactDisplayText(model.reviewStatus, limits.status),
     '- **Last checked:** ' + (model.lastChecked || 'Not recorded'),
-    '- **Description:** ' + (model.description || 'Not recorded'),
-    '- **Sources:** ' + (model.sources.map(item => '[' + item.title.replace(/[\[\]]/g, '') + '](' + item.url + ')').join('; ') || 'Not recorded')
+    '- **Description:** ' + (model.description ? compactDisplayText(model.description, limits.description) : 'Not recorded'),
+    '- **Sources:** ' + (model.sources.length
+      ? listText(model.sources, limits.sources, item => '[' + compactDisplayText(item.title.replace(/[\[\]]/g, ''), limits.sourceTitle) + '](' + item.url + ')')
+      : 'Not recorded')
   ];
   return lines.join('\n');
 }
 
 export function renderPropertyCardsMarkdown(cards: PropertyCardInput[]): string {
   return '# ImmoGR property cards\n\n' +
-    'User-facing export generated from the same display model as the application. Technical metadata and internal archive fields are intentionally omitted.\n\n' +
+    'Compact user-facing export. Full evidence, contacts, provenance and extraction metadata remain in the canonical registry.\n\n' +
     cards.map(card => renderPropertyCardMarkdown(toPropertyDisplayModel(card))).join('\n\n---\n\n') + '\n';
 }

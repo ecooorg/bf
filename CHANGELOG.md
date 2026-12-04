@@ -1,3 +1,17 @@
+## 2026-12-04 — P133.10 — standardise ImmoGR cards and reject catalogue aggregates
+
+### Change record
+
+Establish a consistent responsive card layout and visible field budgets for titles, characteristics, parties, contacts, descriptions, rental history and sources. Correct the oversized Tschiertschen card caused by one multi-property catalogue extraction being treated as a single dwelling; preserve the original aggregate for audit and keep the underlying archive intact.
+
+### Technical record
+
+- **CODE:** Added Unicode-safe compact previews, duplicate display-value suppression and expandable overflow; aligned UI and Markdown rendering. Shared brochure/PDF/document URLs no longer qualify as dwelling identity.
+- **DATA:** Removed the aggregate Tschiertschen catalogue row from the runtime registry/export and preserved it in `excluded-properties.jsonl`; canonical property count reduced by one.
+- **DOCS/TESTS:** Updated AGENTS, mission, quality standard, roadmap, TEST_MAP and canonical-registry regression coverage.
+- **VERSION:** version 133, patch 133.10; package-lock metadata synchronized.
+- **VERIFICATION:** CI and production deployment are pending; no PASS or live status is claimed before observing the relevant runs.
+
 ## 2026-12-04 — P133.9 — align language-policy regression wording
 
 ### Change record

@@ -30,8 +30,10 @@
   ],
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 547,
+  "canonicalResidentialUnits": 546,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
   "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
-  "contactPolicy": "union of unique public contacts, preserving role, source and review status"
+  "contactPolicy": "union of unique public contacts, preserving role, source and review status",
+  "excludedAggregateCatalogueRecords": 1,
+  "lastPresentationPolicy": "P133.10 compact card budgets; aggregate catalogue record excluded from runtime cards"
 }

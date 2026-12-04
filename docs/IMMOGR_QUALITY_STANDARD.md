@@ -68,4 +68,15 @@ The application card and Markdown property-card export MUST use the same canonic
 
 An owner or landlord may be shown in that field only when the role is explicitly owner, property owner, landlord or lessor and the role evidence confidence is high/confirmed/verified. Names with host, manager, agency, platform, tourism-office, or unclear roles belong under other parties. An unverified owner label is not promoted to confirmed ownership. A person's postal/contact address is separate from the property's physical address.
 
+### Compact card layout and field budgets
+
+- Desktop cards use a responsive two-column grid where space permits, with a card width of 440–560 px; mobile uses one column and the available viewport width.
+- Standard typography: body 13 px, title 17 px, line-height approximately 1.4. Long titles are limited to two visible lines.
+- Visible text budgets: title 96 characters; property address 120; description 240; status 80; each characteristic 64 (maximum 6 visible); other parties 4 visible; public contacts 6 visible (up to 3 phones, 2 emails and 1 website); rental-history entries 3 visible; source links 4 visible.
+- Other-party name/role/address budgets are 64/64/96 characters. Contact values are 96 characters; source titles are 96 characters.
+- Overflow is collapsed behind native “show more” disclosures. The Markdown export uses the same preview limits and reports how many additional items remain in the source record.
+- These are presentation limits only. Never truncate, delete, overwrite or reject canonical data, source quotes, contacts, provenance or user input. The full record remains in the registry and original sources.
+- Deduplicate repeated display values by stable field identity before counting. A shared brochure, catalogue or PDF URL is provenance and MUST NOT be treated as a unique dwelling/listing identity.
+- A source aggregate containing many unrelated names, contacts or aliases is not one property card. Keep it in the audit/excluded register until it is segmented into independent dwelling records.
+
 Only user-facing facts and source links belong in the card export. Keep property IDs, aliases, raw role objects, map references, source/document IDs, parser versions, extraction metadata, confidence internals, checksums and deduplication keys in the underlying archive. Do not delete those fields from canonical records. Missing values are labelled as not recorded or not established; never fill them by inference.

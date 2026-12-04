@@ -2,6 +2,8 @@
 
 **North-star outcome:** an evidence-backed direct-to-owner rental prospect register. Historical rental discovery and owner/contact intelligence take precedence over current portal inventory.
 
+**Presentation and identity quality:** the canonical card renderer applies bounded field budgets with expandable overflow; shared source documents are not dwelling identities; catalogue aggregates are preserved for audit but excluded from runtime property cards.
+
 ## P0 — Research foundation
 - Implement a locality profile with exact boundaries, historic names, address renumbering, local language vocabulary, and research period.
 - Build independent source discovery for local tourist-office archives, accommodation brochures, historical PDFs, municipal documents, local classifieds, Wayback snapshots, and owner sites.

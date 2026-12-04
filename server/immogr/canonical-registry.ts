@@ -50,9 +50,21 @@ function listingIdentityUrl(value: unknown): string {
   try {
     const parsed = new URL(url);
     const path = parsed.pathname.toLowerCase();
-    if (!path || path === '/' || /\/(impressum|kontakt|contact|about|ueber-uns|über-uns|team|unternehmen|company|agency)(\/|$)/i.test(path) || /\/(wohnung|wohnungen|apartment|apartments|immobilien|angebote|search|results|listings?)(\/)?$/i.test(path)) return '';
+    // Shared brochures, PDFs and archive documents are provenance, never dwelling identity.
+    if (!path || path === '/' ||
+      /\/(?:doc|document|documents|download|uploads?|files?|archive)(?:\/|$)/i.test(path) ||
+      /\.(?:pdf|docx?|xlsx?|zip|odt|ods)(?:$|\?)/i.test(path) ||
+      /\/(impressum|kontakt|contact|about|ueber-uns|über-uns|team|unternehmen|company|agency)(\/|$)/i.test(path) ||
+      /\/(wohnung|wohnungen|apartment|apartments|immobilien|angebote|search|results|listings?)(\/)?$/i.test(path)) return '';
     return url;
   } catch { return ''; }
+}
+/** Detect a source-catalogue aggregate incorrectly materialized as one dwelling. */
+export function isAggregateCatalogueRecord(property: Partial<CanonicalProperty>): boolean {
+  const aliases = Array.isArray(property.aliases) ? property.aliases.length : 0;
+  const roles = Array.isArray(property.roles) ? property.roles.length : 0;
+  const contacts = Array.isArray(property.contacts) ? property.contacts.length : 0;
+  return aliases >= 12 && (roles >= 10 || contacts >= 10);
 }
 function unitFingerprint(p: CanonicalProperty): string {
   const rooms = p.rooms == null ? '' : String(Number(p.rooms).toFixed(1));
@@ -134,7 +146,7 @@ function mergeProperty(a: CanonicalProperty, b: CanonicalProperty): CanonicalPro
   };
 }
 export function canonicalizeResidentialProperties(input: CanonicalProperty[]): CanonicalProperty[] {
-  const rows = (Array.isArray(input) ? input : []).filter(p => p && typeof p.propertyId === 'string' && p.localityId && p.displayName && Array.isArray(p.evidence) && isResidentialUnit(p)).map(p => ({ ...p, unitType: normalizedUnitType(p) }));
+  const rows = (Array.isArray(input) ? input : []).filter(p => p && typeof p.propertyId === 'string' && p.localityId && p.displayName && Array.isArray(p.evidence) && !isAggregateCatalogueRecord(p) && isResidentialUnit(p)).map(p => ({ ...p, unitType: normalizedUnitType(p) }));
   const result: CanonicalProperty[] = [];
   for (const row of rows) {
     const match = result.find(existing => sameUnit(existing, row));
@@ -520,7 +532,28 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   const importedLegacy = legacyCardsToResidentialProperties(legacy, localityNames);
   let backupMarkdown = ''; try { backupMarkdown = await readFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), 'utf8'); } catch {}
   const backupRecovery = propertyCardsArchiveMarkdownToResidentialProperties(backupMarkdown, localityNames);
-  const properties = canonicalizeResidentialProperties([...existingCanonical, ...staged, ...importedLegacy, ...backupRecovery.properties]);
+  const aggregateRows = [...existingCanonical, ...staged].filter(isAggregateCatalogueRecord);
+  const aggregateById = new Map<string, CanonicalProperty>();
+  for (const row of aggregateRows) aggregateById.set(row.propertyId || row.displayName, row);
+  const aggregateExcludedAt = new Date().toISOString();
+  let previousExcludedText = '';
+  try { previousExcludedText = await readFile(path.join(directory, 'excluded-properties.jsonl'), 'utf8'); } catch {}
+  const excludedById = new Map<string, any>();
+  for (const line of previousExcludedText.split(/\r?\n/)) {
+    if (!line.trim()) continue;
+    try { const row = JSON.parse(line); excludedById.set(String(row.propertyId || row.displayName), row); } catch {}
+  }
+  for (const row of aggregateById.values()) excludedById.set(String(row.propertyId || row.displayName), {
+    ...row,
+    exclusion: {
+      reason: 'Aggregate catalogue extraction combined multiple independent properties into one record; retained for audit and excluded from runtime cards.',
+      excludedAt: aggregateExcludedAt,
+      preservedFromCanonicalRegistry: true
+    }
+  });
+  const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row));
+  const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row));
+  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged, ...importedLegacy, ...backupRecovery.properties]);
   // Do not infer owner/landlord from phrases such as "ownership unverified".
   // Use a named role from the card where available; otherwise keep the contact unclassified.
   for (const property of properties) {
@@ -542,6 +575,8 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   await mkdir(directory, { recursive: true });
   const jsonl = properties.map(property => JSON.stringify(property)).join('\n') + (properties.length ? '\n' : '');
   await writeFile(path.join(directory, 'properties.jsonl'), jsonl, 'utf8');
+  const excludedJsonl = [...excludedById.values()].map(row => JSON.stringify(row)).join('\n') + (excludedById.size ? '\n' : '');
+  await writeFile(path.join(directory, 'excluded-properties.jsonl'), excludedJsonl, 'utf8');
   const summary = {
     schemaVersion: 1, registryType: 'immogr-canonical-residential-property-registry',
     generatedAt: new Date().toISOString(), localities: IMMOGR_LOCALITIES.length,
@@ -554,6 +589,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     backupArchivePath: 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md',
     backupArchiveSha256: backupMarkdown ? createHash('sha256').update(backupMarkdown).digest('hex') : null,
     canonicalResidentialUnits: properties.length,
+    excludedAggregateCatalogueRecords: aggregateById.size,
     excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
     deduplication: 'true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings',
     contactPolicy: 'union of unique public contacts, preserving role, source and review status'

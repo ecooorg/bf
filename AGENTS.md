@@ -80,6 +80,8 @@ Historical property lists and benchmark manifests are never discovery inputs. Fi
 
 ## 0.3 General project constraints
 
+- **ImmoGR card contract:** use the shared display model in `src/immogr/property-display-model.ts` for the UI and Markdown export. Follow the documented field and typography budgets; keep overflow expandable. Presentation limits MUST NOT mutate canonical data. A shared brochure/catalogue/PDF URL is source provenance, never a dwelling identity. Exclude aggregate multi-property records from runtime cards and preserve them in the excluded/audit register until segmented.
+
 - Preserve unrelated repository governance and security hard gates.
 - Do not claim that documentation implements missing crawler, parser, owner-resolution, database, or UI capabilities.
 - A commit to `main` may trigger Render Auto-Deploy. Do not claim that no deployment occurred without checking Render.

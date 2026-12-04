@@ -10,3 +10,8 @@ Do not hand-edit generated `properties.jsonl`. Change source records or canonica
 ## Excluded records
 
 `excluded-properties.jsonl` preserves records removed from the runtime residential registry when the available evidence identifies a whole accommodation complex, hotel, or non-residential collective building rather than an independent dwelling. These records remain available for audit and are not served as property cards.
+
+
+## Aggregate catalogue records
+
+A source document can describe many independent dwellings. A row with aggregate-scale aliases, parties and contacts is not a single dwelling and must not be served as a property card. Such records are retained in `excluded-properties.jsonl` with an explicit reason; source archive documents and recovery originals remain unchanged. A shared brochure/PDF URL is provenance and never a property identity.
