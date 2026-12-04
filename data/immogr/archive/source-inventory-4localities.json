@@ -19456,77 +19456,6 @@
       "lastError": "fetch failed",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "failureClass": "transient"
-    },
-    {
-      "recordId": "src-0183165d8140577a",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Chur: Switzerland train derails in a serious accident - BBC News",
-      "url": "https://archive.org/details/youtube-MBz4enGc71A",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record",
-      "sourceId": "src-0183165d8140577a",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-04T17:39:19.876Z",
-      "finalUrl": "https://archive.org/details/youtube-MBz4enGc71A",
-      "captureReason": null,
-      "capturedAt": "2026-12-04T17:39:19.876Z"
-    },
-    {
-      "recordId": "src-c4a0cd178506f2ec",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Chur: Visionaries Art of the Fantastic QCC Art Gallery, City University of New York",
-      "url": "https://archive.org/details/biens-journey-wah-salon-2_202510",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record",
-      "sourceId": "src-c4a0cd178506f2ec",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-04T17:39:26.330Z",
-      "finalUrl": "https://archive.org/details/biens-journey-wah-salon-2_202510",
-      "captureReason": null,
-      "capturedAt": "2026-12-04T17:39:26.330Z"
-    },
-    {
-      "recordId": "src-88bf85b7d20ac110",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Chur: Whale Belly > Live at \"Jazz Chur\" Chur",
-      "url": "https://archive.org/details/whale-belly-live-at-jazz-chur-chur",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "captured_text",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record",
-      "sourceId": "src-88bf85b7d20ac110",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-04T17:39:32.649Z",
-      "finalUrl": "https://archive.org/details/whale-belly-live-at-jazz-chur-chur",
-      "captureReason": null,
-      "capturedAt": "2026-12-04T17:39:32.649Z"
-    },
-    {
-      "recordId": "src-654ff2de38fd4630",
-      "sourceId": "src-654ff2de38fd4630",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "brainhall Live Recording Serie",
-      "url": "https://archive.org/search.php?query=subject%3A%22brainhall+Live+Recording+Serie%22",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Whale Belly > Live at \"Jazz Chur\" Chur",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "manual_review",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/whale-belly-live-at-jazz-chur-chur",
-      "manualReviewReason": "Capture returned an error/interstitial/search index; the page itself is not archived"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19554,8 +19483,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T17:39:42.531Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-04T17:37:16.960Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
@@ -19570,11 +19499,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:39:09.269Z",
-      "leadsAdded": 61,
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
+      "leadsAdded": 58,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "leads_added",
@@ -19583,20 +19512,16 @@
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T17:39:09.269Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "araschgen",
@@ -19610,12 +19535,12 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:39:09.269Z",
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
       "lastProviderStatuses": {
-        "wayback": "error:fetch failed",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -19624,19 +19549,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:fetch failed"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T17:39:09.269Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "bonaduz",
@@ -20018,7 +19943,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:39:09.269Z",
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -20039,12 +19964,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T17:39:09.269Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "praden",
@@ -20058,7 +19983,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:39:09.269Z",
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
       "leadsAdded": 21,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -20079,12 +20004,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T17:39:09.269Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "reichenau",
@@ -20378,7 +20303,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T17:39:09.269Z",
+      "lastProbedAt": "2026-12-04T17:16:59.660Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -20399,12 +20324,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T17:39:09.269Z"
+      "lastWaybackProbedAt": "2026-12-04T17:16:59.660Z"
     },
     {
       "locality": "untervaz",
@@ -21387,8 +21312,8 @@
       "lastWaybackProbedAt": "2026-12-04T17:36:43.692Z"
     }
   ],
-  "discoveryCursorLocality": "araschgen",
-  "lastDiscoveryAt": "2026-12-04T17:39:09.269Z",
+  "discoveryCursorLocality": "valbella",
+  "lastDiscoveryAt": "2026-12-04T17:36:43.692Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
