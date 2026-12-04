@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-03T07:53:43.758Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-d616038005ba32f3",
+      "localityId": "trimmis",
+      "name": "Wayback snapshot candidate for Trimmis: /de/bildung/ferienplan/",
+      "canonicalUrl": "https://web.archive.org/web/20120201071146id_/http://www.trimmis.ch:80/de/bildung/ferienplan/?print=print",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:59:54.637Z",
+      "lastCheckedAt": "2026-12-04T17:59:54.637Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

@@ -19608,11 +19608,17 @@
       "title": "Wayback snapshot candidate for Trimmis: /de/bildung/ferienplan/",
       "url": "https://web.archive.org/web/20120201071146id_/http://www.trimmis.ch:80/de/bildung/ferienplan/?print=print",
       "period": "Wayback CDX capture 2012",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.trimmis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-d616038005ba32f3",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T17:59:54.637Z",
+      "finalUrl": "https://web.archive.org/web/20120201071146id_/http://www.trimmis.ch:80/de/bildung/ferienplan/?print=print",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T17:59:54.637Z"
     },
     {
       "recordId": "src-9261f5ad71b154cb",
@@ -19654,7 +19660,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trimmis",
-  "lastCollectionAt": "2026-12-04T17:59:30.617Z",
+  "lastCollectionAt": "2026-12-04T17:59:54.637Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
