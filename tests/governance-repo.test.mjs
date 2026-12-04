@@ -49,10 +49,12 @@ test('AGENTS.md binds test category rule and hard gates', () => {
   assert.match(agents, /category suite|TEST_MAP|per-patch/i);
 });
 
-test('repository language policy exempts all data/ content from English-only checks', () => {
+test('repository language policy is separate from multilingual runtime data', () => {
   const agents = read('AGENTS.md');
   const lint = read('scripts/lint-copy.mjs');
-  assert.match(agents, /Language-policy exception — `data\/`/);
+  assert.match(agents, /Repository artifact language rule/);
+  assert.match(agents, /Runtime data language rule/);
+  assert.match(agents, /must never inspect or reject runtime values/);
   assert.match(agents, /Russian, German, French, Italian, Romansh, Ukrainian/);
   assert.match(lint, /rel\.startsWith\('data\/'\)/);
 });

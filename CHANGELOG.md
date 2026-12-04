@@ -1,3 +1,15 @@
+## 2026-12-04 — P133.7 — align governance test with runtime language boundary
+
+### Change record
+
+Update the repository governance regression test to enforce the clarified distinction between English-only repository artifacts and multilingual runtime data. No runtime behavior changed beyond P133.6.
+
+### Technical record
+
+- **TESTS:** Updated `tests/governance-repo.test.mjs` to assert the new AGENTS.md policy and preserve the existing data-path lint contract.
+- **VERSION:** version 133, patch 133.7; package-lock metadata synchronized.
+- **VERIFICATION:** Core CI rerun pending; P133.6 TypeScript typecheck passed, but core CI failed on the stale governance assertion. No deployment is claimed until verified.
+
 ## 2026-12-04 — P133.6 — runtime Unicode boundary and Swiss locality names
 
 ### Change record
