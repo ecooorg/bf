@@ -21161,10 +21161,15 @@
       "title": "Öffnungszeiten",
       "url": "https://web.archive.org/Direktlinks/Kulturarchiv/Kulturarchiv/Oeffnungszeiten",
       "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Shop/",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://web.archive.org/web/20200810085322id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Shop/"
+      "discoveredFrom": "https://web.archive.org/web/20200810085322id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Shop/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:36:25.805Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-dde27d1bd3639c84",
@@ -21271,7 +21276,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-04T21:36:01.701Z",
+  "lastCollectionAt": "2026-12-04T21:36:25.805Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
