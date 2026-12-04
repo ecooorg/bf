@@ -19408,11 +19408,17 @@
       "title": "Wayback snapshot candidate for St. Peter: /news/archiv/gemeindevorstand/news-archiv-detail-gemeindevorstand/news/oeffentliche-auflage-aenderung-des-auflageprojekts-gesamtmelioration-st-peter-pagigpeist.html",
       "url": "https://web.archive.org/web/20201020003315id_/https://www.gemeindearosa.ch/news/archiv/gemeindevorstand/news-archiv-detail-gemeindevorstand/news/oeffentliche-auflage-aenderung-des-auflageprojekts-gesamtmelioration-st-peter-pagigpeist.html",
       "period": "Wayback CDX capture 2020",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.gemeindearosa.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-fad3a8ac2180aa21",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T17:36:52.610Z",
+      "finalUrl": "https://web.archive.org/web/20201020003315id_/https://www.gemeindearosa.ch/news/archiv/gemeindevorstand/news-archiv-detail-gemeindevorstand/news/oeffentliche-auflage-aenderung-des-auflageprojekts-gesamtmelioration-st-peter-pagigpeist.html",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T17:36:52.610Z"
     },
     {
       "recordId": "src-05626163ba7a77f3",
@@ -19466,8 +19472,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-04T17:32:22.264Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-04T17:36:52.610Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

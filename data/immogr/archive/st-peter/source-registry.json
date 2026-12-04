@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-04T15:28:49.833Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fad3a8ac2180aa21",
+      "localityId": "st-peter",
+      "name": "Wayback snapshot candidate for St. Peter: /news/archiv/gemeindevorstand/news-archiv-detail-gemeindevorstand/news/oeffentliche-auflage-aenderung-des-auflageprojekts-gesamtmelioration-st-peter-pagigpeist.html",
+      "canonicalUrl": "https://web.archive.org/web/20201020003315id_/https://www.gemeindearosa.ch/news/archiv/gemeindevorstand/news-archiv-detail-gemeindevorstand/news/oeffentliche-auflage-aenderung-des-auflageprojekts-gesamtmelioration-st-peter-pagigpeist.html",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:36:52.610Z",
+      "lastCheckedAt": "2026-12-04T17:36:52.610Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
