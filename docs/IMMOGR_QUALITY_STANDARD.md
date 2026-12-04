@@ -50,7 +50,7 @@ For every source, record what was processed: issue/version, pages, sections, ent
 Historical catalogues and direct owner sources outrank generic portal/agency inventory. Portals are supporting sources; their page volume must not crowd out historical processing.
 
 ## 6. Deduplication
-Deduplicate properties separately from rental offers and source records. Separate units in one building remain separate. Preserve aliases, historical addresses, conflicts, and all evidence. Never merge by name similarity alone.
+Deduplicate properties separately from rental offers and source records. Merge user-facing cards when locality, normalized full address, room count and dwelling area match exactly, regardless of title, price or portal URL. If room count or dwelling area is missing, address-based merging requires an explicit unit reference. Preserve aliases, historical addresses, conflicts, and all evidence. Never merge by name similarity alone.
 
 ## 7. Reporting
 Report separate counts for unique properties, source entries, rental episodes, owners/landlords attributed, direct contacts, intermediary-only contacts, no contacts, unresolved candidates, commercial exclusions, duplicates, and pending source/page work. URL counts are never property counts.
