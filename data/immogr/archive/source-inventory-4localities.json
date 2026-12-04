@@ -17751,11 +17751,16 @@
       "title": "Wayback snapshot candidate for Malans: /_docn/2404774/Abfallbroschuere_2023.pdf",
       "url": "https://web.archive.org/web/20230206202345id_/https://www.malans.ch/_docn/2404774/Abfallbroschuere_2023.pdf",
       "period": "Wayback CDX capture 2023",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.malans.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T13:42:46.348Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-57c3cfcc05ecc6d1",
@@ -17797,7 +17802,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "malans",
-  "lastCollectionAt": "2026-12-04T13:42:21.646Z",
+  "lastCollectionAt": "2026-12-04T13:42:46.348Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
