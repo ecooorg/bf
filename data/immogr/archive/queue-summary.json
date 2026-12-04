@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:13:52.390Z",
+  "generatedAt": "2026-12-04T14:14:17.370Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3172,10 +3172,10 @@
     "trin": {
       "queue": {
         "total": 13,
-        "pending": 1,
+        "pending": 0,
         "captured": 6,
         "metadata_only": 1,
-        "manual_review": 5,
+        "manual_review": 6,
         "error": 0,
         "other": 0
       },
@@ -3208,10 +3208,10 @@
           "total": 5
         },
         "rental_portals": {
-          "pending": 1,
+          "pending": 0,
           "captured": 1,
           "metadata_only": 0,
-          "manual_review": 4,
+          "manual_review": 5,
           "error": 0,
           "other": 0,
           "total": 6
