@@ -1028,6 +1028,7 @@ test('locality rental discovery seeds Switzerland Tourism and Flims official cat
  assert.match(collector,/chalet\.myswitzerland\.com\/ferienwohnung\/'\+locality\.id/);
  assert.match(collector,/shop\.flimslaax\.com\/FlimsLaax\/ukv\?lang=de/);
  assert.match(collector,/fetchOfficialTourismCatalogueSeed/);
+ assert.ok(collector.includes("locality.id==='says'?'Says, GR':locality.canonicalName"));
  assert.doesNotMatch(collector,/duckduckgo|public_property_search|fetchPublicPropertySearchBatch/i);
  assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 25/);
 });
