@@ -1,9 +1,7 @@
 name: ImmoGR scheduled property extraction
 on:
-  # Offset from the collector's five-minute ticks so collection normally gets
-  # the first opportunity to capture documents before extraction starts.
-  schedule:
-    - cron: '2,12,22,32,42,52 * * * *'
+  # Scheduled extraction is part of the collector's five-minute ordered cycle.
+  # Keep manual dispatch for explicit operator reprocessing only.
   workflow_dispatch:
 
 permissions:
@@ -14,6 +12,7 @@ permissions:
 concurrency:
   group: immogr-archive-main-writer
   cancel-in-progress: false
+  queue: max
 
 jobs:
   process:

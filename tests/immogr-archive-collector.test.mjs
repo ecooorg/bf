@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parseSwissNewspaperSearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, selectDiscoveryLocalityBatch, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parseSwissNewspaperSearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 import { buildAllLocalityArchiveCards } from '../server/immogr/locality-archive.ts';
@@ -149,6 +149,21 @@ test('New search runs selected-locality extraction before refreshing the cards',
  assert.match(processor,/if\(!requestedLocalityId\)\{\s*propertyProcessingCursorLocality=locality\.id/);
 });
 
+test('scheduled archive discovery visits all 45 localities in strict five-locality round-robin batches',()=>{
+ const localities=ARCHIVE_LOCALITIES.map(item=>({id:item.id}));
+ assert.equal(localities.length,45);
+ let cursor='';
+ const visited=[];
+ for(let cycle=0;cycle<9;cycle++){
+  const batch=selectDiscoveryLocalityBatch(localities,cursor,5);
+  assert.equal(batch.length,5);
+  visited.push(...batch.map(item=>item.id));
+  cursor=batch[batch.length-1].id;
+ }
+ assert.deepEqual(visited,localities.map(item=>item.id));
+ assert.equal(new Set(visited).size,45);
+});
+
 test('archive locality batches rank the lowest-card localities first and rotate ties fairly',()=>{
  const localities=ARCHIVE_LOCALITIES.map(item=>({id:item.id}));
  const cardCounts=Object.fromEntries(localities.map((item,index)=>[item.id,index<12?0:1]));
@@ -217,26 +232,26 @@ test('archive source IDs are stable and content extraction removes active markup
  assert.equal(parsed.links[0].label,'Chronik');
 });
 
-test('five-minute KeepAlive dispatches the ordered write-scoped discovery, capture and extraction worker', async()=>{
- const { readFile }=await import('node:fs/promises');
- const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
- const keepAlive=await readFile(new URL('../server/keepAlive.ts',import.meta.url),'utf8');
+test('five-minute GitHub schedule runs a serialized five-locality by five-provider collection and extraction cycle',async()=>{
+ const {readFile}=await import('node:fs/promises');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  const script=await readFile(new URL('../scripts/immogr-archive-collect.mjs',import.meta.url),'utf8');
- assert.ok(routes.includes('dispatchArchiveScheduledWorkflow'));
- assert.doesNotMatch(routes,/propertyRetryTimer/);
- assert.ok(routes.includes('return async () => { const result = await dispatchArchiveScheduledWorkflow()'));
- assert.ok(keepAlive.includes('onScheduledVisit()'));
- assert.ok(collector.includes('export async function dispatchArchiveScheduledWorkflow'));
- assert.ok(collector.includes('export async function runArchiveScheduledCycle'));
- assert.ok(collector.includes('await runArchiveCollectionCycle()'));
- assert.ok(collector.includes('await runArchivePropertyProcessingCycle(localityId)'));
- assert.ok(collector.indexOf('await runArchiveCollectionCycle()')<collector.indexOf('await runArchivePropertyProcessingCycle(localityId)'));
- assert.ok(script.includes('runArchiveScheduledCycle'));
- assert.ok(collector.includes("selectPriorityArchiveLocalities(targets,cursor,cardCounts,ARCHIVE_BATCH_SIZE)"));
- assert.ok(collector.includes('ARCHIVE_BATCH_SIZE = 5'));
- assert.match(keepAlive,/cadence 5 min/);assert.match(keepAlive,/MIN_GAP_MS = 5 \* 60_000/);assert.match(keepAlive,/MAX_GAP_MS = 5 \* 60_000/);assert.match(keepAlive,/scheduled visit deferred while archive batch is running/);assert.match(keepAlive,/schedule\(nextGapMs\(\)\)/);
+ const workflow=await readFile(new URL('../.github/workflows/immogr-archive-collector.yml',import.meta.url),'utf8');
+ const processor=await readFile(new URL('../.github/workflows/immogr-archive-processing.yml',import.meta.url),'utf8');
+ const server=await readFile(new URL('../server.ts',import.meta.url),'utf8');
+ assert.match(collector,/const ARCHIVE_BATCH_SIZE = 5/);
+ assert.match(collector,/selectDiscoveryLocalityBatch\(targets,cursor,ARCHIVE_BATCH_SIZE\)/);
+ assert.match(collector,/const \[wayback,ePeriodica,swissCollections,internetArchive,swissNewspapers\]=await Promise\.all/);
+ assert.doesNotMatch(collector,/cooldown_24h|lastWaybackProbedAt[^\n]*24\s*\*\s*60/);
+ assert.match(script,/runArchiveScheduledCycle/);
+ assert.match(workflow,/cron: '\*\/5 \* \* \* \*'/);
+ assert.match(workflow,/queue: max/);
+ assert.match(processor,/workflow_dispatch/);
+ assert.doesNotMatch(processor,/schedule:/);
+ assert.doesNotMatch(server,/onScheduledVisit:\s*process\.env\.IMMOGR_RENDER_COLLECTOR_ENABLED/);
+ assert.match(server,/startKeepAlive\(\)/);
 });
+
 test('IIIF manifest extraction records metadata and scan page references',()=>{
  const parsed=extractIIIFManifest({label:'Hotel dossier',metadata:[{label:'Title',value:'Hotel Pension Jäger'},{label:'Place and Date of Creation',value:'1945-1946'}],sequences:[{canvases:[{images:[{resource:{'@id':'https://archive.example/image/1'}}]},{images:[{resource:{'@id':'https://archive.example/image/2'}}]}]}]});
  assert.equal(parsed.title,'Hotel Pension Jäger');assert.equal(parsed.pageCount,2);assert.match(parsed.text,/1945-1946/);assert.equal(parsed.links.length,2);assert.match(parsed.links[0].label,/page 1/);

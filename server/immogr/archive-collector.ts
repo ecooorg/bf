@@ -522,6 +522,12 @@ export function selectNextDiscoveryLocality<T extends {id:string}>(targets:T[],c
   const start=targets.findIndex(item=>item.id===cursor);
   return targets[(Math.max(-1,start)+1)%targets.length]||null;
 }
+export function selectDiscoveryLocalityBatch<T extends {id:string}>(targets:T[],cursor:string,limit=5):T[] {
+  if(!targets.length)return [];
+  const start=targets.findIndex(item=>item.id===cursor);
+  const count=Math.max(1,Math.min(targets.length,Math.floor(Number(limit)||1)));
+  return Array.from({length:count},(_,offset)=>targets[(Math.max(-1,start)+1+offset)%targets.length]);
+}
 export function selectPriorityArchiveLocalities<T extends {id:string}>(targets:T[],cursor:string,cardCounts:Record<string,number>,limit=5):T[] {
   if(!targets.length)return [];
   const start=targets.findIndex(item=>item.id===cursor);
@@ -742,20 +748,9 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
   const targets=requestedLocalityId?allTargets.filter(item=>item.id===requestedLocalityId):allTargets;
   if(!targets.length)return {status:'error',reason:requestedLocalityId?'UNKNOWN_LOCALITY_OR_NO_SOURCE_DOMAIN':'NO_VERIFIED_SOURCE_DOMAINS'};
   const cursor=String(inventory.discoveryCursorLocality||'');
-  const nextLocality=requestedLocalityId?targets[0]:selectNextDiscoveryLocality(targets,cursor);
-  if(!nextLocality)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
-  let batch=[nextLocality];
-  if(!requestedLocalityId){
-    // Rank from the canonical, deduplicated property registry, not locality manifests.
-    const registryText=await readExistingBlobFromTree(entries,'data/immogr/registry/properties.jsonl').catch(()=> '');
-    const cardCounts:Record<string,number>={};
-    for(const locality of targets)cardCounts[locality.id]=0;
-    for(const property of parseJsonl(registryText)){
-      const localityId=String(property.localityId||'');
-      if(Object.prototype.hasOwnProperty.call(cardCounts,localityId))cardCounts[localityId]+=1;
-    }
-    batch=selectPriorityArchiveLocalities(targets,cursor,cardCounts,ARCHIVE_BATCH_SIZE);
-  }
+  // Strict round-robin: five consecutive localities per tick, so all 45 are revisited every nine ticks.
+  const batch=requestedLocalityId?[targets[0]]:selectDiscoveryLocalityBatch(targets,cursor,ARCHIVE_BATCH_SIZE);
+  if(!batch.length)return {status:'idle',reason:'NO_VERIFIED_SOURCE_DOMAINS'};
   const known=new Set<string>((inventory.records||[]).map((row:any)=>String(row.url||'')));
   const outcomes:any[]=[];
   for(const locality of batch){
@@ -767,47 +762,27 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
     const task=inventory.discoveryTasks?.find((item:any)=>item.locality===locality.id);
     const ePage=Math.max(1,Math.min(3,Number(task?.ePeriodicaNextPage||1)));const sPage=Math.max(1,Math.min(3,Number(task?.swissCollectionsNextPage||1)));const iaPage=Math.max(1,Math.min(3,Number(task?.internetArchiveNextPage||1)));const oaCursor=String(task?.openAlexCursor||'*');const oaPages=Number(task?.openAlexPages||0);
     const knownLocalityUrls=new Set<string>((inventory.records||[]).filter((row:any)=>row.locality===locality.id).map((row:any)=>String(row.url||'')));
-    const [wayback,ePeriodica,swissCollections,internetArchive,openAlex,tourismCatalogueSeed,swissNewspapers]=await Promise.all([
-      (async()=>{try{if(task?.lastWaybackProbedAt&&Date.now()-Date.parse(String(task.lastWaybackProbedAt))<24*60*60_000)return {leads:[],status:'cooldown_24h'};const response=await fetch(query.toString(),{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public archival index research)','Accept':'application/json'},signal:AbortSignal.timeout(12000)});if(!response.ok)return {leads:[],status:'http_'+response.status};const cdx=parseWaybackCdxResponse(await response.text());const leads:any[]=[];const period=archivePeriodForLocality(locality.id);for(const row of cdx){if(leads.length>=3)break;const year=Number(String(row.timestamp).slice(0,4));if(!Number.isInteger(year)||year<period.from||year>period.to)continue;let original:URL;try{original=new URL(row.original);}catch{continue;}if(original.hostname!==domain&&!original.hostname.endsWith('.'+domain))continue;if(!domainProfile.localitySpecific&&!waybackSlug(original.pathname).includes(slug))continue;const mime=String(row.mimetype||'').toLowerCase();if(!['text/html','application/pdf','application/xhtml+xml'].includes(mime))continue;const snapshot='https://web.archive.org/web/'+row.timestamp+'id_/'+row.original;if(known.has(snapshot)||isArchiveSearchListingUrl(snapshot))continue;leads.push({recordId:stableArchiveId(snapshot),locality:locality.id,family:'wayback_discovery',title:'Wayback snapshot candidate for '+locality.canonicalName+': '+original.pathname.slice(0,180),url:snapshot,period:'Wayback CDX capture '+year,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:'Official municipal domain '+domain,sourceType:'public_archive_snapshot'});known.add(snapshot);}return {leads,status:leads.length?'leads_added':'no_candidates'};}catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100)};}})(),
+    const [wayback,ePeriodica,swissCollections,internetArchive,swissNewspapers]=await Promise.all([
+      (async()=>{try{const response=await fetch(query.toString(),{headers:{'User-Agent':'ImmoGR-ArchiveCollector/1.0 (public archival index research)','Accept':'application/json'},signal:AbortSignal.timeout(12000)});if(!response.ok)return {leads:[],status:'http_'+response.status};const cdx=parseWaybackCdxResponse(await response.text());const leads:any[]=[];const period=archivePeriodForLocality(locality.id);for(const row of cdx){if(leads.length>=3)break;const year=Number(String(row.timestamp).slice(0,4));if(!Number.isInteger(year)||year<period.from||year>period.to)continue;let original:URL;try{original=new URL(row.original);}catch{continue;}if(original.hostname!==domain&&!original.hostname.endsWith('.'+domain))continue;if(!domainProfile.localitySpecific&&!waybackSlug(original.pathname).includes(slug))continue;const mime=String(row.mimetype||'').toLowerCase();if(!['text/html','application/pdf','application/xhtml+xml'].includes(mime))continue;const snapshot='https://web.archive.org/web/'+row.timestamp+'id_/'+row.original;if(known.has(snapshot)||isArchiveSearchListingUrl(snapshot))continue;leads.push({recordId:stableArchiveId(snapshot),locality:locality.id,family:'wayback_discovery',title:'Wayback snapshot candidate for '+locality.canonicalName+': '+original.pathname.slice(0,180),url:snapshot,period:'Wayback CDX capture '+year,discoveryStatus:'metadata_lead',fullCaptureStatus:'pending',rightsReview:'pending',discoveredFrom:'Official municipal domain '+domain,sourceType:'public_archive_snapshot'});known.add(snapshot);}return {leads,status:leads.length?'leads_added':'no_candidates'};}catch(error){return {leads:[],status:'error:'+String((error as Error)?.message||error).slice(0,100)};}})(),
       fetchCatalogueLeadBatch(locality,'e_periodica',ePage,known),
       fetchCatalogueLeadBatch(locality,'swisscollections',sPage,known),
       fetchInternetArchiveLeadBatch(locality,iaPage,known),
-      fetchOpenAlexLeadBatch(locality,oaCursor,oaPages,known),
-      fetchOfficialTourismCatalogueSeed(locality,knownLocalityUrls),
       fetchSwissNewspaperSearchBatch(locality,knownLocalityUrls)
     ]);
-    outcomes.push({locality:locality.id,domain,leads:[...wayback.leads,...ePeriodica.leads,...swissCollections.leads,...internetArchive.leads,...openAlex.leads,...tourismCatalogueSeed.leads,...swissNewspapers.leads],providers:{wayback:wayback.status,e_periodica:ePeriodica.status,swisscollections:swissCollections.status,internet_archive:internetArchive.status,openalex:openAlex.status,official_tourism_catalogue_seed:tourismCatalogueSeed.status,swiss_newspapers:swissNewspapers.status},ePage:ePeriodica.nextPage,sPage:swissCollections.nextPage,iaPage:internetArchive.nextPage,openAlexCursor:openAlex.nextCursor,openAlexPages:openAlex.nextPages});
+    outcomes.push({locality:locality.id,domain,leads:[...wayback.leads,...ePeriodica.leads,...swissCollections.leads,...internetArchive.leads,...swissNewspapers.leads],providers:{wayback:wayback.status,e_periodica:ePeriodica.status,swisscollections:swissCollections.status,internet_archive:internetArchive.status,swiss_newspapers:swissNewspapers.status},ePage:ePeriodica.nextPage,sPage:swissCollections.nextPage,iaPage:internetArchive.nextPage});
   }
   const now=new Date().toISOString();inventory.discoveryCursorLocality=batch[batch.length-1].id;inventory.lastDiscoveryAt=now;inventory.discoveryTasks=Array.isArray(inventory.discoveryTasks)?inventory.discoveryTasks:[];
   const added:any[]=[];
   for(const outcome of outcomes){
     const task=inventory.discoveryTasks.find((item:any)=>item.locality===outcome.locality);
     const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>/^(?:error|http_|archive_home_http_|archive_search_http_|archive_error:|archive_redirect_|archive_response_too_large)/.test(String(status)));
-    if(task){task.lastProbedAt=now;if(outcome.providers.wayback!=='cooldown_24h')task.lastWaybackProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex_official_tourism_catalogue_seed_swiss_newspapers';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
-    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastWaybackProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex_official_tourism_catalogue_seed_swiss_newspapers',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
+    if(task){task.lastProbedAt=now;task.lastWaybackProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
+    else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastWaybackProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,leadsAdded:outcome.leads.length});
     for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality))added.push(lead);}
   }
   if(added.length)inventory.records=[...(inventory.records||[]),...added];
   const saved=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:'archive-discovery:'+batch.map(item=>item.id).join(',')});
   return {status:added.length?'leads_added':'probed_no_candidates',localitiesProbed:outcomes.map(x=>x.locality),leadsAdded:added.length,perLocality:outcomes.map(x=>({locality:x.locality,leads:x.leads.length,providers:x.providers})),commitSha:saved.commitSha};
-}
-
-export async function dispatchArchiveScheduledWorkflow():Promise<Record<string,unknown>>{
-  if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
-  const url='https://api.github.com/repos/'+REPOSITORY+'/actions/workflows/immogr-archive-collector.yml/dispatches';
-  try{
-    const response=await fetch(url,{method:'POST',headers:{
-      'Authorization':'Bearer '+TOKEN,'Accept':'application/vnd.github+json',
-      'X-GitHub-Api-Version':'2022-11-28','User-Agent':'ImmoGR-KeepAlive/1.0'
-    },body:JSON.stringify({ref:'main'}),signal:AbortSignal.timeout(15000)});
-    if(response.status!==204){
-      const body=(await response.text()).slice(0,500);
-      return {status:'error',reason:'GITHUB_WORKFLOW_DISPATCH_'+response.status+':'+body};
-    }
-    return {status:'dispatched',workflow:'immogr-archive-collector.yml',ref:'main',at:new Date().toISOString()};
-  }catch(error){
-    return {status:'error',reason:'GITHUB_WORKFLOW_DISPATCH_FAILED:'+String((error as Error)?.message||error).slice(0,220)};
-  }
 }
 
 export async function runArchiveScheduledCycle():Promise<Record<string,unknown>>{
