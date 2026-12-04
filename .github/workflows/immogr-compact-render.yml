@@ -24,9 +24,9 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
-      - name: Render HTML exclusively from the canonical registry
-        run: npm run immogr:export-cards
+      - name: Render HTML exclusively from the canonical registry and verify the derived view
         run: |
+          npm run immogr:export-cards
           node --input-type=module <<'NODE'
           import { readFileSync } from "node:fs";
           const rows = readFileSync("data/immogr/registry/properties.jsonl", "utf8").split(/\r?\n/).filter(Boolean);
