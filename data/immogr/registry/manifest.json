@@ -44,6 +44,7 @@
     "rentalMetadataDeduplicated": 41,
     "nonResidentialRecordsMovedToExcluded": 6,
     "localityAssignmentsCorrected": 3,
-    "dwellingAreasCleared": 17
+    "dwellingAreasCleared": 17,
+    "multiFamilyBuildingTypesCorrected": 46
   }
 }
