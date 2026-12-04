@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:16:14.813Z",
+  "generatedAt": "2026-12-04T22:17:40.926Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6477,15 +6477,25 @@
     },
     "says": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 3,
+        "pending": 3,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "wayback_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
@@ -6581,12 +6591,12 @@
           "propertyCandidates": 0
         },
         "2024": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2025": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -6599,8 +6609,8 @@
     },
     "scharans": {
       "queue": {
-        "total": 19,
-        "pending": 0,
+        "total": 22,
+        "pending": 3,
         "captured": 14,
         "metadata_only": 1,
         "manual_review": 4,
@@ -6645,13 +6655,13 @@
           "total": 2
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 3,
           "metadata_only": 0,
           "manual_review": 4,
           "error": 0,
           "other": 0,
-          "total": 7
+          "total": 10
         }
       },
       "documents": 14,
@@ -6674,12 +6684,12 @@
           "propertyCandidates": 0
         },
         "2009": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2010": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
