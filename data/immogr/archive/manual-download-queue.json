@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:09:45.576Z",
-  "totalManualReview": 219,
+  "generatedAt": "2026-12-04T21:09:55.732Z",
+  "totalManualReview": 220,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 126,
+  "manualActionRequiredCandidates": 127,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2822,6 +2822,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T20:33:21.435Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "untervaz",
+      "title": "Wayback snapshot candidate for Untervaz: /de/toolbar/suchen/welcome.php",
+      "url": "https://web.archive.org/web/20121122084644id_/http://www.untervaz.ch:80/de/toolbar/suchen/welcome.php?searchstyle=advanced&help=&all_words=&get=1&icms_doc=&icms_page=icms_page&newsarchiv=",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:09:55.732Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
