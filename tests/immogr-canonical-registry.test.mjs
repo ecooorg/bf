@@ -362,10 +362,50 @@ test('display model keeps rooms and a dedicated short description separate from 
  assert.equal(model.rooms,3.5);
  assert.equal(model.description,'Bright apartment near the centre');
 });
-test('compact 607-card HTML export keeps supplementary fields collapsed and links blue',async()=>{
- const html=await readFile(new URL('../data/immogr-properties-607-compact.html',import.meta.url),'utf8');
- assert.equal((html.match(/class="card"/g)||[]).length,607);
+test('compact canonical HTML export has 600 cards, a locality contents index and blue links',async()=>{
+ const html=await readFile(new URL('../data/immogr-properties-600-compact.html',import.meta.url),'utf8');
+ assert.equal((html.match(/<article class="card"/g)||[]).length,600);
+ assert.equal((html.match(/<section class="locality"/g)||[]).length,39);
+ assert.ok(html.includes('aria-label="Оглавление по населённым пунктам"'));
  assert.ok(html.includes('<summary>Дополнительно</summary>'));
  assert.ok(html.includes('a{color:#0000ee}'));
- assert.doesNotMatch(html,/immogr-properties-607-compact/);
+ assert.ok(html.includes('a:visited{color:#0000ee}'));
+});
+
+test('canonicalizer repairs audited address, OCR contact, browser-banner, duplicate-source and rental metadata defects',()=>{
+ const rows=canonicalizeResidentialProperties([
+  property('audit-address',{address:'CHF 915, 7012 Felsberg'}),
+  property('audit-phone',{contacts:[{type:'phone',value:'026-12-01)'},{type:'email',value:'valid@example.test'}]}),
+  property('audit-banner',{description:'Sie verwenden einen veralteten Browser. Please update.'}),
+  property('audit-source',{evidence:[{sourceId:'a',url:'https://example.test/catalogue',title:'Catalogue',quote:'first unit'},{sourceId:'b',url:'https://example.test/catalogue',title:'Catalogue',quote:'second unit'}]}),
+  property('audit-rental',{rentalEpisodes:[{period:'2026 — catalogue publication; exact rental dates unverified',format:'2026 — catalogue publication; exact rental dates unverified',evidenceIds:['a','a']},{period:'2026 — catalogue publication; exact rental dates unverified',format:'2026 — catalogue publication; exact rental dates unverified',evidenceIds:['b']}]})
+ ]);
+ const address=rows.find(x=>x.propertyId==='audit-address');
+ assert.equal(address.address,null);
+ assert.ok(address.reviewFlags.includes('address_field_contained_price_not_property_address'));
+ const phone=rows.find(x=>x.propertyId==='audit-phone');
+ assert.deepEqual(phone.contacts.map(x=>x.value),['valid@example.test']);
+ assert.equal(rows.find(x=>x.propertyId==='audit-banner').description,null);
+ const source=rows.find(x=>x.propertyId==='audit-source').evidence;
+ assert.equal(source.length,1);
+ assert.equal(source[0].evidenceOccurrences.length,2);
+ const rental=rows.find(x=>x.propertyId==='audit-rental').rentalEpisodes;
+ assert.equal(rental.length,1);
+ assert.deepEqual(rental[0].evidenceIds,['a','b']);
+ assert.equal(rental[0].period,undefined);
+});
+test('canonicalizer excludes hotel and non-residential collective-building listings',()=>{
+ const rows=canonicalizeResidentialProperties([
+  property('hotel',{localityId:'laax',displayName:'Peaks Place',address:'Via Uletsch 1, 7031 Laax',buildingContext:{class:'Hotelgebäude'}}),
+  property('collective',{localityId:'laax',displayName:'Curnera I/6',address:'Via Prada 15, 7032 Laax Murschetg',buildingContext:{class:'Andere Gebäude für die kollektive Unterkunft'}})
+ ]);
+ assert.equal(rows.length,0);
+});
+test('canonicalizer reclassifies institutional Mehrfamilienhaus records without losing the original type',()=>{
+ const rows=canonicalizeResidentialProperties([
+  property('multi',{unitType:'house',displayName:'Mehrfamilienhaus — Austrasse 1A/1B, 7000 Chur',localityId:'chur',address:'Austrasse 1A/1B, 7000 Chur',roles:[{name:'Pensionskasse Graubünden',role:'other_party_per_source'}]})
+ ]);
+ assert.equal(rows[0].unitType,'apartment');
+ assert.equal(rows[0].originalUnitType,'house');
+ assert.equal(rows[0].buildingTypeLabel,'Mehrfamilienhaus');
 });
