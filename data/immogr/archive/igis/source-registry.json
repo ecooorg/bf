@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-04T22:40:52.896Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f76a1c3db995dd9c",
+      "localityId": "igis",
+      "name": "Wayback snapshot candidate for Igis: /fakultatives-referendum-verpflichtungskredite-leichtathletikanlage-und-dorfplatz-igis/",
+      "canonicalUrl": "https://web.archive.org/web/20210423024339id_/https://www.landquart.ch/fakultatives-referendum-verpflichtungskredite-leichtathletikanlage-und-dorfplatz-igis/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T22:40:57.883Z",
+      "lastCheckedAt": "2026-12-04T22:40:57.883Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
