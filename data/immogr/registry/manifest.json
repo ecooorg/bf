@@ -1,89 +1,26 @@
 {
+  "totals": {
+    "propertyRecords": 525
+  },
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T18:42:11.703Z",
+  "generatedAt": "2026-12-04T22:04:17.889Z",
   "localities": 45,
   "stagedPropertyRecords": 248,
-  "legacyCardsRead": 28,
-  "legacyResidentialRecordsImported": 20,
-  "backupArchiveCardsRead": 401,
-  "backupResidentialCardsRecovered": 390,
-  "backupCardsExcludedFromResidentialRegistry": [
-    {
-      "sectionIndex": 11,
-      "title": "1 Zimmer — Wohnung Bahnhofstrasse 3, 7408 Cazis",
-      "localityId": "cazis",
-      "reason": "non_residential_or_not_an_independent_dwelling"
-    },
-    {
-      "sectionIndex": 18,
-      "title": "Liftzugang zum Studio",
-      "localityId": "cazis",
-      "reason": "non_residential_or_not_an_independent_dwelling"
-    },
-    {
-      "sectionIndex": 175,
-      "title": "Curnera I/6",
-      "localityId": "laax",
-      "reason": "non_residential_or_not_an_independent_dwelling"
-    },
-    {
-      "sectionIndex": 181,
-      "title": "Peaks Place",
-      "localityId": "laax",
-      "reason": "non_residential_or_not_an_independent_dwelling"
-    },
-    {
-      "sectionIndex": 249,
-      "title": "1 Zimmer — Möblierte Wohnung Hauptstrasse 4, 7074 Malix",
-      "localityId": "malix",
-      "reason": "non_residential_or_not_an_independent_dwelling"
-    },
-    {
-      "sectionIndex": 250,
-      "title": "1 Zimmer — Wohnung mieten Hauptstrasse 4, 7074 Malix",
-      "localityId": "malix",
-      "reason": "non_residential_or_not_an_independent_dwelling"
-    },
-    {
-      "sectionIndex": 251,
-      "title": "1 Zimmer · 23 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix",
-      "localityId": "malix",
-      "reason": "non_residential_or_not_an_independent_dwelling"
-    },
-    {
-      "sectionIndex": 252,
-      "title": "1 Zimmer · 23 m² — Wohnung mieten Hauptstrasse 4, 7074 Malix",
-      "localityId": "malix",
-      "reason": "non_residential_or_not_an_independent_dwelling"
-    },
-    {
-      "sectionIndex": 253,
-      "title": "1 Zimmer · 29 m² — Möblierte Wohnung Hauptstrasse 4, 7074 Malix",
-      "localityId": "malix",
-      "reason": "non_residential_or_not_an_independent_dwelling"
-    },
-    {
-      "sectionIndex": 332,
-      "title": "Erika",
-      "localityId": "tschiertschen",
-      "reason": "unit_type_unidentified_preserved_in_original_backup"
-    },
-    {
-      "sectionIndex": 334,
-      "title": "Hasslers Hüsli",
-      "localityId": "tschiertschen",
-      "reason": "unit_type_unidentified_preserved_in_original_backup"
-    }
-  ],
+  "legacyCardsRead": 0,
+  "legacyResidentialRecordsImported": 0,
+  "backupArchiveCardsRead": 0,
+  "backupResidentialCardsRecovered": 0,
+  "backupCardsExcludedFromResidentialRegistry": 0,
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
-  "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 525,
+  "backupArchiveSha256": null,
+  "backupArchiveUsage": "audit-only; never read during canonical registry rebuild or runtime rendering",
+  "canonicalResidentialUnits": 494,
   "excludedAggregateCatalogueRecords": 0,
   "excludedKnownNonResidentialBuildingRecords": 0,
-  "excludedNonResidentialOrUnidentifiedLegacyCards": 14,
-  "deduplication": "true property-specific listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
-  "canonicalPropertyFieldCount": 41,
+  "excludedKnownContaminatedOrOutOfScopeRecords": 0,
+  "excludedRecordsAuditCount": 251,
+  "canonicalPropertyFieldCount": 42,
   "canonicalPropertyFields": [
     "address",
     "aliases",
@@ -108,6 +45,7 @@
     "evidence",
     "extraction",
     "fieldEvidence",
+    "lastRenovationYear",
     "localityId",
     "mapReference",
     "officialGwr",
@@ -127,10 +65,6 @@
     "unitType",
     "updatedAt"
   ],
-  "canonicalPropertyShape": "Every JSONL record has the same top-level key set; missing optional arrays are empty arrays and missing scalar/object fields are null.",
-  "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced",
-  "excludedKnownContaminatedOrOutOfScopeRecords": 0,
-  "excludedRecordsAuditCount": 251,
   "sourceOfTruth": "data/immogr/registry/properties.jsonl",
   "derivedCardOutputs": [
     "data/immogr-properties-compact.html",
@@ -141,13 +75,6 @@
     "data/immogr-properties-607.html",
     "data/immogr/saved-cards.json"
   ],
-  "backupArchiveUsage": "audit-only; never read during canonical registry rebuild or runtime rendering",
-  "legacySourceUsage": "retired; legacy import counters are historical only; saved-cards.json is never read or written",
-  "excludedBuildingLevelCandidates": 63,
-  "excludedUnidentifiedRecords": 0,
-  "reviewStatusField": "reviewStatusRaw (single canonical key; no alternate misspelled key found)",
-  "totals": {
-    "propertyRecords": 525
-  },
-  "restoredUnidentifiedRecords": 164
+  "deduplication": "true property-specific listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
+  "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced"
 }\n
