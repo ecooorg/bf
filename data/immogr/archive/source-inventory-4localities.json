@@ -20912,11 +20912,16 @@
       "title": "Wayback snapshot candidate for Flims: /de/politik/abstimmungsresultate/vorlagenarchiv/welcome.php",
       "url": "https://web.archive.org/web/20191120193110id_/http://www.gemeindeflims.ch/de/politik/abstimmungsresultate/vorlagenarchiv/welcome.php?print=print&is_pdf=1",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.gemeindeflims.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:14:25.554Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-d9d364801dd1ac20",
@@ -20958,7 +20963,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-04T21:14:01.902Z",
+  "lastCollectionAt": "2026-12-04T21:14:25.554Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

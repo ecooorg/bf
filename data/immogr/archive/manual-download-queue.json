@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:14:01.902Z",
-  "totalManualReview": 223,
+  "generatedAt": "2026-12-04T21:14:25.554Z",
+  "totalManualReview": 224,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 130,
+  "manualActionRequiredCandidates": 131,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1184,6 +1184,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T21:14:01.902Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "flims",
+      "title": "Wayback snapshot candidate for Flims: /de/politik/abstimmungsresultate/vorlagenarchiv/welcome.php",
+      "url": "https://web.archive.org/web/20191120193110id_/http://www.gemeindeflims.ch/de/politik/abstimmungsresultate/vorlagenarchiv/welcome.php?print=print&is_pdf=1",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:14:25.554Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
