@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-03T08:05:18.583Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-8d7722b0347ddb8f",
+      "localityId": "cazis",
+      "name": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Bibliothek/",
+      "canonicalUrl": "https://web.archive.org/web/20210423163742id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Bibliothek/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T20:00:09.163Z",
+      "lastCheckedAt": "2026-12-04T20:00:09.163Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
