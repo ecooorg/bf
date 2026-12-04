@@ -313,8 +313,7 @@ export function renderPropertyCardsHtml(
     const mapUrl = model.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' +
       encodeURIComponent([model.address, model.locality].filter(Boolean).join(', ') || model.title));
     const contacts = model.contacts.length ? model.contacts.map(htmlContact).join(' · ') : 'Не указаны';
-    const titleIsAddress = Boolean(model.address && model.title.toLocaleLowerCase('de-CH').includes(model.address.toLocaleLowerCase('de-CH')));
-    const title = titleIsAddress ? '' : '<h3>' + htmlEscape(model.title) + '</h3>';
+    const title = '';
     const extraCharacteristics = [model.propertyType, ...model.characteristics].filter(Boolean);
     const characteristics = extraCharacteristics.length
       ? '<p><strong>Тип и характеристики:</strong> ' + htmlEscape(extraCharacteristics.join(' · ')) + '</p>' : '';
