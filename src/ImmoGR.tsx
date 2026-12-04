@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { PROPERTY_CARD_DISPLAY_LIMITS, compactDisplayText, toPropertyDisplayModel, type PropertyCardInput } from './immogr/property-display-model';
+import { PROPERTY_CARD_DISPLAY_LIMITS, compactDisplayText, compactPropertyCharacteristics, toPropertyDisplayModel, type PropertyCardInput } from './immogr/property-display-model';
 type ArchiveCard = PropertyCardInput & {
   supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt?: string; sourceFamily?: string; pageCount?: number; sha256?: string }>;
   id: string; localityId?: string; url: string; host: string; sourceId: string; excerpt: string;
@@ -74,8 +74,8 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  const backupFields=['backupCharacteristics','backupOtherParties','backupRentalHistory','buildingContext','contactPostalAddress','originalUnitType','priceTextRaw','registryStatus','reviewStatusRaw','updatedAt','recoverySources','officialGwr','fieldEvidence','extraction'].filter(key=>{const value=(card as any)[key];return value!=null&&value!==''&&!(Array.isArray(value)&&value.length===0)&&!(typeof value==='object'&&!Array.isArray(value)&&Object.keys(value).length===0)});
  return <article className="immogr-card" data-testid="immogr-property-card" style={{border:'1px solid #d9e0e7',borderRadius:10,background:'#fff',color:'#202124',padding:'12px 14px',minWidth:0,width:'100%',maxWidth:760,boxShadow:'0 1px 3px rgba(0,0,0,.04)',overflowWrap:'anywhere'}}>
   <p style={rowStyle}><strong>Адрес:</strong> {model.address||<Missing>Не указан</Missing>}</p>
-  <p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics].filter(Boolean).join(' · ')||<Missing>Не указаны</Missing>}</p>
-  <p style={rowStyle}><strong>Страница объекта:</strong> {model.propertyUrl?<a href={model.propertyUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>Открыть страницу объекта</a>:<Missing>Прямая ссылка не найдена</Missing>}</p>
+  <p style={rowStyle}><strong>Тип и характеристики:</strong> {compactPropertyCharacteristics(model)||<Missing>Не указаны</Missing>}</p>
+  <p style={rowStyle}><strong>Страница объекта:</strong> {model.propertyUrl?<a href={model.propertyUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{model.propertyUrlTitle||'Открыть страницу объекта'}</a>:<Missing>Прямая ссылка не найдена</Missing>}</p>
   <p style={rowStyle}><strong>Количество комнат:</strong> {model.rooms==null?<Missing>Не указано</Missing>:model.rooms}</p>
   <p style={rowStyle}><strong>Цена:</strong> {model.price||<Missing>Не указана</Missing>}</p>
   <p style={rowStyle}><strong>Google Maps:</strong> <a href={mapUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>Открыть карту</a></p>
