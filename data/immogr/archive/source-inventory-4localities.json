@@ -20398,6 +20398,84 @@
       "finalUrl": "https://archive.org/details/ninon-jan-kiepura-dr.-weissmann-odeon-kunstler-orchester",
       "captureReason": null,
       "capturedAt": "2026-12-04T20:16:19.199Z"
+    },
+    {
+      "recordId": "src-7b3560ba628da683",
+      "locality": "untervaz",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Untervaz: /de/portrait/geschichte/",
+      "url": "https://web.archive.org/web/20110501015847id_/http://www.untervaz.ch:80/de/portrait/geschichte/?print=print",
+      "period": "Wayback CDX capture 2011",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.untervaz.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-57c39a581956904c",
+      "locality": "untervaz",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Untervaz: /de/toolbar/suchen/welcome.php",
+      "url": "https://web.archive.org/web/20090530213641id_/http://www.untervaz.ch:80/de/toolbar/suchen/welcome.php?sl_q=&all_words=&any_word=&sl_l=2&sl_s=1&sl_ls=0&sl_ll=10&doc_restriction=&page_restriction=icms_page&newsarchiv=&searchstyle=&help=1&dz=1243503824",
+      "period": "Wayback CDX capture 2009",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.untervaz.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-53f84f58610cbca8",
+      "locality": "untervaz",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Untervaz: /de/toolbar/suchen/welcome.php",
+      "url": "https://web.archive.org/web/20121122084650id_/http://www.untervaz.ch:80/de/toolbar/suchen/welcome.php?sl_q=&all_words=&any_word=&sl_l=2&sl_s=1&sl_ls=0&sl_ll=10&doc_restriction=&page_restriction=icms_page&newsarchiv=&searchstyle=&help=1&dz=1353491995",
+      "period": "Wayback CDX capture 2012",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.untervaz.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-826c947fc5b224d5",
+      "locality": "cazis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Fuehrungen/",
+      "url": "https://web.archive.org/web/20200810083747id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Fuehrungen/",
+      "period": "Wayback CDX capture 2020",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.cazis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-5c21d7ffe0de06be",
+      "locality": "cazis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Geschichte/",
+      "url": "https://web.archive.org/web/20200810084950id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Geschichte/",
+      "period": "Wayback CDX capture 2020",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.cazis.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-6222de60c2497714",
+      "locality": "cazis",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Jahresprogramm/",
+      "url": "https://web.archive.org/web/20200810082657id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Jahresprogramm/",
+      "period": "Wayback CDX capture 2020",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.cazis.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -21221,11 +21299,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:59:56.801Z",
+      "lastProbedAt": "2026-12-04T20:33:01.939Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "no_candidates",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -21234,16 +21312,20 @@
       "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:59:56.801Z"
+      "lastWaybackProbedAt": "2026-12-04T20:33:01.939Z"
     },
     {
       "locality": "tschiertschen",
@@ -21297,88 +21379,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:59:56.801Z",
-      "leadsAdded": 28,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:59:56.801Z"
-    },
-    {
-      "locality": "zizers",
-      "canonicalName": "Zizers",
-      "sourceDomains": [
-        {
-          "domain": "www.zizers.ch",
-          "localitySpecific": true,
-          "verification": "official_canton_directory",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:59:56.801Z",
-      "leadsAdded": 23,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
-        "swiss_newspapers": "archive_home_http_403"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:59:56.801Z"
-    },
-    {
-      "locality": "cazis",
-      "canonicalName": "Cazis",
-      "sourceDomains": [
-        {
-          "domain": "www.cazis.ch",
-          "localitySpecific": true,
-          "verification": "official_canton_directory",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:59:56.801Z",
-      "leadsAdded": 35,
+      "lastProbedAt": "2026-12-04T20:33:01.939Z",
+      "leadsAdded": 31,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "leads_added",
@@ -21395,11 +21397,87 @@
         ]
       ],
       "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:59:56.801Z"
+      "lastWaybackProbedAt": "2026-12-04T20:33:01.939Z"
+    },
+    {
+      "locality": "zizers",
+      "canonicalName": "Zizers",
+      "sourceDomains": [
+        {
+          "domain": "www.zizers.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-04T20:33:01.939Z",
+      "leadsAdded": 23,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProviderStatuses": {
+        "wayback": "http_503",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_local_matches",
+        "swiss_newspapers": "archive_home_http_403"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "http_503"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-04T20:33:01.939Z"
+    },
+    {
+      "locality": "cazis",
+      "canonicalName": "Cazis",
+      "sourceDomains": [
+        {
+          "domain": "www.cazis.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-04T20:33:01.939Z",
+      "leadsAdded": 38,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProviderStatuses": {
+        "wayback": "leads_added",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "swiss_newspapers": "archive_home_http_403"
+      },
+      "lastStatus": "leads_added",
+      "lastErrorProviders": [
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-04T20:33:01.939Z"
     },
     {
       "locality": "domleschg",
@@ -21413,7 +21491,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T19:59:56.801Z",
+      "lastProbedAt": "2026-12-04T20:33:01.939Z",
       "leadsAdded": 29,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -21434,12 +21512,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T19:59:56.801Z"
+      "lastWaybackProbedAt": "2026-12-04T20:33:01.939Z"
     },
     {
       "locality": "flasch",
@@ -22226,8 +22304,8 @@
       "lastWaybackProbedAt": "2026-12-04T20:13:41.488Z"
     }
   ],
-  "discoveryCursorLocality": "trin-digg",
-  "lastDiscoveryAt": "2026-12-04T20:28:06.711Z",
+  "discoveryCursorLocality": "domleschg",
+  "lastDiscoveryAt": "2026-12-04T20:33:01.939Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
