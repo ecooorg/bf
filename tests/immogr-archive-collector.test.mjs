@@ -1018,7 +1018,8 @@ test('locality rental discovery seeds Switzerland Tourism and Flims official cat
  assert.match(collector,/fetchOfficialTourismCatalogueSeed/);
  assert.ok(collector.includes("locality.id==='says'?'Says, GR':locality.canonicalName"));
  assert.doesNotMatch(collector,/duckduckgo|public_property_search|fetchPublicPropertySearchBatch/i);
- assert.doesNotMatch(collector,/new URL\\('https:\\/\\/www\\.bing\\.com\\/search'\\)|fallbackQueryUrl/);
+ assert.ok(!collector.includes("new URL('https://www.bing.com/search'"));
+ assert.ok(!collector.includes('fallbackQueryUrl'));
  assert.match(collector,/PROPERTY_EXTRACTION_PARSER_VERSION = 25/);
 });
 
