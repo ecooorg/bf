@@ -19959,11 +19959,17 @@
       "title": "Wayback snapshot candidate for Jenins: /gemeindebetrieb/werke/wasserversorgung/geschichte.html/161",
       "url": "https://web.archive.org/web/20240122021242id_/https://www.jenins.ch/gemeindebetrieb/werke/wasserversorgung/geschichte.html/161",
       "period": "Wayback CDX capture 2024",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.jenins.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-717dde3a949559c9",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:41:47.891Z",
+      "finalUrl": "https://web.archive.org/web/20240122021242id_/https://www.jenins.ch/gemeindebetrieb/werke/wasserversorgung/geschichte.html/161",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:41:47.891Z"
     },
     {
       "recordId": "src-65efe7cb0e2112b6",
@@ -20005,7 +20011,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "jenins",
-  "lastCollectionAt": "2026-12-04T18:41:42.612Z",
+  "lastCollectionAt": "2026-12-04T18:41:47.891Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
