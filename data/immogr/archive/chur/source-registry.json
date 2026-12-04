@@ -2819,6 +2819,18 @@
       "lastCheckedAt": "2026-12-04T17:39:26.330Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-88bf85b7d20ac110",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Whale Belly > Live at \"Jazz Chur\" Chur",
+      "canonicalUrl": "https://archive.org/details/whale-belly-live-at-jazz-chur-chur",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T17:39:32.649Z",
+      "lastCheckedAt": "2026-12-04T17:39:32.649Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
