@@ -26,7 +26,13 @@ test('merges same residential unit and retains all distinct evidence and contact
  assert.equal(rows[0].aliases.includes('Loft TOP A301 mieten Stationsstrasse 12'),true);
 });
 
-test('aggregate catalogue rows with twelve or more unrelated aliases are excluded even without contact rows',()=>{\n const aggregate=property('aggregate-alias-only',{aliases:Array.from({length:12},(_,i)=>'Unrelated property '+i)});\n assert.equal(isAggregateCatalogueRecord(aggregate),true);\n assert.equal(canonicalizeResidentialProperties([aggregate]).length,0);\n});\n\ntest('shared brochure URLs are provenance, not proof of one dwelling identity',()=>{
+test('aggregate catalogue rows with twelve or more unrelated aliases are excluded even without contact rows',()=>{
+ const aggregate=property('aggregate-alias-only',{aliases:Array.from({length:12},(_,i)=>'Unrelated property '+i)});
+ assert.equal(isAggregateCatalogueRecord(aggregate),true);
+ assert.equal(canonicalizeResidentialProperties([aggregate]).length,0);
+});
+
+test('shared brochure URLs are provenance, not proof of one dwelling identity',()=>{
  const brochure='https://expydoc.com/doc/5573966/unterkunftsbroschüre';
  const rows=canonicalizeResidentialProperties([
   property('brochure-a',{address:null,displayName:'Aegerta',rooms:3,areaSqm:75,evidence:[{sourceId:'brochure',url:brochure,identityEligible:true,quote:'Aegerta'}]}),

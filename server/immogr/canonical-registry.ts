@@ -240,7 +240,8 @@ function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty
   const explicitBuildingArea = /Building area:\s*[\d'’.,]+\s*m²\s*\(not dwelling area\)/i.test(evidenceTextForArea);
   const equalsBuildingArea = Number.isFinite(dwellingArea) && Number.isFinite(buildingArea) && dwellingArea === buildingArea;
   const exceedsBuildingArea = Number.isFinite(dwellingArea) && Number.isFinite(buildingArea) && buildingArea > 0 && dwellingArea > buildingArea * 1.1 && explicitBuildingArea;
-  const annualRate = /CHF\s*[\d'’.,]+\s*m²\s*\/\s*(?:Jahr|year)/i.test(evidenceTextForArea);
+  const annualRateValues = [...evidenceTextForArea.matchAll(/CHF\s*([\d'’.,]+)\s*m²\s*\/\s*(?:Jahr|year)/gi)].map(match => Number(match[1].replace(/[’']/g, '').replace(/,/g, ''))).filter(Number.isFinite);
+  const annualRate = annualRateValues.some(value => value === dwellingArea);
   if (p.areaSqm != null && (areaCorrections.has(id) || (explicitBuildingArea && (equalsBuildingArea || exceedsBuildingArea)) || annualRate)) {
     p.areaSqmReported = p.areaSqm; p.areaSqm = null;
     flag(annualRate ? 'price_per_sqm_per_year_misread_as_dwelling_area' : 'dwelling_area_conflicts_with_building_area_or_listing_evidence');
@@ -760,11 +761,11 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
       } catch { /* malformed staging rows are excluded and remain in source archives for repair */ }
     }
   }
-  const legacy: any[] = []; // Legacy saved-cards.json was retired; the canonical registry is the sole card source.
+  const legacy: any[] = []; // Legacy card JSON has been retired; the canonical registry is the sole card source.
   const importedLegacy: CanonicalProperty[] = [];
   let backupMarkdown = ''; try { backupMarkdown = await readFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), 'utf8'); } catch {}
   const backupRecovery = propertyCardsArchiveMarkdownToResidentialProperties(backupMarkdown, localityNames);
-  const aggregateRows = [...existingCanonical, ...staged].filter(isAggregateCatalogueRecord);
+  const aggregateRows = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(isAggregateCatalogueRecord);
   const aggregateById = new Map<string, CanonicalProperty>();
   for (const row of aggregateRows) aggregateById.set(row.propertyId || row.displayName, row);
   const aggregateExcludedAt = new Date().toISOString();
@@ -785,7 +786,10 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   });
   const knownNonResidential = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(hasNonResidentialBuildingContext);
   const rejectedIds = new Set(['legacy-3bf89cc2633e2fcd92']);
-  const knownRejected = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(row => rejectedIds.has(String(row.propertyId || '')) || (row.localityId === 'grusch' && /7215 Fanas/i.test([row.displayName,row.address].join(' '))));
+  const isRejected = (row: CanonicalProperty) => rejectedIds.has(String(row.propertyId || '')) ||
+    (row.localityId === 'grusch' && /7215 Fanas/i.test([row.displayName,row.address].join(' '))) ||
+    (/Ferienwohnung Caluori/i.test(String(row.displayName || '')) && !row.address);
+  const knownRejected = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(isRejected);
   for (const row of knownRejected) excludedById.set(String(row.propertyId || row.displayName), { ...row, exclusion: { reason: row.localityId === 'grusch' ? 'Property belongs to Fanas, outside the configured Grüsch locality section; retained for audit.' : 'Addressless duplicate accommodation row with tourism-office-only contact evidence; not a separate identified dwelling.', excludedAt: aggregateExcludedAt, preservedFromCanonicalRegistry: true } });
   for (const row of knownNonResidential) excludedById.set(String(row.propertyId || row.displayName), {
     ...row,
@@ -795,10 +799,10 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
       preservedFromCanonicalRegistry: true
     }
   });
-  const isRejected = (row: CanonicalProperty) => rejectedIds.has(String(row.propertyId || '')) || (row.localityId === 'grusch' && /7215 Fanas/i.test([row.displayName,row.address].join(' ')));
   const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isRejected(row));
   const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isRejected(row));
-  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged, ...importedLegacy, ...backupRecovery.properties.filter(row => !hasNonResidentialBuildingContext(row) && !isRejected(row))]);
+  const eligibleBackup = backupRecovery.properties.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isRejected(row));
+  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged, ...importedLegacy, ...eligibleBackup]);
   // Do not infer owner/landlord from phrases such as "ownership unverified".
   // Use a named role from the card where available; otherwise keep the contact unclassified.
   for (const property of properties) {
