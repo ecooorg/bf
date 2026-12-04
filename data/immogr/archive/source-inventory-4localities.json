@@ -21579,11 +21579,17 @@
       "title": "Wayback snapshot candidate for Igis: /erneuerung-feldwege-igis-landquart/",
       "url": "https://web.archive.org/web/20260123043752id_/https://www.landquart.ch/erneuerung-feldwege-igis-landquart/",
       "period": "Wayback CDX capture 2026",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-73f2669c4eafd4f7",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T22:40:52.896Z",
+      "finalUrl": "https://web.archive.org/web/20260123043752id_/https://www.landquart.ch/erneuerung-feldwege-igis-landquart/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T22:40:52.896Z"
     },
     {
       "recordId": "src-f76a1c3db995dd9c",
@@ -21676,8 +21682,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T22:31:41.119Z",
+  "collectionCursorLocality": "igis",
+  "lastCollectionAt": "2026-12-04T22:40:52.896Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

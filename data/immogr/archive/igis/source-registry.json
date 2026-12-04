@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-04T22:02:44.681Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-73f2669c4eafd4f7",
+      "localityId": "igis",
+      "name": "Wayback snapshot candidate for Igis: /erneuerung-feldwege-igis-landquart/",
+      "canonicalUrl": "https://web.archive.org/web/20260123043752id_/https://www.landquart.ch/erneuerung-feldwege-igis-landquart/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T22:40:52.896Z",
+      "lastCheckedAt": "2026-12-04T22:40:52.896Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
