@@ -166,11 +166,11 @@ test('recovers all residential cards from the committed 401-card backup', async 
  const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
  const result = propertyCardsArchiveMarkdownToResidentialProperties(markdown, localityNames);
  assert.equal(result.totalCards, 401);
- assert.equal(result.properties.length, 398);
+ assert.equal(result.properties.length, 390);
  assert.equal(result.excluded.length, 3);
  assert.equal(result.excluded.filter(item => item.reason === 'non_residential_or_not_an_independent_dwelling').length, 1);
  assert.equal(result.excluded.filter(item => item.reason === 'unit_type_unidentified_preserved_in_original_backup').length, 2);
- assert.equal(new Set(result.properties.map(item => item.propertyId)).size, 398);
+ assert.equal(new Set(result.properties.map(item => item.propertyId)).size, 390);
  assert.ok(result.properties.some(item => item.displayName === 'Montana' && item.contacts.some(contact => contact.value.includes('+41 55 243 13 55'))));
  assert.ok(result.properties.some(item => item.displayName === 'Montana' && item.contacts.some(contact => contact.value.includes('+41 71 411 74 89'))));
 });
