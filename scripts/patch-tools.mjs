@@ -72,7 +72,7 @@ export const allowlistFromToml = (toml) => {
 const MANIFEST = /^(?:manifest|patch[-_]?manifest|file[-_]?list|files[-_]?list|changed[-_]?files|list[-_]?of[-_]?files)(?:\.(?:json|txt|md|ya?ml|csv|lst))?$/i;
 
 /** Violations of the delivery rules (AGENTS 4-5, TZ 16.3.2 item 3). Empty list = the archive may be handed over. */
-export function preflight({ files, deleted = [], allowlist = [] }) {
+export function preflight({ files, deleted = [], allowlist = [], validateLanguage = true }) {
   const v = [];
   for (const [rel, buf] of files) {
     const seg = rel.split('/');
@@ -84,7 +84,7 @@ export function preflight({ files, deleted = [], allowlist = [] }) {
     }
     // Non-English letters belong only in the repository-level data/ tree.
     // Unicode punctuation (for example em dashes) remains valid in English prose.
-    if (!rel.startsWith('data/') && !buf.includes(0)) {
+    if (validateLanguage && !rel.startsWith('data/') && !buf.includes(0)) {
       const text = buf.toString('utf8');
       if ([...text].some((ch) => ch.codePointAt(0) > 127 && /\p{L}/u.test(ch))) {
         v.push(`${rel}: non-English letters are allowed only under data/`);
