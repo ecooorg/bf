@@ -17214,10 +17214,15 @@
       "title": "Geschirrspüler",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_geschirrspueler=true&noidx=1",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Chur | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/chur/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/chur/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T13:58:56.060Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-d8c3dfb21b72bd7d",
@@ -18195,7 +18200,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T13:58:32.007Z",
+  "lastCollectionAt": "2026-12-04T13:58:56.060Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
