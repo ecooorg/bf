@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-03T07:41:00.039Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-a373890d543dd758",
+      "localityId": "domat-ems",
+      "name": "Ferienwohnungen in Domat/Ems | Schweiz Tourismus",
+      "canonicalUrl": "https://chalet.myswitzerland.com/ferienwohnung/domat-ems/",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-04T14:02:37.565Z",
+      "lastCheckedAt": "2026-12-04T14:02:37.565Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
