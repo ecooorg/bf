@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T18:20:00.000Z",
+  "generatedAt": "2026-12-04T18:42:11.703Z",
   "localities": 45,
-  "stagedPropertyRecords": 299,
+  "stagedPropertyRecords": 248,
   "legacyCardsRead": 28,
   "legacyResidentialRecordsImported": 20,
   "backupArchiveCardsRead": 401,
@@ -79,7 +79,7 @@
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
   "canonicalResidentialUnits": 525,
-  "excludedAggregateCatalogueRecords": 4,
+  "excludedAggregateCatalogueRecords": 0,
   "excludedKnownNonResidentialBuildingRecords": 0,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 14,
   "deduplication": "true property-specific listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
@@ -150,4 +150,4 @@
     "propertyRecords": 525
   },
   "restoredUnidentifiedRecords": 164
-}
+}\n
