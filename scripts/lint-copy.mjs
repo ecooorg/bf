@@ -31,7 +31,8 @@ const LANGUAGE_ALLOWLIST = new Set([
   'scripts/baseline-eval.mjs',
   'docs/EXPERIMENTS.md',
   // ImmoGR Russian-language API messages, locality label and user-facing review labels.
-  'server/immogr/index.ts', 'server/immogr/locality-archive.ts', 'src/immogr/property-display-model.ts',
+  'server/immogr/index.ts', 'server/immogr/locality-archive.ts', 'server/immogr/canonical-registry.ts',
+  'src/ImmoGR.tsx', 'src/immogr/property-display-model.ts',
   // Historical benchmark labels intentionally preserve source-language names and descriptions.
   'config/immogr/tschiertschen-benchmark-targets.json',
 ]);
@@ -91,6 +92,8 @@ export function visibleTexts(src) {
     const pre = src.slice(Math.max(0, m.index - 14), m.index);
     if (NON_TEXT_ATTR.test(pre)) continue;
     const s = m[1] ?? m[2];
+    // Ignore fragments of HTML string-concatenation expressions; they are code, not visible copy.
+    if (s && /(?:htmlLink|htmlEscape)\s*\(/.test(s)) continue;
     if (s && s.includes(' ') && /[A-Za-z]{3}/.test(s)) out.push(s);
   }
   return out;
