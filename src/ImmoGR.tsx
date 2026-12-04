@@ -72,7 +72,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  };
  const mapUrl=model.mapUrl||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([model.address,model.locality].filter(Boolean).join(', ')||model.title));
  const sources=model.sources;
- const backupFields=['backupCharacteristics','backupOtherParties','backupRentalHistory','recoverySources','officialGwr','fieldEvidence','extraction'].filter(key=>(card as any)[key]!=null);
+ const backupFields=['backupCharacteristics','backupOtherParties','backupRentalHistory','buildingContext','contactPostalAddress','originalUnitType','priceTextRaw','registryStatus','reviewStatusRaw','updatedAt','recoverySources','officialGwr','fieldEvidence','extraction'].filter(key=>Boolean((card as any)[key]));
  const titleIsAddress=Boolean(model.address&&model.title.toLocaleLowerCase('de-CH').includes(model.address.toLocaleLowerCase('de-CH')));
  return <article data-testid="immogr-property-card" style={{border:'1px solid #d6dce3',borderRadius:8,background:'#fff',color:'#202124',padding:'13px 15px',minWidth:0,width:'100%',maxWidth:760,boxShadow:'0 1px 3px rgba(0,0,0,.08)',overflowWrap:'anywhere'}}>
   {!titleIsAddress&&<h3 style={{fontSize:17,fontWeight:700,margin:'0 0 8px',lineHeight:1.3,overflowWrap:'anywhere'}}>{model.title}</h3>}
@@ -95,9 +95,9 @@ function PropertyCard({card}:{card:ArchiveCard}) {
     <p style={rowStyle}><strong>Последняя проверка:</strong> {model.lastChecked||'Не указана'}</p>
     <p style={rowStyle}><strong>Источники:</strong> {sources.length?sources.map((source,index)=><span key={source.url}>{index?'; ':''}<a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(source.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></span>):'Не указаны'}</p>
     {card.supportingDocuments?.length ? <p style={rowStyle}><strong>Дополнительные документы:</strong> {card.supportingDocuments.map((doc,index)=><span key={doc.id}>{index?'; ':''}<a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(doc.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></span>)}</p> : null}
-    {card.aliases?.length>0&&<p style={rowStyle}><strong>Другие названия объекта:</strong> {card.aliases.join('; ')}</p>}
-    {card.contacts.length>0&&<p style={rowStyle}><strong>Роли и происхождение контактов:</strong> {card.contacts.map(item=>[item.type,item.value,item.role,item.directness].filter(Boolean).join(' — ')).join('; ')}</p>}
-    {card.reviewFlags?.length>0&&<p style={rowStyle}><strong>Флаги проверки:</strong> {card.reviewFlags.join('; ')}</p>}
+    {Boolean(card.aliases?.length)&&<p style={rowStyle}><strong>Другие названия объекта:</strong> {card.aliases.join('; ')}</p>}
+    {card.contacts.length>0&&<div style={rowStyle}><strong>Роли и происхождение контактов:</strong> {card.contacts.map((item,index)=><p key={item.type+item.value+index}>{[item.type,item.value,item.role,item.directness].filter(Boolean).join(' — ')} {[...(item.sources||[]),...(item.source?[item.source]:[])].map((source,sourceIndex)=>source.url?<a key={source.url+sourceIndex} href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}> · {source.title||'Источник'}</a>:null)}</p>)}</div>}
+    {Boolean(card.reviewFlags?.length)&&<p style={rowStyle}><strong>Флаги проверки:</strong> {card.reviewFlags.join('; ')}</p>}
     {card.evidence.length>0&&<div style={rowStyle}><strong>Фрагменты доказательств:</strong> {card.evidence.map((item,index)=><p key={item.url+String(item.page)+index}>{item.url?<a href={item.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{item.title||item.entry||'Источник'}</a>:item.title||'Источник'}{item.page!=null?' · стр. '+item.page:''}{item.quote?<span> — {item.quote}</span>:null}</p>)}</div>}
     {backupFields.map(key=><p key={key} style={rowStyle}><strong>{key}:</strong> {JSON.stringify((card as any)[key])}</p>)}
    </div>
