@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-04T16:51:43.199Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-908964eb9bd9c934",
+      "localityId": "igis",
+      "name": "Wayback snapshot candidate for Igis: /22-april-katholische-kirchgemeinde-igis-landquart-herrschaft/",
+      "canonicalUrl": "https://web.archive.org/web/20220401052847id_/https://www.landquart.ch/22-april-katholische-kirchgemeinde-igis-landquart-herrschaft/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T16:51:47.955Z",
+      "lastCheckedAt": "2026-12-04T16:51:47.955Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
