@@ -79,7 +79,7 @@ export function compactDisplayText(value: unknown, maxLength: number): string {
 const clean = (value: unknown): string | null => {
   if (typeof value !== 'string') return null;
   const result = value.replace(/\s+/gu, ' ').trim();
-  return result && !/^(none recorded|unknown|n\/?a|null|undefined)$/i.test(result) ? result : null;
+  return result && !/^(none recorded|not recorded|unknown|n\/?a|null|undefined)$/i.test(result) ? result : null;
 };
 const roleLabel = (role: string): string => role.trim().toLowerCase().replace(/[_-]+/g, ' ');
 const ownerRole = (role: string): boolean => /^(owner|property owner|landlord|lessor)$/.test(roleLabel(role));
