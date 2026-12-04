@@ -2903,6 +2903,18 @@
       "lastCheckedAt": "2026-12-04T19:04:11.557Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0868463bffb47014",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Glacier Express St. Moritz ▪️ Davos – Zermatt Bordmagazin ▪️ Onboard Magazine, 2023",
+      "canonicalUrl": "https://archive.org/details/glacier-express-st.-moritz-davos-zermatt-bordmagazin-onboard-magazine-2023",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T19:35:25.458Z",
+      "lastCheckedAt": "2026-12-04T19:35:25.458Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
