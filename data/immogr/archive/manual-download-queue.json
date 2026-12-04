@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:16:37.207Z",
-  "totalManualReview": 193,
+  "generatedAt": "2026-12-04T18:16:51.875Z",
+  "totalManualReview": 194,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 100,
+  "manualActionRequiredCandidates": 101,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1782,6 +1782,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T17:10:12.785Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "scharans",
+      "title": "Amtliche Publikationen",
+      "url": "https://web.archive.org/web/20190724074642id_/http://www.scharans.ch/aktuelles/aktuelles/amtliche-publikationen.php",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T18:16:51.875Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
