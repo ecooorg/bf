@@ -13,8 +13,8 @@
   "enforcementStatus": "CI_gate_and_collector_enforced",
   "measurement": {
     "measured": true,
-    "bytes": 211524147,
-    "measuredAt": "2026-12-04T14:37:46.857Z"
+    "bytes": 211523534,
+    "measuredAt": "2026-12-04T14:38:00.255Z"
   },
   "rules": [
     "Deduplicate using computed SHA-256 hashes.",
