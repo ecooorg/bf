@@ -17650,11 +17650,17 @@
       "title": "Wayback snapshot candidate for Sils im Domleschg: /de/bildung/bildungferien/",
       "url": "https://web.archive.org/web/20160813162736id_/http://www.sils-id.ch/de/bildung/bildungferien/",
       "period": "Wayback CDX capture 2016",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.sils-id.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-083c002654227112",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T13:53:16.238Z",
+      "finalUrl": "https://web.archive.org/web/20170424235102id_/http://www.sils-id.ch/de/bildung/bildungferien/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T13:53:16.238Z"
     },
     {
       "recordId": "src-da255703f031a42e",
@@ -17735,7 +17741,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-04T13:53:11.597Z",
+  "lastCollectionAt": "2026-12-04T13:53:16.238Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

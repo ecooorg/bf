@@ -179,6 +179,18 @@
       "lastCheckedAt": "2026-12-04T13:53:11.597Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-083c002654227112",
+      "localityId": "sils-im-domleschg",
+      "name": "Wayback snapshot candidate for Sils im Domleschg: /de/bildung/bildungferien/",
+      "canonicalUrl": "https://web.archive.org/web/20160813162736id_/http://www.sils-id.ch/de/bildung/bildungferien/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T13:53:16.238Z",
+      "lastCheckedAt": "2026-12-04T13:53:16.238Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

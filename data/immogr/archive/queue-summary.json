@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:53:11.597Z",
+  "generatedAt": "2026-12-04T13:53:16.238Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6615,8 +6615,8 @@
     "sils-im-domleschg": {
       "queue": {
         "total": 18,
-        "pending": 2,
-        "captured": 15,
+        "pending": 1,
+        "captured": 16,
         "metadata_only": 1,
         "manual_review": 0,
         "error": 0,
@@ -6660,8 +6660,8 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 2,
-          "captured": 1,
+          "pending": 1,
+          "captured": 2,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6669,7 +6669,7 @@
           "total": 3
         }
       },
-      "documents": 15,
+      "documents": 16,
       "manualDocuments": 0,
       "propertyCandidates": 1,
       "yearCoverage": {
