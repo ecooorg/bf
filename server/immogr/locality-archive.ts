@@ -29,7 +29,7 @@ export type ArchiveDocument = {
 };
 export type ArchiveSearchCard = {
  id: string; title: string; url: string; host: string; locality: string; address: string | null; unitType: ArchiveProperty['unitType']; priceText: string | null; priceAmount: number | null;
- currency: string | null; pricePeriod: string | null; rooms: number | null; areaSqm: number | null; mapReference: string | null; bedsText: string | null; excerpt: string; description?: string | null; sourceId: string;
+ currency: string | null; pricePeriod: string | null; rooms: number | null; areaSqm: number | null; areaSqmReported?: number | null; buildingTypeLabel?: string | null; mapReference: string | null; bedsText: string | null; excerpt: string; description?: string | null; sourceId: string;
  status?: string;
  httpStatus: number; fetchedAt: string; evidence: ArchiveEvidence[];
  rentalEpisodes: NonNullable<ArchiveProperty['rentalEpisodes']>; roles: NonNullable<ArchiveProperty['roles']>;
@@ -197,7 +197,7 @@ export function buildAllLocalityArchiveCards(
     host:(()=>{try{return new URL(first?.url||'').hostname;}catch{return '';}})(),
     locality:localityArchive.localityName,address:property.address||null,unitType:property.unitType||'unknown',
     priceText:property.priceText || (property.askingRentCHF != null ? String(property.askingRentCHF) + ' CHF' + (property.askingRentPeriod ? ' / ' + property.askingRentPeriod : '') : null),priceAmount:property.askingRentCHF??null,currency:property.askingRentCHF!=null?'CHF':null,pricePeriod:property.askingRentPeriod||null,rooms:property.rooms??null,
-    areaSqm:property.areaSqm??null,mapReference:property.mapReference||null,
+    areaSqm:property.areaSqm??null,areaSqmReported:property.areaSqmReported??null,buildingTypeLabel:property.buildingTypeLabel||null,mapReference:property.mapReference||null,
     bedsText:(property as ArchiveProperty&{bedsText?:string|null}).bedsText||null,
     excerpt:property.description||first?.quote||'',description:property.description||null,
     sourceId:first?.sourceId||'',httpStatus:0,fetchedAt:first?.retrievedAt||property.updatedAt||'',
@@ -262,7 +262,7 @@ export async function searchLocalityArchive(localityId: string, query = '', limi
     pageCount: document.pageCount, sha256: document.sha256 }));
   cards.push({ id: property.propertyId, title: property.displayName, url: first?.url || '',
    host: (() => { try { return new URL(first?.url || '').hostname; } catch { return ''; } })(),
-   locality: locality.name, address: property.address || null, unitType: property.unitType || 'unknown', priceText: property.priceText || (property.askingRentCHF != null ? String(property.askingRentCHF) + ' CHF' + (property.askingRentPeriod ? ' / ' + property.askingRentPeriod : '') : null), priceAmount: property.askingRentCHF ?? null, currency: property.askingRentCHF != null ? 'CHF' : null, pricePeriod: property.askingRentPeriod || null, rooms: property.rooms ?? null, areaSqm: property.areaSqm ?? null, mapReference: property.mapReference || null, bedsText: (property as ArchiveProperty & { bedsText?: string | null }).bedsText || null,
+   locality: locality.name, address: property.address || null, unitType: property.unitType || 'unknown', priceText: property.priceText || (property.askingRentCHF != null ? String(property.askingRentCHF) + ' CHF' + (property.askingRentPeriod ? ' / ' + property.askingRentPeriod : '') : null), priceAmount: property.askingRentCHF ?? null, currency: property.askingRentCHF != null ? 'CHF' : null, pricePeriod: property.askingRentPeriod || null, rooms: property.rooms ?? null, areaSqm: property.areaSqm ?? null, areaSqmReported: property.areaSqmReported ?? null, buildingTypeLabel: property.buildingTypeLabel || null, mapReference: property.mapReference || null, bedsText: (property as ArchiveProperty & { bedsText?: string | null }).bedsText || null,
    excerpt: property.description || first?.quote || '', description: property.description || null,
    sourceId: first?.sourceId || '', httpStatus: 0, fetchedAt: first?.retrievedAt || property.updatedAt || '',
    evidence, rentalEpisodes: property.rentalEpisodes || [], roles: property.roles || [], contacts: property.contacts || [],
