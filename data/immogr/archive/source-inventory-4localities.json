@@ -18340,6 +18340,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/maladers/"
+    },
+    {
+      "recordId": "src-dfddbef0e3f45945",
+      "locality": "untervaz",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Untervaz: /de/portrait/geschichte/",
+      "url": "https://web.archive.org/web/20110206000726id_/http://www.untervaz.ch:80/de/portrait/geschichte/",
+      "period": "Wayback CDX capture 2011",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.untervaz.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-a35186d0914f7ec5",
+      "locality": "untervaz",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Untervaz: /de/portrait/geschichte/welcome.php",
+      "url": "https://web.archive.org/web/20110430044037id_/http://www.untervaz.ch:80/de/portrait/geschichte/welcome.php?",
+      "period": "Wayback CDX capture 2011",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.untervaz.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-7d3fd4b68e42c21c",
+      "locality": "untervaz",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Untervaz: /de/portrait/geschichte/welcome.php",
+      "url": "https://web.archive.org/web/20110501015825id_/http://www.untervaz.ch:80/de/portrait/geschichte/welcome.php?&print=print",
+      "period": "Wayback CDX capture 2011",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.untervaz.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -19159,7 +19198,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T13:32:16.693Z",
+      "lastProbedAt": "2026-12-04T14:16:15.691Z",
       "leadsAdded": 19,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -19180,12 +19219,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T13:32:16.693Z"
+      "lastWaybackProbedAt": "2026-12-04T14:16:15.691Z"
     },
     {
       "locality": "tschiertschen",
@@ -19235,33 +19274,29 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T13:32:16.693Z",
-      "leadsAdded": 22,
+      "lastProbedAt": "2026-12-04T14:16:15.691Z",
+      "leadsAdded": 25,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T13:32:16.693Z"
+      "lastWaybackProbedAt": "2026-12-04T14:16:15.691Z"
     },
     {
       "locality": "zizers",
@@ -19275,11 +19310,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T13:32:16.693Z",
+      "lastProbedAt": "2026-12-04T14:16:15.691Z",
       "leadsAdded": 23,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "no_candidates",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -19288,20 +19323,16 @@
       "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T13:32:16.693Z"
+      "lastWaybackProbedAt": "2026-12-04T14:16:15.691Z"
     },
     {
       "locality": "cazis",
@@ -19315,54 +19346,14 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T13:32:16.693Z",
+      "lastProbedAt": "2026-12-04T14:16:15.691Z",
       "leadsAdded": 32,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastProviderStatuses": {
-        "wayback": "error:fetch failed",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "wayback",
-          "error:fetch failed"
-        ],
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T13:32:16.693Z"
-    },
-    {
-      "locality": "domleschg",
-      "canonicalName": "Domleschg",
-      "sourceDomains": [
-        {
-          "domain": "www.domleschg.ch",
-          "localitySpecific": true,
-          "verification": "official_canton_directory",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T13:32:16.693Z",
-      "leadsAdded": 28,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
+        "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastStatus": "provider_error",
@@ -19377,11 +19368,51 @@
         ]
       ],
       "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
+      "swissCollectionsNextPage": 3,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T13:32:16.693Z"
+      "lastWaybackProbedAt": "2026-12-04T14:16:15.691Z"
+    },
+    {
+      "locality": "domleschg",
+      "canonicalName": "Domleschg",
+      "sourceDomains": [
+        {
+          "domain": "www.domleschg.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-04T14:16:15.691Z",
+      "leadsAdded": 28,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProviderStatuses": {
+        "wayback": "error:fetch failed",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_local_matches",
+        "swiss_newspapers": "archive_home_http_403"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:fetch failed"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-04T14:16:15.691Z"
     },
     {
       "locality": "flasch",
@@ -20208,8 +20239,8 @@
       "lastWaybackProbedAt": "2026-12-04T13:52:07.664Z"
     }
   ],
-  "discoveryCursorLocality": "trin-digg",
-  "lastDiscoveryAt": "2026-12-04T14:12:02.147Z",
+  "discoveryCursorLocality": "domleschg",
+  "lastDiscoveryAt": "2026-12-04T14:16:15.691Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
