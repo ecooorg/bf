@@ -17113,19 +17113,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-f9c8ff6fedd58140",
-      "sourceId": "src-f9c8ff6fedd58140",
-      "locality": "sils-im-domleschg",
-      "family": "rental_portals",
-      "title": "Grindelwald",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/grindelwald",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Sils im Domleschg | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/sils-im-domleschg/"
-    },
-    {
       "recordId": "src-ca4cb6eea1b4814a",
       "sourceId": "src-ca4cb6eea1b4814a",
       "locality": "sils-im-domleschg",
@@ -17872,7 +17859,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "sils-im-domleschg",
-  "lastCollectionAt": "2026-12-04T13:52:14.402Z",
+  "lastCollectionAt": "2026-12-04T13:52:18.688Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
