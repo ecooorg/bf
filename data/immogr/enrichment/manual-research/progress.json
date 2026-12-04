@@ -289,11 +289,11 @@
       "address": "Reichsgasse 27, Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Existing exact Homegate listing and recapital Management AG/Selmani Muhamed contact evidence reviewed. Homegate detail page could not be reopened in this pass; exact new public data not established, existing price/contact retained.",
+      "outcome": "Exact ImmoScout24 detail and immomax mirror verified: Reichsgasse 27, 1 room, CHF 1,130 gross (1,000 net + 130 ancillary), ground floor, building year 1953, available 01.02.2027; recapital Management AG / Selmani Muhamed, +41 44 396 20 10.",
       "sourcesChecked": [
-        "Homegate exact listing reference (page access limited)",
-        "Chur portal exact-address searches",
-        "existing recapital listing evidence"
+        "ImmoScout24 exact detail page 4003601401",
+        "immomax mirror of the same Homegate/ImmoScout24 listing",
+        "existing recapital contact evidence"
       ]
     },
     {
@@ -315,11 +315,11 @@
       "address": "Welschdörfli 9, Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address and attribute searches across Chur rental listings did not establish a property-specific listing or public contact. Existing candidate and unverified rent retained.",
+      "outcome": "Exact ImmoScout24 listing verified: Welschdörfli 9, 2 rooms/41 m², 4th-floor attic apartment, CHF 1,500 gross (1,350 + 150), available 01.09.2026; advertiser Auwiesen Immobilien AG and named contact Nadja Schellenberg, no public phone/email.",
       "sourcesChecked": [
+        "ImmoScout24 exact listing 4003348600",
         "Comparis Chur listing index",
-        "German/English exact-address searches",
-        "portal result cross-checks"
+        "German/English exact-address searches"
       ]
     },
     {
