@@ -2795,6 +2795,18 @@
       "lastCheckedAt": "2026-12-04T17:18:40.349Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0183165d8140577a",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Switzerland train derails in a serious accident - BBC News",
+      "canonicalUrl": "https://archive.org/details/youtube-MBz4enGc71A",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T17:39:19.876Z",
+      "lastCheckedAt": "2026-12-04T17:39:19.876Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
