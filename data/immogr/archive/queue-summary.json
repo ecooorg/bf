@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:37:40.960Z",
+  "generatedAt": "2026-12-04T15:37:46.273Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1776,9 +1776,9 @@
     },
     "haldenstein": {
       "queue": {
-        "total": 8,
-        "pending": 1,
-        "captured": 5,
+        "total": 20,
+        "pending": 12,
+        "captured": 6,
         "metadata_only": 1,
         "manual_review": 1,
         "error": 0,
@@ -1804,13 +1804,13 @@
           "total": 5
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 1,
+          "pending": 12,
+          "captured": 2,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 2
+          "total": 14
         }
       },
       "documents": 6,
