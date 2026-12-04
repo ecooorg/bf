@@ -18450,19 +18450,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/haldenstein/"
     },
     {
-      "recordId": "src-52ed0400fc9ae34e",
-      "sourceId": "src-52ed0400fc9ae34e",
-      "locality": "haldenstein",
-      "family": "rental_portals",
-      "title": "Celerina",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/celerina",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Haldenstein | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/haldenstein/"
-    },
-    {
       "recordId": "src-8a8bf109d0809efb",
       "sourceId": "src-8a8bf109d0809efb",
       "locality": "haldenstein",
@@ -18502,7 +18489,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "haldenstein",
-  "lastCollectionAt": "2026-12-04T15:39:22.910Z",
+  "lastCollectionAt": "2026-12-04T15:39:28.797Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
