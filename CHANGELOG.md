@@ -1,3 +1,17 @@
+## 2026-12-04 — P133.14b — repair CI copy lint and enrich ImmoGR cards 131–180
+
+### Change record
+
+Repair the copy-lint false positive and its intentional multilingual runtime boundary without disabling checks. Translate affected technical-document labels to English, keep the compact-render workflow source ASCII-safe, and research the next 50 canonical property cards.
+
+### Technical record
+
+- **CI:** Ignore HTML string-concatenation fragments in visible-copy extraction; explicitly allow the bilingual ImmoGR UI and canonical registry runtime strings. Corrected the language-policy violations in AGENTS.md and maintained ImmoGR technical docs.
+- **DATA:** Researched canonical positions 131–180. Added source-backed listing details and public booking/agency context only where exact property pages corroborated the unit; unresolved/ambiguous candidates remain unchanged and are documented in the progress ledger.
+- **RENDER:** Regenerate `data/immogr-properties-compact.html` from the canonical JSONL after registry enrichment; verify one compact card per canonical record.
+- **VERSION:** Patch metadata advanced to 133.14b in package.json and package-lock.json.
+- **VERIFY:** CI rerun and compact-render result are recorded after the workflow completes.
+
 ## 2026-12-04 — P133.14a — ImmoGR next-50 manual enrichment and compact-view synchronization
 
 ### Change record
