@@ -1,3 +1,16 @@
+## 2026-12-04 — ImmoGR public listing enrichment — Tschiertschen/Praden
+
+### Change record
+
+Added newly checked public accommodation features to five existing property cards in the canonical registry. No property cards were removed, merged or created.
+
+### Technical record
+
+- **DATA:** Added listing-backed amenities/classification for Casa Irina (WiFi, parking), Jucker (WiFi), Bazar (WiFi), The Alpina Mountain Resort (Komfort-Wohnung classification, Swisstainable Level I, WiFi, pets allowed, parking), and Liliane's Walserhaus (WiFi, parking).
+- **SOURCE:** Current Chur Tourismus accommodation directory, checked 2026-12-04; each addition carries a source quote and provenance in the corresponding card.
+- **SCOPE:** This is a bounded partial enrichment, not completion of the 525-card research obligation. No new contacts or ownership claims were inferred.
+- **VERIFICATION:** Canonical registry row count remains 525; remaining cards require individual research.
+
 ## 2026-12-04 — P133.14 — compact and alphabetise all ImmoGR property cards
 
 ### Change record
