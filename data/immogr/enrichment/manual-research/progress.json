@@ -3,8 +3,8 @@
   "campaign": "immogr-manual-external-enrichment",
   "inventory": "data/immogr/registry/properties.jsonl",
   "selectionOrder": "canonical JSONL order",
-  "lastConsecutiveCompletedPosition": 30,
-  "nextPosition": 31,
+  "lastConsecutiveCompletedPosition": 80,
+  "nextPosition": 81,
   "completed": [
     {
       "position": 1,
@@ -334,7 +334,633 @@
         "Allbiz public business directory",
         "Comparis Chur listing index"
       ]
+    },
+    {
+      "position": 31,
+      "propertyId": "supplied-20261203-b1-003",
+      "address": "Bahnhofplatz 7, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Homegate/Newhome listing verified: CHF 2,050 gross (1,780 + 270), 88 m², 2.5 rooms, 5th floor, year 2008, immediately available; Wincasa AG, local Chur phone +41 81 254 27 47.",
+      "sourcesChecked": [
+        "Homegate exact detail 4003637227",
+        "Newhome exact detail 6228013",
+        "UrbanHome/Lookmove cross-check"
+      ]
+    },
+    {
+      "position": 32,
+      "propertyId": "supplied-20261203-b2-016",
+      "address": "Bühlweg 13, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address and attribute searches across Comparis, Homegate and ImmoScout24 did not establish a matching detail page or contact; existing CHF 1,880 candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur rental index",
+        "Homegate Chur rental index",
+        "German/French exact-address searches"
+      ]
+    },
+    {
+      "position": 33,
+      "propertyId": "other-106",
+      "address": "Haldensteinstrasse 5, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Hof Masans official project and contact pages reconfirm ZINDEL AG as rental/sales contact for Haus C West and co-owner/developer; project address matches Haldensteinstrasse 5, but exact apartment/building-unit correspondence remains unconfirmed.",
+      "sourcesChecked": [
+        "Hof Masans official contact page",
+        "ZINDEL IMMO reference page",
+        "Comparis exact listing 35099809"
+      ]
+    },
+    {
+      "position": 34,
+      "propertyId": "other-104",
+      "address": "Jochstrasse 27, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not establish a property-specific listing or contact; existing Comparis candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur listing index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 35,
+      "propertyId": "supplied-20261203-b2-001",
+      "address": "Kasernenstrasse 25, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Flatfox listing confirms 2.5 rooms at Kasernenstrasse 25, CHF 1,105; page says property is no longer available. No named contact or public direct phone/email.",
+      "sourcesChecked": [
+        "Flatfox exact detail 86258981",
+        "Comparis Chur rental index"
+      ]
+    },
+    {
+      "position": 36,
+      "propertyId": "other-105",
+      "address": "Kreuzgasse 87, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 listing confirms Kreuzgasse 87, 2.5 rooms/58 m², CHF 1,390 incl. ancillary costs, available 01.12.2026; Flatfox is the advertiser/contact route, no named direct contact. This conflicts with earlier 50 m²/CHF 1,490 candidate; exact detail used for current values.",
+      "sourcesChecked": [
+        "ImmoScout24 exact detail 4003551743",
+        "Flatfox contact route",
+        "Comparis exact candidate 35743251"
+      ]
+    },
+    {
+      "position": 37,
+      "propertyId": "other-102",
+      "address": "Masanserstrasse 183, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Flatfox exact listing confirms 2.5-room apartment at Masanserstrasse 183, CHF 1,520 incl. ancillary costs; page marks it unavailable. Public directory lists Jessica Goncalves Antunes at same address, but no unit/landlord link established.",
+      "sourcesChecked": [
+        "Flatfox exact detail 85493251",
+        "search.ch public directory entry",
+        "Comparis exact candidate 36137753"
+      ]
+    },
+    {
+      "position": 38,
+      "propertyId": "other-101",
+      "address": "Masanserstrasse 247, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address and attic/area searches did not find a defensible property-specific detail page or contact; existing candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur listing index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 39,
+      "propertyId": "other-100",
+      "address": "Masanserstrasse 45, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address search found no separate corroborating 2.5-room/85 m² listing at Masanserstrasse 45. Other listing evidence at the same address relates to a different 3.5-room unit and was not transferred.",
+      "sourcesChecked": [
+        "Comparis Chur listing index",
+        "German/English exact-address and room/area searches"
+      ]
+    },
+    {
+      "position": 40,
+      "propertyId": "other-098",
+      "address": "Ob. Gasse 5, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "No exact property detail page/contact corroborated for Ob. Gasse 5; 3DFlats locality feed includes the address but is not a detail page. Existing candidate retained.",
+      "sourcesChecked": [
+        "3DFlats Chur feed",
+        "Comparis/Homegate exact-address searches"
+      ]
+    },
+    {
+      "position": 41,
+      "propertyId": "supplied-20261203-b2-002",
+      "address": "Sägenstrasse 28, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Wincasa rental plan identifies Wincasa AG as Bewirtschafter for Liegenschaft Sägenstrasse 22–32 including no. 28; official company contact +41 58 455 77 77 and info@wincasa.ch. Exact mandate for this 3.5-room unit not confirmed; Caspar Stephan remains address-level directory candidate.",
+      "sourcesChecked": [
+        "Wincasa property plan PDF",
+        "Wincasa official contact page",
+        "local.ch address directory"
+      ]
+    },
+    {
+      "position": 42,
+      "propertyId": "other-103",
+      "address": "Vazerolgasse 16, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact iCasa/Properstar listing text confirms Vazerolgasse 16, 2.5 rooms/53 m², 2nd floor, CHF 1,220 gross (1,100 + 120), availability on request. Direct page could not be opened by browser; indexed detail content inspected; no named contact.",
+      "sourcesChecked": [
+        "iCasa exact detail 1915268",
+        "Properstar exact listing 121329957",
+        "Comparis exact candidate 38244319"
+      ]
+    },
+    {
+      "position": 43,
+      "propertyId": "other-099",
+      "address": "Weststrasse 21, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address and attribute searches did not establish a matching property detail or contact; existing candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur rental index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 44,
+      "propertyId": "supplied-20261203-b2-029",
+      "address": "Wiesentalstrasse 126, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "CALANDA official site confirms its Chur headquarters at Wiesentalstrasse 126 and property-management/marketing services, with +41 81 353 60 60 and doris.baikhardt@calandatreuhand.ch. This is address/company association only, not proof of management mandate for this apartment.",
+      "sourcesChecked": [
+        "CALANDA official website/contact",
+        "Comparis exact candidate"
+      ]
+    },
+    {
+      "position": 45,
+      "propertyId": "supplied-20261203-b2-007",
+      "address": "Alexanderstrasse 25, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Public directory records list persons at Alexanderstrasse 25, while a local.ch result there is a parking garage, not a residential rental. No person or Wincasa parking contact transferred to the apartment.",
+      "sourcesChecked": [
+        "search.ch address directory",
+        "local.ch Parkhaus Bahnhofplatz listing",
+        "Comparis Chur rental index"
+      ]
+    },
+    {
+      "position": 46,
+      "propertyId": "supplied-20261203-b2-020",
+      "address": "Belmontstrasse 1, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Domenig Immobilien official site confirms office at Belmontstrasse 1, 7006 Chur and contact +41 81 286 73 10 / immobilien@domenig.ch; its office address is not proof of mandate for the candidate apartment at postcode 7000. No property-specific listing match found.",
+      "sourcesChecked": [
+        "Domenig Immobilien official website/imprint",
+        "Comparis Chur rental index",
+        "exact-address searches"
+      ]
+    },
+    {
+      "position": 47,
+      "propertyId": "other-110",
+      "address": "Bodmerstrasse 28, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address and attribute searches did not establish a property-specific detail page/contact; existing candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur rental index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 48,
+      "propertyId": "other-108",
+      "address": "Engadinstrasse 8, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Comparis detail candidate and ImmoScout24 rental index point to Engadinstrasse 8, 3.5 rooms, CHF 1,820; the index shows 79 m² but the underlying exact detail could not be opened. Area not promoted; prior building-year/renovation candidate retained.",
+      "sourcesChecked": [
+        "Comparis exact detail candidate 37637611",
+        "ImmoScout24 Chur rental index",
+        "German/French exact-address searches"
+      ]
+    },
+    {
+      "position": 49,
+      "propertyId": "supplied-20261203-b2-031",
+      "address": "Giacomettistrasse 96, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address/attribute searches did not corroborate the 3.5-room/76 m² candidate at Giacomettistrasse 96; no contact established.",
+      "sourcesChecked": [
+        "Homegate Chur rental index",
+        "Comparis Chur rental index",
+        "exact-address searches"
+      ]
+    },
+    {
+      "position": 50,
+      "propertyId": "supplied-20261203-b2-004",
+      "address": "Kasernenstrasse 123, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not establish a property-specific detail/contact for Kasernenstrasse 123. Existing Zita Stierli directory contact belongs to Pulvermühlestrasse 15 and was not transferred.",
+      "sourcesChecked": [
+        "Comparis Chur rental index",
+        "search.ch directory check",
+        "exact-address searches"
+      ]
+    },
+    {
+      "position": 51,
+      "propertyId": "supplied-20261203-b2-021",
+      "address": "Kornquaderweg 12, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24/Homegate detail confirms Kornquaderweg 12, 3.5 rooms/85 m², EG, CHF 2,350 gross, year 1983, renovated 2024, immediately available; Christoffel Liegenschaften AG / Walter Willi +41 81 413 33 74.",
+      "sourcesChecked": [
+        "ImmoScout24 exact detail 4003488484",
+        "Homegate exact detail 4003619836",
+        "Christoffel official/company contact"
+      ]
+    },
+    {
+      "position": 52,
+      "propertyId": "supplied-20261203-b2-030",
+      "address": "Kreuzgasse 63, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "The exact ImmoScout24 page found is Kreuzgasse 63b, not the card's Kreuzgasse 63. Privera AG contact is not transferred to no. 63; exact no. 63 unit remains unresolved.",
+      "sourcesChecked": [
+        "ImmoScout24 exact detail 4003393441 (63b)",
+        "Comparis no. 63 candidate",
+        "exact-address/number comparison"
+      ]
+    },
+    {
+      "position": 53,
+      "propertyId": "supplied-20261203-b1-004",
+      "address": "Loestrasse 147, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Homegate/ImmoScout24 listing confirms Loestrasse 147, 3.5 rooms/115 m², CHF 3,090, floor -1, year 1913, renovation 2025, availability by arrangement; named contact Lilian Gustin +41 81 256 79 73.",
+      "sourcesChecked": [
+        "ImmoScout24 exact detail 4002647153",
+        "Homegate exact detail 4002647153",
+        "named contact on listing"
+      ]
+    },
+    {
+      "position": 54,
+      "propertyId": "other-109",
+      "address": "Lukmaniergasse 8, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not establish a property-specific detail page or contact for Lukmaniergasse 8; attic/3.5-room candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur 3–3.5-room index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 55,
+      "propertyId": "supplied-20261203-b2-006",
+      "address": "Masanserstrasse 45, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address local.ch directory confirms René Orsingher at Masanserstrasse 45 with +41 81 353 46 88; relationship to the separate 3.5-room apartment/letting remains unverified. Distinct from the 2.5-room same-address card.",
+      "sourcesChecked": [
+        "local.ch exact address entry",
+        "Comparis 3.5-room candidate",
+        "exact address and room-count comparison"
+      ]
+    },
+    {
+      "position": 56,
+      "propertyId": "supplied-20261203-b2-023",
+      "address": "Rheinstrasse 133, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact immomax detail confirms Rheinstrasse 133, 3.5-room maisonette/99 m², EG, CHF 2,020 gross (1,940 + 80), available 01.01.2027, year 2003, renovated 2025; private advertiser, no direct public contact exposed.",
+      "sourcesChecked": [
+        "immomax exact detail",
+        "Newhome linked original listing",
+        "Comparis exact candidate"
+      ]
+    },
+    {
+      "position": 57,
+      "propertyId": "other-111",
+      "address": "Rheinstrasse 64, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 listing confirms Rheinstrasse 64, 3.5 rooms/78 m², 1st floor, CHF 1,870 gross (1,650 + 220), available 01.10.2026, renovated 2017; KARA Immobilien, contact Emely Vinzens +41 81 525 53 02, viewing contact Damian Korobczuk +41 76 711 06 64.",
+      "sourcesChecked": [
+        "ImmoScout24 exact detail 4003495571",
+        "KARA official/provider contact page",
+        "immomax exact mirror"
+      ]
+    },
+    {
+      "position": 58,
+      "propertyId": "supplied-20261203-b2-003",
+      "address": "Sägenstrasse 28, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Wincasa rental plan confirms Wincasa AG as Bewirtschafter for the residential building range Sägenstrasse 22–32, including no. 28; official phone +41 58 455 77 77 and info@wincasa.ch. Unit-specific mandate remains unconfirmed; Caspar Stephan is only an address-associated candidate.",
+      "sourcesChecked": [
+        "Wincasa property plan PDF",
+        "Wincasa official contact page",
+        "local.ch directory"
+      ]
+    },
+    {
+      "position": 59,
+      "propertyId": "supplied-20261203-b2-032",
+      "address": "Sankt Martinsplatz 6, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address and attribute searches did not establish a matching detail page/contact for Sankt Martinsplatz 6; existing 3.5-room/147 m² maisonette candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur rental index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 60,
+      "propertyId": "supplied-20261203-b2-025",
+      "address": "Segantinistrasse 44, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact immomax detail confirms Segantinistrasse 44, 3.5 rooms/108 m², 4th-floor attic, CHF 2,850 gross (2,600 + 250), year 2008, availability by arrangement; optional garage +160/month. Contact via Flatfox form; no named contact shown.",
+      "sourcesChecked": [
+        "immomax exact detail",
+        "Flatfox original listing link/contact route",
+        "local.ch/search.ch address directory"
+      ]
+    },
+    {
+      "position": 61,
+      "propertyId": "supplied-20261203-b2-019",
+      "address": "Tivolistrasse 7, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Public local.ch/search.ch entries identify Roman Danuser and Daniela Meishammer (+41 81 252 66 21; roman.danuser@bluewin.ch) and Eckhard Lahl (+41 81 252 35 74) at Tivolistrasse 7. Their relationship to the apartment/letting is unverified; no owner/manager attribution.",
+      "sourcesChecked": [
+        "local.ch public directory",
+        "search.ch public directory",
+        "Comparis candidate"
+      ]
+    },
+    {
+      "position": 62,
+      "propertyId": "other-112",
+      "address": "Werkstrasse 4, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Comparis detail confirms Werkstrasse 4, 3.5 rooms/78 m²; no current price or named contact was established from the page. Existing card retained.",
+      "sourcesChecked": [
+        "Comparis exact detail 37045486",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 63,
+      "propertyId": "supplied-20261203-b2-011",
+      "address": "Alpsteinweg 7, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Public local.ch directory confirms Claudia Selm at Alpsteinweg 7 with +41 81 641 36 40; no landlord/management role established. Existing candidate rent retained.",
+      "sourcesChecked": [
+        "local.ch exact address directory",
+        "Comparis 4-room candidate"
+      ]
+    },
+    {
+      "position": 64,
+      "propertyId": "supplied-20261203-b1-005",
+      "address": "Giacomettistrasse 130, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome listing confirms Giacomettistrasse 130, 4 rooms/80 m², 3rd floor, CHF 1,920 gross (1,720 + 200), available 01.03.2027, year 1973, renovated 2022; named provider/viewing contact Severin Geisseler, no direct phone/email shown.",
+      "sourcesChecked": [
+        "Newhome exact detail 6232116",
+        "Somedia professional listing cross-reference",
+        "ImmoStreet Chur rental index"
+      ]
+    },
+    {
+      "position": 65,
+      "propertyId": "supplied-20261203-b2-017",
+      "address": "Julierweg 14, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Homegate detail confirms Julierweg 14, 4 rooms/75 m², 3rd floor, CHF 1,830 gross (1,600 + 230), available 16.11.2026, year 1954, renovated 1994; Wincasa AG +41 58 455 77 77. Earlier CHF 1,705 candidate replaced; original value retained in priceTextRaw.",
+      "sourcesChecked": [
+        "Homegate exact detail 4003526246",
+        "UrbanHome exact mirror",
+        "iCasa exact detail 889117"
+      ]
+    },
+    {
+      "position": 66,
+      "propertyId": "supplied-20261203-b2-010",
+      "address": "Sennhofstrasse 15A, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Public local.ch directory confirms Reto and Lydia Conrad at Sennhofstrasse 15a with +41 81 250 70 30; address association only, no proof of owner/landlord/manager relationship.",
+      "sourcesChecked": [
+        "local.ch exact address directory",
+        "Comparis 4-room candidate"
+      ]
+    },
+    {
+      "position": 67,
+      "propertyId": "supplied-20261203-b2-012",
+      "address": "Alexanderstrasse 28, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address/attribute searches did not corroborate the 4.5-room/115 m² candidate at Alexanderstrasse 28; no property-specific contact found.",
+      "sourcesChecked": [
+        "Comparis Chur 4–4.5-room index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 68,
+      "propertyId": "supplied-20261203-b1-006",
+      "address": "Bahnhofstrasse 21, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Livit page confirms Bahnhofstrasse 21, 4.5 rooms/129 m², 1st floor, availability on request and gross CHF 2,700 (2,400 + 300). Older Homegate/Dreamo syndications show CHF 3,000 gross; price discrepancy explicitly preserved for review. Livit is provider/manager, not owner proof.",
+      "sourcesChecked": [
+        "Livit official exact detail 1535.01.0005",
+        "Homegate/Dreamo exact mirror",
+        "Livit official contact page"
+      ]
+    },
+    {
+      "position": 69,
+      "propertyId": "supplied-20261203-b2-014",
+      "address": "Belmontstrasse 9, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Comparis candidate checked against ImmoStreet; only parking-space advertisements at Belmontstrasse 9 were surfaced, not the 4.5-room residential unit. No parking contact transferred.",
+      "sourcesChecked": [
+        "Comparis 4–4.5-room index",
+        "ImmoStreet Rheinquartier results",
+        "exact address search"
+      ]
+    },
+    {
+      "position": 70,
+      "propertyId": "supplied-20261203-b2-013",
+      "address": "Martinsplatz 4, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not establish a matching 4.5-room/100 m² apartment detail/contact at Martinsplatz 4; candidate retained.",
+      "sourcesChecked": [
+        "Comparis 4–4.5-room index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 71,
+      "propertyId": "other-107",
+      "address": "Paradiesgasse 20, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not establish a matching 4.5-room/100 m² detail/contact at Paradiesgasse 20; candidate retained.",
+      "sourcesChecked": [
+        "Comparis Graubünden/Chur rental index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 72,
+      "propertyId": "supplied-20261203-b1-001",
+      "address": "Pulvermühlestrasse 13, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome detail confirms Pulvermühlestrasse 13 studio, 1 room/22 m², 2nd floor, CHF 1,030 gross (950 + 80), available 01.03.2027, year 1971, renovated 2014; Wincasa +41 58 455 77 77. This is distinct from the separate 4.5-room same-address candidate.",
+      "sourcesChecked": [
+        "Newhome exact detail 6234251",
+        "UrbanHome exact mirror",
+        "Wincasa official contact"
+      ]
+    },
+    {
+      "position": 73,
+      "propertyId": "supplied-20261203-b2-027",
+      "address": "Pulvermühlestrasse 13, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact 4.5-room/89 m² unit at Pulvermühlestrasse 13 not established. Wincasa appears on a separate 1-room studio listing at the same address; building/provider context is not transferred to this unit. Existing Wincasa building-level evidence retained as candidate only.",
+      "sourcesChecked": [
+        "Comparis exact candidate",
+        "Newhome studio listing 6234251 (different unit)",
+        "exact address/room-count cross-check"
+      ]
+    },
+    {
+      "position": 74,
+      "propertyId": "supplied-20261203-b2-009",
+      "address": "Rheinstrasse 132, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 detail confirms Rheinstrasse 132, 4.5 rooms, 1st floor, year 1901, CHF 1,920 gross (1,620 + 300), availability by arrangement; Wincasa AG +41 58 455 77 77. The exact detail omits area; 91 m² remains only in prior Comparis candidate.",
+      "sourcesChecked": [
+        "ImmoScout24 exact detail 4003457524",
+        "Homegate exact mirror 4003457524",
+        "UrbanHome exact mirror"
+      ]
+    },
+    {
+      "position": 75,
+      "propertyId": "supplied-20261203-b2-015",
+      "address": "Sägenstrasse 30, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Wincasa rental plan identifies Wincasa AG as Bewirtschafter for Liegenschaft Sägenstrasse 22–32, including no. 30; official contact +41 58 455 77 77 and info@wincasa.ch. This is building-range management evidence; exact unit mandate remains unconfirmed.",
+      "sourcesChecked": [
+        "Wincasa property plan PDF",
+        "Wincasa official contact page",
+        "Comparis exact candidate"
+      ]
+    },
+    {
+      "position": 76,
+      "propertyId": "supplied-20261203-b2-033",
+      "address": "Scalettastrasse 131, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not establish a property-specific detail page or contact for Scalettastrasse 131; existing 4.5-room/100 m² candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur rental index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 77,
+      "propertyId": "supplied-20261203-b2-005",
+      "address": "Scalettastrasse 143, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not establish a property-specific detail page or contact for Scalettastrasse 143; existing candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur rental index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 78,
+      "propertyId": "supplied-20261203-b2-028",
+      "address": "Tivolistrasse 13, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not establish a property-specific detail page or contact for Tivolistrasse 13; existing candidate retained.",
+      "sourcesChecked": [
+        "Comparis Chur rental index",
+        "Homegate/ImmoScout24 exact-address searches"
+      ]
+    },
+    {
+      "position": 79,
+      "propertyId": "supplied-20261203-b2-022",
+      "address": "Aspermontstrasse 13, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address search returned a 6.5-room/160 m² listing at Aspermontstrasse 13, not the card's 5.5-room/150 m² candidate. Not transferred; existing candidate remains unresolved.",
+      "sourcesChecked": [
+        "3DFlats Chur listing feed",
+        "Comparis Chur rental index",
+        "exact room/area/address cross-check"
+      ]
+    },
+    {
+      "position": 80,
+      "propertyId": "supplied-20261203-b1-007",
+      "address": "Gürtelstrasse 58, 7000 Chur",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact immomax/Homegate listing confirms Gürtelstrasse 58, 5.5 rooms/161 m², three-level maisonette, CHF 3,400 gross (2,970 + 430), EG entry, available 16.01.2027; on-site superintendent Herr Schocher +41 81 353 46 41 is the named viewing contact, not an owner."
     }
   ],
-  "note": "Pilot positions 1-10 documented in pilot-first-10-2026-12-04.md. Positions 11-30 completed in batch-11-30-2026-12-04.md. A completed pass may have no defensible new field; candidate/role distinctions are preserved."
+  "note": "Manual external research batches 1-10, 11-30, and 31-80 completed and documented in the corresponding batch reports. The canonical inventory order is the sole cursor basis."
 }
