@@ -2963,6 +2963,18 @@
       "lastCheckedAt": "2026-12-04T20:56:36.251Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-0b431239fadcb3b2",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Ich sing' mein Lied heut' nur für dich - Marta Eggerth & Otto Dobrindt Orchester",
+      "canonicalUrl": "https://archive.org/details/ich-sing-mein-lied-heut-nur-fur-dich-marta-eggerth-otto-dobrindt-orchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T20:56:43.288Z",
+      "lastCheckedAt": "2026-12-04T20:56:43.288Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
