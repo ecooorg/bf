@@ -21233,10 +21233,15 @@
       "title": "Jahresprogramm",
       "url": "https://web.archive.org/Direktlinks/Kulturarchiv/Kulturarchiv/Jahresprogramm",
       "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Shop/",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://web.archive.org/web/20200810085322id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Shop/"
+      "discoveredFrom": "https://web.archive.org/web/20200810085322id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Shop/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:09:35.051Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-bd6e770c961a61ec",
@@ -21437,8 +21442,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-04T22:07:56.850Z",
+  "collectionCursorLocality": "cazis",
+  "lastCollectionAt": "2026-12-04T22:09:35.051Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
