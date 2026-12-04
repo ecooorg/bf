@@ -378,7 +378,7 @@ export function renderPropertyCardsHtml(
     '.toc-grid a{display:flex;justify-content:space-between;gap:8px;padding:3px 4px}.toc-grid b{font-weight:600}' +
     '.locality{scroll-margin-top:12px;margin:0 0 26px}.locality h2{font-size:21px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid #d8e0e7}.locality h2 span{font-size:14px;color:#5b6774;font-weight:400}' +
     '.card{max-width:760px;background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px 14px;margin:0 0 12px;overflow-wrap:anywhere;box-shadow:0 1px 3px #0000000b}' +
-    '.card h3{font-size:17px;margin:0 0 8px}.card p{margin:5px 0}.card details{margin-top:8px;border-top:1px solid #e4e8ec;padding-top:7px}.card summary{color:#0000ee;cursor:pointer;text-decoration:underline}' +
+    '.card h3{font-size:17px;line-height:1.3;margin:0 0 8px}.card p{margin:5px 0}.card details{margin-top:8px;border-top:1px solid #e4e8ec;padding-top:7px}.card summary{color:#0000ee;cursor:pointer;text-decoration:underline}' +
     '.extra{padding-top:8px}.extra-block{margin:8px 0}.extra ul{margin:4px 0;padding-left:20px}.extra li{margin:4px 0}blockquote{margin:4px 0;padding-left:9px;border-left:2px solid #d8e0e7;color:#4c5965;font-size:12px}' +
     '.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;background:#f6f7f8;padding:8px;border-radius:6px;font-size:11px}.empty{color:#65717d}' +
     '@media(max-width:800px){.toc-grid{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.wrap{padding:10px}.toc-grid{grid-template-columns:1fr}}' +
