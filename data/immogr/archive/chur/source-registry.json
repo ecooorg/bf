@@ -2699,6 +2699,18 @@
       "lastCheckedAt": "2026-12-04T14:38:25.265Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-93f99eaa75abcf26",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Diplomatie als Familiengeschäft. Die Casati als spanisch-mailändische Gesandte in Luzern und Chur (1660–1700)",
+      "canonicalUrl": "https://archive.org/details/oapen-20.500.12657-32787",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T14:38:37.917Z",
+      "lastCheckedAt": "2026-12-04T14:38:37.917Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
