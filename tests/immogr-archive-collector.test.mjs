@@ -1164,3 +1164,34 @@ test('P133.1 ImmoGR UI uses the shared display model and English presentation la
  assert.match(exporter,/data\/immogr\/registry\/properties\.jsonl/);
  assert.doesNotMatch(exporter,/data\/immogr\/archive/);
 });
+
+test('compact HTML catalogue keeps every card in one uniform primary/additional layout',async()=>{
+ const {renderPropertyCardsHtml}=await import('../src/immogr/property-display-model.ts');
+ const html=renderPropertyCardsHtml([
+  {id:'p2',title:'Zeta house',locality:'Bonaduz',address:'Dorfstrasse 2',rooms:3,priceText:'CHF 1,500 / month',contacts:[{type:'email',value:'zeta@example.org',role:'landlord'}],description:'Short description',evidence:[{url:'https://example.org/zeta',title:'Zeta source',quote:'Source excerpt',page:2}]},
+  {id:'p1',title:'Alpha apartment',locality:'Bonaduz',address:null,rooms:null,priceText:null,contacts:[],description:null,evidence:[]}
+ ],[{id:'bonaduz',name:'Bonaduz'},{id:'chur',name:'Chur'},{id:'araschgen',name:'Araschgen'}]);
+ assert.ok(html.indexOf('Araschgen')<html.indexOf('Bonaduz'));
+ assert.ok(html.indexOf('Alpha apartment')<html.indexOf('Zeta house'));
+ assert.match(html,/<nav class="toc"[^>]*><h1>Оглавление<\\/h1>/);
+ assert.match(html,/grid-template-columns:repeat\\(4,minmax\\(0,1fr\\)\\)/);
+ assert.match(html,/a,a:visited\\{color:#0000ee/);
+ assert.match(html,/Google Maps:/);
+ assert.match(html,/Контактная информация:/);
+ assert.match(html,/Описание:/);
+ assert.match(html,/summary>Дополнительно<\\/summary>/);
+ assert.match(html,/Полная исходная запись/);
+ assert.match(html,/Объектов пока нет/);
+ assert.equal((html.match(/class="card"/g)||[]).length,2);
+});
+
+test('ImmoGR app groups alphabetically sorted locality sections under a four-column blue-link index',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ assert.match(ui,/immogr-locality-toc/);
+ assert.match(ui,/gridTemplateColumns:'repeat\\(4,minmax\\(0,1fr\\)\\)'/);
+ assert.match(ui,/SORTED_LOCALITIES/);
+ assert.match(ui,/localityCounts.get\\(id\\)/);
+ assert.match(ui,/style=\\{\\{color:'#0000ee'/);
+ assert.match(ui,/Полная исходная запись/);
+});
