@@ -1138,8 +1138,8 @@ test('P133.1 screen and Markdown exports share one display model and never infer
  assert.equal(model.reviewStatus,'needs_review');
  assert.match(model.rentalHistory[0],/2018–2020/);
  const markdown=renderPropertyCardsMarkdown([card]);
- assert.match(markdown,/Owner \/ landlord: Confirmed Landlord/);
- assert.doesNotMatch(markdown,/Unverified owner label/);
+ assert.match(markdown,/Owner \/ landlord:\*\* Confirmed Landlord/);
+ assert.match(markdown,/Other parties:.*Unverified owner label/);
  assert.match(markdown,/host@example.org/);
  assert.doesNotMatch(markdown,/Owner \/ landlord postal address:/);
  assert.doesNotMatch(markdown,/internal-property-1|Property ID|Aliases|Map reference|sha256/i);

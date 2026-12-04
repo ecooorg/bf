@@ -1,3 +1,15 @@
+## 2026-12-04 — P133.12 — correct verified-owner Markdown assertion
+
+### Change record
+
+Correct the card regression assertion to match the Markdown bold-label format and confirm that unverified owner labels remain classified under Other parties.
+
+### Technical record
+
+- **TESTS:** Assert the verified owner label under Owner / landlord and the unverified label under Other parties.
+- **VERSION:** version 133, patch 133.12; package-lock metadata synchronized.
+- **VERIFICATION:** P133.11 ImmoGR tests passed except for the Markdown-label assertion; rerun queued.
+
 ## 2026-12-04 — P133.11 — align legacy card contracts with bounded presentation
 
 ### Change record
