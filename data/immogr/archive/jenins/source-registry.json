@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-03T11:54:14.765Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1379167a2beccd18",
+      "localityId": "jenins",
+      "name": "Wayback snapshot candidate for Jenins: /gemeindebetrieb/werke/elektrizitaetswerk/geschichte.html/84",
+      "canonicalUrl": "https://web.archive.org/web/20230812134939id_/https://www.jenins.ch/gemeindebetrieb/werke/elektrizitaetswerk/geschichte.html/84",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T15:21:18.692Z",
+      "lastCheckedAt": "2026-12-04T15:21:18.692Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
