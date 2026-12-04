@@ -37,7 +37,7 @@ jobs:
       - name: Render HTML exclusively from the canonical registry
         run: npm run immogr:export-cards
       - name: Verify compact HTML includes the restored primary fields
-        run: node --input-type=module -e 'import {readFileSync} from "node:fs"; const rows=readFileSync("data/immogr/registry/properties.jsonl","utf8").split(/\r?\n/).filter(Boolean); const html=readFileSync("data/immogr-properties-compact.html","utf8"); const cards=html.split("<article class=\\"card\\"").slice(1).map(x=>x.split("</article>")[0]); if(cards.length!==rows.length) throw new Error("HTML card count differs from canonical registry"); for(const [i,card] of cards.entries()) for(const label of ["Тип и характеристики:","Страница объекта:"]) if(!card.includes("<strong>"+label+"</strong>")) throw new Error("Card "+i+" lacks "+label);'
+        run: node --input-type=module -e 'import {readFileSync} from "node:fs"; const rows=readFileSync("data/immogr/registry/properties.jsonl","utf8").split(/\r?\n/).filter(Boolean); const html=readFileSync("data/immogr-properties-compact.html","utf8"); const cards=html.split(/<article class="card"/).slice(1).map(x=>x.split("</article>")[0]); if(cards.length!==rows.length) throw new Error("HTML card count differs from canonical registry"); for(const [i,card] of cards.entries()) for(const label of ["Тип и характеристики:","Страница объекта:"]) if(!card.includes("<strong>"+label+"</strong>")) throw new Error("Card "+i+" lacks "+label);'
       - name: Test card presentation and type safety
         run: |
           npm run test:immogr:archive
