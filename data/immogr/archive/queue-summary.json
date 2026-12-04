@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:35:25.458Z",
+  "generatedAt": "2026-12-04T19:35:38.214Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -732,8 +732,8 @@
     },
     "chur": {
       "queue": {
-        "total": 296,
-        "pending": 1,
+        "total": 295,
+        "pending": 0,
         "captured": 242,
         "metadata_only": 8,
         "manual_review": 45,
@@ -823,13 +823,13 @@
           "total": 7
         },
         "internet_archive_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 49,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 51
+          "total": 50
         },
         "openalex_discovery": {
           "pending": 0,
