@@ -223,7 +223,7 @@ export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string 
     '## ' + compactDisplayText(model.title, limits.title),
     '- **Locality:** ' + compactDisplayText(model.locality, 64),
     '- **Property address:** ' + (model.address ? compactDisplayText(model.address, limits.address) : 'Not recorded'),
-    ...(model.mapUrl ? ['- **Google Maps:** [Open property location](' + model.mapUrl + ')'] : []),
+    ...(model.mapUrl ? ['- **Building entrance:** [Open in Google Maps](' + model.mapUrl + ')'] : []),
     '- **Property type and characteristics:** ' + (model.characteristics.length
       ? listText(model.characteristics, limits.characteristicItems, item => compactDisplayText(item, limits.characteristicText), ' · ')
       : 'Not recorded'),
