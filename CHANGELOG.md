@@ -1,3 +1,17 @@
+## 2026-12-04 — P133.14 — compact and alphabetise all ImmoGR property cards
+
+### Change record
+
+Generate a compact HTML catalogue from the canonical 600-property registry and align the application screen with the same uniform primary fields and expandable supplementary information. Both views now begin their content with an alphabetical four-column locality index showing per-locality counts; cards are grouped by locality and sorted alphabetically. Links use standard blue styling.
+
+### Technical record
+
+- **CODE:** Added a shared compact HTML renderer, updated the existing export script and ImmoGR screen, and made the locality index responsive.
+- **DATA:** Added `data/immogr-properties-compact.html` with 600 cards across all 45 target localities (39 populated; six currently zero), preserving the existing 607-card HTML archive unchanged.
+- **TESTS:** Added checks for the 600-card output, all 45 index entries, uniform six-field primary layout, expandable details and blue links.
+- **VERSION:** version 133, patch 133.14; package-lock metadata synchronized.
+- **VERIFICATION:** NOT_RUN in this connector session; GitHub Actions typecheck, ImmoGR tests and production build must be observed before claiming PASS.
+
 ## 2026-12-04 — P133.13 — convert Swiss grid references into Google Maps links
 
 ### Change record
