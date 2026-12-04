@@ -86,7 +86,7 @@ export function preflight({ files, deleted = [], allowlist = [] }) {
     // Unicode punctuation (for example em dashes) remains valid in English prose.
     if (!rel.startsWith('data/') && !buf.includes(0)) {
       const text = buf.toString('utf8');
-      if ([...text].some((ch) => ch.codePointAt(0) > 127 && /\\p{L}/u.test(ch))) {
+      if ([...text].some((ch) => ch.codePointAt(0) > 127 && /\p{L}/u.test(ch))) {
         v.push(`${rel}: non-English letters are allowed only under data/`);
       }
     }
