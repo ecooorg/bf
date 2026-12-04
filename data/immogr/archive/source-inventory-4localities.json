@@ -19012,11 +19012,16 @@
       "title": "Wayback snapshot candidate for Sils im Domleschg: /de/toolbar/suchen/welcome.php",
       "url": "https://web.archive.org/web/20091106183732id_/http://www.sils-id.ch:80/de/toolbar/suchen/welcome.php?sl_q=&all_words=&any_word=&sl_l=2&sl_s=1&sl_ls=0&sl_ll=10&doc_restriction=&page_restriction=icms_page&newsarchiv=&searchstyle=&help=1&dz=1257400824",
       "period": "Wayback CDX capture 2009",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.sils-id.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:13:38.211Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-d202980d9c9efacd",
@@ -19043,19 +19048,6 @@
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.sils-id.ch",
       "sourceType": "public_archive_snapshot"
-    },
-    {
-      "recordId": "src-a6049ee0faf6d565",
-      "locality": "st-peter",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for St. Peter: 1930’S TRIP TO ITALY, SWITZERLAND & FRANCE SILENT HOME MOVIE VENICE, ROME, PARIS 58214",
-      "url": "https://archive.org/details/58214-carrier-landing-mishaps",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
     },
     {
       "recordId": "src-506d94f7149a376e",
@@ -19148,8 +19140,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-04T17:11:30.732Z",
+  "collectionCursorLocality": "sils-im-domleschg",
+  "lastCollectionAt": "2026-12-04T17:13:38.211Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
