@@ -573,7 +573,7 @@ export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,loc
  const seen=new Set(knownUrls.map(value=>normalize(value)));
  const leads:Lead[]=[];
  const candidates:Array<{href:string;label:string}>=[];
- // Search providers can return either HTML anchors or RSS item/link records.
+ // The Swiss newspaper archive can return HTML anchors or RSS item/link records.
  const anchor=/<a\b([^>]*)>([\s\S]*?)<\/a>/gi;let match:RegExpExecArray|null;
  while((match=anchor.exec(String(html||'')))!==null){
   const attrs=String(match[1]||'');
@@ -611,56 +611,40 @@ export function parseSwissNewspaperSearchResults(html:string,queryUrl:string,loc
  return leads;
 }
 async function fetchSwissNewspaperSearchBatch(locality:any,knownUrls:Set<string>):Promise<{leads:Lead[];status:string;queryUrl:string}> {
- const name=String(locality.canonicalName||locality.id).trim();
- const archiveSearch=new URL('https://www.e-newspaperarchives.ch/');
- archiveSearch.searchParams.set('a','q');
- archiveSearch.searchParams.set('hs','1');
- archiveSearch.searchParams.set('r','1');
- archiveSearch.searchParams.set('results','1');
- archiveSearch.searchParams.set('txf','txIN');
- archiveSearch.searchParams.set('txq',name);
- archiveSearch.searchParams.set('e','-------de-20--1--img-txIN-------0-----');
- const archiveQueryUrl=archiveSearch.toString();
- const query='site:e-newspaperarchives.ch "'+name+'" (hotel OR pension OR gasthaus OR kurhaus OR chalet OR wohnung OR ferienwohnung OR vermietung)';
- const searchUrl=new URL('https://www.bing.com/search');
- searchUrl.searchParams.set('format','rss');
- searchUrl.searchParams.set('q',query);
- const fallbackQueryUrl=searchUrl.toString();
- const headers={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36','Accept':'text/html,application/xhtml+xml,application/rss+xml,application/xml;q=0.9,*/*;q=0.8','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'};
- try{
-  // Veridian can issue a session cookie before accepting a search request.
-  const homeUrl='https://www.e-newspaperarchives.ch/?l=de';
-  const home=await fetch(homeUrl,{headers,signal:AbortSignal.timeout(10000),redirect:'follow'});
-  let cookie='';
-  const setCookies=(home.headers as any).getSetCookie?.()||[];
-  cookie=setCookies.map((value:string)=>value.split(';')[0]).filter(Boolean).join('; ');
-  if(home.ok){
-   const archiveHeaders:any={...headers,'Referer':homeUrl};
-   if(cookie)archiveHeaders.Cookie=cookie;
-   const response=await fetch(archiveQueryUrl,{headers:archiveHeaders,signal:AbortSignal.timeout(15000),redirect:'follow'});
-   if(response.ok){
+  const name=String(locality.canonicalName||locality.id).trim();
+  const archiveSearch=new URL('https://www.e-newspaperarchives.ch/');
+  archiveSearch.searchParams.set('a','q');
+  archiveSearch.searchParams.set('hs','1');
+  archiveSearch.searchParams.set('r','1');
+  archiveSearch.searchParams.set('results','1');
+  archiveSearch.searchParams.set('txf','txIN');
+  archiveSearch.searchParams.set('txq',name);
+  archiveSearch.searchParams.set('e','-------de-20--1--img-txIN-------0-----');
+  const archiveQueryUrl=archiveSearch.toString();
+  const headers={'User-Agent':'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36','Accept':'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8','Accept-Language':'de-CH,de;q=0.9,en;q=0.7'};
+  try{
+    const homeUrl='https://www.e-newspaperarchives.ch/?l=de';
+    const home=await fetch(homeUrl,{headers,signal:AbortSignal.timeout(10000),redirect:'follow'});
+    if(!home.ok)return {leads:[],status:'archive_home_http_'+home.status,queryUrl:homeUrl};
+    const setCookies=(home.headers as any).getSetCookie?.()||[];
+    const cookie=setCookies.map((value:string)=>value.split(';')[0]).filter(Boolean).join('; ');
+    const archiveHeaders:any={...headers,'Referer':homeUrl};
+    if(cookie)archiveHeaders.Cookie=cookie;
+    const response=await fetch(archiveQueryUrl,{headers:archiveHeaders,signal:AbortSignal.timeout(15000),redirect:'follow'});
+    if(!response.ok)return {leads:[],status:'archive_search_http_'+response.status,queryUrl:archiveQueryUrl};
     const finalUrl=new URL(response.url);
-    if(['www.e-newspaperarchives.ch','e-newspaperarchives.ch'].includes(finalUrl.hostname.toLowerCase())){
-     const html=await response.text();
-     if(Buffer.byteLength(html,'utf8')<=8_000_000){
-      const leads=parseSwissNewspaperSearchResults(html,archiveQueryUrl,locality.id,[...knownUrls]);
-      if(leads.length)return {leads,status:'article_permalinks_found',queryUrl:archiveQueryUrl};
-     }
+    if(!['www.e-newspaperarchives.ch','e-newspaperarchives.ch'].includes(finalUrl.hostname.toLowerCase())){
+      return {leads:[],status:'archive_redirect_outside_provider',queryUrl:archiveQueryUrl};
     }
-   }
+    const html=await response.text();
+    if(Buffer.byteLength(html,'utf8')>8_000_000)return {leads:[],status:'archive_response_too_large',queryUrl:archiveQueryUrl};
+    const leads=parseSwissNewspaperSearchResults(html,archiveQueryUrl,locality.id,[...knownUrls]);
+    return {leads,status:leads.length?'article_permalinks_found':'search_no_article_permalinks',queryUrl:archiveQueryUrl};
+  }catch(error){
+    return {leads:[],status:'archive_error:'+String((error as Error)?.message||error).slice(0,100),queryUrl:archiveQueryUrl};
   }
-  // The archive currently returns HTTP 403 to headless CI requests. Fall back to a
-  // public RSS search index, but accept only direct article-level Veridian permalinks.
-  const response=await fetch(fallbackQueryUrl,{headers:{...headers,'Accept':'application/rss+xml,application/xml,text/xml;q=0.9,*/*;q=0.8'},signal:AbortSignal.timeout(15000),redirect:'follow'});
-  if(!response.ok)return {leads:[],status:'search_http_'+response.status,queryUrl:fallbackQueryUrl};
-  const finalUrl=new URL(response.url);
-  if(!['www.bing.com','bing.com'].includes(finalUrl.hostname.toLowerCase()))return {leads:[],status:'search_redirect_outside_provider',queryUrl:fallbackQueryUrl};
-  const xml=await response.text();
-  if(Buffer.byteLength(xml,'utf8')>8_000_000)return {leads:[],status:'search_response_too_large',queryUrl:fallbackQueryUrl};
-  const leads=parseSwissNewspaperSearchResults(xml,fallbackQueryUrl,locality.id,[...knownUrls]);
-  return {leads,status:leads.length?'article_permalinks_found':'search_no_article_permalinks',queryUrl:fallbackQueryUrl};
- }catch(error){return {leads:[],status:'search_error:'+String((error as Error)?.message||error).slice(0,100),queryUrl:fallbackQueryUrl};}
 }
+
 async function fetchOfficialTourismCatalogueSeed(locality:any,knownUrls:Set<string>):Promise<{leads:Lead[];status:string;queryUrl:string}> {
   // No general-purpose search engines: seed only durable, named tourism catalogues.
   // The archive worker immediately fetches these direct catalogue URLs and retains only
@@ -798,7 +782,7 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
   const added:any[]=[];
   for(const outcome of outcomes){
     const task=inventory.discoveryTasks.find((item:any)=>item.locality===outcome.locality);
-    const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>/^(?:error|http_|search_http_|search_error:|search_redirect_|search_response_too_large)/.test(String(status)));
+    const providerErrors=Object.entries(outcome.providers).filter(([,status]:any)=>/^(?:error|http_|archive_home_http_|archive_search_http_|archive_error:|archive_redirect_|archive_response_too_large)/.test(String(status)));
     if(task){task.lastProbedAt=now;if(outcome.providers.wayback!=='cooldown_24h')task.lastWaybackProbedAt=now;task.lastProvider='wayback_e_periodica_swisscollections_internet_archive_openalex_official_tourism_catalogue_seed_swiss_newspapers';task.lastProviderStatuses=outcome.providers;task.lastStatus=outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates';task.lastErrorProviders=providerErrors;task.ePeriodicaNextPage=outcome.ePage;task.swissCollectionsNextPage=outcome.sPage;task.internetArchiveNextPage=outcome.iaPage;task.openAlexCursor=outcome.openAlexCursor;task.openAlexPages=outcome.openAlexPages;task.leadsAdded=Number(task.leadsAdded||0)+outcome.leads.length;}
     else inventory.discoveryTasks.push({locality:outcome.locality,lastProbedAt:now,lastWaybackProbedAt:now,lastProvider:'wayback_e_periodica_swisscollections_internet_archive_openalex_official_tourism_catalogue_seed_swiss_newspapers',lastProviderStatuses:outcome.providers,lastStatus:outcome.leads.length?'leads_added':providerErrors.length?'provider_error':'probed_no_candidates',lastErrorProviders:providerErrors,ePeriodicaNextPage:outcome.ePage,swissCollectionsNextPage:outcome.sPage,internetArchiveNextPage:outcome.iaPage,openAlexCursor:outcome.openAlexCursor,openAlexPages:outcome.openAlexPages,leadsAdded:outcome.leads.length});
     for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality))added.push(lead);}
