@@ -80,7 +80,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
   <p style={rowStyle}><strong>Контактная информация:</strong> {contacts.length?contacts.map((item,index)=><span key={item.type+item.value}>{index?' · ':''}{renderContact(item)}</span>):<Missing>Не указаны</Missing>}</p>
   <p style={{...rowStyle,marginBottom:8}}><strong>Описание:</strong> {model.description||<Missing>Описание не указано</Missing>}</p>
   <details data-testid="immogr-additional-details" style={{marginTop:8,borderTop:'1px solid #e4e8ec',paddingTop:7}}>
-   <summary style={{color:'#0000ee',cursor:'pointer',textDecoration:'underline'}}>Дополнительно</summary>
+   <summary>Дополнительно</summary>
    <div style={{paddingTop:8}}>
     {([model.propertyType,...model.characteristics].filter(Boolean).length>0)&&<p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics].filter(Boolean).join(' · ')}</p>}
     {model.ownerOrLandlord.length>0&&<p style={rowStyle}><strong>Подтверждённый владелец / арендодатель:</strong> {model.ownerOrLandlord.join('; ')}</p>}
