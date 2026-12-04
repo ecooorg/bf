@@ -19066,11 +19066,17 @@
       "title": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/&sid=fc8bdd1ebd56541e54a8d455e684eb70",
       "url": "https://web.archive.org/web/20120414105049id_/http://www.thusis.ch:80/gewerbe-tourismus/&sid=fc8bdd1ebd56541e54a8d455e684eb70",
       "period": "Wayback CDX capture 2012",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.thusis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-e0b750876b3f1e08",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T17:15:04.626Z",
+      "finalUrl": "https://web.archive.org/web/20120414105049id_/http://www.thusis.ch:80/gewerbe-tourismus/&sid=fc8bdd1ebd56541e54a8d455e684eb70",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T17:15:04.626Z"
     },
     {
       "recordId": "src-8b1187d414051636",
@@ -19124,8 +19130,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-04T17:14:57.062Z",
+  "collectionCursorLocality": "thusis",
+  "lastCollectionAt": "2026-12-04T17:15:04.626Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

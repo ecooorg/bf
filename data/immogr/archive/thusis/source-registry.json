@@ -179,6 +179,18 @@
       "lastCheckedAt": "2026-12-04T13:54:56.613Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e0b750876b3f1e08",
+      "localityId": "thusis",
+      "name": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/&sid=fc8bdd1ebd56541e54a8d455e684eb70",
+      "canonicalUrl": "https://web.archive.org/web/20120414105049id_/http://www.thusis.ch:80/gewerbe-tourismus/&sid=fc8bdd1ebd56541e54a8d455e684eb70",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:15:04.626Z",
+      "lastCheckedAt": "2026-12-04T17:15:04.626Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
