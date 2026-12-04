@@ -36,17 +36,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 3.5 Zimmer — Wohnung mieten Versamerstrasse, 7402 Bonaduz
 - **Locality:** Bonaduz
-- **Property address:** Not recorded
+- **Property address:** Versamerstrasse 16a, 7402 Bonaduz
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 65 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Werner Caluori — public contact role unverified
+- **Public contacts:** phone: +41 79 299 39 00: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T10:55:30.394Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung)
+- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [3.5 Zimmer Altbauwohnung in Bonaduz](https://www.fhgr.ch/studium/campus-und-leben/wohnungsboerse/wohnung/?apartmentUid=963&cHash=a0da80be7a9104b3e9d04306138c789d)
 
 ---
 
@@ -88,13 +88,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 72 m² · Building year: 1976 · Building area: 189 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749573.638, 1185925.018
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** ADDISSA AG — agency
+- **Public contacts:** phone: +41 81 925 33 55: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T10:55:30.394Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung)
+- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Helle 4.5-Zimmer-Wohnung mit Bergblick in Bonaduz](https://www.immoscout24.ch/mieten/4003581487)
 
 ---
 
@@ -104,13 +104,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 102 m² · Building year: 2021 · Building area: 598 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Wohngebäude für Gemeinschaften · LV95 entrance coordinates: 2749298.363, 1186260.096
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Beat Caluori — public contact role unverified
+- **Public contacts:** phone: +41 79 549 02 89: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T10:55:30.394Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung)
+- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Sehr schöne 4,5 Zimmer Seniorenwohnung im Seniorenzentrum Bongert](https://www.newhome.ch/de/mieten/immobilien/wohnung/terrassenwohnung/ort-bonaduz/4.5-zimmer/detail/6235494)
 
 ---
 
@@ -296,13 +296,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 115 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** DEFLORIN AG — agency
+- **Public contacts:** phone: +41 81 377 70 12: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:05:18.583Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung)
+- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung); [Attraktive 4.5 Zimmer-Wohnung an zentraler Lage in Cazis](https://www.immoscout24.ch/mieten/4003662657)
 
 ---
 
@@ -328,13 +328,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 22 m²
 - **Price / rate:** 1'060 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Wincasa AG — agency
+- **Public contacts:** phone: +41 58 455 77 77: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [37 Wohnung mieten in 7000 (Chur)](https://www.homegate.ch/mieten/wohnung/plz-7000/trefferliste)
+- **Sources:** [37 Wohnung mieten in 7000 (Chur)](https://www.homegate.ch/mieten/wohnung/plz-7000/trefferliste); [Zentrales Studio gesucht?](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-chur/1.0-zimmer/detail/6234251)
 
 ---
 
@@ -344,13 +344,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms
 - **Price / rate:** 1'130 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** recapital Management AG — agency
+- **Public contacts:** phone: +41 44 396 20 10: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste)
+- **Sources:** [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste); [Charmante 1-Zimmerwohnung im Herzen der Churer Altstadt](https://www.homegate.ch/mieten/4003601401)
 
 ---
 
@@ -392,13 +392,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 88 m²
 - **Price / rate:** 2'050 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Wincasa AG — agency
+- **Public contacts:** phone: +41 81 254 27 47: agency: intermediary_contact; phone: +41 58 455 77 77: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste)
+- **Sources:** [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste); [Wohnen im Zentrum von Chur!](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-chur/2.5-zimmer/detail/6228013)
 
 ---
 
@@ -440,13 +440,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 52 m²
 - **Price / rate:** 1'560 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
+- **Other parties:** Caspar Stephan — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Telephone directory Sägenstrasse 28](https://www.local.ch/de/q/saegenstrasse-7000-chur/telefonbuch)
 
 ---
 
@@ -456,13 +456,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 71 m²
 - **Price / rate:** 1'460 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** CALANDA Immobilien AG — property manager
+- **Public contacts:** phone: +41 81 353 60 60: property_manager: intermediary_contact; email: doris.baikhardt@calandatreuhand.ch: property_manager: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [CALANDA Immobilien AG — official contact](https://www.calandaimmobilien.ch/)
 
 ---
 
@@ -472,13 +472,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 115 m²
 - **Price / rate:** 2'360 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Mauro Crufer — public contact role unverified; Alexander Weisstanner — public contact role unverified; Wincasa AG — property manager
+- **Public contacts:** phone: +41 76 330 33 83: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 252 98 07: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 254 12 52: property_manager: intermediary_contact; email: chur@wincasa.ch: property_manager: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Search.ch: Alexanderstrasse 25 Chur](https://search.ch/tel/chur/alexanderstrasse-25/); [Parkhaus Bahnhofplatz](https://www.local.ch/de/d/chur/7000/parkhaus-bahnhofplatz-NBGQvxsWTOBMan4HyiKdMw)
 
 ---
 
@@ -520,13 +520,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 68 m²
 - **Price / rate:** 1'850 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Zita Stierli — public contact role unverified
+- **Public contacts:** phone: +41 81 252 51 07: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Stierli Zita (-Hofer)](https://search.ch/tel/chur/pulvermuehlestrasse-15/zita-stierli)
 
 ---
 
@@ -536,13 +536,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 85 m²
 - **Price / rate:** 2'350 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Christoffel Liegenschaften AG — agency
+- **Public contacts:** phone: +41 81 413 33 74: agency: intermediary_contact; email: info@christoffel-liegenschaften.ch: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Wohnen in der Stadt — Kornquaderweg 12](https://www.immoscout24.ch/mieten/4003488484); [Christoffel Liegenschaften AG — public contact](https://www.local.ch/de/d/davos-platz/7270/immobilien/christoffel-liegenschaften-ag--JSlQQ50Begvy-oOlWWvrw)
 
 ---
 
@@ -552,13 +552,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Privera AG — agency
+- **Public contacts:** phone: +41 81 258 30 80: agency: intermediary_contact; phone: +41 44 389 77 11: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Appartamento moderno di 3.5 locali in una zona tranquilla](https://www.immoscout24.ch/affittare/4003393441)
 
 ---
 
@@ -568,13 +568,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 115 m²
 - **Price / rate:** 3'090 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Lilian Gustin — public contact role unverified
+- **Public contacts:** phone: +41 81 256 79 73: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [31 Apartment for rent in Chur](https://www.homegate.ch/rent/apartment/city-chur/matching-list)
+- **Sources:** [31 Apartment for rent in Chur](https://www.homegate.ch/rent/apartment/city-chur/matching-list); [Exklusive 3.5-Zimmer-Wohnung im traditionsreichen Haus](https://www.homegate.ch/rent/4002647153)
 
 ---
 
@@ -584,13 +584,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 82 m²
 - **Price / rate:** 2'150 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** René Orsingher — public contact role unverified
+- **Public contacts:** phone: +41 81 353 46 88: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Orsingher René](https://www.local.ch/en/d/chur/7000/orsingher-rene-uzcVLJ0BRRgTLCqfQrv5fQ)
 
 ---
 
@@ -616,13 +616,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 89 m²
 - **Price / rate:** 1'910 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
+- **Other parties:** Caspar Stephan — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Telephone directory Sägenstrasse 28](https://www.local.ch/de/q/saegenstrasse-7000-chur/telefonbuch)
 
 ---
 
@@ -648,13 +648,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 108 m²
 - **Price / rate:** 2'850 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Luca Andrea Michel — public contact role unverified; Anita Jacomet — public contact role unverified
+- **Public contacts:** phone: +41 79 242 16 49: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 641 30 21: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 699 44 64: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Michel Luca Andrea](https://www.local.ch/de/d/chur/7000/michel-luca-andrea-gPinW2WZaCYryI-QFWBDTQ); [Jacomet Anita](https://search.ch/tel/chur/segantinistrasse-44/anita-jacomet)
 
 ---
 
@@ -664,13 +664,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms
 - **Price / rate:** 1'865 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Roman Danuser and Daniela Meishammer — public contact role unverified; Eckhard Lahl — public contact role unverified
+- **Public contacts:** phone: +41 81 252 66 21: public_contact_role_unverified: public_contact_role_unverified; email: roman.danuser@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 252 35 74: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Danuser Roman und Meishammer Daniela](https://www.local.ch/fr/d/coire/7000/danuser-roman-und-meishammer-daniela-DUgRVTZP9MXR5ODRJO2-yQ); [Lahl Eckhard](https://www.local.ch/en/d/chur/7000/lahl-eckhard-IfrlK9Z3E_Pv_A-NllpQfA)
 
 ---
 
@@ -680,13 +680,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4 rooms · 82 m²
 - **Price / rate:** 1'840 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Claudia Selm — public contact role unverified
+- **Public contacts:** phone: +41 81 641 36 40: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten); [Selm Claudia](https://www.local.ch/de/d/chur/7000/selm-claudia-nBjcNvXlkr-dlhJjqI1e8Q)
 
 ---
 
@@ -696,13 +696,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4 rooms · 80 m²
 - **Price / rate:** 1'920 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Severin Geisseler — public contact role unverified; Severin Geisseler — public contact role unverified
+- **Public contacts:** phone: +41 81 515 05 03: public_contact_role_unverified: public_contact_role_unverified; email: severin@communicaziun.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Immobilie mieten in Chur (7000) - 243 Angebote](https://realadvisor.ch/de/mieten/7000-chur)
+- **Sources:** [Immobilie mieten in Chur (7000) - 243 Angebote](https://realadvisor.ch/de/mieten/7000-chur); [4 Zimmer Wohnung — Giacomettistrasse 130](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-chur/4.0-zimmer/detail/6232116); [Somedia: communicaziun.ch professional contact](https://www.somedia.ch/news/hr-tag-suedostschweiz-erste-personalfachtagung-in-chur/)
 
 ---
 
@@ -712,13 +712,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4 rooms · 75 m²
 - **Price / rate:** 1'705 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Wincasa AG — agency
+- **Public contacts:** phone: +41 58 455 77 77: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Wohnung sucht Sie!](https://www.homegate.ch/mieten/4003526246)
 
 ---
 
@@ -728,13 +728,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4 rooms · 85 m²
 - **Price / rate:** 2'490 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Reto and Lydia Conrad — public contact role unverified
+- **Public contacts:** phone: +41 81 250 70 30: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten)
+- **Sources:** [4 bis 4.5 Zimmer Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/4-zimmer/mieten); [Conrad Reto und Lydia (-Hitz)](https://www.local.ch/de/d/chur/7000/conrad-reto-und-lydia-hitz-C4cQAJFrX2yn9PCcacUrEA)
 
 ---
 
@@ -760,13 +760,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 129 m²
 - **Price / rate:** 3'000 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Livit AG — property manager
+- **Public contacts:** phone: +41 58 360 33 33: property_manager: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste)
+- **Sources:** [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste); [Exklusive Stadtwohnung mit grosszügiger Sonnenterrasse](https://www.livit.ch/de/mieten/objekt/1535.01.0005); [Livit AG — official contact](https://www.livit.ch/de/information/kontakt)
 
 ---
 
@@ -808,13 +808,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 89 m²
 - **Price / rate:** 2'100 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Wincasa AG — agency
+- **Public contacts:** phone: +41 58 455 77 77: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Zentrales Studio gesucht?](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-chur/1.0-zimmer/detail/6234251)
 
 ---
 
@@ -1016,29 +1016,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 40 m²
 - **Price / rate:** 1'290 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
+- **Other parties:** Fabienne — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Immobilien mieten in Churwalden](https://www.homegate.ch/mieten/immobilien/ort-churwalden/trefferliste)
-
----
-
-## 1.5 Zimmer — Palfreierweg 3, 7074 Churwalden
-- **Locality:** Churwalden
-- **Property address:** Palfreierweg 3, 7074 Churwalden
-- **Property type:** apartment
-- **Characteristics:** apartment · 1.5 rooms · 37 m²
-- **Price / rate:** 1'120 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
-- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
-- **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T19:43:00Z
-- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [7 Immobilien mieten in Churwalden](https://www.comparis.ch/immobilien/marktplatz/churwalden/mieten)
+- **Sources:** [Immobilien mieten in Churwalden](https://www.homegate.ch/mieten/immobilien/ort-churwalden/trefferliste); [1.5-room apartment with direct garden access](https://www.immoscout24.ch/rent/4003647464)
 
 ---
 
@@ -1048,13 +1032,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Am Sonnenhang — public accommodation contact — public contact role unverified
+- **Public contacts:** phone: +41 81 356 35 02: public_contact_role_unverified: public_contact_role_unverified; email: fewo.schatz@solnet.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Am Sonnenhang](https://www.graubuenden.ch/de/beherbergung/am-sonnenhang)
 
 ---
 
@@ -1064,13 +1048,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — Casa Hermi](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/casa-hermi)
 
 ---
 
@@ -1144,13 +1128,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 218 m² · Building year: 1973 · Building area: 218 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2760292.396, 1183592.3
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Geiger Immobilien — agency
+- **Public contacts:** phone: +41 76 407 46 78: agency: intermediary_contact; email: info@geigerimmobilien.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Ferienwohnung Grasch 14](https://chalet.myswitzerland.com/ferienwohnung/churwalden/ferienwohnung-grasch-14-2761abfa36914902a3e1caebaf0aecdd/)
 
 ---
 
@@ -1176,13 +1160,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Haus Lara Gauder — public contact role unverified
+- **Public contacts:** phone: +41 81 382 13 60: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Haus Lara Gauder](https://www.graubuenden.ch/de/beherbergung/haus-lara-gauder)
 
 ---
 
@@ -1192,13 +1176,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — Hemmadi](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/hemmadi)
 
 ---
 
@@ -1208,13 +1192,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** E. Wellauer — public contact role unverified
+- **Public contacts:** phone: +41 79 242 52 62: public_contact_role_unverified: public_contact_role_unverified; email: e.wellauer@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Im Wiher](https://www.graubuenden.ch/de/beherbergung/wiher)
 
 ---
 
@@ -1224,13 +1208,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — Lang](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/lang)
 
 ---
 
@@ -1240,13 +1224,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — Liebrand](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/liebrand-0)
 
 ---
 
@@ -1272,13 +1256,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — Moser](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/moser)
 
 ---
 
@@ -1288,13 +1272,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — Raber](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/raber)
 
 ---
 
@@ -1304,19 +1288,21 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — Ruggli](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/ruggli)
 
 ---
 
 ## Ruhige Gartenwohnung mit Bergsicht
 - **Locality:** Churwalden
-- **Property address:** Ferienwohnung Grasch 14, Ferienwohnungen in Churwalden
+- **Property address:** Saelens 
+
+ Ferienwohnung Grasch 14, Churwalden
 - **Property type:** apartment
 - **Characteristics:** apartment · LV95 entrance coordinates: 2760292.396, 1183592.3
 - **Price / rate:** Not recorded
@@ -1352,13 +1338,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — Saelens](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/saelens)
 
 ---
 
@@ -1368,13 +1354,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — Seeli](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/seeli-0)
 
 ---
 
@@ -1416,13 +1402,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Ute and Markus — host
+- **Public contacts:** phone: +41 79 347 43 03: host: direct_host_contact; email: info@staetzerlift.ch: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Stätzer Lift SO NAH — official website](https://www.staetzerlift.ch/)
 
 ---
 
@@ -1432,13 +1418,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:41:57.155Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden)
+- **Sources:** [Ferienwohnungen in Churwalden | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/churwalden); [Graubünden Ferien — van der Meij](https://www.chur.graubuenden.ch/de/uebersicht-unterkuenfte/van-meij-0)
 
 ---
 
@@ -1528,13 +1514,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 80 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Amanda Ribeiro — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [2.5-Zimmer-Maisonette-Wohnung in Domat/Ems](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/2.5-zimmer/detail/6233668)
 
 ---
 
@@ -1544,13 +1530,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 440 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752884.137, 1189142.606
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Erni AG Immobilien und Management — agency
+- **Public contacts:** phone: +41 81 920 92 92: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [2.5 Zimmer Wohnung — Frassen 14](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/2.5-zimmer/detail/5872273)
 
 ---
 
@@ -1560,13 +1546,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 105 m² · Building year: 1989 · Building area: 260 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752884.137, 1189142.606
 - **Price / rate:** Not recorded
-- **Other parties:** Privera AG — agency
-- **Public contacts:** email: chur@privera.ch: listing_agency: source_contact; phone: +41 81 258 30 80: listing_agency: source_contact; email: chur@privera.ch: agency: intermediary_contact; phone: +41 81 258 30 80: agency: intermediary_contact
+- **Other parties:** Privera AG — agency; Erni AG Immobilien und Management — agency
+- **Public contacts:** email: chur@privera.ch: listing_agency: source_contact; phone: +41 81 258 30 80: listing_agency: source_contact; email: chur@privera.ch: agency: intermediary_contact; phone: +41 81 258 30 80: agency: intermediary_contact; phone: +41 81 920 92 92: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.privera.ch/oeffnungszeiten)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.privera.ch/oeffnungszeiten); [2.5 Zimmer Wohnung — Frassen 14](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/2.5-zimmer/detail/5872273)
 
 ---
 
@@ -1576,13 +1562,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 80 m² · Building year: 1900 · Building area: 223 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2753346.647, 1188917.21
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Amanda Ribeiro — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [2.5-Zimmer-Maisonette-Wohnung in Domat/Ems](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/2.5-zimmer/detail/6233668)
 
 ---
 
@@ -1592,13 +1578,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 65 m²
 - **Price / rate:** 1'270 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Kapic Mujo — public contact role unverified; Lentini Maria — public contact role unverified; Eftimov Milojco — public contact role unverified
+- **Public contacts:** phone: +41 81 534 14 45: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 633 27 53: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 633 10 75: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Apartment to rent Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten)
+- **Sources:** [Apartment to rent Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten); [Kapic Mujo](https://www.local.ch/de/d/domatems/7013/kapic-mujo-l1puVEWbGJd0sdvKxCRzjw); [Lentini Maria](https://www.local.ch/en/d/domatems/7013/lentini-maria-xr4hReZyzb_ANKO5azGi5A); [Eftimov Milojco](https://www.local.ch/it/d/domatems/7013/eftimov-milojco-bCbwDT3wLD0D2Gq3Zp90tQ)
 
 ---
 
@@ -1608,13 +1594,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753476.374, 1189175.866
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Pascale Stettler — public contact role unverified; Carlo Venzin — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [3.5-room apartment in Domat/Ems — Via Fravi 5](https://www.homegate.ch/rent/4003639116)
 
 ---
 
@@ -1640,13 +1626,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752738.086, 1189018.084
 - **Price / rate:** Not recorded
-- **Other parties:** Montana AG Liegenschaften — agency
-- **Public contacts:** email: info@montana.ag: listing_agency: source_contact; phone: +41 81 255 16 77: listing_agency: source_contact; email: info@montana.ag: agency: intermediary_contact; phone: +41 81 255 16 77: agency: intermediary_contact
+- **Other parties:** Montana AG Liegenschaften — agency; Wincasa AG — agency
+- **Public contacts:** email: info@montana.ag: listing_agency: source_contact; phone: +41 81 255 16 77: listing_agency: source_contact; email: info@montana.ag: agency: intermediary_contact; phone: +41 81 255 16 77: agency: intermediary_contact; phone: +41 81 254 27 11: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.montana.ag/kontakt)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.montana.ag/kontakt); [Friendly living with the family](https://www.immoscout24.ch/rent/4003379922)
 
 ---
 
@@ -1672,13 +1658,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 68 m² · Building area: 104 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit teilweiser Wohnnutzung · LV95 entrance coordinates: 2753007.468, 1188733.353
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Treuhand Center AG — agency
+- **Public contacts:** phone: +41 81 258 50 40: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Renovierte 3.5-Zimmer Wohnung im 1. OG](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/3.5-zimmer/detail/6214867)
 
 ---
 
@@ -1688,13 +1674,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Privera AG — agency
+- **Public contacts:** phone: +41 81 258 30 80: agency: intermediary_contact; phone: +41 44 389 77 11: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [3.5 Zimmer-Wohnung an schöner Lage, Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36796470)
+- **Sources:** [3.5 Zimmer-Wohnung an schöner Lage, Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36796470); [3.5 rooms — Via da Munt 19c](https://www.immoscout24.ch/rent/4003363670)
 
 ---
 
@@ -1704,13 +1690,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 73 m² · Building area: 104 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit teilweiser Wohnnutzung · LV95 entrance coordinates: 2753007.468, 1188733.353
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Treuhand Center AG — agency
+- **Public contacts:** phone: +41 81 258 50 40: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Renovierte 3.5-Zimmer Wohnung im 1. OG](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/3.5-zimmer/detail/6214867)
 
 ---
 
@@ -1720,13 +1706,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 84 m² · Building area: 242 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753476.374, 1189175.866
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Pascale Stettler — public contact role unverified; Carlo Venzin — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [3.5-room apartment in Domat/Ems — Via Fravi 5](https://www.homegate.ch/rent/4003639116)
 
 ---
 
@@ -1752,13 +1738,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 69 m² · Building year: 1983 · Building area: 456 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2752738.086, 1189018.084
 - **Price / rate:** Not recorded
-- **Other parties:** Wincasa AG — agency
-- **Public contacts:** email: info@wincasa.ch: listing_agency: source_contact; phone: +41 58 455 77 77: listing_agency: source_contact; email: info@wincasa.ch: agency: intermediary_contact; phone: +41 58 455 77 77: agency: intermediary_contact
+- **Other parties:** Wincasa AG — agency; Wincasa AG — agency
+- **Public contacts:** email: info@wincasa.ch: listing_agency: source_contact; phone: +41 58 455 77 77: listing_agency: source_contact; email: info@wincasa.ch: agency: intermediary_contact; phone: +41 58 455 77 77: agency: intermediary_contact; phone: +41 81 254 27 11: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de); [Friendly living with the family](https://www.immoscout24.ch/rent/4003379922)
 
 ---
 
@@ -1768,13 +1754,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4 rooms
 - **Price / rate:** 1'790 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Brunner Slavica — public contact role unverified; Capaul Luisia — public contact role unverified; Federspiel Jolanda — public contact role unverified; Froiio Roberto — public contact role unverified; Keller René und Anni — public contact role unverified; Straub Ann Lucrezia / Röschmann Michael und Ursina — public contact role unverified; Ameti Aziz — public contact role unverified; Bieri Ursula — public contact role unverified; Bona Giuliano — public contact role unverified; Brunner Peter — public contact role unverified
+- **Public contacts:** phone: +41 81 534 11 30: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 651 27 31: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 633 27 75: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 633 23 04: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 633 34 69: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 633 41 68: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 925 29 42: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 633 31 80: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 633 23 15: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 630 37 09: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Domat/Ems — Comparis](https://www.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten)
+- **Sources:** [Wohnung mieten Domat/Ems — Comparis](https://www.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten); [Brunner Peter](https://search.ch/tel/domat-ems/via-caguils-16/)
 
 ---
 
@@ -1832,13 +1818,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 148 m² · Building year: 1946 · Building area: 139 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2753005.583, 1188986.715
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Krättli Brigitte (-Zika) — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Phone book Via Concordia](https://www.local.ch/en/q/via-concordia/phone-book)
 
 ---
 
@@ -1848,13 +1834,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753461.319, 1189003.073
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Berger Immobilien Treuhand AG — agency
+- **Public contacts:** phone: +41 81 257 00 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Gemütliche, schöne 4.5-Zimmer-Maisonettewohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/4.5-zimmer/detail/5996492)
 
 ---
 
@@ -1912,13 +1898,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 148 m² · Building year: 1946 · Building area: 139 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2753005.583, 1188986.715
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Krättli Brigitte (-Zika) — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Phone book Via Concordia](https://www.local.ch/en/q/via-concordia/phone-book)
 
 ---
 
@@ -1944,13 +1930,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms
 - **Price / rate:** 2'440 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
+- **Other parties:** Preva All Around GmbH — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Moderne 4.5 Zimmer-Wohnung in Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36614131)
+- **Sources:** [Moderne 4.5 Zimmer-Wohnung in Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36614131); [Preva All Around GmbH](https://www.local.ch/de/d/domatems/7013/preva-all-around-gmbh-zEZD-EDBbKmlMj0IX9SgOw)
 
 ---
 
@@ -2024,13 +2010,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 120.5 m² · Building year: 1900 · Building area: 92 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2753461.319, 1189003.073
 - **Price / rate:** Not recorded
-- **Other parties:** Berger Immobilien Treuhand AG — agency
+- **Other parties:** Berger Immobilien Treuhand AG — agency; Berger Immobilien Treuhand AG — agency
 - **Public contacts:** email: info@bergerimmo.ch: listing_agency: source_contact; phone: +41 81 257 00 00: listing_agency: source_contact; email: info@bergerimmo.ch: agency: intermediary_contact; phone: +41 81 257 00 00: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.bergerimmo.ch/pages/kontakt)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.bergerimmo.ch/pages/kontakt); [Gemütliche, schöne 4.5-Zimmer-Maisonettewohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/4.5-zimmer/detail/5996492)
 
 ---
 
@@ -2040,13 +2026,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5.5 rooms · 162 m² · Building year: 1962 · Building area: 153 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2752777.542, 1188779.262
 - **Price / rate:** Not recorded
-- **Other parties:** DEFLORIN AG — agency
-- **Public contacts:** email: info@deflorin-ag.ch: listing_agency: source_contact; phone: +41 81 377 70 12: listing_agency: source_contact; email: info@deflorin-ag.ch: agency: intermediary_contact; phone: +41 81 377 70 12: agency: intermediary_contact
+- **Other parties:** DEFLORIN AG — agency; DEFLORIN AG — agency
+- **Public contacts:** email: info@deflorin-ag.ch: listing_agency: source_contact; phone: +41 81 377 70 12: listing_agency: source_contact; email: info@deflorin-ag.ch: agency: intermediary_contact; phone: +41 81 377 70 12: agency: intermediary_contact; email: fabio.deflorin@deflorin-ag.ch: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://deflorin-ag.ch/ueber-uns)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://deflorin-ag.ch/ueber-uns); [Modern living experience in a quiet environment](https://www.homegate.ch/rent/4003454900); [DEFLORIN AG — official team contact](https://deflorin-ag.ch/ueber-uns/)
 
 ---
 
@@ -2056,13 +2042,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2753477.159, 1189144.277
 - **Price / rate:** Not recorded
-- **Other parties:** H.I.T. Untervaz GmbH — agency
-- **Public contacts:** email: info@hit-untervaz.ch: listing_agency: source_contact; phone: +41 79 953 51 75: listing_agency: source_contact; email: info@hit-untervaz.ch: agency: intermediary_contact; phone: +41 79 953 51 75: agency: intermediary_contact
+- **Other parties:** H.I.T. Untervaz GmbH — agency; Sergio Maissen — public contact role unverified
+- **Public contacts:** email: info@hit-untervaz.ch: listing_agency: source_contact; phone: +41 79 953 51 75: listing_agency: source_contact; email: info@hit-untervaz.ch: agency: intermediary_contact; phone: +41 79 953 51 75: agency: intermediary_contact; phone: +41 79 476 33 15: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.hitverwaltung.ch/kontakt)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.hitverwaltung.ch/kontakt); [Sehr helle Dachwohnung mit grosser Terrasse und Balkon](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-domatems/5.5-zimmer/detail/6125921)
 
 ---
 
@@ -2072,13 +2058,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5.5 rooms · 162 m² · Building year: 1962 · Building area: 153 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2752777.542, 1188779.262
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** DEFLORIN AG — agency
+- **Public contacts:** phone: +41 81 377 70 12: agency: intermediary_contact; email: fabio.deflorin@deflorin-ag.ch: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Modern living experience in a quiet environment](https://www.homegate.ch/rent/4003454900); [DEFLORIN AG — official team contact](https://deflorin-ag.ch/ueber-uns/)
 
 ---
 
@@ -2088,13 +2074,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5.5 rooms · 115 m² · Building year: 1976 · Building area: 160 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei  Wohnungen · LV95 entrance coordinates: 2753477.159, 1189144.277
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Sergio Maissen — public contact role unverified
+- **Public contacts:** phone: +41 79 476 33 15: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Sehr helle Dachwohnung mit grosser Terrasse und Balkon](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-domatems/5.5-zimmer/detail/6125921)
 
 ---
 
@@ -2136,13 +2122,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2755787.765, 1190248.323
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Sascha Beckmann — public contact role unverified; Dorli Hauser-Nold — public contact role unverified
+- **Public contacts:** phone: +41 79 859 95 31: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 261 14 60: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:37:34.444Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
+- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Schöne 3 Zimmer Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-felsberg/3.0-zimmer/detail/6224399); [Hübsche 3-Zimmer-Dachwohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.0-zimmer/detail/6214870)
 
 ---
 
@@ -2152,13 +2138,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 120 m² · LV95 entrance coordinates: 2755787.765, 1190248.323
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Sascha Beckmann — public contact role unverified; Dorli Hauser-Nold — public contact role unverified
+- **Public contacts:** phone: +41 79 859 95 31: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 261 14 60: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:04.821Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
+- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Schöne 3 Zimmer Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-felsberg/3.0-zimmer/detail/6224399); [Hübsche 3-Zimmer-Dachwohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.0-zimmer/detail/6214870)
 
 ---
 
@@ -2168,13 +2154,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 70 m² · Building area: 146 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2755787.765, 1190248.323
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Sascha Beckmann — public contact role unverified; Dorli Hauser-Nold — public contact role unverified
+- **Public contacts:** phone: +41 79 859 95 31: public_contact_role_unverified: public_contact_role_unverified; phone: +41 79 261 14 60: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:04.821Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
+- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Schöne 3 Zimmer Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-felsberg/3.0-zimmer/detail/6224399); [Hübsche 3-Zimmer-Dachwohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.0-zimmer/detail/6214870)
 
 ---
 
@@ -2184,13 +2170,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 280 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2755781.113, 1190428.254
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** 6193 Immo AG — agency
+- **Public contacts:** phone: +41 81 650 30 39: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:37:34.444Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
+- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Charmante 3.5-Zimmer-Wohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.5-zimmer/detail/5570649)
 
 ---
 
@@ -2200,13 +2186,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 95 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2755781.113, 1190428.254
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** 6193 Immo AG — agency
+- **Public contacts:** phone: +41 81 650 30 39: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:04.821Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
+- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Charmante 3.5-Zimmer-Wohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.5-zimmer/detail/5570649)
 
 ---
 
@@ -2216,13 +2202,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 280 m² · Building area: 95 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2755781.113, 1190428.254
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** 6193 Immo AG — agency
+- **Public contacts:** phone: +41 81 650 30 39: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:04.821Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
+- **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung); [Charmante 3.5-Zimmer-Wohnung in Felsberg](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.5-zimmer/detail/5570649)
 
 ---
 
@@ -2504,13 +2490,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 20 m²
 - **Price / rate:** 1'110 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Euro Estates GmbH — agency
+- **Public contacts:** phone: +41 43 960 80 32: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [6 Apartment for rent in Flims Dorf - Homegate](https://www.homegate.ch/rent/apartment/city-flims-dorf/matching-list)
+- **Sources:** [6 Apartment for rent in Flims Dorf - Homegate](https://www.homegate.ch/rent/apartment/city-flims-dorf/matching-list); [Charming Studio in the Heart of Flims](https://www.homegate.ch/rent/4003540032)
 
 ---
 
@@ -2521,12 +2507,12 @@ User-facing export generated from the same display model as the application. Tec
 - **Characteristics:** apartment · 1.5 rooms · 22 m²
 - **Price / rate:** 830 CHF / month (unverified; требует подтверждение)
 - **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Public contacts:** phone: +41 79 611 13 09: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten)
+- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten); [Monats-Zimmer mit Küche und Dusche](https://immomax.ch/de/listing/in-7017-flims-dorf-monats-zimmer-mit-kuche-mit-dusche-e97b13dde5)
 
 ---
 
@@ -2536,13 +2522,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 20 m²
 - **Price / rate:** 860 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** CHOPP Snowboardshop / Gian Bundi and Marco Widmer — public contact role unverified
+- **Public contacts:** phone: +41 81 911 20 11: public_contact_role_unverified: public_contact_role_unverified; email: info@chopp.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten)
+- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten); [CHOPP Snowboardshop — official imprint](https://www.chopp.ch/impressum)
 
 ---
 
@@ -2568,13 +2554,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 48 m²
 - **Price / rate:** 2'100 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** D. Huber — public contact role unverified
+- **Public contacts:** phone: +41 79 419 98 13: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [6 Apartment for rent in Flims Dorf - Homegate](https://www.homegate.ch/rent/apartment/city-flims-dorf/matching-list)
+- **Sources:** [6 Apartment for rent in Flims Dorf - Homegate](https://www.homegate.ch/rent/apartment/city-flims-dorf/matching-list); [A home with a view – charming 2.5-room holiday apartment in Flims-Dorf](https://www.homegate.ch/rent/4003648344)
 
 ---
 
@@ -2584,13 +2570,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 60 m²
 - **Price / rate:** 1'950 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Mauro Fontana — public contact role unverified
+- **Public contacts:** phone: +41 81 530 08 80: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten)
+- **Sources:** [Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/mieten); [Charmante 2.5-Zimmer-Dachwohnung mit Bergblick](https://www.homegate.ch/mieten/4003176347)
 
 ---
 
@@ -2600,13 +2586,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 53 m²
 - **Price / rate:** 1'600 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
+- **Other parties:** Urs Schellenberg — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten Flims Waldhaus — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/flims-waldhaus/wohnung/mieten)
+- **Sources:** [Wohnung mieten Flims Waldhaus — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/flims-waldhaus/wohnung/mieten); [Quiet attic apartment in Flims Waldhaus with a view](https://www.immoscout24.ch/rent/4003404353)
 
 ---
 
@@ -2616,13 +2602,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 50 m²
 - **Price / rate:** 1'980 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Post Immobilien M&S AG — agency
+- **Public contacts:** phone: +41 848 888 780: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [3 bis 3.5 Zimmer Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/3-zimmer/mieten)
+- **Sources:** [3 bis 3.5 Zimmer Wohnung mieten Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/wohnung/3-zimmer/mieten); [3 Bedroom Old Building Apartment in Flims](https://www.homegate.ch/rent/4002995427); [Post Immobilien — official contact](https://immobilien.post.ch/de/kontakt)
 
 ---
 
@@ -2632,13 +2618,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3 rooms · 100 m²
 - **Price / rate:** 2'100 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Metzgerei Janki GmbH — public contact role unverified
+- **Public contacts:** phone: +41 81 911 11 05: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Immobilien mieten in Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/mieten)
+- **Sources:** [Immobilien mieten in Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/mieten); [Metzgerei Janki GmbH — business registry](https://www.business-informations.ch/company/spezialitaten-metzgerei-janki-gmbh)
 
 ---
 
@@ -2648,13 +2634,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 70 m²
 - **Price / rate:** 2'200 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Caspar and Ruth Ragettli — public contact role unverified
+- **Public contacts:** phone: +41 81 911 13 85: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Immobilien mieten in Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/mieten)
+- **Sources:** [Immobilien mieten in Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/mieten); [Ragettli Flims — telephone directory](https://flims.opendi.ch/R/ragettli/)
 
 ---
 
@@ -2696,13 +2682,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 89 m²
 - **Price / rate:** 2'980 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Claudia Zumstein — public contact role unverified
+- **Public contacts:** phone: +41 81 911 31 27: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Immobilien mieten in Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/mieten)
+- **Sources:** [Immobilien mieten in Flims — Comparis](https://www.comparis.ch/immobilien/marktplatz/flims/mieten); [Zumstein Hans und Claudia (-Meiler)](https://www.local.ch/en/d/flims-dorf/7017/zumstein-hans-und-claudia-meiler-r8W-0bkSOWwXp_6xwCAOJg)
 
 ---
 
@@ -2728,13 +2714,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [ARENA Penthouse — Chalet MySwitzerland](https://chalet.myswitzerland.com/holiday-rentals/flims/arena-penthouse-e96364452bcf4130b3004c587f8e9bc2/)
 
 ---
 
@@ -2792,13 +2778,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 78 m² · Building area: 78 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2740775.327, 1188672.42
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://www.graubuenden.ch/de/beherbergung/casa-daida)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://www.graubuenden.ch/de/beherbergung/casa-daida); [Casa Daida](https://chalet.myswitzerland.com/holiday-rentals/flims/casa-daida-4122cd7c874548359be44aa160804767/)
 
 ---
 
@@ -2824,13 +2810,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Casa Martin — Chalet MySwitzerland](https://chalet.myswitzerland.com/ferienwohnung/flims/casa-martin-6c0638643aed4ab7bf01fd8126f4d7c2/)
 
 ---
 
@@ -2840,13 +2826,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Casa Primavera B21](https://www.graubuenden.ch/en/lodging/casa-primavera-b21)
 
 ---
 
@@ -2856,13 +2842,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Casa Sigi — Chalet MySwitzerland](https://chalet.myswitzerland.com/ferienwohnung/flims/casa-sigi-4ec0f2e267664d0bbb72cfa6e4b607b0/)
 
 ---
 
@@ -2888,13 +2874,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Chalet Herzog — Chalet MySwitzerland](https://chalet.myswitzerland.com/holiday-rentals-ru/flims/chalet-herzog-a3d41f23dd9e42d4b7bcbb068250146b/)
 
 ---
 
@@ -2904,13 +2890,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Gästeinformation Flims Laax Falera — tourism office
+- **Public contacts:** phone: +41 81 920 92 00: tourism_office: intermediary_contact; email: info@flimslaax.com: tourism_office: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Flims Laax Guest Information — official contact](https://www.flimslaax.com/customer-service-center/)
 
 ---
 
@@ -2920,13 +2906,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnung Prada 2](https://shop.flimslaax.com/FlimsLaax/ukv/house/TDS00020012560425394?lang=de)
 
 ---
 
@@ -2952,13 +2938,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** 2023–2026 — recurring holiday rental reviews and active directory listing
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Flims mountain apartment | Ferienwohnung Stenna Selva](https://www.booking.com/Share-N1OaPI)
+- **Sources:** [Flims mountain apartment | Ferienwohnung Stenna Selva](https://www.booking.com/Share-N1OaPI); [Stenna Selva Ski-in-ski-out](https://www.graubuenden.ch/de/beherbergung/stenna-selva-ski-ski-out)
 
 ---
 
@@ -3000,13 +2986,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Fewo Cordial im Casa Erizun — Chalet MySwitzerland](https://chalet.myswitzerland.com/ferienwohnung/flims/fewo-cordial-im-casa-erizun-350b5ebbcefb49f5a0a4ef735646aba8/)
 
 ---
 
@@ -3064,13 +3050,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Haus Beta / Meier — Chalet MySwitzerland](https://chalet.myswitzerland.com/ferienwohnung/flims/haus-beta-meier-8a24de4d7bb94800886f295d5caa6f03/)
 
 ---
 
@@ -3112,13 +3098,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Gästeinformation Flims Laax Falera — tourism office
+- **Public contacts:** phone: +41 81 920 92 00: tourism_office: intermediary_contact; email: info@flimslaax.com: tourism_office: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T11:52:56.120Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Flims Laax Guest Information — official contact](https://www.flimslaax.com/customer-service-center/)
 
 ---
 
@@ -3176,13 +3162,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ner B / Hartl](https://shop.flimslaax.com/FlimsLaax/ukv/house/TDS00020010382315876?lang=en)
 
 ---
 
@@ -3192,13 +3178,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Interhome / HHD AG — agency
+- **Public contacts:** phone: +41 43 810 91 91: agency: intermediary_contact; email: info.ch@interhome.group: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Interhome Switzerland — official provider contact](https://www.interhome.group/de-ch/impressum)
 
 ---
 
@@ -3208,13 +3194,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Gästeinformation Flims Laax Falera — tourism office
+- **Public contacts:** phone: +41 81 920 92 00: tourism_office: intermediary_contact; email: info@flimslaaxfalera.ch: tourism_office: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Flims Laax Falera Guest Information](https://www.flimslaax.com/customer-service-center/)
 
 ---
 
@@ -3224,13 +3210,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Interhome / HHD AG — agency
+- **Public contacts:** phone: +41 43 810 91 91: agency: intermediary_contact; email: info.ch@interhome.group: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Interhome Switzerland — official provider contact](https://www.interhome.group/de-ch/impressum)
 
 ---
 
@@ -3240,13 +3226,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Gästeinformation Flims Laax Falera — tourism office
+- **Public contacts:** phone: +41 81 920 92 00: tourism_office: intermediary_contact; email: info@flimslaaxfalera.ch: tourism_office: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Flims Laax Falera Guest Information](https://www.flimslaax.com/customer-service-center/)
 
 ---
 
@@ -3272,13 +3258,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Interhome / HHD AG — agency
+- **Public contacts:** phone: +41 43 810 91 91: agency: intermediary_contact; email: info.ch@interhome.group: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Interhome Switzerland — official provider contact](https://www.interhome.group/de-ch/impressum)
 
 ---
 
@@ -3384,13 +3370,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759194.15, 1194103.172
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Anonymous Newhome advertiser — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:37:38.692Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung)
+- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung); [3 1/2 Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-haldenstein/3.5-zimmer/detail/6231224)
 
 ---
 
@@ -3400,13 +3386,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759194.15, 1194103.172
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Anonymous Newhome advertiser — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:09.309Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung)
+- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung); [3 1/2 Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-haldenstein/3.5-zimmer/detail/6231224)
 
 ---
 
@@ -3416,13 +3402,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759194.15, 1194103.172
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Anonymous Newhome advertiser — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:09.309Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung)
+- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung); [3 1/2 Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-haldenstein/3.5-zimmer/detail/6231224)
 
 ---
 
@@ -3432,13 +3418,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 52 m² · Building area: 207 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759194.15, 1194103.172
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Anonymous Newhome advertiser — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:41:09.309Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung)
+- **Sources:** [Wohnung mieten in Haldenstein (7023)](https://realadvisor.ch/de/mieten/7023-haldenstein/wohnung); [3 1/2 Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-haldenstein/3.5-zimmer/detail/6231224)
 
 ---
 
@@ -3528,13 +3514,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2761068.15, 1207853.894
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Arno Poltera — public contact role unverified
+- **Public contacts:** phone: +41 79 619 27 76: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:19:04.595Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung)
+- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Sehr schöne 3.5-Zimmer-Dachwohnung in Jenins](https://www.homegate.ch/mieten/4003445211)
 
 ---
 
@@ -3544,13 +3530,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2761068.15, 1207853.894
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Arno Poltera — public contact role unverified
+- **Public contacts:** phone: +41 79 619 27 76: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:19:04.595Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung)
+- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Sehr schöne 3.5-Zimmer-Dachwohnung in Jenins](https://www.homegate.ch/mieten/4003445211)
 
 ---
 
@@ -3560,13 +3546,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 80 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Arno Poltera — public contact role unverified
+- **Public contacts:** phone: +41 79 619 27 76: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:19:04.595Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung)
+- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Sehr schöne 3.5-Zimmer-Dachwohnung in Jenins](https://www.homegate.ch/mieten/4003445211)
 
 ---
 
@@ -3576,13 +3562,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 80 m² · Building area: 92 m² (not dwelling area) · Building floors: 2 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit einer Wohnung · LV95 entrance coordinates: 2761068.15, 1207853.894
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Arno Poltera — public contact role unverified
+- **Public contacts:** phone: +41 79 619 27 76: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:19:04.595Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung)
+- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Sehr schöne 3.5-Zimmer-Dachwohnung in Jenins](https://www.homegate.ch/mieten/4003445211)
 
 ---
 
@@ -3624,13 +3610,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761378.713, 1207967.577
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Frau Hitz — public contact role unverified
+- **Public contacts:** phone: +41 78 880 05 99: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:19:04.595Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung)
+- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Aussichtsreiche, ruhige 4½-Zimmer-Maisonette-Wohnung](https://www.homegate.ch/mieten/4003376560)
 
 ---
 
@@ -3640,13 +3626,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761378.713, 1207967.577
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Frau Hitz — public contact role unverified
+- **Public contacts:** phone: +41 78 880 05 99: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:19:04.595Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung)
+- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Aussichtsreiche, ruhige 4½-Zimmer-Maisonette-Wohnung](https://www.homegate.ch/mieten/4003376560)
 
 ---
 
@@ -3656,13 +3642,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 130 m² · Building area: 174 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761378.713, 1207967.577
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Frau Hitz — public contact role unverified
+- **Public contacts:** phone: +41 78 880 05 99: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:19:04.595Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung)
+- **Sources:** [Wohnung mieten in Jenins (7307) - 3 Angebote](https://realadvisor.ch/de/mieten/7307-jenins/wohnung); [Aussichtsreiche, ruhige 4½-Zimmer-Maisonette-Wohnung](https://www.homegate.ch/mieten/4003376560)
 
 ---
 
@@ -3736,13 +3722,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 27 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Wincasa AG — agency
+- **Public contacts:** phone: +41 58 455 77 77: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Alle Inserate in Flims Dorf - Mieten - Homegate](https://www.homegate.ch/mieten/wohnobjekt/ort-flims-dorf/trefferliste)
+- **Sources:** [Alle Inserate in Flims Dorf - Mieten - Homegate](https://www.homegate.ch/mieten/wohnobjekt/ort-flims-dorf/trefferliste); [Dreamy Mountain and Ski Resort Living](https://www.homegate.ch/rent/4003620140)
 
 ---
 
@@ -3768,13 +3754,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms
 - **Price / rate:** 1'000 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** ADDISSA AG — agency
+- **Public contacts:** phone: +41 79 221 31 03: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten in Laax GR](https://www.homegate.ch/mieten/wohnung/ort-laax-gr/trefferliste)
+- **Sources:** [Wohnung mieten in Laax GR](https://www.homegate.ch/mieten/wohnung/ort-laax-gr/trefferliste); [Möblierte 3½-Zimmerwohnung im historischen Herrschaftshaus in Laax](https://www.immoscout24.ch/mieten/4003644240)
 
 ---
 
@@ -3784,13 +3770,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T16:16:45Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Ferienwohnungen in Laax | Schweiz Tourismus](https://www.graubuenden.ch/en/lodging/alp-resort-ski-inski-out)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Ferienwohnungen in Laax | Schweiz Tourismus](https://www.graubuenden.ch/en/lodging/alp-resort-ski-inski-out); [Alp Resort Ski In/Ski Out](https://shop.graubuenden.ch/FlimsLaax/ukv/house/TDS00020013115822961)
 
 ---
 
@@ -3800,13 +3786,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Alpenbijou CASA BIALA](https://chalet.myswitzerland.com/vakantieappartement/laax/alpenbijou-casa-biala-0ed6c35e326544ffb43b460e12dca713/)
 
 ---
 
@@ -3992,13 +3978,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Cristallina Mountain Home](https://chalet.myswitzerland.com/holiday-rentals/laax/cristallina-mountain-home-a69bb1d6123e4e3a9291e55dc727f325/)
 
 ---
 
@@ -4008,13 +3994,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Interhome / HHD AG — agency
+- **Public contacts:** phone: +41 43 810 91 91: agency: intermediary_contact; email: info.ch@interhome.group: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Interhome Switzerland — official provider contact](https://www.interhome.group/de-ch/impressum)
 
 ---
 
@@ -4056,13 +4042,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Hans Günthard — public contact role unverified
+- **Public contacts:** phone: +41 79 299 43 05: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2023–2026 — recurring holiday rental reviews and active directory listing
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Ferienwohnung Laax](https://www.miriweber.ch/flims-laax/ferienwohnung-laax/)
+- **Sources:** [Ferienwohnung Laax](https://www.miriweber.ch/flims-laax/ferienwohnung-laax/); [Möblierte 2.5 Zimmer-Wohnung in Laax GR](https://www.homegate.ch/mieten/4003527944)
 
 ---
 
@@ -4088,13 +4074,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Ferienwohnung Laret 6/1 Ski-In-Out Defoer](https://www.graubuenden.ch/en/lodging/ferienwohnung-laret-61-ski-out-defoer)
 
 ---
 
@@ -4104,13 +4090,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [La Prada](https://www.graubuenden.ch/en/lodging/la-prada)
 
 ---
 
@@ -4120,13 +4106,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Mountain View Val Mulin 8](https://chalet.myswitzerland.com/location-vacances/laax/mountain-view-val-mulin-8-e939a1c5d9d34efd93c95ec06d4b6535/)
 
 ---
 
@@ -4136,13 +4122,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Mountain View Val Mulin 8](https://chalet.myswitzerland.com/location-vacances/laax/mountain-view-val-mulin-8-e939a1c5d9d34efd93c95ec06d4b6535/)
 
 ---
 
@@ -4168,13 +4154,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Pignia 2 / Greulich](https://www.graubuenden.ch/en/lodging/pignia-2-greulich?nordic-app=1)
 
 ---
 
@@ -4232,13 +4218,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Interhome / HHD AG — agency
+- **Public contacts:** phone: +41 43 810 91 91: agency: intermediary_contact; email: info.ch@interhome.group: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Interhome Switzerland — official provider contact](https://www.interhome.group/de-ch/impressum)
 
 ---
 
@@ -4280,13 +4266,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Interhome / HHD AG — agency
+- **Public contacts:** phone: +41 43 810 91 91: agency: intermediary_contact; email: info.ch@interhome.group: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:11.530Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax)
+- **Sources:** [Ferienwohnungen in Laax | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/laax); [Interhome Switzerland — official provider contact](https://www.interhome.group/de-ch/impressum)
 
 ---
 
@@ -4296,13 +4282,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 24 m² · Building year: 1976 · Building area: 376 m² (not dwelling area) · Building floors: 17 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761043.429, 1204093.14
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Hans-Peter and Linda Abegglen — public contact role unverified
+- **Public contacts:** phone: +41 79 611 04 83: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:42.636Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung)
+- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Abegglen Hans-Peter und Linda](https://www.local.ch/fr/d/landquart/7302/abegglen-hans-peter-und-linda-Ra7tdBNK3nJR1ptCBigSoQ)
 
 ---
 
@@ -4312,13 +4298,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 24 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Hans-Peter and Linda Abegglen — public contact role unverified
+- **Public contacts:** phone: +41 79 611 04 83: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:42.636Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung)
+- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Abegglen Hans-Peter und Linda](https://www.local.ch/fr/d/landquart/7302/abegglen-hans-peter-und-linda-Ra7tdBNK3nJR1ptCBigSoQ)
 
 ---
 
@@ -4360,13 +4346,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 37 m² · Building year: 1944 · Building area: 95 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761392.314, 1204000.324
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Peter Hermann — public contact role unverified
+- **Public contacts:** phone: +41 81 322 27 20: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:42.636Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung)
+- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Hermann Peter](https://www.local.ch/de/d/landquart/7302/hermann-peter-aT13vtRd-0GmVXwGzS85iw)
 
 ---
 
@@ -4376,13 +4362,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2 rooms · 50 m²
 - **Price / rate:** 1'400 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Christian Jost — public contact role unverified
+- **Public contacts:** phone: +41 81 533 01 66: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 533 01 67: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten)
+- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten); [Jost Christian](https://www.local.ch/en/d/landquart/7302/jost-christian-pHj3iP_n0_1_JrI3iZZecw)
 
 ---
 
@@ -4392,13 +4378,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 95 m²
 - **Price / rate:** 1'950 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** ni-reinigung / Carlos Fernandes — property manager
+- **Public contacts:** phone: +41 78 699 02 89: property_manager: intermediary_contact; email: nireinigung@hotmail.com: property_manager: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten)
+- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten); [ni-reinigung — Hauswartungen Liegenschaftenservice](https://www.local.ch/de/d/landquart/7302/hauswartungen-liegenschaftenservice/ni-reinigung-PVYp1lqMpefPfjmvPAeJBQ)
 
 ---
 
@@ -4408,13 +4394,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 75 m² · Building area: 176 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761458.159, 1203371.562
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Matea Josic — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:42.636Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung)
+- **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Möbliertes Wohnobjekt in Landquart](https://www.homegate.ch/mieten/4003653871)
 
 ---
 
@@ -4456,13 +4442,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 89 m²
 - **Price / rate:** 1'827 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Cani Musliji — public contact role unverified
+- **Public contacts:** phone: +41 81 325 37 04: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten)
+- **Sources:** [Apartment to rent Landquart — Comparis](https://en.comparis.ch/immobilien/marktplatz/landquart/wohnung/mieten); [Musliji Cani](https://www.local.ch/de/d/landquart/7302/musliji-cani-cgyLjMUWr2KppLOHLA4h7g)
 
 ---
 
@@ -4536,13 +4522,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 17 m²
 - **Price / rate:** 1'400 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 384 53 35: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Immobilien mieten in Lenzerheide/Lai](https://www.homegate.ch/mieten/immobilien/ort-lenzerheide-lai/trefferliste)
+- **Sources:** [Immobilien mieten in Lenzerheide/Lai](https://www.homegate.ch/mieten/immobilien/ort-lenzerheide-lai/trefferliste); [Möbliertes Studio an bester Zentrumslage](https://www.immoscout24.ch/mieten/4003535983)
 
 ---
 
@@ -4552,13 +4538,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 140 m²
 - **Price / rate:** 1'700 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Theo Hemmi — public contact role unverified
+- **Public contacts:** phone: +41 79 615 04 55: public_contact_role_unverified: public_contact_role_unverified; email: theo.hemmi@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Immobilien mieten in Lenzerheide/Lai](https://www.homegate.ch/mieten/immobilien/ort-lenzerheide-lai/trefferliste)
+- **Sources:** [Immobilien mieten in Lenzerheide/Lai](https://www.homegate.ch/mieten/immobilien/ort-lenzerheide-lai/trefferliste); [Holiday home for rent from early April to mid-December](https://immomax.ch/en/listing/ferienhaus-von-anfang-april-bis-mitte-dezember-zu-vermieten-be7f8875f9); [Arosa Lenzerheide official directory — Theo Hemmi](https://arosalenzerheide.swiss/en/daten-elements/development/al-digital/Mountain-restaurants-huts/Sunna-Bar_isd_12347669)
 
 ---
 
@@ -4600,13 +4586,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Chalet Appartement Luchs — public contact role unverified
+- **Public contacts:** email: appartement_luchs@icloud.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Chalet Appartement Luchs](https://www.graubuenden.ch/en/lodging/chalet-appartement-luchs)
 
 ---
 
@@ -4616,13 +4602,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** chalet
 - **Characteristics:** chalet
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bergcafé Aurora — key collection — public contact role unverified
+- **Public contacts:** phone: +41 81 384 41 41: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Chalet Crestas](https://www.graubuenden.ch/en/lodging/chalet-crestas)
 
 ---
 
@@ -4632,13 +4618,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Chesa Clois 24 — accommodation contact — public contact role unverified
+- **Public contacts:** phone: +41 81 385 22 00: public_contact_role_unverified: public_contact_role_unverified; email: chesaclois24@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Chesa Clois 24/Gerber 003](https://www.graubuenden.ch/de/beherbergung/chesa-clois-24gerber-003)
 
 ---
 
@@ -4648,13 +4634,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Chesa Clois 24 — accommodation contact — public contact role unverified
+- **Public contacts:** phone: +41 81 385 22 00: public_contact_role_unverified: public_contact_role_unverified; email: chesaclois24@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Chesa Clois 24/Gerber 214](https://www.graubuenden.ch/de/beherbergung/chesa-clois-24gerber-214-0)
 
 ---
 
@@ -4680,13 +4666,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Rita Conrad — public contact role unverified; Petra Da Silva — public contact role unverified
+- **Public contacts:** phone: +41 76 259 36 02: public_contact_role_unverified: public_contact_role_unverified; email: rita.conrad@greenmail.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 76 704 27 19: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Ferienwohnung Astoria Conrad](https://www.graubuenden.ch/de/beherbergung/ferienwohnung-astoria-conrad)
 
 ---
 
@@ -4696,13 +4682,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Ferienwohnung Fanos — public contact — public contact role unverified
+- **Public contacts:** phone: +41 78 708 55 55: public_contact_role_unverified: public_contact_role_unverified; email: Fanos.sporz@gmail.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Ferienwohnung Fanos](https://www.graubuenden.ch/de/beherbergung/ferienwohnung-fanos)
 
 ---
 
@@ -4712,13 +4698,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Dorit Geck — public contact role unverified
+- **Public contacts:** phone: +49 174 8350569: public_contact_role_unverified: public_contact_role_unverified; email: Dorit.Geck@gmx.de: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Haus Leveloh](https://www.graubuenden.ch/de/beherbergung/haus-leveloh)
 
 ---
 
@@ -4744,13 +4730,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Haus Montana management — property manager
+- **Public contacts:** phone: +41 77 466 93 60: property_manager: intermediary_contact; email: haus-montana@bluewin.ch: property_manager: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Haus Montana 2/4](https://www.graubuenden.ch/fr/logements/haus-montana-24-0)
 
 ---
 
@@ -4776,13 +4762,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Haus Montana management — property manager
+- **Public contacts:** phone: +41 77 466 93 60: property_manager: intermediary_contact; email: haus-montana@bluewin.ch: property_manager: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Haus Montana 2/4](https://www.graubuenden.ch/fr/logements/haus-montana-24-0)
 
 ---
 
@@ -4792,13 +4778,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Haus Montana management — property manager
+- **Public contacts:** phone: +41 77 466 93 60: property_manager: intermediary_contact; email: haus-montana@bluewin.ch: property_manager: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Haus Montana 3/3](https://www.graubuenden.ch/en/lodging/haus-montana-33)
 
 ---
 
@@ -4808,13 +4794,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Haus Montana management — property manager
+- **Public contacts:** phone: +41 77 466 93 60: property_manager: intermediary_contact; email: haus-montana@bluewin.ch: property_manager: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Haus Montana 3/5](https://www.graubuenden.ch/en/lodging/haus-montana-35)
 
 ---
 
@@ -4840,13 +4826,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Nr.05 Haus Sursilvana](https://www.graubuenden.ch/de/beherbergung/nr05-haus-sursilvana)
 
 ---
 
@@ -4856,13 +4842,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Nr.08 Haus Sursilvana](https://www.graubuenden.ch/de/beherbergung/nr08-haus-sursilvana)
 
 ---
 
@@ -4872,13 +4858,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Nr.14 Haus Astoria](https://www.graubuenden.ch/de/beherbergung/nr14-haus-astoria)
 
 ---
 
@@ -4888,13 +4874,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Nr.43 Haus Sotmirana](https://www.graubuenden.ch/de/beherbergung/nr43-haus-sotmirana)
 
 ---
 
@@ -4904,13 +4890,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Nr.55 Haus Sotmirana](https://www.graubuenden.ch/de/beherbergung/nr55-haus-sotmirana)
 
 ---
 
@@ -4920,13 +4906,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Nr.58 Haus Ladina](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/nr58-haus-ladina-f4aa569c1f6d4790b2c6709cc28b7f4e/)
 
 ---
 
@@ -4936,13 +4922,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Nr.63 Haus Ladina](https://chalet.myswitzerland.com/holiday-rentals/lenzerheide/nr63-haus-ladina-793c45e90dcd467ba67fc5b928d870ea/)
 
 ---
 
@@ -4952,13 +4938,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Nr.78 Haus Ladina](https://chalet.myswitzerland.com/holiday-rentals/lenzerheide/nr78-haus-ladina-fe790e22e6fe4781bb1890c2b1a5914c/)
 
 ---
 
@@ -4984,13 +4970,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Schweizerhof 501 Mü — public accommodation contact — public contact role unverified
+- **Public contacts:** phone: +41 79 729 40 30: public_contact_role_unverified: public_contact_role_unverified; email: ferienwohnung501@gmail.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Schweizerhof 501 Mü](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/schweizerhof-501-mue-ceae470edf5d409d81d983c86899c8f9/)
 
 ---
 
@@ -5000,13 +4986,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Seegarten Grangia Forrer — public accommodation contact — public contact role unverified
+- **Public contacts:** phone: +41 44 830 34 22: public_contact_role_unverified: public_contact_role_unverified; email: mapefo@gmx.net: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Seegarten Grangia Forrer](https://chalet.myswitzerland.com/holiday-rentals/lenzerheide/seegarten-grangia-forrer-23ed61bcbfc0466cab6b859bdf58f2bc/)
 
 ---
 
@@ -5032,13 +5018,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** The Smits — public contact role unverified
+- **Public contacts:** phone: +41 78 309 58 08: public_contact_role_unverified: public_contact_role_unverified; email: bookings@thesmits.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Steil Alva Studios Smit](https://www.graubuenden.ch/en/lodging/steil-alva-studios-smit)
 
 ---
 
@@ -5048,13 +5034,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Studio 406 — public accommodation contact — public contact role unverified
+- **Public contacts:** email: lenzerheide406@gmail.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:50.406Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Studio 406](https://www.graubuenden.ch/en/lodging/studio-406)
 
 ---
 
@@ -5144,13 +5130,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5 rooms · 130 m²
 - **Price / rate:** 2'790 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Karl and Katja Kündig — public contact role unverified
+- **Public contacts:** phone: +41 78 696 65 86: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten in Maienfeld (7304) - 6 Angebote](https://realadvisor.ch/de/mieten/7304-maienfeld/wohnung)
+- **Sources:** [Wohnung mieten in Maienfeld (7304) - 6 Angebote](https://realadvisor.ch/de/mieten/7304-maienfeld/wohnung); [5 Zi. Maisonette-Dachwohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/maisonettewohnung/ort-maienfeld/5.0-zimmer/detail/771331)
 
 ---
 
@@ -5160,13 +5146,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Gian Carlo Casparis — host
+- **Public contacts:** phone: +41 78 735 00 42: host: direct_host_contact; phone: +41 79 683 01 01: host: direct_host_contact; email: info@wine-tours.ch: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:27.446Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Maienfeld | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/maienfeld)
+- **Sources:** [Ferienwohnungen in Maienfeld | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/maienfeld); [CASA CASPARIS](https://bnb.ch/casa-casparis-3409/); [CASA CASPARIS — operator website](https://www.wine-tours.ch/casa)
 
 ---
 
@@ -5192,13 +5178,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Ferienhaus Heidihuus — public accommodation contact — public contact role unverified
+- **Public contacts:** phone: +41 78 776 52 24: public_contact_role_unverified: public_contact_role_unverified; email: info@ferien-heidiland.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:27.446Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Maienfeld | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/maienfeld/)
+- **Sources:** [Ferienwohnungen in Maienfeld | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/maienfeld/); [Ferienhaus Heidihuus](https://www.graubuenden.ch/de/beherbergung/ferienhaus-heidihuus)
 
 ---
 
@@ -5208,13 +5194,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Ferienhaus Heidihuus — public accommodation contact — public contact role unverified
+- **Public contacts:** phone: +41 78 776 52 24: public_contact_role_unverified: public_contact_role_unverified; email: info@ferien-heidiland.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:27.446Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Maienfeld | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/maienfeld)
+- **Sources:** [Ferienwohnungen in Maienfeld | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/maienfeld); [Ferienhaus Heidihuus](https://www.graubuenden.ch/de/beherbergung/ferienhaus-heidihuus)
 
 ---
 
@@ -5224,13 +5210,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Ferienhaus Heidihuus — public accommodation contact — public contact role unverified
+- **Public contacts:** phone: +41 78 776 52 24: public_contact_role_unverified: public_contact_role_unverified; email: info@ferien-heidiland.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:27.446Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Maienfeld | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/maienfeld)
+- **Sources:** [Ferienwohnungen in Maienfeld | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/maienfeld); [Ferienhaus Heidihuus](https://www.graubuenden.ch/de/beherbergung/ferienhaus-heidihuus)
 
 ---
 
@@ -5352,13 +5338,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762380.577, 1205547.998
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Thöny-Treuhand — property manager
+- **Public contacts:** phone: +41 81 330 64 91: property_manager: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
+- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Erstvermietung in Malans](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-malans-gr/3.5-zimmer/detail/6225345)
 
 ---
 
@@ -5384,13 +5370,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 90 m² · Building year: 1995 · Building area: 281 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762364.128, 1205628.714
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Andrea Gartmann — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
+- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [4.5-room apartment in Malans](https://www.homegate.ch/rent/4003565670)
 
 ---
 
@@ -5400,19 +5386,19 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** house
 - **Characteristics:** house · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761983.876, 1206093.342
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Jasmin Gschwend — public contact role unverified
+- **Public contacts:** phone: +41 78 915 42 13: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
+- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [4.5-Zimmer-Wohnung in Malans](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-malans-gr/4.5-zimmer/detail/6221800)
 
 ---
 
 ## 4.5 Zimmer — Penthouse Jeninserstrasse 41, 7208 Malans
 - **Locality:** Malans
-- **Property address:** Löwengasse 1, 7208 Malans GR
+- **Property address:** Jeninserstrasse 41, 7208 Malans GR
 - **Property type:** apartment
 - **Characteristics:** apartment · 2 rooms · 50 m² · Building year: 1660 · Building area: 593 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762606.432, 1205618.197
 - **Price / rate:** Not recorded
@@ -5422,7 +5408,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Nobilis-Estate AG — official public contact details](https://nobilis-estate.com/de/ueber-uns/kontakt); [Thöny-Treuhand — official public contact details](https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA)
+- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Nobilis-Estate AG — official public contact details](https://nobilis-estate.com/de/ueber-uns/kontakt); [Thöny-Treuhand — official public contact details](https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA); [Newhome: Jeninserstrasse 41 — address correction](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-malans-gr/4.5-zimmer/detail/6221800)
 
 ---
 
@@ -5432,13 +5418,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 146 m² · Building year: 1996 · Building area: 155 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761983.876, 1206093.342
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Jasmin Gschwend — public contact role unverified
+- **Public contacts:** phone: +41 78 915 42 13: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
+- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [4.5-Zimmer-Wohnung in Malans](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-malans-gr/4.5-zimmer/detail/6221800)
 
 ---
 
@@ -5448,13 +5434,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 90 m² · Building year: 1995 · Building area: 281 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762364.128, 1205628.714
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Andrea Gartmann — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung)
+- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [4.5-room apartment in Malans](https://www.homegate.ch/rent/4003565670)
 
 ---
 
@@ -5496,13 +5482,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · LV95 entrance coordinates: 2760319.378, 1188196.212
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
+- **Public contacts:** phone: +41 81 286 73 16: property_manager: intermediary_contact; phone: +41 81 286 73 10: property_manager: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
 
 ---
 
@@ -5512,13 +5498,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · LV95 entrance coordinates: 2760319.378, 1188196.212
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
+- **Public contacts:** phone: +41 81 286 73 16: property_manager: intermediary_contact; phone: +41 81 286 73 10: property_manager: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
 
 ---
 
@@ -5528,13 +5514,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 17 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · Dwelling floor: 3. Stock · Dwelling register status: Wohnung bestehend · LV95 entrance coordinates: 2760319.378, 1188196.212
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
+- **Public contacts:** phone: +41 81 286 73 16: property_manager: intermediary_contact; phone: +41 81 286 73 10: property_manager: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
 
 ---
 
@@ -5544,13 +5530,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 23 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · LV95 entrance coordinates: 2760319.378, 1188196.212
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
+- **Public contacts:** phone: +41 81 286 73 16: property_manager: intermediary_contact; phone: +41 81 286 73 10: property_manager: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
 
 ---
 
@@ -5560,13 +5546,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 23 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · LV95 entrance coordinates: 2760319.378, 1188196.212
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
+- **Public contacts:** phone: +41 81 286 73 16: property_manager: intermediary_contact; phone: +41 81 286 73 10: property_manager: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
 
 ---
 
@@ -5576,13 +5562,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 29 m² · Building area: 630 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit teilweiser Wohnnutzung · Building class: Hotelgebäude · LV95 entrance coordinates: 2760319.378, 1188196.212
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
+- **Public contacts:** phone: +41 81 286 73 16: property_manager: intermediary_contact; phone: +41 81 286 73 10: property_manager: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
 
 ---
 
@@ -5592,13 +5578,29 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 29 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Domenig Management Verwaltung AG / DMV — property manager
+- **Public contacts:** phone: +41 81 286 73 16: property_manager: intermediary_contact; phone: +41 81 286 73 10: property_manager: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möbliertes Zimmer 4](https://www.newhome.ch/de/mieten/immobilien/wohnung/moeblierte-wohnung/ort-malix/1.0-zimmer/detail/6210926)
+
+---
+
+## 1.5 Zimmer — Palfreierweg 3, 7074 Churwalden
+- **Locality:** Malix
+- **Property address:** Palfreierweg 3, 7074 Malix
+- **Property type:** apartment
+- **Characteristics:** apartment · 1.5 rooms · 37 m²
+- **Price / rate:** 1'120 CHF / month (unverified; требует подтверждение)
+- **Other parties:** Alexander Blatter — public contact role unverified
+- **Public contacts:** phone: +41 79 476 45 05: public_contact_role_unverified: public_contact_role_unverified
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-03T19:43:00Z
+- **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
+- **Sources:** [7 Immobilien mieten in Churwalden](https://www.comparis.ch/immobilien/marktplatz/churwalden/mieten); [Möblierte Einliegerwohnung mit grosser Terrasse in Malix](https://www.homegate.ch/mieten/4003639483)
 
 ---
 
@@ -5624,13 +5626,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759976.691, 1187204.569
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Eva Hürlimann — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möblierte Erdgeschosswohnung mit Gartensitzplatz in Malix](https://www.lookmove.ch/de/angebot/mieten/zum-mieten-wohnung-in-malix%2C14850352)
 
 ---
 
@@ -5640,13 +5642,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 59 m² · Building year: 1990 · Building area: 67 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759976.691, 1187204.569
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
+- **Other parties:** Eva Hürlimann — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:52.373Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung)
+- **Sources:** [Wohnung mieten in Malix (7074) - 5 Angebote](https://realadvisor.ch/de/mieten/7074-malix/wohnung); [Möblierte Erdgeschosswohnung mit Gartensitzplatz in Malix](https://www.lookmove.ch/de/angebot/mieten/zum-mieten-wohnung-in-malix%2C14850352)
 
 ---
 
@@ -5656,13 +5658,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** G. Pfosi — public contact role unverified
+- **Public contacts:** phone: +41 79 698 58 58: public_contact_role_unverified: public_contact_role_unverified; email: g.pfosi@hotmail.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:32.435Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix)
+- **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix); [Bergesrueh](https://www.graubuenden.ch/de/beherbergung/bergesrueh)
 
 ---
 
@@ -5672,13 +5674,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:32.435Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix/)
+- **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix/); [Bergsicht Malix](https://www.graubuenden.ch/de/beherbergung/bergsicht-malix)
 
 ---
 
@@ -5688,13 +5690,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:32.435Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix)
+- **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix); [Bergsicht Malix](https://www.graubuenden.ch/de/beherbergung/bergsicht-malix)
 
 ---
 
@@ -5704,13 +5706,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** B. Augustinus — public contact role unverified
+- **Public contacts:** phone: +31 25 243 10 50: public_contact_role_unverified: public_contact_role_unverified; email: B.Augustinus@almavastgoed.nl: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:49:32.435Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix)
+- **Sources:** [Ferienwohnungen in Malix | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/malix); [Freude am Berg](https://www.graubuenden.ch/en/lodging/freude-am-berg?nordic-app=1)
 
 ---
 
@@ -5736,13 +5738,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Riccarda Schmid — host
+- **Public contacts:** phone: +41 79 543 53 78: host: direct_host_contact; email: riccarda_schmid@hotmail.com: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Auf den Böden Haus B](https://www.graubuenden.ch/de/beherbergung/den-boeden-haus-b)
 
 ---
 
@@ -5752,13 +5754,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Bellavista 4](https://www.graubuenden.ch/de/beherbergung/bellavista-4)
 
 ---
 
@@ -5768,13 +5770,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Bestzeit Ferienwohnungen / Bosshard Fewo — agency
+- **Public contacts:** phone: +41 81 356 29 92: agency: intermediary_contact; email: ferien@bosshard-fewo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Bellavista 6](https://www.graubuenden.ch/en/lodging/bellavista-4)
 
 ---
 
@@ -5816,13 +5818,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Im Stützli Seifermann — host contact — host
+- **Public contacts:** phone: +41 77 401 00 67: host: direct_host_contact; email: info@ferienwohnung-parpan.ch: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Im Stützli Seifermann](https://www.graubuenden.ch/de/beherbergung/stuetzli-seifermann)
 
 ---
 
@@ -5832,13 +5834,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Stüva Curuna — host contact — host
+- **Public contacts:** phone: +41 79 319 01 03: host: direct_host_contact; email: info@stueva-curuna.ch: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Stüva Curuna](https://www.graubuenden.ch/de/beherbergung/stueva-curuna)
 
 ---
 
@@ -5848,13 +5850,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel A Freund — Belmont Immobilien](https://www.graubuenden.ch/en/lodging/triangel-a-freund)
 
 ---
 
@@ -5864,13 +5866,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel A Leppin — Belmont Immobilien](https://www.ortio.ch/inserat/triangel-d-sieben-a6a014b0dc)
 
 ---
 
@@ -5880,13 +5882,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel A Mall — Belmont Immobilien](https://www.ortio.ch/inserat/triangel-d-sieben-a6a014b0dc)
 
 ---
 
@@ -5896,13 +5898,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel A Mohr — Belmont Immobilien](https://www.ortio.ch/inserat/triangel-d-sieben-a6a014b0dc)
 
 ---
 
@@ -5928,13 +5930,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel C Horbach — Belmont Immobilien](https://www.graubuenden.ch/en/lodging/triangel-c-horbach)
 
 ---
 
@@ -5944,13 +5946,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel C Kiefer — Belmont Immobilien](https://www.graubuenden.ch/en/lodging/triangel-c-kiefer)
 
 ---
 
@@ -5960,13 +5962,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel C Rautenberg — Belmont Immobilien](https://www.ortio.ch/inserat/triangel-d-sieben-a6a014b0dc)
 
 ---
 
@@ -5976,13 +5978,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel C Ronida — Belmont Immobilien](https://www.graubuenden.ch/en/lodging/triangel-c-ronida)
 
 ---
 
@@ -5992,13 +5994,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** 2014 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T12:20:45.270Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan/); [Triangel D Grossenberger — Belmont Immobilien](https://www.ortio.ch/inserat/triangel-d-sieben-a6a014b0dc)
 
 ---
 
@@ -6008,13 +6010,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel D Grossenberger — Belmont Immobilien](https://www.ortio.ch/inserat/triangel-d-sieben-a6a014b0dc)
 
 ---
 
@@ -6024,13 +6026,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel D Paijmans — Belmont Immobilien](https://www.ortio.ch/inserat/triangel-d-sieben-a6a014b0dc)
 
 ---
 
@@ -6040,13 +6042,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel D Petersen — Belmont Immobilien](https://www.ortio.ch/inserat/triangel-d-sieben-a6a014b0dc)
 
 ---
 
@@ -6056,13 +6058,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Triangel D Sieben — Belmont Immobilien](https://www.ortio.ch/inserat/triangel-d-sieben-a6a014b0dc)
 
 ---
 
@@ -6088,13 +6090,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Samantha Schmid — property manager
+- **Public contacts:** phone: +41 81 382 20 20: property_manager: direct_host_contact; phone: +41 79 753 49 43: property_manager: direct_host_contact; email: info@turrabuel.ch: property_manager: direct_host_contact
 - **Rental history:** 2014 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:57:55.308Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan)
+- **Sources:** [Ferienwohnungen in Parpan | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/parpan); [Turrabuel — official operations contact](https://www.turrabuel.ch/en/informationen)
 
 ---
 
@@ -6216,13 +6218,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 355 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749599.339, 1185600.675
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Dersim Demir / Pizzeria Bonazüns — public contact role unverified
+- **Public contacts:** phone: +41 81 525 86 08: public_contact_role_unverified: public_contact_role_unverified; email: demir603@hotmail.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:53:22.261Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rhäzüns (7403) - 3 Angebote](https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung)
+- **Sources:** [Wohnung mieten in Rhäzüns (7403) - 3 Angebote](https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung); [Pizzeria Bonazüns — official contact](https://pizzeria-bonazuens.ch/)
 
 ---
 
@@ -6232,13 +6234,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 112 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749599.339, 1185600.675
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Dersim Demir / Pizzeria Bonazüns — public contact role unverified
+- **Public contacts:** phone: +41 81 525 86 08: public_contact_role_unverified: public_contact_role_unverified; email: demir603@hotmail.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:53:22.261Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rhäzüns (7403) - 3 Angebote](https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung)
+- **Sources:** [Wohnung mieten in Rhäzüns (7403) - 3 Angebote](https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung); [Pizzeria Bonazüns — official contact](https://pizzeria-bonazuens.ch/)
 
 ---
 
@@ -6248,13 +6250,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 191 m² · Building year: 1966 · Building area: 355 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2749599.339, 1185600.675
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Dersim Demir / Pizzeria Bonazüns — public contact role unverified
+- **Public contacts:** phone: +41 81 525 86 08: public_contact_role_unverified: public_contact_role_unverified; email: demir603@hotmail.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:53:22.261Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rhäzüns (7403) - 3 Angebote](https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung)
+- **Sources:** [Wohnung mieten in Rhäzüns (7403) - 3 Angebote](https://realadvisor.ch/de/mieten/7403-rhazuns/wohnung); [Pizzeria Bonazüns — official contact](https://pizzeria-bonazuens.ch/)
 
 ---
 
@@ -6392,13 +6394,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2751792.057, 1181800.376
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Marina Marugg — public contact role unverified
+- **Public contacts:** phone: +41 78 601 85 75: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:28:03.281Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung)
+- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung); [Nachmieter:in gesucht im steuergünstigen Rothenbrunnen](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-rothenbrunnen/3.5-zimmer/detail/6215668)
 
 ---
 
@@ -6408,13 +6410,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2751792.057, 1181800.376
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Marina Marugg — public contact role unverified
+- **Public contacts:** phone: +41 78 601 85 75: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:28:03.281Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung)
+- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung); [Nachmieter:in gesucht im steuergünstigen Rothenbrunnen](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-rothenbrunnen/3.5-zimmer/detail/6215668)
 
 ---
 
@@ -6424,13 +6426,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2751792.057, 1181800.376
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Marina Marugg — public contact role unverified
+- **Public contacts:** phone: +41 78 601 85 75: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:28:03.281Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung)
+- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung); [Nachmieter:in gesucht im steuergünstigen Rothenbrunnen](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-rothenbrunnen/3.5-zimmer/detail/6215668)
 
 ---
 
@@ -6440,61 +6442,61 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 101 m² · Building area: 349 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2751792.057, 1181800.376
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Marina Marugg — public contact role unverified
+- **Public contacts:** phone: +41 78 601 85 75: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:28:03.281Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung)
+- **Sources:** [Wohnung mieten in Rothenbrunnen (7405)](https://realadvisor.ch/de/mieten/7405-rothenbrunnen/wohnung); [Nachmieter:in gesucht im steuergünstigen Rothenbrunnen](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-rothenbrunnen/3.5-zimmer/detail/6215668)
 
 ---
 
 ## Casa Scharons
 - **Locality:** Scharans
-- **Property address:** Not recorded
+- **Property address:** Sontga Neasa 4, 7412 Scharans
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Casa Scharons — host contact — host
+- **Public contacts:** email: info@scharons.ch: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:28:12.972Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Scharans | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/scharans)
+- **Sources:** [Ferienwohnungen in Scharans | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/scharans); [Casa Scharons — official contact](https://scharons.ch/kontakt/)
 
 ---
 
 ## Ferienhaus Procrusch
 - **Locality:** Scharans
-- **Property address:** Not recorded
+- **Property address:** Scharanserstrasse 20, 7412 Scharans
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Gerber Rohr — host
+- **Public contacts:** phone: +41 79 364 18 41: host: direct_host_contact; email: gerber.rohr@bluewin.ch: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:28:12.972Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Scharans | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/scharans/)
+- **Sources:** [Ferienwohnungen in Scharans | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/scharans/); [Ferienhaus Procrusch](https://www.outdooractive.com/de/accommodation/viamala/ferienhaus-procrusch/62001474/)
 
 ---
 
 ## Ferienhaus Procrusch
 - **Locality:** Scharans
-- **Property address:** Not recorded
+- **Property address:** Scharanserstrasse 20, 7412 Scharans
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Gerber Rohr — host
+- **Public contacts:** phone: +41 79 364 18 41: host: direct_host_contact; email: gerber.rohr@bluewin.ch: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:28:12.972Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Scharans | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/scharans)
+- **Sources:** [Ferienwohnungen in Scharans | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/scharans); [Ferienhaus Procrusch](https://www.outdooractive.com/de/accommodation/viamala/ferienhaus-procrusch/62001474/)
 
 ---
 
@@ -6696,13 +6698,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 52 m²
 - **Price / rate:** 1'080 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
+- **Other parties:** Francesco Polti — public contact role unverified
 - **Public contacts:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten in Thusis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-thusis/wohnung)
+- **Sources:** [Wohnung mieten in Thusis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-thusis/wohnung); [App. a terrazza a Thusis](https://www.homegate.ch/mieten/4003567639)
 
 ---
 
@@ -6744,13 +6746,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 5.5 rooms
 - **Price / rate:** 2'300 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Blaesi Immobilien AG — agency
+- **Public contacts:** phone: +41 79 686 74 05: agency: intermediary_contact; phone: +41 81 384 34 56: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten in Thusis | newhome.ch](https://www.newhome.ch/de/mieten/suchen/wohnung/ort-thusis/liste)
+- **Sources:** [Wohnung mieten in Thusis | newhome.ch](https://www.newhome.ch/de/mieten/suchen/wohnung/ort-thusis/liste); [Renovierte 5.5 Zimmer Wohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-thusis/5.5-zimmer/detail/6195353)
 
 ---
 
@@ -6840,13 +6842,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761900.611, 1196195.081
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Nadia Kocher — public contact role unverified
+- **Public contacts:** phone: +41 79 763 60 08: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:53:43.758Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung)
+- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung); [Charmantes Studio zu vermieten – Galbutz 13](https://www.newhome.ch/de/mieten/immobilien/wohnung/studio-zimmer/ort-trimmis/1.0-zimmer/detail/6235466)
 
 ---
 
@@ -6884,7 +6886,7 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Wohnung mieten Montalinstrass 31, 7203 Trimmis
 - **Locality:** Trimmis
-- **Property address:** Galbutz 13, 7203 Trimmis
+- **Property address:** Montalinstrass 31, 7203 Trimmis
 - **Property type:** apartment
 - **Characteristics:** apartment · 1 rooms · 25 m² · Building area: 198 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761900.611, 1196195.081
 - **Price / rate:** Not recorded
@@ -6894,7 +6896,7 @@ User-facing export generated from the same display model as the application. Tec
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:53:43.758Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung)
+- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung); [Address correction: Montalinstrass 31](https://immomax.ch/de/listing/wohnung-in-trimmis-84c930217c)
 
 ---
 
@@ -6916,17 +6918,17 @@ User-facing export generated from the same display model as the application. Tec
 
 ## 4.5 Zimmer — Wohnung mieten Rüfiwisweg 4A, 7203 Trimmis
 - **Locality:** Trimmis
-- **Property address:** Rüfiwisweg 4A, 7203 Trimmis
+- **Property address:** Rüfiwisweg 4a, 7203 Trimmis
 - **Property type:** apartment
 - **Characteristics:** apartment · 4.5 rooms · 408 m² · Building area: 265 m² (not dwelling area) · Building floors: 3 · Building category: Andere Wohngebäude (Wohngebäude mit Nebennutzung) · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2761608.03, 1196671.522
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Robert Heeb — public contact role unverified; BST International — public contact role unverified; Rubina GmbH / Urs Hofer — public contact role unverified
+- **Public contacts:** phone: +41 81 353 73 57: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 73 58: public_contact_role_unverified: public_contact_role_unverified; email: bst@sanitaerzellen.ch: public_contact_role_unverified: public_contact_role_unverified; phone: +41 81 353 66 55: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:53:43.758Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung)
+- **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung); [Heeb Robert (-Dickenmann)](https://www.local.ch/en/d/trimmis/7203/heeb-robert-dickenmann-nyDksTRhV1_MQ3sm_wWA0Q); [BST International](https://www.local.ch/fr/d/trimmis/7203/entreprise-de-construction/bst-international-EPlJ_WRNLlKxmCnBXVPZXw); [Rubina GmbH](https://www.allbiz.ch/fr/rubina-gmbh-081-353-66-55)
 
 ---
 
@@ -6952,13 +6954,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment · 1.5 rooms · 93 m²
 - **Price / rate:** 1'750 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Martin Bauert — public contact role unverified
+- **Public contacts:** phone: +41 79 266 76 85: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten in 7418 (Tumegl/Tomils) - Homegate](https://www.homegate.ch/mieten/wohnung/plz-7418/trefferliste)
+- **Sources:** [Wohnung mieten in 7418 (Tumegl/Tomils) - Homegate](https://www.homegate.ch/mieten/wohnung/plz-7418/trefferliste); [Studio/Loft in Trin Dorf](https://www.homegate.ch/mieten/4003647635)
 
 ---
 
@@ -6968,13 +6970,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:53:35.218Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Trin | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/trin/)
+- **Sources:** [Ferienwohnungen in Trin | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/trin/); [Casa Hirundella](https://chalet.myswitzerland.com/ferienwohnung/trin/casa-hirundella-e8c6c31602ba42ee8d885a9077efdd9e/)
 
 ---
 
@@ -6984,13 +6986,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:53:35.218Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Trin | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/trin)
+- **Sources:** [Ferienwohnungen in Trin | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/trin); [Casa Hirundella](https://chalet.myswitzerland.com/ferienwohnung/trin/casa-hirundella-e8c6c31602ba42ee8d885a9077efdd9e/)
 
 ---
 
@@ -7000,13 +7002,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:53:35.218Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Trin | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/trin)
+- **Sources:** [Ferienwohnungen in Trin | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/trin); [Caflisch Jacob und Erika](https://www.graubuenden.ch/de/beherbergung/caflisch-jacob-erika)
 
 ---
 
@@ -7016,13 +7018,13 @@ User-facing export generated from the same display model as the application. Tec
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Flims Laax Falera Management AG — agency
+- **Public contacts:** phone: +41 81 927 77 11: agency: intermediary_contact; email: reservation@flimslaax.com: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:53:35.218Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Trin | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/trin)
+- **Sources:** [Ferienwohnungen in Trin | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/trin); [Casa Hirundella](https://chalet.myswitzerland.com/ferienwohnung/trin/casa-hirundella-e8c6c31602ba42ee8d885a9077efdd9e/)
 
 ---
 
@@ -8616,13 +8618,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 198 m² · Building year: 2019 · Building area: 198 m² (not dwelling area) · Building floors: 5 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2759590.788, 1199577.045
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Milena Zingg — public contact role unverified
+- **Public contacts:** phone: +41 75 412 04 41: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T11:44:03.340Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung)
+- **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung); [Nachmieter gesucht für 3.5 Zi Wohnung in Untervaz](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-untervaz/3.5-zimmer/detail/6232972)
 
 ---
 
@@ -8744,13 +8746,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Heidiland Tourism — tourism office
+- **Public contacts:** phone: +41 81 720 08 20: tourism_office: intermediary_contact; email: info@heidiland.com: tourism_office: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:55:45.178Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Untervaz | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/untervaz/)
+- **Sources:** [Ferienwohnungen in Untervaz | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/untervaz/); [Maiensäss Chlara](https://chalet.myswitzerland.com/ferienwohnung/untervaz/maiensaess-chlara-533d7005869e4db09d0a1113f866a592/)
 
 ---
 
@@ -8760,13 +8762,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Heidiland Tourism — tourism office
+- **Public contacts:** phone: +41 81 720 08 20: tourism_office: intermediary_contact; email: info@heidiland.com: tourism_office: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T07:55:45.178Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Untervaz | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/untervaz)
+- **Sources:** [Ferienwohnungen in Untervaz | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/untervaz); [Maiensäss Chlara](https://chalet.myswitzerland.com/ferienwohnung/untervaz/maiensaess-chlara-533d7005869e4db09d0a1113f866a592/)
 
 ---
 
@@ -8776,13 +8778,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 80 m²
 - **Price / rate:** 3'000 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Uehlinger Alpine Living AG — agency
+- **Public contacts:** phone: +41 81 384 18 18: agency: intermediary_contact
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T19:43:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Wohnung mieten in Valbella](https://www.homegate.ch/mieten/wohnung/ort-valbella/trefferliste)
+- **Sources:** [Wohnung mieten in Valbella](https://www.homegate.ch/mieten/wohnung/ort-valbella/trefferliste); [Beautiful attic apartment for seasonal winter rent](https://www.homegate.ch/rent/4003608847)
 
 ---
 
@@ -8820,17 +8822,17 @@ The Alpina Mountain
 
 ## CANOLS#32
 - **Locality:** Valbella
-- **Property address:** Im Park 2, Valbella
+- **Property address:** Voa Canols 32, 7077 Valbella
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Kathrin Ott — host
+- **Public contacts:** phone: +41 76 517 12 73: host: direct_host_contact; email: kathrin.ott@hotmail.com: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [CANOLS#32 — official website](https://www.canols32.com/)
 
 ---
 
@@ -8840,13 +8842,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** U. Inderkum — public contact role unverified
+- **Public contacts:** phone: +41 52 741 16 96: public_contact_role_unverified: public_contact_role_unverified; email: u.inderkum@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Casa Culmoina](https://www.graubuenden.ch/en/lodging/casa-culmoina)
 
 ---
 
@@ -8856,13 +8858,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Family Hofer / myValbella — public contact role unverified
+- **Public contacts:** phone: +41 81 384 72 00: public_contact_role_unverified: public_contact_role_unverified; email: welcome@myvalbella.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Casa Hofer](https://www.graubuenden.ch/en/lodging/casa-hofer)
 
 ---
 
@@ -8872,13 +8874,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Liesbeth Westbroek — public contact role unverified
+- **Public contacts:** phone: +41 79 635 04 28: public_contact_role_unverified: public_contact_role_unverified; email: liesbethwestbroek@gmail.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Casa Selva Amalia](https://www.graubuenden.ch/en/lodging/casa-selva-amalia)
 
 ---
 
@@ -8888,13 +8890,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Jens Hauggaard — public contact role unverified
+- **Public contacts:** phone: +41 44 300 37 90: public_contact_role_unverified: public_contact_role_unverified; email: jens.hauggaard@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Casa Selva Hauggaard](https://www.graubuenden.ch/en/lodging/casa-selva-hauggaard-0)
 
 ---
 
@@ -8904,13 +8906,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Casa Surasontga — host contact — host
+- **Public contacts:** phone: +41 79 504 74 79: host: direct_host_contact; email: info@surasontga.ch: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Casa Surasontga — details](https://surasontga.ch/details/index.php)
 
 ---
 
@@ -8920,13 +8922,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Daniela Schwab — public contact role unverified
+- **Public contacts:** phone: +41 31 782 01 10: public_contact_role_unverified: public_contact_role_unverified; email: schwab.daniela@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Chalet Heimeli](https://www.graubuenden.ch/en/lodging/chalet-heimeli)
 
 ---
 
@@ -8936,13 +8938,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Familie Parpan — host
+- **Public contacts:** phone: +41 81 384 66 64: host: direct_host_contact; phone: +41 79 476 77 49: host: direct_host_contact; email: info@chesaparpan.ch: host: direct_host_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Chesa Parpan — contact and reservation](https://ferien-in-valbella.ch/reservierung/)
 
 ---
 
@@ -8952,13 +8954,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Franziska Brenn — public contact role unverified
+- **Public contacts:** phone: +41 52 672 85 67: public_contact_role_unverified: public_contact_role_unverified; email: franziska.brenn@hotmail.com: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Cresta Sartons Brenn](https://www.graubuenden.ch/en/lodging/cresta-sartons-brenn)
 
 ---
 
@@ -8968,13 +8970,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Culmoina](https://www.graubuenden.ch/en/lodging/culmoina)
 
 ---
 
@@ -9016,13 +9018,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Antoinette Degen — public contact role unverified
+- **Public contacts:** phone: +41 61 921 32 47: public_contact_role_unverified: public_contact_role_unverified; email: antoinette.degen@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Ferienwohnung Degen](https://www.graubuenden.ch/en/lodging/ferienwohnung-degen)
 
 ---
 
@@ -9032,13 +9034,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Belmont Immobilien GmbH — agency
+- **Public contacts:** phone: +41 81 255 30 90: agency: intermediary_contact; email: info@belmontimmo.ch: agency: intermediary_contact
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Ferienwohnung Sur Lai](https://www.graubuenden.ch/en/lodging/ferienwohnung-sur-lai-0)
 
 ---
 
@@ -9048,13 +9050,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** M. Schoepfer — public contact role unverified
+- **Public contacts:** phone: +41 79 234 27 62: public_contact_role_unverified: public_contact_role_unverified; email: meschoepfer@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Golden Peaks Ferienhaus](https://www.graubuenden.ch/en/lodging/golden-peaks-ferienhaus)
 
 ---
 
@@ -9096,13 +9098,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** René Keller — public contact role unverified
+- **Public contacts:** phone: +41 61 851 38 24: public_contact_role_unverified: public_contact_role_unverified; email: renekeller56@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Haus Tgamona](https://www.outdooractive.com/de/accommodation/arosa-lenzerheide/haus-tgamona/12487000/)
 
 ---
 
@@ -9128,13 +9130,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Niklaus Schildknecht — public contact role unverified
+- **Public contacts:** phone: +41 79 760 96 69: public_contact_role_unverified: public_contact_role_unverified; email: niklaus.schildknecht@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Im Park 16 Schildknecht](https://www.graubuenden.ch/de/beherbergung/park-16-schildknecht)
 
 ---
 
@@ -9176,13 +9178,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Urs Gübeli — public contact role unverified
+- **Public contacts:** phone: +41 62 721 37 31: public_contact_role_unverified: public_contact_role_unverified; email: ursguebeli@bluewin.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Segl Crest Gübeli](https://chalet.myswitzerland.com/apartmany/valbella/segl-crest-guebeli-aa682ca01ed946c4b3b688407b63fb84/)
 
 ---
 
@@ -9192,13 +9194,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Stgirat Bellaval — public accommodation contact — public contact role unverified
+- **Public contacts:** phone: +41 79 138 68 44: public_contact_role_unverified: public_contact_role_unverified; email: valbella@sunrise.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Stgirat Bellaval](https://www.graubuenden.ch/en/lodging/stgirat-bellaval)
 
 ---
 
@@ -9208,13 +9210,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Sabine Batiste — public contact role unverified
+- **Public contacts:** phone: +41 81 384 26 04: public_contact_role_unverified: public_contact_role_unverified; email: sabine.batiste@zuerich.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Tgiesa Canols](https://www.graubuenden.ch/de/beherbergung/tgiesa-canols)
 
 ---
 
@@ -9224,13 +9226,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Esther Müller — public contact role unverified
+- **Public contacts:** phone: +41 81 384 34 39: public_contact_role_unverified: public_contact_role_unverified; email: esther.mueller@klsm.ch: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** Not recorded
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:01:18.183Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella)
+- **Sources:** [Ferienwohnungen in Valbella | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/valbella); [Tgiesa Muloin](https://www.graubuenden.ch/de/beherbergung/tgiesa-muloin)
 
 ---
 
@@ -9352,13 +9354,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment · 2.5 rooms · 36 m²
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Gricon Treuhand & Immobilien AG — property manager; RE/MAX Immobilien in Zizers — agency
+- **Public contacts:** phone: +41 81 300 07 50: property_manager: intermediary_contact; email: verwaltung@gricon.ch: property_manager: intermediary_contact; phone: +41 78 617 76 62: agency: intermediary_contact; phone: +41 81 300 07 54: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:05:13.594Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung)
+- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [Renovierte 2.5-Zimmerwohnung in Zizers](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-zizers/2.5-zimmer/detail/6226970)
 
 ---
 
@@ -9400,13 +9402,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 85 m²
 - **Price / rate:** 1'750 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Minir Salihi — public contact role unverified
+- **Public contacts:** phone: +41 76 424 88 99: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Apartment to rent Zizers — Comparis](https://en.comparis.ch/immobilien/marktplatz/zizers/wohnung/mieten)
+- **Sources:** [Apartment to rent Zizers — Comparis](https://en.comparis.ch/immobilien/marktplatz/zizers/wohnung/mieten); [3.5-Room Apartment in Zizers](https://www.immoscout24.ch/rent/4003459196)
 
 ---
 
@@ -9448,13 +9450,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment · 3.5 rooms · 63 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen · LV95 entrance coordinates: 2762152.585, 1201073.938
 - **Price / rate:** Not recorded
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Auwiesen Immobilien AG — agency
+- **Public contacts:** phone: +41 52 260 33 67: agency: intermediary_contact; phone: +41 52 260 33 75: agency: intermediary_contact
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Research review status:** needs_review
 - **Last checked:** 2026-12-03T08:05:13.594Z
 - **Description:** Historical accommodation catalogue candidate; exact unit identity, address and rental period require review.
-- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung)
+- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [3½-Zimmer-Wohnung in Bildgasse 2](https://www.immoscout24.ch/mieten/4003559655)
 
 ---
 
@@ -9464,13 +9466,13 @@ The Alpina Mountain
 - **Property type:** apartment
 - **Characteristics:** apartment · 4 rooms · 82 m²
 - **Price / rate:** 1'555 CHF / month (unverified; требует подтверждение)
-- **Other parties:** Not recorded
-- **Public contacts:** Not recorded
+- **Other parties:** Daniele Pola — public contact role unverified
+- **Public contacts:** phone: +41 79 106 49 85: public_contact_role_unverified: public_contact_role_unverified
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T18:50:00Z
 - **Description:** Additional rental catalogue candidate; exact unit identity, address and multi-year rental period require review.
-- **Sources:** [Friedaustrasse 5, Zizers — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36946005)
+- **Sources:** [Friedaustrasse 5, Zizers — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36946005); [Pola, Daniele — search.ch](https://search.ch/tel/zizers/friedaustrasse-5/daniele-pola)
 
 ---
 

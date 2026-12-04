@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-03T20:13:44.710Z",
+  "generatedAt": "2026-12-04T06:44:32.641Z",
   "localities": 45,
   "stagedPropertyRecords": 42,
   "legacyCardsRead": 28,
@@ -33,32 +33,5 @@
   "canonicalResidentialUnits": 547,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
   "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
-  "contactPolicy": "union of unique public contacts, preserving role, source and review status",
-  "externalContactResearch": {
-    "status": "in_progress",
-    "lastCheckedAt": "2026-12-03",
-    "sourceFamilies": [
-      "Homegate",
-      "ImmoScout24",
-      "Newhome",
-      "Comparis",
-      "Flatfox",
-      "Lookmove",
-      "RealAdvisor",
-      "Graubünden Ferien",
-      "Chalet MySwitzerland",
-      "official property and agency websites",
-      "local public business and telephone directories",
-      "regional tourism and booking offices"
-    ],
-    "cards": 547,
-    "withContacts": 347,
-    "withoutContacts": 200,
-    "contactRecords": 974,
-    "phones": 614,
-    "emails": 359,
-    "websites": 1,
-    "cardsWithExternalEvidence": 223,
-    "note": "Manual public-web contact enrichment of existing canonical property cards; no ownership inferred from intermediary or address-only contacts. Remaining cards without contacts are unresolved, not proof that no contact exists."
-  }
+  "contactPolicy": "union of unique public contacts, preserving role, source and review status"
 }
