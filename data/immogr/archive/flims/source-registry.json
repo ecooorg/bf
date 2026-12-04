@@ -251,6 +251,18 @@
       "lastCheckedAt": "2026-12-04T20:04:48.992Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-2f991249d4171740",
+      "localityId": "flims",
+      "name": "Wayback snapshot candidate for Flims: /de/politik/abstimmungsresultate/vorlagenarchiv/",
+      "canonicalUrl": "https://web.archive.org/web/20191021152436id_/http://www.gemeindeflims.ch/de/politik/abstimmungsresultate/vorlagenarchiv/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T20:04:53.244Z",
+      "lastCheckedAt": "2026-12-04T20:04:53.244Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
