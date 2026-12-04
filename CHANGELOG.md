@@ -1,3 +1,7 @@
+### Reconciliation follow-up
+
+Re-applied the 13 property-specific enrichment records that were among the restored canonical rows, including their source provenance and direct/intermediary contact roles. Final verification confirms all 25 COMPLETE cards in this batch have new evidence, all 525 canonical cards are present with unique IDs, and the progress ledger has 242 unique property IDs.
+
 ### Canonical registry reconciliation
 
 A post-write integrity check detected 31 canonical IDs missing from the rewritten JSONL. Reconciled the live enriched records against the pre-run 525-card snapshot by `propertyId`, restoring all 31 untouched records while preserving all enriched records and evidence. Verified target is 525 unique canonical IDs. No records were intentionally removed or merged.
