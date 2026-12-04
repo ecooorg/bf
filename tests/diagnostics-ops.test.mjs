@@ -115,7 +115,7 @@ test('Railway deployment configuration and runtime hooks stay retired', () => {
   }
 });
 
-test('Provider-free Core CI and scoped ImmoGR archive regression run on main pushes; archive collector is five-minute scheduled', () => {
+test('Provider-free Core CI and scoped ImmoGR archive regression run on main pushes; Render KeepAlive is five-minute scheduler', () => {
   const workflowDir = path.join(root, '.github/workflows');
   const workflowFiles = readdirSync(workflowDir).filter((name) => name.endsWith('.yml') || name.endsWith('.yaml'));
   assert.ok(workflowFiles.includes('core-ci.yml'), 'minimal Core CI must exist');
@@ -148,16 +148,15 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.ok(source.includes("'server/immogr/**'"));
       assert.ok(source.includes("'tests/immogr-archive-collector.test.mjs'"));
     } else if (name === 'immogr-archive-collector.yml') {
-      // GitHub cron is the sole five-minute scheduler; one ordered run performs discovery, capture and extraction.
-      assert.deepEqual(events, ['schedule', 'workflow_dispatch']);
-      assert.ok(source.includes("'*/5 * * * *'"));
+      // Render KeepAlive is the sole five-minute scheduler; GitHub Actions serializes the actual writer.
+      assert.deepEqual(events, ['workflow_dispatch']);
       assert.match(source, /queue: max/);
       assert.match(source, /contents: write/);
       assert.match(source, /github\.token/);
       const collectorRoutes = readFileSync(path.join(root, 'server/immogr/index.ts'), 'utf8');
-      assert.doesNotMatch(collectorRoutes, /dispatchArchiveScheduledWorkflow/);
+      assert.ok(collectorRoutes.includes('dispatchArchiveScheduledWorkflow'));
       const server = readFileSync(path.join(root, 'server.ts'), 'utf8');
-      assert.doesNotMatch(server, /onScheduledVisit:/);
+      assert.match(server, /startKeepAlive\(\{ onScheduledVisit: runImmoGRKeepAliveCallback \}\)/);
     } else if (name === 'immogr-archive-processing.yml') {
       // Manual reprocessing only; scheduled extraction is part of the collector's five-minute cycle.
       assert.deepEqual(events, ['workflow_dispatch']);
