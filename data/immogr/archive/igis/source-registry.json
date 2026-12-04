@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-03T10:53:11.591Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6ded1fc4533d2878",
+      "localityId": "igis",
+      "name": "Wayback snapshot candidate for Igis: /03-oktober-inforamtionsveranstaltung-erneuerung-feldweg-igis-landquart-feldwegkonzept/",
+      "canonicalUrl": "https://web.archive.org/web/20220930220702id_/https://www.landquart.ch/03-oktober-inforamtionsveranstaltung-erneuerung-feldweg-igis-landquart-feldwegkonzept/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T16:51:37.684Z",
+      "lastCheckedAt": "2026-12-04T16:51:37.684Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
