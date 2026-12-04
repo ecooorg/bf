@@ -146,7 +146,7 @@ function normalizedUrlMatchText(value: unknown): string {
     .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 }
 
-/** A property link must be a detail page, not a locality feed, portal landing page or agency contact page. */
+/** Accept only stable, property-specific detail URLs whose evidence matches this card; never substitute a portal feed or agency contact page. */
 function isPropertyDetailUrl(value: unknown): boolean {
   try {
     const url = new URL(String(value || ''));
