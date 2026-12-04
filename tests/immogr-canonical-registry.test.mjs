@@ -4,7 +4,7 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, isAggregateCatalogueRecord, isBuildingLevelCandidate, hasNoCriticalPropertyFields, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
-import { PROPERTY_CARD_DISPLAY_LIMITS, googleMapsUrlFromSwissGrid, renderPropertyCardMarkdown, swissGridToWgs84, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
+import { PROPERTY_CARD_DISPLAY_LIMITS, compactPropertyCharacteristics, googleMapsUrlFromSwissGrid, renderPropertyCardMarkdown, swissGridToWgs84, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 
 const property = (id, overrides = {}) => ({
@@ -359,6 +359,42 @@ test('property display exposes a Google Maps link but does not show raw national
  assert.match(markdown,/Building entrance.*Open in Google Maps/);
 });
 
+test('P133.15 restores compact characteristics and resolves only an address-matched object detail page', () => {
+ const model=toPropertyDisplayModel({
+  id:'detail-link',title:'3.5 Zimmer — Via da Munt 19c, 7013 Domat/Ems',locality:'Domat/Ems',
+  address:'Via da Munt 19c, 7013 Domat/Ems',unitType:'apartment',rooms:3.5,areaSqm:86,
+  evidence:[
+   {url:'https://www.homegate.ch/rent/apartment/city-domat-ems/matching-list',title:'Homegate results',quote:'Via da Munt 19c, 7013 Domat/Ems'},
+   {url:'https://www.comparis.ch/immobilien/marktplatz/domat-ems/wohnung/mieten',title:'Comparis rental feed',quote:'Via da Munt 19c, 7013 Domat/Ems'},
+   {url:'https://agency.example/impressum',title:'Agency contact',quote:'Via da Munt 19c, 7013 Domat/Ems'},
+   {url:'https://www.immoscout24.ch/rent/4003363670',title:'3.5 rooms — Via da Munt 19c',quote:'3.5 rooms, Via da Munt 19c, 7013 Domat/Ems'},
+   {url:'https://en.comparis.ch/immobilien/marktplatz/details/show/36796470',title:'3.5 Zimmer-Wohnung an schöner Lage, Domat/Ems',quote:'Via da Munt 19c, 7013 Domat/Ems'}
+  ]
+ });
+ assert.equal(model.propertyUrl,'https://www.immoscout24.ch/rent/4003363670');
+ assert.equal(model.propertyUrlTitle,'3.5 rooms — Via da Munt 19c');
+ const visible=compactPropertyCharacteristics(model);
+ assert.match(visible,/apartment/);
+ assert.match(visible,/86 m²/);
+ assert.doesNotMatch(visible,/3\\.5 rooms/);
+});
+
+test('P133.15 rejects mismatched and equally ranked ambiguous object detail pages', () => {
+ const mismatch=toPropertyDisplayModel({
+  id:'mismatch',title:'Flat',locality:'Igis',address:'Dorfstrasse 5, 7206 Igis',
+  evidence:[{url:'https://www.homegate.ch/rent/4001234567',title:'Listing',quote:'Dorfstrasse 9, 7206 Igis'}]
+ });
+ assert.equal(mismatch.propertyUrl,null);
+ const ambiguous=toPropertyDisplayModel({
+  id:'ambiguous',title:'Flat',locality:'Felsberg',address:'Bahnhofstrasse 4, 7012 Felsberg',
+  evidence:[
+   {url:'https://www.newhome.ch/de/mieten/immobilien/wohnung/dachwohnung/ort-felsberg/3.0-zimmer/detail/6224399',title:'Listing A',quote:'Bahnhofstrasse 4, 7012 Felsberg'},
+   {url:'https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-felsberg/3.0-zimmer/detail/6214870',title:'Listing B',quote:'Bahnhofstrasse 4, 7012 Felsberg'}
+  ]
+ });
+ assert.equal(ambiguous.propertyUrl,null);
+});
+
 test('saved ImmoGR cards render a direct Google Maps link for valid Swiss coordinates', async () => {
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.ok(ui.includes('const mapUrl=model.mapUrl||'));
@@ -370,7 +406,7 @@ test('saved ImmoGR cards render a direct Google Maps link for valid Swiss coordi
 test('compact application cards show only essential fields before the additional disclosure and use standard blue links',async()=>{
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.ok(!ui.includes('<h3'));
- for(const text of ['data-testid="immogr-additional-details"','<summary>Дополнительно</summary>','<strong>Адрес:</strong>','<strong>Количество комнат:</strong>','<strong>Цена:</strong>',"style={{color:'#0000ee'}}",'model.description','contacts.map((item,index)']) assert.ok(ui.includes(text),text);
+ for(const text of ['data-testid="immogr-additional-details"','<summary>Дополнительно</summary>','<strong>Адрес:</strong>','<strong>Тип и характеристики:</strong>','<strong>Страница объекта:</strong>','<strong>Количество комнат:</strong>','<strong>Цена:</strong>',"style={{color:'#0000ee'}}",'compactPropertyCharacteristics(model)','model.propertyUrlTitle','model.description','contacts.map((item,index)']) assert.ok(ui.includes(text),text);
 });
 test('display model keeps rooms and a dedicated short description separate from the evidence excerpt',()=>{
  const model=toPropertyDisplayModel({id:'compact',title:'Flat',locality:'Chur',rooms:3.5,excerpt:'Address · verbose evidence quote',description:'Bright apartment near the centre'});
@@ -387,13 +423,22 @@ test('compact canonical HTML export mirrors the canonical registry and has all 4
  assert.equal(cards.length,registryCount);
  assert.equal((html.match(/<section class="locality"/g)||[]).length,45);
  assert.equal((html.match(/<a href="#locality-/g)||[]).length,45);
- const primaryFields=['Адрес:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'];
+ const primaryFields=['Адрес:','Тип и характеристики:','Страница объекта:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'];
+ let directObjectLinks=0;
  for(const [index,card] of cards.entries()){
-  for(const field of primaryFields)assert.ok(card.includes(field),'Card '+(index+1)+' is missing primary field: '+field);
+  const detailsAt=card.indexOf('<details>');
+  const primary=card.slice(0,detailsAt<0?card.length:detailsAt);
+  for(const field of primaryFields)assert.ok(primary.includes(field),'Card '+(index+1)+' is missing visible primary field: '+field);
+  const objectLink=primary.match(/<p><strong>Страница объекта:<\\/strong> <a href="([^"]+)"/);
+  if(objectLink){
+   directObjectLinks++;
+   assert.doesNotMatch(objectLink[1],/matching-list|trefferliste|marktplatz\\/(?!details)|impressum|kontakt|contact/i);
+  }
   assert.equal((card.match(/<details>/g)||[]).length,1);
   assert.ok(card.includes('<summary>Дополнительно</summary>'));
-  assert.equal((card.match(/<h3\b/g)||[]).length,0);
+  assert.equal((card.match(/<h3\\b/g)||[]).length,0);
  }
+ assert.ok(directObjectLinks>0,'At least one card with verified property-specific detail evidence should have a direct object link');
  assert.ok(html.includes('aria-label="Оглавление"'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
 });
