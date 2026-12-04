@@ -20480,11 +20480,16 @@
       "title": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Geschichte/",
       "url": "https://web.archive.org/web/20200810084950id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Geschichte/",
       "period": "Wayback CDX capture 2020",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.cazis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T20:34:10.817Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-6222de60c2497714",
@@ -20526,7 +20531,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-04T20:33:46.777Z",
+  "lastCollectionAt": "2026-12-04T20:34:10.817Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
