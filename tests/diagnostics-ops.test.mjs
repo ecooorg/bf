@@ -154,7 +154,7 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.match(source, /contents: write/);
       assert.match(source, /github\.token/);
       const collectorRoutes = readFileSync(path.join(root, 'server/immogr/index.ts'), 'utf8');
-      assert.ok(collectorRoutes.includes('runArchiveScheduledCycle'));
+      assert.ok(collectorRoutes.includes('dispatchArchiveScheduledWorkflow'));
     } else if (name === 'immogr-archive-processing.yml') {
       // Scheduled card extraction is part of the same ordered five-minute KeepAlive cycle.
       assert.deepEqual(events, ['workflow_dispatch']);
