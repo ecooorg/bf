@@ -15531,17 +15531,17 @@
       "title": "Ferienwohnungen in Churwalden | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/churwalden/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; retain only individually named listings with locality evidence.",
-      "discoveryStatus": "pending",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
       "sourceType": "public_property_portal_seed",
       "attempts": 0,
-      "lastAttemptAt": "2026-12-03T08:41:57.155Z",
+      "lastAttemptAt": "2026-12-04T14:02:17.290Z",
       "sourceId": "src-75242d324116bc75",
       "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/churwalden/",
       "captureReason": null,
-      "capturedAt": "2026-12-03T08:41:57.155Z"
+      "capturedAt": "2026-12-04T14:02:17.290Z"
     },
     {
       "recordId": "src-a373890d543dd758",
@@ -18165,6 +18165,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/praden/"
+    },
+    {
+      "recordId": "src-52ed0400fc9ae34e",
+      "sourceId": "src-52ed0400fc9ae34e",
+      "locality": "churwalden",
+      "family": "rental_portals",
+      "title": "Celerina",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/celerina",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Churwalden | Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/churwalden/"
+    },
+    {
+      "recordId": "src-f7fb98944d673505",
+      "sourceId": "src-f7fb98944d673505",
+      "locality": "churwalden",
+      "family": "rental_portals",
+      "title": "Grächen",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/graechen",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Churwalden | Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/churwalden/"
+    },
+    {
+      "recordId": "src-6309eccf75e12ab0",
+      "sourceId": "src-6309eccf75e12ab0",
+      "locality": "churwalden",
+      "family": "rental_portals",
+      "title": "Jungfrau Region",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/jungfrau-region",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Churwalden | Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/churwalden/"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -18192,8 +18231,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-04T13:59:23.818Z",
+  "collectionCursorLocality": "churwalden",
+  "lastCollectionAt": "2026-12-04T14:02:17.290Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

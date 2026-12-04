@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:02:08.928Z",
+  "generatedAt": "2026-12-04T14:02:17.290Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1299,9 +1299,9 @@
     },
     "churwalden": {
       "queue": {
-        "total": 15,
-        "pending": 1,
-        "captured": 11,
+        "total": 18,
+        "pending": 3,
+        "captured": 12,
         "metadata_only": 1,
         "manual_review": 2,
         "error": 0,
@@ -1336,13 +1336,13 @@
           "total": 12
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 0,
+          "pending": 3,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 1
+          "total": 4
         }
       },
       "documents": 13,
