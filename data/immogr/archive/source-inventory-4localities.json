@@ -20153,11 +20153,17 @@
       "title": "Wayback snapshot candidate for Flims: /amtlichepublikationen",
       "url": "https://web.archive.org/web/20240331165220id_/https://www.gemeindeflims.ch/amtlichepublikationen?dtFilterText=&kategorieId=",
       "period": "Wayback CDX capture 2024",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.gemeindeflims.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-387c7e7c51ae280c",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T20:04:48.992Z",
+      "finalUrl": "https://web.archive.org/web/20240331165220id_/https://www.gemeindeflims.ch/amtlichepublikationen?dtFilterText=&kategorieId=",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T20:04:48.992Z"
     },
     {
       "recordId": "src-2f991249d4171740",
@@ -20199,7 +20205,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-04T20:04:44.039Z",
+  "lastCollectionAt": "2026-12-04T20:04:48.992Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

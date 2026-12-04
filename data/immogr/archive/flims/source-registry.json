@@ -239,6 +239,18 @@
       "lastCheckedAt": "2026-12-04T20:04:44.039Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-387c7e7c51ae280c",
+      "localityId": "flims",
+      "name": "Wayback snapshot candidate for Flims: /amtlichepublikationen",
+      "canonicalUrl": "https://web.archive.org/web/20240331165220id_/https://www.gemeindeflims.ch/amtlichepublikationen?dtFilterText=&kategorieId=",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T20:04:48.992Z",
+      "lastCheckedAt": "2026-12-04T20:04:48.992Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
