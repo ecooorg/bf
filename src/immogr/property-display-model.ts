@@ -261,3 +261,107 @@ export function renderPropertyCardsMarkdown(cards: PropertyCardInput[]): string 
     'Compact user-facing export. Full evidence, contacts, provenance and extraction metadata remain in the canonical registry.\n\n' +
     cards.map(card => renderPropertyCardMarkdown(toPropertyDisplayModel(card))).join('\n\n---\n\n') + '\n';
 }
+
+
+function htmlEscape(value: unknown): string {
+  return String(value ?? '').replace(/[&<>"']/g, character => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[character] as string);
+}
+function htmlLink(url: string, label: string): string {
+  const safe = /^(https?:|mailto:|tel:)/i.test(url) ? url : '';
+  return safe ? '<a href="' + htmlEscape(safe) + '"' + (/^https?:/i.test(safe) ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + htmlEscape(label) + '</a>' : htmlEscape(label);
+}
+function htmlContact(contact: DisplayContact): string {
+  const value = compactDisplayText(contact.value, PROPERTY_CARD_DISPLAY_LIMITS.contactValue);
+  if (contact.type === 'email') return htmlLink('mailto:' + contact.value, value);
+  if (contact.type === 'phone') return htmlLink('tel:' + contact.value.replace(/[^+\\d]/g, ''), value);
+  if (contact.type === 'website' && /^https?:\\/\\//i.test(contact.value)) return htmlLink(contact.value, value);
+  return htmlEscape(value);
+}
+
+/** Render one uniform compact HTML catalogue from the canonical property cards. */
+export function renderPropertyCardsHtml(
+  cards: PropertyCardInput[],
+  localities: Array<{ id: string; name: string }>
+): string {
+  const sortedLocalities = [...localities].sort((a, b) => a.name.localeCompare(b.name, 'de-CH'));
+  const grouped = new Map<string, PropertyCardInput[]>();
+  for (const locality of sortedLocalities) grouped.set(locality.id, []);
+  const localityIdByName = new Map(sortedLocalities.map(item => [item.name, item.id]));
+  for (const card of cards) {
+    const id = localityIdByName.get(card.locality) || String((card as any).localityId || 'other');
+    if (!grouped.has(id)) grouped.set(id, []);
+    grouped.get(id)!.push(card);
+  }
+  const groups = sortedLocalities.map(locality => ({
+    ...locality, cards: (grouped.get(locality.id) || []).sort((a, b) => a.title.localeCompare(b.title, 'de-CH'))
+  }));
+  for (const [id, items] of grouped) {
+    if (!sortedLocalities.some(item => item.id === id)) groups.push({
+      id, name: id, cards: items.sort((a, b) => a.title.localeCompare(b.title, 'de-CH'))
+    });
+  }
+  const toc = groups.map(group => '<a href="#locality-' + htmlEscape(group.id) + '">' +
+    '<span>' + htmlEscape(group.name) + '</span><b>' + group.cards.length + '</b></a>').join('');
+  const renderCard = (card: PropertyCardInput, index: number): string => {
+    const model = toPropertyDisplayModel(card);
+    const mapUrl = model.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' +
+      encodeURIComponent([model.address, model.locality].filter(Boolean).join(', ') || model.title));
+    const contacts = model.contacts.length ? model.contacts.map(htmlContact).join(' · ') : 'Не указаны';
+    const titleIsAddress = Boolean(model.address && model.title.toLocaleLowerCase('de-CH').includes(model.address.toLocaleLowerCase('de-CH')));
+    const title = titleIsAddress ? '' : '<h3>' + htmlEscape(model.title) + '</h3>';
+    const characteristics = model.characteristics.length
+      ? '<p><strong>Характеристики:</strong> ' + htmlEscape(model.characteristics.join(' · ')) + '</p>' : '';
+    const parties = [
+      model.ownerOrLandlord.length ? '<p><strong>Подтверждённый владелец / арендодатель:</strong> ' + htmlEscape(model.ownerOrLandlord.join('; ')) + '</p>' : '',
+      model.ownerPostalAddresses.length ? '<p><strong>Почтовый адрес владельца:</strong> ' + htmlEscape(model.ownerPostalAddresses.map(item => item.name + ': ' + item.address).join('; ')) + '</p>' : '',
+      model.otherParties.length ? '<p><strong>Другие лица и организации:</strong> ' + htmlEscape(model.otherParties.map(item => [item.name, item.role, item.postalAddress].filter(Boolean).join(' — ')).join('; ')) + '</p>' : ''
+    ].join('');
+    const rental = model.rentalHistory.length ? '<p><strong>История аренды:</strong> ' + htmlEscape(model.rentalHistory.join('; ')) + '</p>' : '';
+    const sources = model.sources.length ? '<div class="extra-block"><strong>Источники:</strong><ul>' +
+      model.sources.map(source => '<li>' + htmlLink(source.url, source.title) + '</li>').join('') + '</ul></div>' : '';
+    const flags = card.reviewFlags?.length ? '<p><strong>Флаги проверки:</strong> ' + htmlEscape(card.reviewFlags.join('; ')) + '</p>' : '';
+    const evidence = card.evidence?.length ? '<div class="extra-block"><strong>Фрагменты доказательств:</strong><ul>' +
+      card.evidence.map(item => '<li>' + (item.url ? htmlLink(item.url, item.title || item.entry || 'Источник') : htmlEscape(item.title || 'Источник')) +
+      (item.page != null ? ' · стр. ' + htmlEscape(item.page) : '') +
+      (item.quote ? '<blockquote>' + htmlEscape(item.quote) + '</blockquote>' : '') + '</li>').join('') + '</ul></div>' : '';
+    return '<article class="card" id="property-' + htmlEscape(card.id) + '" data-search="' +
+      htmlEscape([model.title, model.locality, model.address, model.description, ...model.contacts.map(item => item.value)].join(' ').toLocaleLowerCase('de-CH')) + '">' +
+      title +
+      '<p><strong>Адрес:</strong> ' + htmlEscape(model.address || 'Не указан') + '</p>' +
+      '<p><strong>Количество комнат:</strong> ' + htmlEscape(model.rooms == null ? 'Не указано' : model.rooms) + '</p>' +
+      '<p><strong>Цена:</strong> ' + htmlEscape(model.price || 'Не указана') + '</p>' +
+      '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Открыть карту') + '</p>' +
+      '<p><strong>Контактная информация:</strong> ' + contacts + '</p>' +
+      '<p><strong>Описание:</strong> ' + htmlEscape(model.description || 'Описание не указано') + '</p>' +
+      '<details><summary>Дополнительно</summary><div class="extra">' +
+      characteristics + parties + rental +
+      '<p><strong>Статус:</strong> ' + htmlEscape(model.marketingStatus) + '</p>' +
+      '<p><strong>Проверка:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
+      '<p><strong>Последняя проверка:</strong> ' + htmlEscape(model.lastChecked || 'Не указана') + '</p>' +
+      flags + sources + evidence +
+      '<details class="raw"><summary>Полная исходная запись</summary><pre>' + htmlEscape(JSON.stringify(card, null, 2)) + '</pre></details>' +
+      '</div></details></article>';
+  };
+  const sections = groups.map(group => '<section class="locality" id="locality-' + htmlEscape(group.id) + '">' +
+    '<h2>' + htmlEscape(group.name) + ' <span>(' + group.cards.length + ')</span></h2>' +
+    (group.cards.length ? group.cards.map(renderCard).join('') : '<p class="empty">Объектов пока нет.</p>') + '</section>').join('');
+  const columns = Math.ceil(groups.length / 4);
+  return '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+    '<meta name="description" content="Компактный каталог канонических объектов ImmoGR.">' +
+    '<title>ImmoGR — компактный каталог объектов</title><style>' +
+    '*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f6f8;color:#202124;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}' +
+    'a,a:visited{color:#0000ee;text-decoration:underline;overflow-wrap:anywhere}a:hover{text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:16px}' +
+    '.toc{background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px;margin-bottom:20px}.toc h1{font-size:18px;margin:0 0 10px}' +
+    '.toc-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(' + columns + ',auto);grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 14px}' +
+    '.toc-grid a{display:flex;justify-content:space-between;gap:8px;padding:3px 4px}.toc-grid b{font-weight:600}' +
+    '.locality{scroll-margin-top:12px;margin:0 0 26px}.locality h2{font-size:21px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid #d8e0e7}.locality h2 span{font-size:14px;color:#5b6774;font-weight:400}' +
+    '.card{max-width:760px;background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px 14px;margin:0 0 12px;overflow-wrap:anywhere;box-shadow:0 1px 3px #0000000b}' +
+    '.card h3{font-size:17px;margin:0 0 8px}.card p{margin:5px 0}.card details{margin-top:8px;border-top:1px solid #e4e8ec;padding-top:7px}.card summary{color:#0000ee;cursor:pointer;text-decoration:underline}' +
+    '.extra{padding-top:8px}.extra-block{margin:8px 0}.extra ul{margin:4px 0;padding-left:20px}.extra li{margin:4px 0}blockquote{margin:4px 0;padding-left:9px;border-left:2px solid #d8e0e7;color:#4c5965;font-size:12px}' +
+    '.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;background:#f6f7f8;padding:8px;border-radius:6px;font-size:11px}.empty{color:#65717d}' +
+    '@media(max-width:800px){.toc-grid{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.wrap{padding:10px}.toc-grid{grid-template-columns:1fr}}' +
+    '</style></head><body><main class="wrap"><nav class="toc" aria-label="Оглавление"><h1>Оглавление</h1><div class="toc-grid">' + toc + '</div></nav>' +
+    sections + '</main></body></html>';
+}
