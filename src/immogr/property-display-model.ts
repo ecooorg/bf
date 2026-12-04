@@ -169,7 +169,7 @@ function directPropertyPage(card: PropertyCardInput): { url: string; title: stri
   if (!identityTokens.length) return null;
   const candidates = (card.evidence || []).filter(item => isPropertyDetailUrl(item.url)).map(item => {
     const evidenceText = normalizedUrlMatchText([item.title, item.entry, item.quote, item.url].join(' '));
-    const matched = identityTokens.some(token => evidenceText.includes(token));
+    const matched = identityTokens.every(token => evidenceText.includes(token));
     return matched && item.url ? { url: String(item.url), title: clean(item.title) || clean(item.entry) || 'Страница объекта' } : null;
   }).filter((item): item is { url: string; title: string } => Boolean(item));
   const unique = [...new Map(candidates.map(item => [item.url.replace(/\/$/, ''), { ...item, url: item.url.replace(/\/$/, '') }])).values()];
