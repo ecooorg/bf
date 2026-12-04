@@ -21835,11 +21835,16 @@
       "title": "Wayback snapshot candidate for Maienfeld: /de/tourismus/hotels/welcome.php",
       "url": "https://web.archive.org/web/20150225022404id_/http://www.maienfeld.ch:80/de/tourismus/hotels/welcome.php?action=showunternehmen&unternehmen_id=25377",
       "period": "Wayback CDX capture 2015",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.maienfeld.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:01:35.642Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-a5f787c6a17dd9d9",
@@ -21920,7 +21925,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-04T23:01:11.651Z",
+  "lastCollectionAt": "2026-12-04T23:01:35.642Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

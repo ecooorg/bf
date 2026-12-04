@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:01:11.651Z",
-  "totalManualReview": 262,
+  "generatedAt": "2026-12-04T23:01:35.642Z",
+  "totalManualReview": 263,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 169,
+  "manualActionRequiredCandidates": 170,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1808,6 +1808,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T23:01:11.651Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "maienfeld",
+      "title": "Wayback snapshot candidate for Maienfeld: /de/tourismus/hotels/welcome.php",
+      "url": "https://web.archive.org/web/20150225022404id_/http://www.maienfeld.ch:80/de/tourismus/hotels/welcome.php?action=showunternehmen&unternehmen_id=25377",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:01:35.642Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
