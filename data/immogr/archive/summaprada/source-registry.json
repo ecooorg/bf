@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-04T13:54:13.147Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-333a2bb7c0a51539",
+      "localityId": "summaprada",
+      "name": "العربية",
+      "canonicalUrl": "https://chalet.myswitzerland.com/holiday-rentals-ar/summaprada",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-04T13:54:18.068Z",
+      "lastCheckedAt": "2026-12-04T13:54:18.068Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
