@@ -18106,19 +18106,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/thusis/"
     },
     {
-      "recordId": "src-78fc764441cd4d9f",
-      "sourceId": "src-78fc764441cd4d9f",
-      "locality": "thusis",
-      "family": "rental_portals",
-      "title": "Rollstuhlgängig",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_obstacle_free=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Thusis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/thusis/"
-    },
-    {
       "recordId": "src-54ef25d2bb9cbf3f",
       "sourceId": "src-54ef25d2bb9cbf3f",
       "locality": "thusis",
@@ -18184,7 +18171,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "thusis",
-  "lastCollectionAt": "2026-12-04T13:55:01.039Z",
+  "lastCollectionAt": "2026-12-04T13:55:06.148Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
