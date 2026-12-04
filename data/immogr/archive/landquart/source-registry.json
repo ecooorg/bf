@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-04T16:52:03.526Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c861c207aa0d85b2",
+      "localityId": "landquart",
+      "name": "Wayback snapshot candidate for Landquart: /amtsferien-des-gemeindevorstandes-und-der-baukommission-3/",
+      "canonicalUrl": "https://web.archive.org/web/20200815131337id_/https://www.landquart.ch/amtsferien-des-gemeindevorstandes-und-der-baukommission-3/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T16:52:08.110Z",
+      "lastCheckedAt": "2026-12-04T16:52:08.110Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
