@@ -161,10 +161,10 @@ export default function ImmoGR() {
    {processingReport.status==='idle'?' No new cards found.':''}
   </p>}
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
-  <nav data-testid="immogr-locality-toc" aria-label="Оглавление по населённым пунктам" style={{background:'#fff',border:'1px solid #d6dce3',borderRadius:9,padding:12,marginBottom:16}}>
-   <h2 style={{fontSize:17,margin:'0 0 9px'}}>Оглавление</h2>
+  <nav data-testid="immogr-locality-toc" aria-label="Оглавление по населённым пунктам" style={{background:'#fff',border:'1px solid #d6dce3',borderRadius:10,padding:12,marginBottom:20}}>
+   <h2 style={{fontSize:18,margin:'0 0 10px'}}>Оглавление</h2>
    <div className="immogr-toc-grid">
-    {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'&&selected!==id){event.preventDefault();setSelected(id);}}} style={{display:'flex',justifyContent:'space-between',gap:6,color:'#0000ee',overflowWrap:'anywhere'}}>
+    {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'&&selected!==id){event.preventDefault();setSelected(id);}}} style={{display:'flex',justifyContent:'space-between',gap:8,padding:'3px 4px',color:'#0000ee',overflowWrap:'anywhere'}}>
      <span>{name}</span><b style={{fontWeight:600}}>{localityCounts.get(id)||0}</b>
     </a>)}
    </div>
@@ -172,7 +172,7 @@ export default function ImmoGR() {
   <section aria-label="Property cards" aria-live="polite">
    {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Loading previously saved cards…</p>}
    {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">{selected==='all'?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for this locality yet.'}</p>}
-   {cards.length>0&&sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:24}}>
+   {cards.length>0&&sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:26}}>
     <h2 style={{fontSize:21,borderBottom:'2px solid #d8e0e7',paddingBottom:6,margin:'0 0 10px'}}>{section.name} <span style={{fontSize:14,fontWeight:400,color:'#65717d'}}>({section.cards.length})</span></h2>
     {section.cards.length>0?<div className="immogr-card-list" data-testid="immogr-candidate-cards">
      {section.cards.map(card=><PropertyCard key={card.id} card={card}/>)}
