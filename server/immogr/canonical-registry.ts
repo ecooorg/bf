@@ -18,7 +18,7 @@ const canonicalUrl = (value: unknown) => {
   try { const u = new URL(String(value)); u.hash = ''; for (const k of [...u.searchParams.keys()]) if (/^(utm_|ref$|source$|campaign)/i.test(k)) u.searchParams.delete(k); return u.toString().replace(/\/$/, ''); }
   catch { return ''; }
 };
-const nonResidentialWords = /\b(hotelzimmer|hotel room|hotel|hostel|zimmer im hotel|parking|parkplatz|garage|liftzugang|lift access|aufzug|einstellplatz|lagerraum|office|büro|restaurant|shop|laden|gewerbe|commercial|reception|rezeption|bett\s*\d)\b/i;
+const nonResidentialWords = /\b(hotelzimmer|hotel room|hotel|hotelgebäude|hostel|zimmer im hotel|parking|parkplatz|garage|liftzugang|lift access|aufzug|einstellplatz|lagerraum|office|büro|restaurant|shop|laden|gewerbe|commercial|reception|rezeption|bett\s*\d|landwirtschaftliche betriebsgebäude|andere gebäude für die kollektive unterkunft|gebäude ohne wohnnutzung)\b/i;
 function normalizedUnitType(p: Partial<CanonicalProperty>): 'apartment'|'house'|'chalet'|'unknown' {
  const current=String(p.unitType||'').toLowerCase();
  if(current==='apartment'||current==='house'||current==='chalet')return current;
@@ -28,9 +28,17 @@ function normalizedUnitType(p: Partial<CanonicalProperty>): 'apartment'|'house'|
  if(/\b(wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|maiensäss|ferienhaus|gaestehaus|gästehaus|guesthouse)\b/i.test(text))return 'house';
  return 'unknown';
 }
+function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolean {
+  const context = (p as any).buildingContext || {};
+  const text = [context.category, context.class, (p as any).buildingCategoryText, (p as any).buildingClassText].join(' ');
+  return nonResidentialWords.test(text);
+}
 export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
-  const text = [p.displayName, p.address, p.description, ...(p.aliases || []), ...(p.evidence || []).map(e => [e.title, e.entry, e.quote].join(' '))].join(' ');
-  if (nonResidentialWords.test(text)) return false;
+  const context = (p as any).buildingContext || {};
+  const text = [p.displayName, p.address, p.description, ...(p.aliases || []), context.category, context.class,
+    (p as any).buildingCategoryText, (p as any).buildingClassText,
+    ...(p.evidence || []).map(e => [e.title, e.entry, e.quote].join(' '))].join(' ');
+  if (nonResidentialWords.test(text) || hasNonResidentialBuildingContext(p)) return false;
   return normalizedUnitType(p) !== 'unknown';
 }
 function addressKey(p: CanonicalProperty): string {
@@ -69,6 +77,119 @@ export function isAggregateCatalogueRecord(property: Partial<CanonicalProperty>)
   const contacts = Array.isArray(property.contacts) ? property.contacts.length : 0;
   return aliases >= 12 && (roles >= 10 || contacts >= 10);
 }
+function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty {
+  const p: CanonicalProperty = { ...input };
+  const flags = new Set<string>(Array.isArray(p.reviewFlags) ? p.reviewFlags : []);
+  const flag = (value: string) => flags.add(value);
+  const id = String(p.propertyId || '');
+  const areaCorrections = new Set([
+    'backup-0f5641729857666ddd','backup-37d26e1aef778c8873','backup-dfe1a0ded06c63a446',
+    'backup-416514d0dd9c01cdd7','rental-61ed9d6abe1823001f','backup-354599435bc7157166',
+    'backup-b4bc1950e34472ccd7','backup-49a062dc4f35686782','rental-32d9be308680234615',
+    'backup-3787c41fa250995299','backup-99a0699ea9c3961821','backup-9bc98b3e95598330e4',
+    'backup-3aeb7ae4ce9c031768','backup-f98f9c4e5a85ce638b',
+    'backup-922241355c206f00cf','backup-926dc298a2312546d0','backup-24e3da6c7cfdd500d5'
+  ]);
+  const rawAddress = String(p.address || '').trim();
+  if (/^CHF\s*\d/i.test(rawAddress)) {
+    p.address = null;
+    flag('address_field_contained_price_not_property_address');
+  } else if (/^contact address\b/i.test(rawAddress)) {
+    p.contactPostalAddress = rawAddress.replace(/^contact address\s*/i, '').trim() || null;
+    p.address = null;
+    flag('contact_postal_address_not_dwelling_address');
+  } else if (rawAddress) {
+    let address = rawAddress
+      .replace(/^\s*(?:Dachgeschosswohnung|Maisonette|Wohnung)\s+mieten\s+/i, '')
+      .replace(/^\s*mieten\s+/i, '')
+      .replace(/^\s*Ferienwohnung\s+/i, '')
+      .replace(/^\s*Saelens Ferienwohnung\s+/i, '')
+      .replace(/,\s*(?:Ferienwohnungen in|Wohnung mieten in)\s+[^,]+$/i, '')
+      .replace(/,\s*Wohnung mieten in\s+[^,]+$/i, '')
+      .trim();
+    if (address !== rawAddress) flag('address_seo_prefix_or_suffix_removed');
+    p.address = address || null;
+  }
+  if (p.localityId === 'tschiertschen') {
+    const title = String(p.displayName || '');
+    const evidenceText = (p.evidence || []).map(e => [e.title,e.entry,e.quote].join(' ')).join(' ');
+    if (/Ferienwohnung Caluori/i.test(title) && /\bChur\b/i.test(evidenceText)) {
+      p.localityId = 'chur'; flag('source_locality_corrected_from_property_listing');
+    } else if (/Steinbachhaus|Liliane.s Walserhaus/i.test(title) && /\bPraden\b/i.test(evidenceText)) {
+      p.localityId = 'praden'; flag('source_locality_corrected_from_property_listing');
+    }
+  }
+  if (p.localityId === 'churwalden' && /Grasch 14/i.test(String(p.displayName || ''))) {
+    p.address = 'Grasch 14, Churwalden'; flag('address_recovered_from_property_name_and_locality');
+  }
+  if (p.localityId === 'flims' && /Prada 2/i.test(String(p.displayName || ''))) {
+    const match = (p.evidence || []).map(e => String(e.quote || '')).join(' ').match(/Via Las Pleuncas 19b, 7017 Flims Dorf/i);
+    if (match) { p.address = 'Via Las Pleuncas 19b, 7017 Flims Dorf'; flag('address_recovered_from_property_specific_listing_evidence'); }
+  }
+  if (p.localityId === 'sils-im-domleschg' && /Aktien 11/i.test(String(p.displayName || ''))) {
+    p.address = null; flag('address_is_accommodation_name_not_postal_address');
+  }
+  if (/Jeninserstrasse 41/i.test(String(p.address || '')) && p.unitType === 'house') {
+    p.unitType = 'apartment'; flag('unit_type_corrected_from_apartment_listing_evidence');
+  }
+  if (/Via Nova 95/i.test(String(p.displayName || ''))) p.displayName = p.displayName.replace(/\bmieten\s+/i, '');
+  if (/^(?:Excerpt)$/i.test(String(p.displayName || '').trim())) {
+    p.displayName = 'Объект без названия — требует проверки';
+    flag('source_excerpt_mistakenly_used_as_property_title');
+  } else {
+    p.displayName = String(p.displayName || '').replace(/\s+KOMFORT[- ]WOHNUNG.*$/iu, '').replace(/\s+/gu, ' ').trim();
+  }
+  if (/Sie verwenden einen veralteten Browser/i.test(String(p.description || ''))) {
+    p.description = null; flag('browser_warning_removed_from_description');
+  }
+  p.contacts = (p.contacts || []).filter(contact => !/^026-12-01\)$/i.test(String(contact.value || '').trim()));
+  if ((input.contacts || []).length !== p.contacts.length) flag('invalid_ocr_phone_fragment_removed');
+  p.roles = (p.roles || []).filter(role => !/Geben Sie einfach den Ort ein/i.test(String(role.name || '')));
+  if ((input.roles || []).length !== p.roles.length) flag('search_form_placeholder_removed_from_contact_roles');
+  const evidenceMap = new Map<string, Evidence>();
+  for (const item of p.evidence || []) {
+    const key = [canonicalUrl(item.url), fold(item.title), fold(item.entry), fold(item.quote), String(item.page ?? ''), String(item.documentId || '')].join('|');
+    const prior = evidenceMap.get(key);
+    if (!prior) evidenceMap.set(key, { ...item, sourceIds: item.sourceId ? [item.sourceId] : [] } as Evidence);
+    else {
+      const sourceIds = new Set<string>([...(Array.isArray((prior as any).sourceIds) ? (prior as any).sourceIds : []), prior.sourceId, item.sourceId].filter(Boolean));
+      (prior as any).sourceIds = [...sourceIds];
+    }
+  }
+  if (evidenceMap.size < (p.evidence || []).length) flag('duplicate_evidence_rows_collapsed_with_source_provenance');
+  p.evidence = [...evidenceMap.values()];
+  const episodes = new Map<string, any>();
+  for (const original of p.rentalEpisodes || []) {
+    const episode = { ...original, evidenceIds: [...new Set(original.evidenceIds || [])] };
+    if (episode.period && episode.format && episode.period === episode.format) delete episode.period;
+    const repeated = String(episode.format || '').match(/^(.+?)\s+—\s+\1$/u);
+    if (repeated) episode.format = repeated[1];
+    const key = [fold(episode.from), fold(episode.to), fold(episode.period), fold(episode.format), fold(episode.status)].join('|');
+    const prior = episodes.get(key);
+    if (!prior) episodes.set(key, episode);
+    else prior.evidenceIds = [...new Set([...(prior.evidenceIds || []), ...(episode.evidenceIds || [])])];
+  }
+  if (episodes.size < (p.rentalEpisodes || []).length) flag('duplicate_rental_episode_metadata_collapsed');
+  p.rentalEpisodes = [...episodes.values()];
+  if (areaCorrections.has(id) && p.areaSqm != null) {
+    p.areaSqmReported = p.areaSqm; p.areaSqm = null;
+    flag('dwelling_area_conflicts_with_building_area_or_listing_evidence');
+  }
+  const addressKeyValue = fold(p.address);
+  if (p.localityId === 'malans' && addressKeyValue.includes('jeninserstrasse 41')) {
+    p.unitType = 'apartment'; flag('unit_type_corrected_from_apartment_listing_evidence');
+  }
+  if (['via caguils 16 ab','via la quadra 6','seestrasse 1','brändligasse 36'].some(value => addressKeyValue.includes(value))) {
+    flag('aggregated_contacts_require_property_link_review');
+  }
+  if (['brändligasse 36','frassen 14','reichenauerstrasse 32','via nova 95','vordere gasse 49','ausserdorf 1','mühleweg 4','ober dorf 6','grillplatz 10','aktien 11','hauptstrasse 4','steinbach 1','aegerta 18','via nova 2','kantonsstrasse 31','bildgasse 2'].some(value => addressKeyValue.includes(value)) ||
+      /^(?:Excerpt|Objekt ohne Namen)/i.test(String(input.displayName || ''))) {
+    flag('audit_duplicate_or_identity_conflict_requires_manual_review');
+  }
+  p.reviewFlags = [...flags];
+  return p;
+}
+
 function unitFingerprint(p: CanonicalProperty): string {
   const rooms = p.rooms == null ? '' : String(Number(p.rooms).toFixed(1));
   const area = p.areaSqm == null ? '' : String(Math.round(Number(p.areaSqm)));
@@ -156,14 +277,16 @@ function mergeProperty(a: CanonicalProperty, b: CanonicalProperty): CanonicalPro
   };
 }
 export function canonicalizeResidentialProperties(input: CanonicalProperty[]): CanonicalProperty[] {
-  const rows = (Array.isArray(input) ? input : []).filter(p => p && typeof p.propertyId === 'string' && p.localityId && p.displayName && Array.isArray(p.evidence) && !isAggregateCatalogueRecord(p) && isResidentialUnit(p)).map(p => ({ ...p, unitType: normalizedUnitType(p) }));
+  const rows = (Array.isArray(input) ? input : []).filter(p => p && typeof p.propertyId === 'string' && p.localityId && p.displayName && Array.isArray(p.evidence) && !isAggregateCatalogueRecord(p))
+    .map(p => normalizeCanonicalProperty({ ...p, unitType: normalizedUnitType(p) }))
+    .filter(p => isResidentialUnit(p));
   const result: CanonicalProperty[] = [];
   for (const row of rows) {
     const match = result.find(existing => sameUnit(existing, row));
-    if (match) Object.assign(match, mergeProperty(match, row));
+    if (match) Object.assign(match, normalizeCanonicalProperty(mergeProperty(match, row)));
     else result.push({ ...row, evidence: [...(row.evidence || [])], contacts: [...(row.contacts || [])], roles: [...(row.roles || [])], aliases: [...(row.aliases || [])] });
   }
-  for (const row of result) row.contacts = mergeContacts(row.contacts || [], [], row.evidence || []);
+  for (const row of result) { Object.assign(row, normalizeCanonicalProperty(row)); row.contacts = mergeContacts(row.contacts || [], [], row.evidence || []); }
   for (let i=0;i<result.length;i++) for (let j=i+1;j<result.length;j++) {
     const a=result[i], b=result[j], aa=addressKey(a), ab=addressKey(b);
     if (!aa || aa!==ab || sameUnit(a,b)) continue;
@@ -561,8 +684,17 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
       preservedFromCanonicalRegistry: true
     }
   });
-  const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row));
-  const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row));
+  const knownNonResidential = [...existingCanonical, ...staged].filter(hasNonResidentialBuildingContext);
+  for (const row of knownNonResidential) excludedById.set(String(row.propertyId || row.displayName), {
+    ...row,
+    exclusion: {
+      reason: 'Official building category/class identifies a hotel, collective accommodation or non-residential building rather than an independent dwelling.',
+      excludedAt: aggregateExcludedAt,
+      preservedFromCanonicalRegistry: true
+    }
+  });
+  const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row));
+  const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row));
   const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged, ...importedLegacy, ...backupRecovery.properties]);
   // Do not infer owner/landlord from phrases such as "ownership unverified".
   // Use a named role from the card where available; otherwise keep the contact unclassified.
@@ -599,7 +731,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     backupArchivePath: 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md',
     backupArchiveSha256: backupMarkdown ? createHash('sha256').update(backupMarkdown).digest('hex') : null,
     canonicalResidentialUnits: properties.length,
-    excludedAggregateCatalogueRecords: aggregateById.size,
+    excludedAggregateCatalogueRecords: aggregateById.size,\n    excludedKnownNonResidentialBuildingRecords: knownNonResidential.length,
     excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
     deduplication: 'true listing URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; if room/area values are missing, address merges require an explicit unit reference',
     contactPolicy: 'union of unique public contacts, preserving role, source and review status'
