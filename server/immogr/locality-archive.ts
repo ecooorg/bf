@@ -17,7 +17,6 @@ export type ArchiveProperty = {
  propertyId: string; localityId: string; displayName: string; unitType: 'apartment' | 'house' | 'chalet' | 'other' | 'unknown';
  address?: string | null; rooms?: number | null; areaSqm?: number | null; mapReference?: string | null; aliases?: string[]; description?: string;
  priceText?: string | null; askingRentCHF?: number | null; askingRentPeriod?: string | null;
- priceText?: string | null; askingRentCHF?: number | null; askingRentPeriod?: string | null;
  rentalEpisodes?: Array<{ from?: string | null; to?: string | null; format?: string; evidenceIds?: string[] }>;
  roles?: Array<{ name: string; role: string; confidence?: string; evidenceIds?: string[] }>;
  contacts?: Array<{ type: 'email' | 'phone' | 'website' | 'postal'; value: string; role: string; directness?: string; evidenceIds?: string[] }>;
@@ -30,7 +29,7 @@ export type ArchiveDocument = {
 };
 export type ArchiveSearchCard = {
  id: string; title: string; url: string; host: string; locality: string; address: string | null; unitType: ArchiveProperty['unitType']; priceText: string | null; priceAmount: number | null;
- currency: string | null; pricePeriod: string | null; rooms: number | null; areaSqm: number | null; mapReference: string | null; bedsText: string | null; excerpt: string; sourceId: string;
+ currency: string | null; pricePeriod: string | null; rooms: number | null; areaSqm: number | null; mapReference: string | null; bedsText: string | null; excerpt: string; description?: string | null; sourceId: string;
  status?: string;
  httpStatus: number; fetchedAt: string; evidence: ArchiveEvidence[];
  rentalEpisodes: NonNullable<ArchiveProperty['rentalEpisodes']>; roles: NonNullable<ArchiveProperty['roles']>;
