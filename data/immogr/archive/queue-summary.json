@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:36:00.113Z",
+  "generatedAt": "2026-12-04T22:40:46.589Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1944,8 +1944,8 @@
     },
     "igis": {
       "queue": {
-        "total": 11,
-        "pending": 0,
+        "total": 14,
+        "pending": 3,
         "captured": 7,
         "metadata_only": 1,
         "manual_review": 3,
@@ -1981,13 +1981,13 @@
           "total": 3
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 4,
           "metadata_only": 0,
           "manual_review": 2,
           "error": 0,
           "other": 0,
-          "total": 6
+          "total": 9
         }
       },
       "documents": 7,
@@ -2070,12 +2070,12 @@
           "propertyCandidates": 0
         },
         "2021": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2022": {
-          "sourcePeriodClaims": 3,
+          "sourcePeriodClaims": 4,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -2095,7 +2095,7 @@
           "propertyCandidates": 0
         },
         "2026": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 1
         }
@@ -2103,8 +2103,8 @@
     },
     "landquart": {
       "queue": {
-        "total": 19,
-        "pending": 0,
+        "total": 22,
+        "pending": 3,
         "captured": 13,
         "metadata_only": 1,
         "manual_review": 5,
@@ -2167,13 +2167,13 @@
           "total": 2
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 4,
           "metadata_only": 0,
           "manual_review": 5,
           "error": 0,
           "other": 0,
-          "total": 9
+          "total": 12
         }
       },
       "documents": 11,
@@ -2221,7 +2221,7 @@
           "propertyCandidates": 0
         },
         "2014": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -2261,7 +2261,7 @@
           "propertyCandidates": 0
         },
         "2022": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -2271,7 +2271,7 @@
           "propertyCandidates": 0
         },
         "2024": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
