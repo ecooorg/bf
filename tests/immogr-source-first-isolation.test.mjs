@@ -35,9 +35,9 @@ test('ImmoGR button searches only the canonical residential registry', async () 
   assert.ok(ui.includes('Select a locality'));
   assert.ok(ui.includes('New search'));
   assert.ok(ui.includes('immogr-candidate-cards'));
-  for (const label of ['Адрес:', 'Комнат:', 'Цена:', 'Описание:', 'Дополнительно', 'Источники:']) assert.ok(ui.includes(label));
+  for (const label of ['Адрес:', 'Количество комнат:', 'Цена:', 'Описание:', 'Дополнительно', 'Источники:']) assert.ok(ui.includes(label));
   assert.ok(ui.includes('#0000ee'));
-  assert.ok(ui.includes('#cc0000'));
+  assert.ok(!ui.includes('#cc0000'));
   assert.ok(ui.includes('model.address'));
   assert.ok(ui.includes('model.contacts'));
   assert.ok(ui.includes('card.supportingDocuments?.length'));
