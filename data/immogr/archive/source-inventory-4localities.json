@@ -17095,19 +17095,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-42fcf2e43271b9eb",
-      "sourceId": "src-42fcf2e43271b9eb",
-      "locality": "rothenbrunnen",
-      "family": "rental_portals",
-      "title": "Kanton Waadt",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/kanton-waadt",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Rothenbrunnen | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/rothenbrunnen/"
-    },
-    {
       "recordId": "src-06cb06320b53386e",
       "sourceId": "src-06cb06320b53386e",
       "locality": "rothenbrunnen",
@@ -17624,7 +17611,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-04T08:40:58.899Z",
+  "lastCollectionAt": "2026-12-04T08:41:04.098Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
