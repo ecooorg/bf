@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:07:46.750Z",
-  "totalManualReview": 166,
+  "generatedAt": "2026-12-04T17:07:52.270Z",
+  "totalManualReview": 167,
   "manualDownloadCandidates": 1,
-  "manualAccessCheckCandidates": 47,
-  "manualActionRequiredCandidates": 74,
+  "manualAccessCheckCandidates": 48,
+  "manualActionRequiredCandidates": 75,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1225,6 +1225,19 @@
       "lastAttemptAt": "2026-12-04T14:24:08.003Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "mastrils",
+      "title": "Wayback snapshot candidate for Mastrils: /impressionen/ortsteil-mastrils/",
+      "url": "https://web.archive.org/web/20211025205451id_/https://www.landquart.ch/impressionen/ortsteil-mastrils/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: ACCESS_CHALLENGE",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:07:52.270Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": true,
       "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
