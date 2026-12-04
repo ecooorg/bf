@@ -1212,7 +1212,7 @@ test('generated compact HTML file contains all canonical cards in the same six-f
   readFile(new URL('../data/immogr-properties-compact.html',import.meta.url),'utf8'),
   readFile(new URL('../data/immogr/registry/properties.jsonl',import.meta.url),'utf8')
  ]);
- const registryCount=registryText.split(/\\r?\\n/).filter(Boolean).length;
+  const registryCount=registryText.trim().split('\n').filter(Boolean).length;
  const cards=html.split('<article class="card"').slice(1).map(part=>part.split('</article>')[0]);
  assert.equal(cards.length,registryCount);
  assert.equal(html.split('<a href="#locality-').length-1,45);
