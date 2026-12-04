@@ -349,6 +349,21 @@ export function canonicalizeResidentialProperties(input: CanonicalProperty[]): C
   }
   return result.sort((a,b) => a.localityId.localeCompare(b.localityId) || a.displayName.localeCompare(b.displayName, 'de-CH'));
 }
+function completeCanonicalPropertyShape(properties: CanonicalProperty[]): string[] {
+  const fields = [...new Set(properties.flatMap(property => Object.keys(property)))].sort();
+  const defaults = new Map<string, unknown>();
+  for (const field of fields) {
+    const sample = properties.map(property => property[field]).find(value => value !== null && value !== undefined);
+    defaults.set(field, Array.isArray(sample) ? [] : null);
+  }
+  for (const property of properties) {
+    for (const field of fields) {
+      if (property[field] === undefined) property[field] = Array.isArray(defaults.get(field)) ? [] : null;
+    }
+  }
+  return fields;
+}
+
 export function renderCanonicalPropertyCardsMarkdown(properties: CanonicalProperty[]): string {
   const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
   const displayCards = (Array.isArray(properties) ? properties : []).map(property => {
@@ -766,6 +781,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     }
   }
   await enrichArchivedPropertyContacts(properties, root);
+  const canonicalPropertyFields = completeCanonicalPropertyShape(properties);
   await mkdir(directory, { recursive: true });
   const jsonl = properties.map(property => JSON.stringify(property)).join('\n') + (properties.length ? '\n' : '');
   await writeFile(path.join(directory, 'properties.jsonl'), jsonl, 'utf8');
@@ -786,7 +802,10 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     excludedAggregateCatalogueRecords: aggregateById.size,
     excludedKnownNonResidentialBuildingRecords: knownNonResidential.length,
     excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
-    deduplication: 'true listing URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; if room/area values are missing, address merges require an explicit unit reference',
+    deduplication: 'true listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings',
+    canonicalPropertyFieldCount: canonicalPropertyFields.length,
+    canonicalPropertyFields,
+    canonicalPropertyShape: 'Every JSONL record has the same top-level key set; missing optional arrays are empty arrays and missing scalar/object fields are null.',
     contactPolicy: 'union of unique public contacts, preserving role, source and review status'
   };
   await writeFile(path.join(directory, 'manifest.json'), JSON.stringify(summary, null, 2) + '\n', 'utf8');
