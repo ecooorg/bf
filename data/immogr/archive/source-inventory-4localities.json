@@ -18206,19 +18206,6 @@
       "capturedAt": "2026-12-04T14:34:16.894Z"
     },
     {
-      "recordId": "src-65de2d5fa1bedf9d",
-      "sourceId": "src-65de2d5fa1bedf9d",
-      "locality": "valbella",
-      "family": "rental_portals",
-      "title": "Basel",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/basel",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Valbella | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/valbella/"
-    },
-    {
       "recordId": "src-6de9bad14ca5ed94",
       "sourceId": "src-6de9bad14ca5ed94",
       "locality": "valbella",
@@ -18475,8 +18462,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maladers",
-  "lastCollectionAt": "2026-12-04T15:41:12.928Z",
+  "collectionCursorLocality": "valbella",
+  "lastCollectionAt": "2026-12-04T16:10:53.518Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
