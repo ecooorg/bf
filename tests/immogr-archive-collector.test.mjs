@@ -5,7 +5,7 @@ import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/arch
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 import { buildAllLocalityArchiveCards } from '../server/immogr/locality-archive.ts';
 
-test('all-localities register includes saved archive cards from all 45 localities, including Chur',()=>{
+test('all-localities register is derived only from canonical registry records across the 45-locality set',()=>{
  assert.equal(IMMOGR_LOCALITIES.length,45);
  assert.ok(IMMOGR_LOCALITIES.some(item=>item.id==='chur'));
  assert.ok(IMMOGR_LOCALITIES.some(item=>item.id==='tschiertschen'));

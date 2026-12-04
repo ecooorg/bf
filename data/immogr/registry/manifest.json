@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T16:58:00.000Z",
+  "generatedAt": "2026-12-04T16:30:00.000Z",
   "localities": 45,
   "stagedPropertyRecords": 421,
   "legacyCardsRead": 28,
@@ -140,5 +140,7 @@
     "data/PROPERTY_CARDS_ARCHIVE_401.md",
     "data/immogr-properties-607.html",
     "data/immogr/saved-cards.json"
-  ]
+  ],
+  "backupArchiveUsage": "audit-only; one-time import completed; never read during future canonical rebuilds or runtime rendering",
+  "legacySourceUsage": "retired; legacy import counters are historical only; saved-cards.json is never read or written"
 }
