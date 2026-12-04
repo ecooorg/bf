@@ -17726,11 +17726,17 @@
       "title": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/&sid=14a93048b6099f3bfcc1ba249c494d55",
       "url": "https://web.archive.org/web/20120123032722id_/http://www.thusis.ch:80/gewerbe-tourismus/&sid=14a93048b6099f3bfcc1ba249c494d55",
       "period": "Wayback CDX capture 2012",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.thusis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-360719009ce5df93",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T13:54:56.613Z",
+      "finalUrl": "https://web.archive.org/web/20120123032722id_/http://www.thusis.ch:80/gewerbe-tourismus/&sid=14a93048b6099f3bfcc1ba249c494d55",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T13:54:56.613Z"
     },
     {
       "recordId": "src-a4b4cc079c7f4e8d",
@@ -18191,7 +18197,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "thusis",
-  "lastCollectionAt": "2026-12-04T13:54:51.085Z",
+  "lastCollectionAt": "2026-12-04T13:54:56.613Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
