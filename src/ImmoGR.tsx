@@ -87,7 +87,8 @@ function PropertyCard({card}:{card:ArchiveCard}) {
    <summary>Дополнительно</summary>
    <div style={{paddingTop:8}}>
     <p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics.filter(value=>!value.toLowerCase().endsWith(' rooms'))].filter(Boolean).join(' · ')||'Не указано'}</p>
-    <p style={rowStyle}><strong>Владелец / арендодатель:</strong> {model.ownerOrLandlord.length?model.ownerOrLandlord.join('; '):'Не установлен'}</p>\n    {model.ownerPostalAddresses.length>0&&<p style={rowStyle}><strong>Адрес владельца / арендодателя:</strong> {model.ownerPostalAddresses.map(item=>item.name+': '+item.address).join('; ')}</p>}
+    <p style={rowStyle}><strong>Владелец / арендодатель:</strong> {model.ownerOrLandlord.length?model.ownerOrLandlord.join('; '):'Не установлен'}</p>
+    {model.ownerPostalAddresses.length>0&&<p style={rowStyle}><strong>Адрес владельца / арендодателя:</strong> {model.ownerPostalAddresses.map(item=>item.name+': '+item.address).join('; ')}</p>}
     <p style={rowStyle}><strong>Другие лица и организации:</strong> {model.otherParties.length?model.otherParties.map(item=>[item.name,item.role,item.postalAddress].filter(Boolean).join(' — ')).join('; '):'Не указаны'}</p>
     {extraContacts.length>0&&<p style={rowStyle}><strong>Дополнительные контакты:</strong> {extraContacts.map(item=>item.type+': '+item.value).join('; ')}</p>}
     <p style={rowStyle}><strong>История аренды:</strong> {model.rentalHistory.length?model.rentalHistory.join('; '):'Не указана'}</p>
