@@ -10,6 +10,8 @@ export type PropertyCardInput = {
   unitType?: string | null;
   rooms?: number | null;
   areaSqm?: number | null;
+  areaSqmReported?: number | null;
+  buildingTypeLabel?: string | null;
   bedsText?: string | null;
   priceText?: string | null;
   askingRentCHF?: number | null;
@@ -158,9 +160,9 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     });
   }
   const characteristics = [...new Set([
-    clean(card.unitType)?.replace(/_/g, ' '),
     card.rooms != null ? String(card.rooms) + ' rooms' : null,
     card.areaSqm != null ? String(card.areaSqm) + ' m²' : null,
+    card.areaSqmReported != null ? 'Reported area: ' + String(card.areaSqmReported) + ' m² (not confirmed as dwelling area)' : null,
     clean(card.bedsText),
     card.buildingYear != null ? 'Building year: ' + String(card.buildingYear) : null,
     card.buildingAreaSqm != null ? 'Building area: ' + String(card.buildingAreaSqm) + ' m² (not dwelling area)' : null,
@@ -196,7 +198,7 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     locality: compactDisplayText(clean(card.locality) || 'Unknown locality', 64),
     address: clean(card.address),
     rooms: card.rooms == null || !Number.isFinite(Number(card.rooms)) ? null : Number(card.rooms),
-    propertyType: clean(card.unitType),
+    propertyType: clean(card.buildingTypeLabel) || clean(card.unitType),
     characteristics,
     price,
     ownerOrLandlord,
@@ -207,7 +209,7 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     marketingStatus,
     reviewStatus: compactDisplayText(reviewStatus, PROPERTY_CARD_DISPLAY_LIMITS.status),
     lastChecked: lastCheckedValues.at(-1) || null,
-    description: clean(card.description) || clean(card.excerpt),
+    description: [clean(card.description), clean(card.excerpt)].find(value => Boolean(value) && !/historical accommodation catalogue candidate|additional rental catalogue candidate|sie verwenden einen veralteten browser|exact unit identity.*require review/i.test(String(value))) || null,
     sources: [...sourceMap.values()],
     mapUrl: googleMapsUrlFromSwissGrid(card.mapReference)
   };
