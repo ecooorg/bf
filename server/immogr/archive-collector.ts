@@ -857,6 +857,24 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
   return {status:added.length?'leads_added':'probed_no_candidates',localitiesProbed:outcomes.map(x=>x.locality),leadsAdded:added.length,perLocality:outcomes.map(x=>({locality:x.locality,leads:x.leads.length,providers:x.providers})),commitSha:saved.commitSha};
 }
 
+export async function dispatchArchiveScheduledWorkflow():Promise<Record<string,unknown>>{
+  if(!TOKEN)return {status:'blocked',reason:'IMMOGR_GITHUB_TOKEN_NOT_CONFIGURED'};
+  const url='https://api.github.com/repos/'+REPOSITORY+'/actions/workflows/immogr-archive-collector.yml/dispatches';
+  try{
+    const response=await fetch(url,{method:'POST',headers:{
+      'Authorization':'Bearer '+TOKEN,'Accept':'application/vnd.github+json',
+      'X-GitHub-Api-Version':'2022-11-28','User-Agent':'ImmoGR-KeepAlive/1.0'
+    },body:JSON.stringify({ref:'main'}),signal:AbortSignal.timeout(15000)});
+    if(response.status!==204){
+      const body=(await response.text()).slice(0,500);
+      return {status:'error',reason:'GITHUB_WORKFLOW_DISPATCH_'+response.status+':'+body};
+    }
+    return {status:'dispatched',workflow:'immogr-archive-collector.yml',ref:'main',at:new Date().toISOString()};
+  }catch(error){
+    return {status:'error',reason:'GITHUB_WORKFLOW_DISPATCH_FAILED:'+String((error as Error)?.message||error).slice(0,220)};
+  }
+}
+
 export async function runArchiveScheduledCycle():Promise<Record<string,unknown>>{
   // Required order: discover five low-card localities, download/capture their sources
   // into GitHub, then immediately extract the captured archive into property cards.
