@@ -47,6 +47,18 @@
       "lastCheckedAt": "2026-12-04T15:21:18.692Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-717dde3a949559c9",
+      "localityId": "jenins",
+      "name": "Wayback snapshot candidate for Jenins: /gemeindebetrieb/werke/wasserversorgung/geschichte.html/161",
+      "canonicalUrl": "https://web.archive.org/web/20240122021242id_/https://www.jenins.ch/gemeindebetrieb/werke/wasserversorgung/geschichte.html/161",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T15:21:24.692Z",
+      "lastCheckedAt": "2026-12-04T15:21:24.692Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
