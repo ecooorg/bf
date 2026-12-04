@@ -1,3 +1,17 @@
+## 2026-12-04 — P133.5 — repository language and directory policy
+
+### Change record
+
+Make English the only permitted language outside the repository-level `data/` directory, while allowing non-English and multilingual source material under `data/`. Permit nested directories at any depth under approved top-level project directories; retain unsafe-path and top-level-directory protections. Repair the failing CI preflight contract and document both rules.
+
+### Technical record
+
+- **CODE:** `scripts/patch-tools.mjs` now validates non-English letters outside `data/` and no longer rejects nested paths solely because of their depth.
+- **TESTS:** `tests/providers-models.test.mjs` covers multilingual text rejection outside `data/`, acceptance inside `data/`, Unicode punctuation in English prose, arbitrary nesting, and unsafe paths.
+- **DOCS:** Updated `AGENTS.md`, `README.md`, and `docs/TEST_MAP.md` with the authoritative rules and regression-test location.
+- **VERSION:** version 133, patch 133.5; package-lock metadata synchronized.
+- **VERIFICATION:** Pending commit CI; no test or deployment result is claimed before observation.
+
 ## 2026-12-04 — P133.4 — repair CI verification gates
 
 ### Change record
