@@ -1194,18 +1194,18 @@ test('ImmoGR app groups alphabetically sorted locality sections under a four-col
  assert.ok(ui.includes('SORTED_LOCALITIES'));
  assert.ok(ui.includes('localityCounts.get(id)'));
  assert.ok(ui.includes("color:'#0000ee'"));
- assert.ok(ui.includes('Полная дополнительная информация'));
+ assert.ok(ui.includes('Фрагменты доказательств'));
 });
 
 test('generated compact HTML file contains all canonical cards in the same six-field primary layout',async()=>{
  const {readFile}=await import('node:fs/promises');
  const html=await readFile(new URL('../data/immogr-properties-compact.html',import.meta.url),'utf8');
- const cards=html.match(/<article class="card"[\\s\\S]*?<\\/article>/g)||[];
+ const cards=html.split('<article class="card"').slice(1).map(part=>part.split('</article>')[0]);
  assert.equal(cards.length,600);
- assert.equal((html.match(/<a href="#locality-/g)||[]).length,45);
+ assert.equal(html.split('<a href="#locality-').length-1,45);
  for(const card of cards){
   for(const label of ['Адрес:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'])assert.ok(card.includes('<strong>'+label+'</strong>'));
-  assert.equal((card.match(/<summary>Дополнительно<\\/summary>/g)||[]).length,1);
+  assert.equal(card.split('<summary>Дополнительно</summary>').length-1,1);
  }
  assert.ok(html.indexOf('<nav class="toc"')<html.indexOf('<section class="locality"'));
  assert.ok(html.includes('grid-template-columns:repeat(4,minmax(0,1fr))'));
