@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:03:05.851Z",
-  "totalManualReview": 213,
+  "generatedAt": "2026-12-04T21:03:21.184Z",
+  "totalManualReview": 214,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 120,
+  "manualActionRequiredCandidates": 121,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1314,6 +1314,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T17:22:08.480Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "landquart",
+      "title": "Wayback snapshot candidate for Landquart: /geschichte/landquart/",
+      "url": "https://web.archive.org/web/20211021210051id_/https://www.landquart.ch/geschichte/landquart/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:03:21.184Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,

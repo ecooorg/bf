@@ -20687,11 +20687,16 @@
       "title": "Wayback snapshot candidate for Landquart: /geschichte/landquart/",
       "url": "https://web.archive.org/web/20211021210051id_/https://www.landquart.ch/geschichte/landquart/",
       "period": "Wayback CDX capture 2021",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:03:21.184Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-3019b42ddd1c7317",
@@ -20745,8 +20750,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "felsberg",
-  "lastCollectionAt": "2026-12-04T21:01:25.197Z",
+  "collectionCursorLocality": "landquart",
+  "lastCollectionAt": "2026-12-04T21:03:21.184Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
