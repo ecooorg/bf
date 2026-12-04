@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-03T07:49:42.636Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-89002b988b13dfc4",
+      "localityId": "landquart",
+      "name": "Wayback snapshot candidate for Landquart: /abteilungen/gemeindearchiv/",
+      "canonicalUrl": "https://web.archive.org/web/20230604034111id_/https://www.landquart.ch/abteilungen/gemeindearchiv/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T16:51:55.088Z",
+      "lastCheckedAt": "2026-12-04T16:51:55.088Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
