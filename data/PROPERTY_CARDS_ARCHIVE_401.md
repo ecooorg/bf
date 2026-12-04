@@ -223,9 +223,9 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Helle 4.5-Zimmer-Wohnung mit Bergblick in Bonaduz](https://www.immoscout24.ch/mieten/4003581487); [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://addissa.ch)
+- **Sources:** [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://realadvisor.ch/de/mieten/7402-bonaduz/wohnung); [Helle 4.5-Zimmer-Wohnung mit Bergblick in Bonaduz](https://www.immoscout24.ch/mieten/4003581487); [Wohnung mieten in Bonaduz (7402) - 8 Angebote](https://addissa.ch); [ADDISSA AG — official public contact details](https://addissa.ch/)
 
 ---
 
@@ -411,7 +411,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung); [Wohnung mieten in Cazis - 8 Angebote](https://deflorin-ag.ch/ueber-uns)
@@ -442,14 +442,14 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** 4.5 rooms · 115 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** DEFLORIN AG — agency
-- **Public contact details:** phone: +41 81 377 70 12: agency
+- **Public contact details:** phone: +41 81 377 70 12: agency; email: info@deflorin-ag.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T08:05:18.583Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung); [Attraktive 4.5 Zimmer-Wohnung an zentraler Lage in Cazis](https://www.immoscout24.ch/mieten/4003662657)
+- **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung); [Attraktive 4.5 Zimmer-Wohnung an zentraler Lage in Cazis](https://www.immoscout24.ch/mieten/4003662657); [DEFLORIN AG — official public contact details](https://deflorin-ag.ch/ueber-uns/)
 
 ---
 
@@ -467,23 +467,6 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-03T08:05:18.583Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Cazis - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-cazis/wohnung)
-
----
-
-## 1 Zimmer — Pulvermühlestrasse 13, 7000 Chur
-- **Locality:** Chur
-- **Property address:** Pulvermühlestrasse 13, 7000 Chur
-- **Property type and characteristics:** 1 rooms · 22 m²
-- **Owner / landlord:** Not recorded
-- **Other parties:** Wincasa AG — agency
-- **Public contact details:** phone: +41 58 455 77 77: agency
-- **Price / rate:** 1'060 CHF / месяц (цена требует подтверждения)
-- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
-- **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T19:43:00Z
-- **Description:** Not recorded
-- **Sources:** [37 Wohnung mieten in 7000 (Chur)](https://www.homegate.ch/mieten/wohnung/plz-7000/trefferliste); [Zentrales Studio gesucht?](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-chur/1.0-zimmer/detail/6234251)
 
 ---
 
@@ -541,6 +524,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2 Zimmer — Wiesentalstrasse 81, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Wiesentalstrasse 81, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.860125%2C9.530346)
 - **Property type and characteristics:** 2 rooms
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -548,7 +532,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:39:00Z
 - **Description:** Not recorded
 - **Sources:** [Apartment to rent Chur 2 to 2.5 rooms — Comparis](https://en.comparis.ch/immobilien/marktplatz/chur/wohnung/2-zimmer/mieten)
@@ -711,6 +695,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Ob. Gasse 5, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Ob. Gasse 5, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.848207%2C9.531872)
 - **Property type and characteristics:** 2.5 rooms · 100 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -718,7 +703,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** 1'990 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:39:00Z
 - **Description:** Not recorded
 - **Sources:** [Apartment to rent Chur 2 to 2.5 rooms — Comparis](https://en.comparis.ch/immobilien/marktplatz/chur/wohnung/2-zimmer/mieten)
@@ -918,14 +903,14 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** 3.5 rooms
 - **Owner / landlord:** Not recorded
 - **Other parties:** Privera AG — agency
-- **Public contact details:** phone: +41 81 258 30 80: agency; phone: +41 44 389 77 11: agency
+- **Public contact details:** phone: +41 81 258 30 80: agency; phone: +41 44 389 77 11: agency; email: chur@privera.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T18:50:00Z
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Appartamento moderno di 3.5 locali in una zona tranquilla](https://www.immoscout24.ch/affittare/4003393441)
+- **Sources:** [Wohnung mieten Chur — Comparis](https://www.comparis.ch/immobilien/marktplatz/chur/wohnung/mieten); [Appartamento moderno di 3.5 locali in una zona tranquilla](https://www.immoscout24.ch/affittare/4003393441); [Privera AG — official public contact details](https://www.privera.ch/oeffnungszeiten)
 
 ---
 
@@ -1034,6 +1019,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Sankt Martinsplatz 6, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Sankt Martinsplatz 6, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.848192%2C9.532177)
 - **Property type and characteristics:** 3.5 rooms · 147 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -1068,6 +1054,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Tivolistrasse 7, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Tivolistrasse 7, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.852223%2C9.528306)
 - **Property type and characteristics:** 3.5 rooms
 - **Owner / landlord:** Not recorded
 - **Other parties:** Roman Danuser and Daniela Meishammer — public contact role unverified; Eckhard Lahl — public contact role unverified
@@ -1102,6 +1089,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4 Zimmer — Alpsteinweg 7, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Alpsteinweg 7, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.858269%2C9.52082)
 - **Property type and characteristics:** 4 rooms · 82 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Claudia Selm — public contact role unverified
@@ -1156,7 +1144,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** 4 rooms · 85 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Reto and Lydia Conrad — public contact role unverified
-- **Public contact details:** phone: +41 81 250 70 30: public_contact_role_unverified
+- **Public contact details:** phone: +41 81 250 70 30: public_contact_role_unverified; phone: 081 250 70 30: public_contact_role_unverified
 - **Price / rate:** 2'490 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
@@ -1189,8 +1177,8 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Bahnhofstrasse 21, 7000 Chur
 - **Property type and characteristics:** 4.5 rooms · 129 m²
 - **Owner / landlord:** Not recorded
-- **Other parties:** Livit AG — property manager
-- **Public contact details:** phone: +41 58 360 33 33: property_manager
+- **Other parties:** Livit AG — property manager; Livit AG — agency
+- **Public contact details:** phone: +41 58 360 33 33: property_manager; email: info@livit.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** 3'000 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
@@ -1249,6 +1237,24 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Last checked:** 2026-12-04T08:40:00Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=20)
+
+---
+
+## 4.5 Zimmer — Pulvermühlestrasse 13, 7000 Chur
+- **Locality:** Chur
+- **Property address:** Pulvermühlestrasse 13, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.853577%2C9.53084)
+- **Property type and characteristics:** 1 rooms · 22 m²
+- **Owner / landlord:** Not recorded
+- **Other parties:** Wincasa AG — agency
+- **Public contact details:** phone: +41 58 455 77 77: agency; email: info@wincasa.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 254 27 47: agency
+- **Price / rate:** 1'060 CHF / месяц (цена требует подтверждения)
+- **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
+- **Current marketing status:** Not assessed in the available source set
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
+- **Description:** Not recorded
+- **Sources:** [37 Wohnung mieten in 7000 (Chur)](https://www.homegate.ch/mieten/wohnung/plz-7000/trefferliste); [Zentrales Studio gesucht?](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-chur/1.0-zimmer/detail/6234251); [Wincasa AG — official public contact details](https://wincasa.ch/de-ch/uber-wincasa/kontaktinformationen-de); [9 Wohnung mieten in Altstadt (Chur)](https://www.homegate.ch/mieten/wohnung/quartier-altstadt-chur/trefferliste); +3 more (retained in source record)
 
 ---
 
@@ -1448,20 +1454,21 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
-- **Public contact details:** email: info@churtourismus.ch: Public contact captured from legacy listing; owners…; phone: +41 81 252 18 18: Public contact captured from legacy listing; owners…
+- **Public contact details:** email: info@churtourismus.ch: Public contact captured from legacy listing; owners…; phone: +41 81 252 18 18: Public contact captured from legacy listing; owners…; phone: +41 81 250 70 48: public_contact_role_unverified; email: fam-caluori@bluewin.ch: public_contact_role_unverified
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** legacy_import_requires_review
-- **Last checked:** 2026-12-01T13:29:01.801Z
+- **Last checked:** 2026-12-02T11:45:06.906Z
 - **Description:** Not recorded
-- **Sources:** [Ferienwohnung Caluori](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020011526213999)
+- **Sources:** [Ferienwohnung Caluori](https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020011526213999); [Chur Summer Guide 2023 — accommodation section, pages 48–51](https://www.chur.graubuenden.ch/sites/chur/files/2023-03/prospekt_sommer-guide-chur_2023.pdf)
 
 ---
 
 ## Mehrfamilienhaus — Ackerbühl 12, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Ackerbühl 12, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.850872%2C9.515026)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Procura Treuhand AG — property manager
@@ -1469,7 +1476,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:44:00Z
 - **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
 - **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
@@ -1479,34 +1486,36 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Austrasse 1A/1B, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Austrasse 1A/1B, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.860708%2C9.510239)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Austrasse 3A/3B, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Austrasse 3A/3B, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.8609%2C9.510645)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1530,6 +1539,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Austrasse 7A + 7B, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Austrasse 7A + 7B, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.861226%2C9.511346)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Privera AG — property manager
@@ -1537,7 +1547,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:44:00Z
 - **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
 - **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
@@ -1549,15 +1559,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Barblanstrasse 27, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1566,15 +1576,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Barblanstrasse 29, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1583,15 +1593,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Belmontstrasse 5, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1615,6 +1625,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Giacomettistrasse 111/113/115, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Giacomettistrasse 111/113/115, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.863962%2C9.529374)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Soreina AG — property manager
@@ -1622,7 +1633,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:53:00Z
 - **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
 - **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
@@ -1634,21 +1645,22 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Giacomettistrasse 124, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Giacomettistrasse 46/48, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Giacomettistrasse 46/48, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.860525%2C9.518048)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Soreina AG — property manager
@@ -1656,7 +1668,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:53:00Z
 - **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
 - **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
@@ -1666,6 +1678,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Giacomettistrasse 75/77/79, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Giacomettistrasse 75/77/79, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.863638%2C9.527377)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Soreina AG — property manager
@@ -1673,7 +1686,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:53:00Z
 - **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
 - **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
@@ -1683,34 +1696,36 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Hinterm Bach 31/33, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Hinterm Bach 31/33, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.845966%2C9.532684)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Hinterm Bach 37/39/41, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Hinterm Bach 37/39/41, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.845673%2C9.533191)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1753,15 +1768,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Nordstrasse 2, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1770,32 +1785,33 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Rheinstrasse 17, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Ringstrasse 118-120, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Ringstrasse 118-120, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.858894%2C9.525209)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1819,34 +1835,36 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Ringstrasse 162/164, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Ringstrasse 162/164, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.859426%2C9.528271)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Ringstrasse 166/168, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Ringstrasse 166/168, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.85948%2C9.528676)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1855,66 +1873,69 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Sägenstrasse 105/107/111/113, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Sägenstrasse 77/79, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Sägenstrasse 77/79, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.848353%2C9.524073)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Saluferstrasse 15-25, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Saluferstrasse 15-25, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.861355%2C9.532625)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Saluferstrasse 33-37, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Saluferstrasse 33-37, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.86251%2C9.532201)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1923,15 +1944,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Sardonastrasse 11, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -1957,49 +1978,51 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Sardonastrasse 9, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Sennensteinstrasse 17/19, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Sennensteinstrasse 17/19, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.855887%2C9.522869)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Sennensteinstrasse 21/23, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Sennensteinstrasse 21/23, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.856108%2C9.522553)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -2025,32 +2048,33 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Tittwiesenstrasse 38, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Vogelsangweg 10/12, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Vogelsangweg 10/12, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.851578%2C9.515738)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -2059,21 +2083,22 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Wiesentalstrasse 15, 7000 Chur
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Wiesentalstrasse 63+65, 7000 Chur
 - **Locality:** Chur
 - **Property address:** Wiesentalstrasse 63+65, 7000 Chur
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.859393%2C9.530566)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Graphis Bau- und Wohngenossenschaft — owner or operator per source
@@ -2081,7 +2106,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:53:00Z
 - **Description:** Siedlung Chur of Graphis: 2×1, 6×2, 8×3, 6×4 and 2×5-room apartments per source. Building-level entry; individual units and the 20-year rental period require review.
 - **Sources:** [Chur — Graphis Bau- und Wohngenossenschaft](https://www.graphis.ch/siedlung/chur/)
@@ -2095,7 +2120,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** Building year: 1986 · Building area: 130 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit zwei Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
-- **Public contact details:** phone: +41 81 353 11 44: Historical public tourism-guide contact (2023/24); …; email: atelier@david-barandun.ch: Historical public tourism-guide contact (2023/24); …; website: https://david-barandun.ch: Website named in the 2023/24 tourism guide; owner r…; phone: +41 76 385 00 77: Historical public tourism-guide contact (2023/24); …; phone: +41 81 250 70 48: Historical public tourism-guide contact (2023/24); …; email: fam-caluori@bluewin.ch: Historical public tourism-guide contact (2023/24); …; +33 more (retained in source record)
+- **Public contact details:** phone: +41 81 353 11 44: Historical public tourism-guide contact (2023/24); …; email: atelier@david-barandun.ch: Historical public tourism-guide contact (2023/24); …; website: https://david-barandun.ch: Website named in the 2023/24 tourism guide; owner r…; phone: +41 76 385 00 77: Historical public tourism-guide contact (2023/24); …; phone: +41 81 250 70 48: Historical public tourism-guide contact (2023/24); …; email: fam-caluori@bluewin.ch: Historical public tourism-guide contact (2023/24); …; +1 more (retained in source record)
 - **Price / rate:** Not recorded
 - **Rental history:** 2023 — catalogue publication; exact rental dates unverified; 2024 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
@@ -2697,7 +2722,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [2.5 Zimmer Wohnung — Frassen 14](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/2.5-zimmer/detail/5872273)
@@ -2768,7 +2793,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Renovierte 3.5-Zimmer Wohnung im 1. OG](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/3.5-zimmer/detail/6214867)
@@ -2781,14 +2806,14 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** 3.5 rooms
 - **Owner / landlord:** Not recorded
 - **Other parties:** Privera AG — agency
-- **Public contact details:** phone: +41 81 258 30 80: agency; phone: +41 44 389 77 11: agency
+- **Public contact details:** phone: +41 81 258 30 80: agency; phone: +41 44 389 77 11: agency; email: chur@privera.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review · требует подтверждение
-- **Last checked:** 2026-12-03T18:50:00Z
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [3.5 Zimmer-Wohnung an schöner Lage, Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36796470); [3.5 rooms — Via da Munt 19c](https://www.immoscout24.ch/rent/4003363670)
+- **Sources:** [3.5 Zimmer-Wohnung an schöner Lage, Domat/Ems — Comparis](https://en.comparis.ch/immobilien/marktplatz/details/show/36796470); [3.5 rooms — Via da Munt 19c](https://www.immoscout24.ch/rent/4003363670); [Privera AG — official public contact details](https://www.privera.ch/oeffnungszeiten)
 
 ---
 
@@ -2803,7 +2828,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Renovierte 3.5-Zimmer Wohnung im 1. OG](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/3.5-zimmer/detail/6214867)
@@ -2867,6 +2892,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4 Zimmer — Via Caguils 16 AB, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Caguils 16 AB, 7013 Domat/Ems
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.835226%2C9.45887)
 - **Property type and characteristics:** 4 rooms
 - **Owner / landlord:** Not recorded
 - **Other parties:** Brunner Slavica — public contact role unverified; Capaul Luisia — public contact role unverified; Federspiel Jolanda — public contact role unverified; Froiio Roberto — public contact role unverified; +6 more (retained in source record)
@@ -2908,7 +2934,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.privera.ch/oeffnungszeiten); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.bergerimmo.ch/pages/kontakt)
@@ -2961,7 +2987,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Phone book Via Concordia](https://www.local.ch/en/q/via-concordia/phone-book)
@@ -2971,6 +2997,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Plaz Cumpogna 14, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Plaz Cumpogna 14, 7013 Domat/Ems
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.828026%2C9.451986)
 - **Property type and characteristics:** 4.5 rooms · 200 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -3048,7 +3075,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:41:00.039Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Domat Ems](https://www.domat-ems.ch/); [Wayback snapshot candidate for Domat/Ems: /_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web…](https://web.archive.org/web/20260610003405id_/https://www.domat-ems.ch/_docn/6378803/Gem-DomatEms_Budgetbroschuere_2025_web_%28nach_%C3%84nderungen_GR-S.pdf)
@@ -3066,7 +3093,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://de.cdn-website.com/41ae60cac40e4f658a0ab50cb480a171/files/uploaded/Expos_NeubauMFHGinellasBonaduz_202303_16.pdf)
@@ -3085,9 +3112,9 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:11:30Z
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Gemütliche, schöne 4.5-Zimmer-Maisonettewohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/4.5-zimmer/detail/5996492); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.bergerimmo.ch/pages/kontakt)
+- **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Gemütliche, schöne 4.5-Zimmer-Maisonettewohnung](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-domatems/4.5-zimmer/detail/5996492); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://www.bergerimmo.ch/pages/kontakt); [Berger Immobilien Treuhand AG — official public contact details](https://www.bergerimmo.ch/pages/kontakt/)
 
 ---
 
@@ -3102,7 +3129,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://realadvisor.ch/de/mieten/7013-domat-ems/wohnung); [Wohnung mieten in Domat/Ems (7013) - 18 Angebote](https://deflorin-ag.ch/ueber-uns); [Modern living experience in a quiet environment](https://www.homegate.ch/rent/4003454900); [DEFLORIN AG — official team contact](https://deflorin-ag.ch/ueber-uns/)
@@ -3130,6 +3157,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Via Burgaisa 3, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Burgaisa 3, 7013 Domat/Ems
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.837145%2C9.463542)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Privera AG — property manager
@@ -3137,7 +3165,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:44:00Z
 - **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
 - **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
@@ -3166,15 +3194,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Via Caguils 26, 7013 Domat/Ems
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -3198,6 +3226,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Via Nova 42/44, 7013 Domat/Ems
 - **Locality:** Domat/Ems
 - **Property address:** Via Nova 42/44, 7013 Domat/Ems
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.834409%2C9.450352)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Soreina AG — property manager
@@ -3205,7 +3234,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:53:00Z
 - **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
 - **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
@@ -3222,7 +3251,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:37:34.444Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Felsberg (7012) - 4 Angebote](https://realadvisor.ch/de/mieten/7012-felsberg/wohnung)
@@ -3256,7 +3285,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** 1'570 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:39:00Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten Kanton Graubünden — Comparis](https://www.comparis.ch/immobilien/marktplatz/kanton/graubuenden/wohnung/mieten?page=18)
@@ -3375,15 +3404,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Burgstrasse 3/5/7/9/11/13, 7012 Felsberg
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -3638,6 +3667,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1.5 Zimmer — Via Nova 70, 7017 Flims
 - **Locality:** Flims
 - **Property address:** Via Nova 70, 7017 Flims
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.834871%2C9.282494)
 - **Property type and characteristics:** 1.5 rooms · 20 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** CHOPP Snowboardshop / Gian Bundi and Marco Widmer — public contact role unverified
@@ -3655,6 +3685,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 1.5 Zimmer — Via Prau Giosch 1, 7017 Flims
 - **Locality:** Flims
 - **Property address:** Via Prau Giosch 1, 7017 Flims
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.838318%2C9.275174)
 - **Property type and characteristics:** 1.5 rooms · 25 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -3760,7 +3791,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** 3.5 rooms · 70 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Caspar and Ruth Ragettli — public contact role unverified
-- **Public contact details:** phone: +41 81 911 13 85: public_contact_role_unverified
+- **Public contact details:** phone: +41 81 911 13 85: public_contact_role_unverified; phone: 081 911 13 85: public_contact_role_unverified
 - **Price / rate:** 2'200 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
@@ -3811,7 +3842,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** 4.5 rooms · 89 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Claudia Zumstein — public contact role unverified
-- **Public contact details:** phone: +41 81 911 31 27: public_contact_role_unverified
+- **Public contact details:** phone: +41 81 911 31 27: public_contact_role_unverified; phone: 081 911 31 27: public_contact_role_unverified
 - **Price / rate:** 2'980 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
@@ -3833,10 +3864,10 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:14:49Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/holiday-rentals/flims/arcula-57cbc085d93c477fb6bcad28cad60592)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/holiday-rentals/flims/arcula-57cbc085d93c477fb6bcad28cad60592); [Arcula — public contact details](https://chalet.myswitzerland.com/holiday-rentals/flims/arcula-57cbc085d93c477fb6bcad28cad60592/)
 
 ---
 
@@ -3902,10 +3933,10 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:14:49Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/holiday-rentals/flims/casa-ariana-03682272918b45218ad4a2ac163dccc3)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/holiday-rentals/flims/casa-ariana-03682272918b45218ad4a2ac163dccc3); [Casa Ariana — public contact details](https://chalet.myswitzerland.com/holiday-rentals/flims/casa-ariana-03682272918b45218ad4a2ac163dccc3/)
 
 ---
 
@@ -3920,7 +3951,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Not recorded
 - **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://www.graubuenden.ch/de/beherbergung/casa-daida); [Casa Daida](https://chalet.myswitzerland.com/holiday-rentals/flims/casa-daida-4122cd7c874548359be44aa160804767/)
@@ -3938,10 +3969,10 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:14:49Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/casa-jettli-37f1b330e16e442baf1d2c0b7e0c21b2)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/casa-jettli-37f1b330e16e442baf1d2c0b7e0c21b2); [Casa Jettli — public contact details](https://chalet.myswitzerland.com/ferienwohnung/flims/casa-jettli-37f1b330e16e442baf1d2c0b7e0c21b2/)
 
 ---
 
@@ -3964,7 +3995,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## Casa Primavera B21
 - **Locality:** Flims
-- **Property address:** Not recorded
+- **Property address:** Via Caglims 7b, 7017 Flims
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Flims Laax Falera Management AG — agency
@@ -3972,7 +4003,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Not recorded
 - **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Casa Primavera B21](https://www.graubuenden.ch/en/lodging/casa-primavera-b21)
@@ -4057,7 +4088,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Not recorded
 - **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnung Prada 2](https://shop.flimslaax.com/FlimsLaax/ukv/house/TDS00020012560425394?lang=de)
@@ -4112,7 +4143,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:14:49Z
 - **Description:** Not recorded
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Arcula — public contact details](https://chalet.myswitzerland.com/holiday-rentals/flims/arcula-57cbc085d93c477fb6bcad28cad60592/); [Casa Admisa — public contact details](https://www.allbiz.ch/casa-admisa-ferienwohnung-079-337-07-23); [Casa Ariana — public contact details](https://chalet.myswitzerland.com/holiday-rentals/flims/casa-ariana-03682272918b45218ad4a2ac163dccc3/); +5 more (retained in source record)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims/); [Arcula — public contact details](https://chalet.myswitzerland.com/holiday-rentals/flims/arcula-57cbc085d93c477fb6bcad28cad60592/); [Casa Admisa — public contact details](https://www.allbiz.ch/casa-admisa-ferienwohnung-079-337-07-23); [Casa Ariana — public contact details](https://chalet.myswitzerland.com/holiday-rentals/flims/casa-ariana-03682272918b45218ad4a2ac163dccc3/); +6 more (retained in source record)
 
 ---
 
@@ -4246,9 +4277,9 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
 - **Research review status:** needs_review
-- **Last checked:** 2026-12-03T16:14:49Z
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://www.holzerheim.ch)
+- **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ferienwohnungen in Flims | Schweiz Tourismus](https://www.holzerheim.ch); [Holzerheim — public contact details](https://www.holzerheim.ch/)
 
 ---
 
@@ -4339,7 +4370,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 
 ## Ner B / Hartl
 - **Locality:** Flims
-- **Property address:** Not recorded
+- **Property address:** Via Alva 4a, 7017 Flims
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Flims Laax Falera Management AG — agency
@@ -4347,7 +4378,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:56:23.799Z
 - **Description:** Not recorded
 - **Sources:** [Ferienwohnungen in Flims | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/flims); [Ner B / Hartl](https://shop.flimslaax.com/FlimsLaax/ukv/house/TDS00020010382315876?lang=en)
@@ -4665,17 +4696,18 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Eichhofweg 3/5/7, 7206 Igis
 - **Locality:** Igis
 - **Property address:** Eichhofweg 3/5/7, 7206 Igis
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.947471%2C9.570698)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -5414,7 +5446,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Wohnung mieten in Landquart - 8 Angebote](https://www.pkgr.ch/kontakt); [Hermann Peter](https://www.local.ch/de/d/landquart/7302/hermann-peter-aT13vtRd-0GmVXwGzS85iw)
@@ -5535,7 +5567,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Landquart - 8 Angebote](https://realadvisor.ch/de/mieten/gemeinde-landquart/wohnung); [Wohnung mieten in Landquart - 8 Angebote](https://www.thcoray.ch/kontakt.html)
@@ -5563,51 +5595,54 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Bahnhofstrasse 28/28A/30, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Bahnhofstrasse 28/28A/30, 7302 Landquart
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.967385%2C9.558932)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Bahnhofstrasse 32/34, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Bahnhofstrasse 32/34, 7302 Landquart
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.967762%2C9.558766)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Bahnhofstrasse 45/47, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Bahnhofstrasse 45/47, 7302 Landquart
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.968315%2C9.560832)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -5616,15 +5651,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Im Park B, 7302 Landquart
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -5633,15 +5668,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Rheinstrasse 36, 7302 Landquart
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -5650,21 +5685,22 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Rheinstrasse 38, 7302 Landquart
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## Mehrfamilienhaus — Seilbruckstrasse 2-6, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Seilbruckstrasse 2-6, 7302 Landquart
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.96811%2C9.556675)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Privera AG — property manager
@@ -5672,7 +5708,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:44:00Z
 - **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
 - **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
@@ -5682,17 +5718,18 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Vilanstrasse 11/13, 7302 Landquart
 - **Locality:** Landquart
 - **Property address:** Vilanstrasse 11/13, 7302 Landquart
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.965681%2C9.560337)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -5701,15 +5738,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Vilanstrasse 9, 7302 Landquart
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -5733,6 +5770,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Im Clois 6, 7078 Lenzerheide
 - **Locality:** Lenzerheide
 - **Property address:** Im Clois 6, 7078 Lenzerheide
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.72751%2C9.554756)
 - **Property type and characteristics:** 2.5 rooms · 50 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -5740,7 +5778,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:39:00Z
 - **Description:** Not recorded
 - **Sources:** [Vaz/Obervaz - Property for rent — Homegate](https://www.homegate.ch/rent/real-estate/city-vaz-obervaz/matching-list)
@@ -5767,6 +5805,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Voa Tgantieni 7, 7078 Lenzerheide/Lai
 - **Locality:** Lenzerheide
 - **Property address:** Voa Tgantieni 7, 7078 Lenzerheide
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.716552%2C9.532431)
 - **Property type and characteristics:** 4.5 rooms · 140 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Theo Hemmi — public contact role unverified
@@ -5913,7 +5952,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:18:30Z
 - **Description:** Not recorded
-- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [A301 — public contact details](https://www.graubuenden.ch/de/beherbergung/a301); [A302 — public contact details](https://www.bestzeitferienwohnungen.ch/unterkuenfte/59/a302); [Haus Montana 1/1 — public contact details](https://www.graubuenden.ch/en/lodging/haus-montana-11-0); +4 more (retained in source record)
+- **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide/); [A301 — public contact details](https://www.graubuenden.ch/de/beherbergung/a301); [A302 — public contact details](https://www.bestzeitferienwohnungen.ch/unterkuenfte/59/a302); [Haus Montana 1/1 — public contact details](https://www.graubuenden.ch/en/lodging/haus-montana-11-0); +5 more (retained in source record)
 
 ---
 
@@ -6352,7 +6391,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:12:59Z
 - **Description:** Not recorded
 - **Sources:** [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://chalet.myswitzerland.com/ferienwohnung/lenzerheide); [Ferienwohnungen in Lenzerheide | Schweiz Tourismus](https://www.graubuenden.ch/de/beherbergung/tgesa-la-roiva-30)
@@ -6437,7 +6476,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** 1'980 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:39:00Z
 - **Description:** Not recorded
 - **Sources:** [Maienfeld 4.5 Zimmer — Comparis](https://www.comparis.ch/immobilien/marktplatz/details/show/37625880)
@@ -6585,6 +6624,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 3.5 Zimmer — Dorfplatz 2, 7208 Malans
 - **Locality:** Malans
 - **Property address:** Dorfplatz 2, 7208 Malans
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.981907%2C9.576092)
 - **Property type and characteristics:** 3.5 rooms · 66 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -6592,7 +6632,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** 2'245 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:39:00Z
 - **Description:** Not recorded
 - **Sources:** [Apartment to rent Malans — Comparis](https://en.comparis.ch/immobilien/marktplatz/malans/wohnung/mieten)
@@ -6609,7 +6649,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** 1'850 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:39:00Z
 - **Description:** Not recorded
 - **Sources:** [Apartment to rent Malans — Comparis](https://en.comparis.ch/immobilien/marktplatz/malans/wohnung/mieten)
@@ -6622,15 +6662,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.981121%2C9.573142)
 - **Property type and characteristics:** 3.5 rooms · 74.8 m² · Building area: 246 m² (not dwelling area) · Building floors: 3 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Owner / landlord:** Not recorded
-- **Other parties:** Thöny-Treuhand — property manager
-- **Public contact details:** phone: +41 81 330 64 91: property_manager
+- **Other parties:** Thöny-Treuhand — property manager; Thöny-Treuhand — agency; Nobilis-Estate AG — agency
+- **Public contact details:** phone: +41 81 330 64 91: property_manager; email: thoeny.treuhand@bluewin.ch: Публичный контакт агентства/управляющей компании, у…; phone: +41 81 632 30 20: Публичный контакт агентства/управляющей компании, у…; email: desk@nobilis-estate.com: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T07:21:59.000Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Erstvermietung in Malans](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-malans-gr/3.5-zimmer/detail/6225345)
+- **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Erstvermietung in Malans](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-malans-gr/3.5-zimmer/detail/6225345); [Thöny-Treuhand — official public contact details](https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA); [Nobilis-Estate AG — official public contact details](https://nobilis-estate.com/de/ueber-uns/kontakt); +1 more (retained in source record)
 
 ---
 
@@ -6645,7 +6685,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://www.local.ch/de/d/malans-gr/7208/thoeny-treuhand-9MXSU_-IFXQCsRBOj31wNA)
@@ -6681,7 +6721,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [4.5-Zimmer-Wohnung in Malans](https://www.newhome.ch/de/mieten/immobilien/wohnung/wohnung/ort-malans-gr/4.5-zimmer/detail/6221800)
@@ -6699,7 +6739,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:21:59.000Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Malans GR (7208) - 5 Angebote](https://realadvisor.ch/de/mieten/7208-malans-gr/wohnung); [4.5-room apartment in Malans](https://www.homegate.ch/rent/4003565670)
@@ -7325,7 +7365,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
-- **Public contact details:** phone: +41 (0)76 380 06 58: Public listing contact; legal ownership unverified; phone: +41 (0)79 352 69 01: host; phone: +41 81 302 32 89: host; phone: +41 79 337 72 20: host; phone: +41 (0) 79 385 11 74: host
+- **Public contact details:** phone: +41 (0)76 380 06 58: Public listing contact; legal ownership unverified
 - **Price / rate:** Not recorded
 - **Rental history:** Not recorded
 - **Current marketing status:** Not assessed in the available source set
@@ -7564,6 +7604,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Via Suro 7, 7403 Rhäzüns
 - **Locality:** Rhäzüns
 - **Property address:** Via Suro 7, 7403 Rhäzüns
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.799152%2C9.397376)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Soreina AG — property manager
@@ -7571,7 +7612,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to a long-standing residential rental portfolio (source checked 2026-12); exact hi…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:53:00Z
 - **Description:** Listed as part of the own rental stock of Soreina AG. Building-level entry; individual units and the 20-year rental period require review.
 - **Sources:** [Soreina AG — Eigener Bestand (Mietliegenschaften)](https://soreina.ch/)
@@ -7993,6 +8034,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Äussere Bahnhofstrasse 3, 7430 Thusis
 - **Locality:** Thusis
 - **Property address:** Äussere Bahnhofstrasse 3, 7430 Thusis
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.695959%2C9.441374)
 - **Property type and characteristics:** 2.5 rooms · 51 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -8000,7 +8042,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** 1'270 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:39:00Z
 - **Description:** Not recorded
 - **Sources:** [Apartment to rent Thusis — Comparis](https://en.comparis.ch/immobilien/marktplatz/thusis/wohnung/mieten)
@@ -8078,6 +8120,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Schulweg 7, 7430 Thusis
 - **Locality:** Thusis
 - **Property address:** Schulweg 7, 7430 Thusis
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.701048%2C9.442707)
 - **Property type and characteristics:** 4.5 rooms · 102 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -8085,7 +8128,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** 1'875 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:39:00Z
 - **Description:** Not recorded
 - **Sources:** [Apartment to rent Thusis — Comparis](https://en.comparis.ch/immobilien/marktplatz/thusis/wohnung/mieten)
@@ -8148,15 +8191,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Schulweg 7/7A, Silserweg 4, 7430 Thusis
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -8275,7 +8318,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T07:53:43.758Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Trimmis - 4 Angebote](https://realadvisor.ch/de/mieten/gemeinde-trimmis/wohnung)
@@ -8305,15 +8348,15 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Gartaweg 17/19/19A, 7203 Trimmis
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
@@ -8322,21 +8365,22 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property address:** Gartaweg 18, 7203 Trimmis
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
-- **Other parties:** Pensionskasse Graubünden — other party per source
-- **Public contact details:** Not recorded
+- **Other parties:** Pensionskasse Graubünden — other party per source; Pensionskasse Graubünden — agency
+- **Public contact details:** phone: +41 81 257 35 75: Публичный контакт агентства/управляющей компании, у…; email: immo@pkgr.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-04T08:44:00Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Listed in the Pensionskasse Graubünden residential rental property list (Standorte; the list states 60+ buildings, 1200+ rental apartments). Building-level entry; individual units, address details and the 20-year rental period require revi…
-- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/)
+- **Sources:** [Standorte — Pensionskasse Graubünden](https://www.pkgr.ch/immobilien/standorte/); [Pensionskasse Graubünden — official public contact details](https://www.pkgr.ch/kontakt/)
 
 ---
 
 ## 1.5 Zimmer — Studio/Loft Via Zespet 4, 7014 Trin
 - **Locality:** Trin
 - **Property address:** Via Zespet 4, 7014 Trin
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.827962%2C9.36127)
 - **Property type and characteristics:** 1.5 rooms · 93 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Martin Bauert — public contact role unverified
@@ -9298,7 +9342,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T11:44:03.340Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung)
@@ -9316,7 +9360,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T11:44:03.340Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Untervaz (7204) - 5 Angebote](https://realadvisor.ch/de/mieten/7204-untervaz/wohnung)
@@ -9976,6 +10020,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 2.5 Zimmer — Bildgasse 2, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Bildgasse 2, 7205 Zizers
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.940946%2C9.56855)
 - **Property type and characteristics:** 2.5 rooms
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -10106,7 +10151,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-03T16:11:30Z
 - **Description:** Not recorded
 - **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [Wohnung mieten in Zizers (7205) - 11 Angebote](https://www.auwiesen.ch/Impressum)
@@ -10138,24 +10183,25 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Property type and characteristics:** 3.5 rooms · 63 m² · Building area: 113 m² (not dwelling area) · Building floors: 4 · Building category: Gebäude mit ausschliesslicher Wohnnutzung · Building class: Gebäude mit drei oder mehr Wohnungen
 - **Owner / landlord:** Not recorded
 - **Other parties:** Auwiesen Immobilien AG — agency
-- **Public contact details:** phone: +41 52 260 33 67: agency; phone: +41 52 260 33 75: agency
+- **Public contact details:** phone: +41 52 260 33 67: agency; phone: +41 52 260 33 75: agency; phone: +41 52 260 33 00: Публичный контакт агентства/управляющей компании, у…; email: info@auwiesen.ch: Публичный контакт агентства/управляющей компании, у…
 - **Price / rate:** Not recorded
 - **Rental history:** 2026 — catalogue publication; exact rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
-- **Last checked:** 2026-12-03T08:05:13.594Z
+- **Research review status:** needs_review · требует подтверждение
+- **Last checked:** 2026-12-04T15:52:20Z
 - **Description:** Not recorded
-- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [3½-Zimmer-Wohnung in Bildgasse 2](https://www.immoscout24.ch/mieten/4003559655)
+- **Sources:** [Wohnung mieten in Zizers (7205) - 11 Angebote](https://realadvisor.ch/de/mieten/7205-zizers/wohnung); [3½-Zimmer-Wohnung in Bildgasse 2](https://www.immoscout24.ch/mieten/4003559655); [Auwiesen Immobilien AG — official public contact details](https://www.auwiesen.ch/Impressum)
 
 ---
 
 ## 4 Zimmer — Friedaustrasse 5, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Friedaustrasse 5, 7205 Zizers
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.934382%2C9.562104)
 - **Property type and characteristics:** 4 rooms · 82 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Daniele Pola — public contact role unverified
-- **Public contact details:** phone: +41 79 106 49 85: public_contact_role_unverified
+- **Public contact details:** phone: +41 79 106 49 85: public_contact_role_unverified; phone: 079 106 49 85: property_manager
 - **Price / rate:** 1'555 CHF / месяц (цена требует подтверждения)
 - **Rental history:** 2026 — active portal listing; exact historical rental dates unverified
 - **Current marketing status:** Not assessed in the available source set
@@ -10169,6 +10215,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Rangsstrasse 29, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Rangsstrasse 29, 7205 Zizers
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.939904%2C9.56815)
 - **Property type and characteristics:** 4.5 rooms · 110 m²
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -10186,6 +10233,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## 4.5 Zimmer — Rangsstrasse 31, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Rangsstrasse 31, 7205 Zizers
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.940047%2C9.568164)
 - **Property type and characteristics:** 4.5 rooms
 - **Owner / landlord:** Not recorded
 - **Other parties:** Not recorded
@@ -10257,6 +10305,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 ## Mehrfamilienhaus — Rangsstrasse 29-43, 7205 Zizers
 - **Locality:** Zizers
 - **Property address:** Rangsstrasse 29-43, 7205 Zizers
+- **Building entrance:** [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=46.939904%2C9.56815)
 - **Property type and characteristics:** Not recorded
 - **Owner / landlord:** Not recorded
 - **Other parties:** Privera AG — property manager
@@ -10264,7 +10313,7 @@ Compact user-facing export. Full evidence, contacts, provenance and extraction m
 - **Price / rate:** Not recorded
 - **Rental history:** Building belongs to an institutional residential rental portfolio (source checked 2026-12); exact h…
 - **Current marketing status:** Not assessed in the available source set
-- **Research review status:** needs_review
+- **Research review status:** needs_review · требует подтверждение
 - **Last checked:** 2026-12-04T08:44:00Z
 - **Description:** Listed in the Gebäudeversicherung Graubünden real-estate portfolio page (Liegenschaften) as a Mehrfamilienhaus with Wohnungen. Building-level entry; individual units, address details and the 20-year rental period require review.
 - **Sources:** [Liegenschaften — Gebäudeversicherung Graubünden](https://gvg.gr.ch/de/liegenschaften)
