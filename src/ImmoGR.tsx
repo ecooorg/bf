@@ -66,8 +66,8 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  const renderContact=(item:typeof contacts[number])=>{
   const value=compactDisplayText(item.value,PROPERTY_CARD_DISPLAY_LIMITS.contactValue);
   if(item.type==='email')return <a href={'mailto:'+item.value} style={{color:'#0000ee'}}>{value}</a>;
-  if(item.type==='phone')return <a href={'tel:'+item.value.replace(/[^+\\d]/g,'')} style={{color:'#0000ee'}}>{value}</a>;
-  if(item.type==='website'&&/^https?:\\/\\//i.test(item.value))return <a href={item.value} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{value}</a>;
+  if(item.type==='phone')return <a href={'tel:'+item.value.replace(/[^+\d]/g,'')} style={{color:'#0000ee'}}>{value}</a>;
+  if(item.type==='website'&&/^https?:\/\//i.test(item.value))return <a href={item.value} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{value}</a>;
   return <span>{value}</span>;
  };
  const mapUrl=model.mapUrl||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([model.address,model.locality].filter(Boolean).join(', ')||model.title));
