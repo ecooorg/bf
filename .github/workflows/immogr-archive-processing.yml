@@ -1,13 +1,19 @@
 name: ImmoGR scheduled property extraction
 on:
+  # Offset from the collector's five-minute ticks so collection normally gets
+  # the first opportunity to capture documents before extraction starts.
+  schedule:
+    - cron: '2,12,22,32,42,52 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# Share the same lock as the collector: both workflows write archive and
+# canonical-registry data to main. Do not cancel an in-flight writer.
 concurrency:
-  group: immogr-manual-uploads-extraction
-  cancel-in-progress: true
+  group: immogr-archive-main-writer
+  cancel-in-progress: false
 
 jobs:
   process:
@@ -16,6 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: main # queued runs must process the latest committed archive
           persist-credentials: false
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
