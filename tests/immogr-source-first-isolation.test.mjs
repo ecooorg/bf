@@ -49,7 +49,10 @@ test('ImmoGR button searches only the canonical residential registry', async () 
   assert.ok(routes.includes('RETIRED_EXTERNAL_DISCOVERY'));
   assert.ok(!routes.includes('buildProviderDiscoveryQueries') && !routes.includes('collectProviderDiscoverySources') && !routes.includes('dependencies.search') && !routes.includes('crawlRegisteredSources'));
   assert.ok(archive.includes('data/immogr/registry/properties.jsonl'));
-  assert.ok(archive.includes('canonicalizeResidentialProperties'));
+  assert.ok(archive.includes('data/immogr/registry/properties.jsonl'));
+  assert.ok(archive.includes('CANONICAL_REGISTRY_MISSING'));
+  assert.ok(!archive.includes('stagedText'));
+  assert.ok(!archive.includes('legacyCardsToResidentialProperties'));
   assert.ok(!routes.includes('mergeSavedImmoGRCardsIntoArchiveResults'));
   assert.ok(!routes.includes('readSavedImmoGRCardsFromGitHub'));
   assert.ok(archive.includes('properties.jsonl'));
