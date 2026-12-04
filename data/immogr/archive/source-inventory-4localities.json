@@ -17863,19 +17863,6 @@
       "capturedAt": "2026-12-04T13:59:23.818Z"
     },
     {
-      "recordId": "src-54ef25d2bb9cbf3f",
-      "sourceId": "src-54ef25d2bb9cbf3f",
-      "locality": "praden",
-      "family": "rental_portals",
-      "title": "teilweise Rollstuhlgängig",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_obstacle_reduced=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Praden | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/praden/"
-    },
-    {
       "recordId": "src-a43432d82da5ac4d",
       "sourceId": "src-a43432d82da5ac4d",
       "locality": "domat-ems",
@@ -18469,7 +18456,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "praden",
-  "lastCollectionAt": "2026-12-04T14:38:06.405Z",
+  "lastCollectionAt": "2026-12-04T14:38:11.484Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
