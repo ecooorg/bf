@@ -409,3 +409,16 @@ test('canonicalizer reclassifies institutional Mehrfamilienhaus records without 
  assert.equal(rows[0].originalUnitType,'house');
  assert.equal(rows[0].buildingTypeLabel,'Mehrfamilienhaus');
 });
+
+test('canonicalizer normalizes mixed-language price notes without discarding the original text',()=>{
+ const raw="1'520 CHF / month (unverified; requires confirmation)";
+ const rows=canonicalizeResidentialProperties([property('audit-price',{address:'Price Street 6, 7206 Igis',priceText:raw})]);
+ assert.equal(rows[0].priceText,"1'520 CHF / месяц (цена требует подтверждения)");
+ assert.equal(rows[0].priceTextRaw,raw);
+});
+test('display model hides boilerplate descriptions and exposes reported area and Mehrfamilienhaus label',()=>{
+ const model=toPropertyDisplayModel({id:'display-audit',title:'Mehrfamilienhaus',locality:'Chur',unitType:'apartment',buildingTypeLabel:'Mehrfamilienhaus',areaSqmReported:234,description:'Historical accommodation catalogue candidate; exact unit identity requires review.'});
+ assert.equal(model.description,null);
+ assert.equal(model.propertyType,'Mehrfamilienhaus');
+ assert.ok(model.characteristics.some(value=>value.includes('234 m²')&&value.includes('not confirmed as dwelling area')));
+});
