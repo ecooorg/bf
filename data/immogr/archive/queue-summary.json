@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:41:33.342Z",
+  "generatedAt": "2026-12-04T22:45:51.380Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3225,8 +3225,8 @@
     },
     "trin": {
       "queue": {
-        "total": 16,
-        "pending": 0,
+        "total": 19,
+        "pending": 3,
         "captured": 6,
         "metadata_only": 1,
         "manual_review": 9,
@@ -3271,13 +3271,13 @@
           "total": 6
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 6
         }
       },
       "documents": 7,
@@ -3335,7 +3335,7 @@
           "propertyCandidates": 0
         },
         "2016": {
-          "sourcePeriodClaims": 2,
+          "sourcePeriodClaims": 5,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
