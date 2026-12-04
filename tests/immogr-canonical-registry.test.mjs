@@ -375,7 +375,7 @@ test('compact canonical HTML export has 600 uniform cards and all 45 locality se
   for(const field of primaryFields)assert.ok(card.includes(field),`Card ${index+1} is missing primary field: ${field}`);
   assert.equal((card.match(/<details>/g)||[]).length,1,`Card ${index+1} must have one collapsed additional-details section`);
   assert.ok(card.includes('<summary>Дополнительно</summary>'),`Card ${index+1} is missing the Дополнительно disclosure`);
-  assert.equal((card.match(/<h3\\b/g)||[]).length,0,`Card ${index+1} must not add a property-title row to the compact primary layout`);
+  assert.equal((card.match(/<h3\b/g)||[]).length,0,`Card ${index+1} must not add a property-title row to the compact primary layout`);
  }
  assert.ok(html.includes('aria-label="Оглавление"'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
