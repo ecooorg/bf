@@ -521,7 +521,8 @@ test('ImmoGR property cards retain contact postal-address data while hiding the 
  assert.doesNotMatch(ui,/Owner \/ landlord postal address:/);
  assert.match(ui,/model\.otherParties\.map/);
  assert.match(ui,/data-testid="immogr-additional-details"/);
- assert.match(ui,/model\.ownerOrLandlord/);\n assert.match(ui,/model\.ownerPostalAddresses/);
+ assert.match(ui,/model\.ownerOrLandlord/);
+ assert.match(ui,/model\.ownerPostalAddresses/);
 });
 test('contact coverage audit flags source contact details omitted from a card',async()=>{
  const {auditPropertyContactCoverage}=await import('../scripts/immogr-contact-audit.mjs');
