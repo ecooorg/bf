@@ -1004,20 +1004,23 @@ test('preflight accepts a clean flat patch (including names that only look like 
   }), []);
 });
 
-test('preflight rejects a manifest, nested folders, a wrapper or new top-level folder, unsafe paths', () => {
+test('preflight rejects manifests, disallowed top-level folders and unsafe paths but permits arbitrary nesting', () => {
   for (const bad of ['manifest.json', 'MANIFEST.txt', 'file-list.txt', 'changed_files.md', 'MANIFEST']) assert.match(pf({ [bad]: 'x' })[0], /manifest or file-list/, bad);
-  assert.match(pf({ 'docs/archive/old.md': 'x' })[0], /nested folder/);
-  assert.match(pf({ 'src/a/b.ts': 'x' })[0], /nested folder/);
+  assert.deepEqual(pf({ 'docs/archive/old.md': 'x', 'src/a/b.ts': 'x', 'tests/fixtures/deep/sample.json': '{}' }), []);
+  assert.deepEqual(pf({ 'server/other/nested.ts': 'x', '.github/other/x.yml': 'x', '.github/other/nested.yml': 'x' }), []);
   assert.deepEqual(pf({ 'server/appBuilder/index.ts': 'x', 'server/appBuilder/ir.ts': 'x' }), []);
   assert.deepEqual(pf({ 'src/immogr/types.ts': 'x', 'server/immogr/index.ts': 'x', 'config/immogr/sources.json': 'x', 'data/immogr/README.md': 'x', 'tests/immogr/page-evidence.test.ts': 'x', 'data/immogr/archive/bonaduz/extracted/text/source.txt': 'x' }), [], 'only owner-approved ImmoGR namespaces, including the locality archive hierarchy, may be nested');
-  assert.match(pf({ 'server/other/nested.ts': 'x' })[0], /nested folder/);
-  assert.match(pf({ '.github/other/x.yml': 'x' })[0], /nested folder/);
-  assert.match(pf({ '.github/other/nested.yml': 'x' })[0], /nested folder/);
   assert.match(pf({ 'bf-main/server/a.ts': 'x' })[0], /nested folder|top-level folder/);
   assert.match(pf({ 'tools/a.ts': 'x' })[0], /top-level folder "tools"/);
   for (const bad of ['../x.md', '/abs.md', 'docs\\a.md', 'docs//a.md']) assert.match(pf({ [bad]: 'x' })[0], /unsafe path/, bad);
 });
 
+test('preflight permits non-English text only under data/ and accepts English Unicode punctuation elsewhere', () => {
+  const russian = String.fromCodePoint(0x041f, 0x0440, 0x0438, 0x0432, 0x0435, 0x0442);
+  assert.match(pf({ 'docs/foreign.md': russian })[0], /non-English letters are allowed only under data/);
+  assert.deepEqual(pf({ 'data/notes/foreign.md': russian }), []);
+  assert.deepEqual(pf({ 'docs/english.md': 'English prose — with an em dash.' }), []);
+});
 test('preflight rejects secrets (several formats) and respects the allowlist of .gitleaks.toml', () => {
   assert.match(pf({ 'docs/a.md': `token ${fakeKey}` })[0], /github_token/);
   assert.match(pf({ 'server/a.ts': 'const k = "AIza' + 'A'.repeat(35) + '"' })[0], /google_api_key/);
