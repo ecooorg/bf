@@ -17507,19 +17507,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trimmis/"
     },
     {
-      "recordId": "src-14e7605d43d998ca",
-      "sourceId": "src-14e7605d43d998ca",
-      "locality": "trimmis",
-      "family": "rental_portals",
-      "title": "Bern Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/bern-region",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Trimmis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trimmis/"
-    },
-    {
       "recordId": "src-448b8d71dfdf022d",
       "sourceId": "src-448b8d71dfdf022d",
       "locality": "trimmis",
@@ -17624,7 +17611,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trimmis",
-  "lastCollectionAt": "2026-12-04T13:12:42.745Z",
+  "lastCollectionAt": "2026-12-04T13:12:48.193Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
