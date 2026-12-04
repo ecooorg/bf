@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-04T16:51:47.955Z",
+  "updatedAt": "2026-12-04T16:52:15.716Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -242,7 +242,7 @@
     "documents": 6,
     "pages": 0,
     "entries": 0,
-    "propertyRecords": 4
+    "propertyRecords": 3
   },
   "completeness": {
     "assessedAt": null,
@@ -282,15 +282,15 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-04T14:07:42.843Z",
-    "documentsScanned": 3,
+    "lastProcessedAt": "2026-12-04T16:52:15.716Z",
+    "documentsScanned": 6,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
-    "reviewRequired": 4,
+    "reviewRequired": 3,
     "documentExtraction": {
       "doc-71107a482eb636b0": {
         "parserVersion": 25,
@@ -309,6 +309,24 @@
         "textSha256": "39505ddfbcaf1a2aac02e63d06c9ae3887722135cbc4d5b0ce8553f86750d833",
         "candidateCount": 7,
         "processedAt": "2026-12-03T11:51:48.250Z"
+      },
+      "doc-6ded1fc4533d2878": {
+        "parserVersion": 25,
+        "textSha256": "8155ab89f31ed4f9d17d31c8b732e590f74e404ad92f3b3fa5a865758755e61c",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T16:52:15.716Z"
+      },
+      "doc-86ecff680be0a83f": {
+        "parserVersion": 25,
+        "textSha256": "b7e4fe9ff0b7c68eb6ba97cd0cc216b0a358eacd27c63b54eacdd8cfe9f91294",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T16:52:15.716Z"
+      },
+      "doc-908964eb9bd9c934": {
+        "parserVersion": 25,
+        "textSha256": "8108358d874bf2d4f5864e9cc8ee8cd04985cbba90ce96cda7572611e13c2107",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T16:52:15.716Z"
       }
     }
   },
@@ -389,12 +407,12 @@
       "propertyCandidates": 0
     },
     "2021": {
-      "sourcePeriodClaims": 0,
+      "sourcePeriodClaims": 1,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
     "2022": {
-      "sourcePeriodClaims": 0,
+      "sourcePeriodClaims": 2,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
