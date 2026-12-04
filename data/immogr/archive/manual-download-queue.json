@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:31:19.432Z",
-  "totalManualReview": 267,
+  "generatedAt": "2026-12-04T23:31:24.247Z",
+  "totalManualReview": 268,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 174,
+  "manualActionRequiredCandidates": 175,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2588,6 +2588,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T17:37:16.960Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "tamins",
+      "title": "Direkt zum Inhaltsverzeichnis",
+      "url": "https://web.archive.org/_rtr/index",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:31:24.247Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
