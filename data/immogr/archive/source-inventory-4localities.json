@@ -17646,19 +17646,6 @@
       "capturedAt": "2026-12-04T13:54:56.613Z"
     },
     {
-      "recordId": "src-a4b4cc079c7f4e8d",
-      "sourceId": "src-a4b4cc079c7f4e8d",
-      "locality": "st-peter",
-      "family": "rental_portals",
-      "title": "Leukerbad",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/leukerbad",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in St. Peter | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/st-peter/"
-    },
-    {
       "recordId": "src-f9c8ff6fedd58140",
       "sourceId": "src-f9c8ff6fedd58140",
       "locality": "st-peter",
@@ -18514,8 +18501,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "mastrils",
-  "lastCollectionAt": "2026-12-04T14:24:08.003Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-04T14:33:07.776Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
