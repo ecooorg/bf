@@ -17095,19 +17095,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-eaa279ab4eecc23b",
-      "sourceId": "src-eaa279ab4eecc23b",
-      "locality": "scharans",
-      "family": "rental_portals",
-      "title": "Parkplatz",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_parkplatz=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Scharans - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/scharans/"
-    },
-    {
       "recordId": "src-18577499e1d1ff67",
       "sourceId": "src-18577499e1d1ff67",
       "locality": "scharans",
@@ -17546,7 +17533,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "scharans",
-  "lastCollectionAt": "2026-12-04T08:41:29.801Z",
+  "lastCollectionAt": "2026-12-04T08:41:35.287Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
