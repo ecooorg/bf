@@ -55,7 +55,7 @@ test('repository language policy is separate from multilingual runtime data', ()
   assert.match(agents, /Repository artifact language rule/);
   assert.match(agents, /Runtime data language rule/);
   assert.match(agents, /must never inspect or reject runtime values/);
-  assert.match(agents, /Russian, German, French, Italian, Romansh, Ukrainian/);
+  assert.match(agents, /may contain any language or mixture of languages, including Russian, German, French, Italian, Romansh, Ukrainian/);
   assert.match(lint, /rel\.startsWith\('data\/'\)/);
 });
 

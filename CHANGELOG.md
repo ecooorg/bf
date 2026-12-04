@@ -1,3 +1,15 @@
+## 2026-12-04 — P133.9 — align language-policy regression wording
+
+### Change record
+
+Align the governance regression assertion with the clarified AGENTS.md data-directory rule and ensure CI checks the final policy wording.
+
+### Technical record
+
+- **TESTS:** Updated the multilingual-data assertion to match the explicit “any language or mixture of languages” policy and representative language examples.
+- **VERSION:** version 133, patch 133.9; package-lock metadata synchronized.
+- **VERIFICATION:** Earlier P133.7 core CI failed only on this stale wording assertion; P133.6 TypeScript typecheck and ImmoGR regression/build checks passed. Final core CI is pending.
+
 ## 2026-12-04 — P133.8 — clarify multilingual data-directory examples
 
 ### Change record
