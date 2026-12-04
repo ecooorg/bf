@@ -348,9 +348,10 @@ test('property display exposes a Google Maps link but does not show raw national
 
 test('saved ImmoGR cards render a direct Google Maps link for valid Swiss coordinates', async () => {
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
- assert.match(ui,/model\.mapUrl&&<p/);
- assert.match(ui,/href=\{model\.mapUrl\}/);
- assert.match(ui,/Открыть карту/);
+ assert.ok(ui.includes('const mapUrl=model.mapUrl||'));
+ assert.ok(ui.includes('href={mapUrl}'));
+ assert.ok(ui.includes('<strong>Google Maps:</strong>'));
+ assert.ok(ui.includes('Открыть карту'));
 });
 
 test('compact application cards show only essential fields before the additional disclosure and use standard blue links',async()=>{
