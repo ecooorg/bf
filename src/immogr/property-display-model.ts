@@ -308,7 +308,7 @@ export function renderPropertyCardsHtml(
   }
   const toc = groups.map(group => '<a href="#locality-' + htmlEscape(group.id) + '">' +
     '<span>' + htmlEscape(group.name) + '</span><b>' + group.cards.length + '</b></a>').join('');
-  const renderCard = (card: PropertyCardInput, index: number): string => {
+  const renderCard = (card: PropertyCardInput): string => {
     const model = toPropertyDisplayModel(card);
     const mapUrl = model.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' +
       encodeURIComponent([model.address, model.locality].filter(Boolean).join(', ') || model.title));
