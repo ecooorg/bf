@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:23:44.042Z",
-  "totalManualReview": 147,
+  "generatedAt": "2026-12-04T14:24:08.003Z",
+  "totalManualReview": 148,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 46,
-  "manualActionRequiredCandidates": 55,
+  "manualActionRequiredCandidates": 56,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1080,6 +1080,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T14:23:44.042Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "mastrils",
+      "title": "Wayback snapshot candidate for Mastrils: /behorden-politik/kommissionen/meliorationskommission-mastrils/",
+      "url": "https://web.archive.org/web/20140330184152id_/http://www.landquart.ch/behorden-politik/kommissionen/meliorationskommission-mastrils/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T14:24:08.003Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
