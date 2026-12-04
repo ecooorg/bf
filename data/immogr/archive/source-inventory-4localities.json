@@ -21617,11 +21617,16 @@
       "title": "Wayback snapshot candidate for Igis: /genehmigung-teilrevision-ortsplanung-dorfplatz-igis/",
       "url": "https://web.archive.org/web/20220319170702id_/https://www.landquart.ch/genehmigung-teilrevision-ortsplanung-dorfplatz-igis/",
       "period": "Wayback CDX capture 2022",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:41:03.233Z",
+      "lastError": "ACCESS_CHALLENGE",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: ACCESS_CHALLENGE",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-348672a23142d5f5",
@@ -21689,7 +21694,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-04T22:40:57.883Z",
+  "lastCollectionAt": "2026-12-04T22:41:03.233Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

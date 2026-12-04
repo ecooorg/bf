@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:40:57.883Z",
-  "totalManualReview": 252,
+  "generatedAt": "2026-12-04T22:41:03.233Z",
+  "totalManualReview": 253,
   "manualDownloadCandidates": 1,
-  "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 159,
+  "manualAccessCheckCandidates": 50,
+  "manualActionRequiredCandidates": 160,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1420,6 +1420,19 @@
       "lastAttemptAt": "2026-12-04T22:03:28.873Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "igis",
+      "title": "Wayback snapshot candidate for Igis: /genehmigung-teilrevision-ortsplanung-dorfplatz-igis/",
+      "url": "https://web.archive.org/web/20220319170702id_/https://www.landquart.ch/genehmigung-teilrevision-ortsplanung-dorfplatz-igis/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: ACCESS_CHALLENGE",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:41:03.233Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": true,
       "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
