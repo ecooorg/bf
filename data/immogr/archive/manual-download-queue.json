@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:21:07.465Z",
-  "totalManualReview": 195,
+  "generatedAt": "2026-12-04T18:21:31.829Z",
+  "totalManualReview": 196,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 102,
+  "manualActionRequiredCandidates": 103,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -534,6 +534,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T18:21:07.465Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "chur",
+      "title": "Wayback snapshot candidate for Chur: /amtsblattarchiv/1436534",
+      "url": "https://web.archive.org/web/20211231024252id_/https://www.chur.ch/amtsblattarchiv/1436534",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T18:21:31.829Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
