@@ -166,7 +166,7 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     clean(card.buildingCategoryText) ? 'Building category: ' + String(card.buildingCategoryText) : null,
     clean(card.buildingClassText) ? 'Building class: ' + String(card.buildingClassText) : null,
     clean(card.dwellingFloorText) ? 'Dwelling floor: ' + String(card.dwellingFloorText) : null,
-    clean(card.dwellingStatusText)
+    clean(card.dwellingStatusText) ? 'Dwelling register status: ' + String(card.dwellingStatusText) : null
   ].filter((value): value is string => Boolean(value)))];
   const rentalHistory = [...new Set((card.rentalEpisodes || []).map(item => {
     const period = [clean(item.from), clean(item.to)].filter(Boolean).join('–');
