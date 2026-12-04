@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:42:12.176Z",
-  "totalManualReview": 126,
+  "generatedAt": "2026-12-04T13:42:21.646Z",
+  "totalManualReview": 127,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 46,
-  "manualActionRequiredCandidates": 34,
+  "manualActionRequiredCandidates": 35,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -901,6 +901,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "malans",
+      "title": "Wayback snapshot candidate for Malans: /_docn/2404774/Abfallbroschre_2025.pdf",
+      "url": "https://web.archive.org/web/20250211092741id_/https://www.malans.ch/_docn/2404774/Abfallbroschre_2025.pdf",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T13:42:21.646Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
