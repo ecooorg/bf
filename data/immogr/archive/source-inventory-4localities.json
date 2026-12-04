@@ -21889,11 +21889,16 @@
       "title": "Wayback snapshot candidate for Mastrils: /kultur-freizeit/kirchen/katholische-kirchgemeinde-mastrils/",
       "url": "https://web.archive.org/web/20140330165317id_/http://www.landquart.ch/kultur-freizeit/kirchen/katholische-kirchgemeinde-mastrils/",
       "period": "Wayback CDX capture 2014",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:02:49.163Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-16f982ce8b30bca3",
@@ -21935,7 +21940,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "mastrils",
-  "lastCollectionAt": "2026-12-04T23:02:25.229Z",
+  "lastCollectionAt": "2026-12-04T23:02:49.163Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

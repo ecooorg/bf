@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:02:25.229Z",
-  "totalManualReview": 265,
+  "generatedAt": "2026-12-04T23:02:49.163Z",
+  "totalManualReview": 266,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 172,
+  "manualActionRequiredCandidates": 173,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1990,6 +1990,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T23:02:25.229Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "mastrils",
+      "title": "Wayback snapshot candidate for Mastrils: /kultur-freizeit/kirchen/katholische-kirchgemeinde-mastrils/",
+      "url": "https://web.archive.org/web/20140330165317id_/http://www.landquart.ch/kultur-freizeit/kirchen/katholische-kirchgemeinde-mastrils/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:02:49.163Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
