@@ -153,6 +153,7 @@ export default function ImmoGR() {
   id,name,cards:cards.filter(card=>(card.localityId||selected)===id).sort((a,b)=>a.title.localeCompare(b.title,'de-CH'))
  }));
  return <main data-testid="immogr-root" style={{maxWidth:1160,margin:'0 auto',padding:'12px',fontFamily:'system-ui,sans-serif'}}>
+  <style>{'.immogr-toc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 12px}.immogr-toc-grid a,.immogr-toc-grid a:visited{color:#0000ee}.immogr-toc-grid a:hover{text-decoration:none}@media(max-width:850px){.immogr-toc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.immogr-toc-grid{grid-template-columns:1fr}}'}</style>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
    <label data-testid="immogr-locality-select" style={{flex:'1 1 190px',minHeight:48,display:'flex',alignItems:'center',gap:8,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}><span>Show cards:</span><select aria-label="Show cards" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>setSelected(e.target.value)} style={{flex:1,minWidth:0,minHeight:46,appearance:'none',border:0,outline:0,background:'transparent',color:'#eef4ff',font:'inherit',cursor:'pointer'}}><option value="all" style={{background:'#14283e',color:'#eef4ff'}}>All 45 localities</option>{LOCALITIES.map(([id,name])=><option key={id} value={id} style={{background:'#14283e',color:'#eef4ff'}}>{name}</option>)}</select><span aria-hidden="true">▾</span></label>
    <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy||selected==='all'} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Processing archive…':selected==='all'?'Select a locality to start a new search':'New search'}</button>
@@ -164,7 +165,7 @@ export default function ImmoGR() {
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
   <nav data-testid="immogr-locality-toc" aria-label="Оглавление по населённым пунктам" style={{background:'#fff',border:'1px solid #d6dce3',borderRadius:9,padding:12,marginBottom:16}}>
    <h2 style={{fontSize:17,margin:'0 0 9px'}}>Оглавление</h2>
-   <div style={{display:'grid',gridTemplateColumns:'repeat(4,minmax(0,1fr))',gap:'4px 12px'}}>
+   <div className="immogr-toc-grid">
     {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'&&selected!==id){event.preventDefault();setSelected(id);}}} style={{display:'flex',justifyContent:'space-between',gap:6,color:'#0000ee',overflowWrap:'anywhere'}}>
      <span>{name}</span><b style={{fontWeight:600}}>{localityCounts.get(id)||0}</b>
     </a>)}
