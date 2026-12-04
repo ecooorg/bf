@@ -15184,17 +15184,17 @@
       "title": "Ferienwohnungen in Maladers | Schweiz Tourismus",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/maladers/",
       "period": "Current Switzerland Tourism holiday-rental catalogue; listing entries are checked against locality evidence.",
-      "discoveryStatus": "pending",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "deterministic_switzerland_tourism_locality_catalogue",
       "sourceType": "public_property_portal_seed",
       "sourceId": "src-c19838fb82b9d33b",
       "attempts": 0,
-      "lastAttemptAt": "2026-12-03T07:49:27.231Z",
+      "lastAttemptAt": "2026-12-04T14:07:30.885Z",
       "finalUrl": "https://chalet.myswitzerland.com/ferienwohnung/maladers/",
       "captureReason": null,
-      "capturedAt": "2026-12-03T07:49:27.231Z"
+      "capturedAt": "2026-12-04T14:07:30.885Z"
     },
     {
       "recordId": "src-f2908aca92db967f",
@@ -18372,6 +18372,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/domat-ems/"
+    },
+    {
+      "recordId": "src-52ed0400fc9ae34e",
+      "sourceId": "src-52ed0400fc9ae34e",
+      "locality": "maladers",
+      "family": "rental_portals",
+      "title": "Celerina",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/celerina",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Maladers | Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/maladers/"
+    },
+    {
+      "recordId": "src-f7fb98944d673505",
+      "sourceId": "src-f7fb98944d673505",
+      "locality": "maladers",
+      "family": "rental_portals",
+      "title": "Grächen",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/graechen",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Maladers | Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/maladers/"
+    },
+    {
+      "recordId": "src-6309eccf75e12ab0",
+      "sourceId": "src-6309eccf75e12ab0",
+      "locality": "maladers",
+      "family": "rental_portals",
+      "title": "Jungfrau Region",
+      "url": "https://chalet.myswitzerland.com/ferienwohnung/jungfrau-region",
+      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Maladers | Schweiz Tourismus",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/maladers/"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -18399,8 +18438,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "landquart",
-  "lastCollectionAt": "2026-12-04T14:07:24.459Z",
+  "collectionCursorLocality": "maladers",
+  "lastCollectionAt": "2026-12-04T14:07:30.885Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
