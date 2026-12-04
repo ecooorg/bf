@@ -21982,11 +21982,69 @@
       "title": "Wayback snapshot candidate for Tamins: /baupublikationen/2054656",
       "url": "https://web.archive.org/web/20240126114331id_/https://www.tamins.ch/baupublikationen/2054656",
       "period": "Wayback CDX capture 2024",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.tamins.ch",
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-b04aeb16ef66b042",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T23:31:19.432Z",
+      "finalUrl": "https://web.archive.org/web/20240126114331id_/https://www.tamins.ch/baupublikationen/2054656",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T23:31:19.432Z"
+    },
+    {
+      "recordId": "src-f44abd454e764a7c",
+      "sourceId": "src-f44abd454e764a7c",
+      "locality": "tamins",
+      "family": "wayback_discovery",
+      "title": "Direkt zum Inhaltsverzeichnis",
+      "url": "https://web.archive.org/_rtr/index",
+      "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Tamins: /baupublikationen/2054656",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "Official municipal domain www.tamins.ch",
-      "sourceType": "public_archive_snapshot"
+      "discoveredFrom": "https://web.archive.org/web/20240126114331id_/https://www.tamins.ch/baupublikationen/2054656"
+    },
+    {
+      "recordId": "src-b0c4169d976183f5",
+      "sourceId": "src-b0c4169d976183f5",
+      "locality": "tamins",
+      "family": "wayback_discovery",
+      "title": "Baupublikationen (ausgewählt)",
+      "url": "https://web.archive.org/baupublikationen",
+      "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Tamins: /baupublikationen/2054656",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://web.archive.org/web/20240126114331id_/https://www.tamins.ch/baupublikationen/2054656"
+    },
+    {
+      "recordId": "src-29bd8e833a54ce37",
+      "sourceId": "src-29bd8e833a54ce37",
+      "locality": "tamins",
+      "family": "wayback_discovery",
+      "title": "Tamins in Bilder",
+      "url": "https://web.archive.org/fotoalbum",
+      "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Tamins: /baupublikationen/2054656",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://web.archive.org/web/20240126114331id_/https://www.tamins.ch/baupublikationen/2054656"
+    },
+    {
+      "recordId": "src-b5cccf94af19102c",
+      "sourceId": "src-b5cccf94af19102c",
+      "locality": "tamins",
+      "family": "wayback_discovery",
+      "title": "Ferienplan",
+      "url": "https://web.archive.org/ferienplan",
+      "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Tamins: /baupublikationen/2054656",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://web.archive.org/web/20240126114331id_/https://www.tamins.ch/baupublikationen/2054656"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -22015,7 +22073,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "tamins",
-  "lastCollectionAt": "2026-12-04T23:31:14.145Z",
+  "lastCollectionAt": "2026-12-04T23:31:19.432Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
