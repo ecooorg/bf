@@ -134,7 +134,7 @@ test('does not treat a locality rental search page as one property listing',()=>
 test('merges same locality, normalized address, rooms and dwelling area regardless of title or price',()=>{
  const rows=canonicalizeResidentialProperties([
   property('a',{displayName:'4.5 Zimmer Wohnung Stationsstrasse 12',priceText:'CHF 1,850'}),
-  property('b',{displayName:'Wohnung TOP B mieten',address:'stationsstrasse 12 / 7206 IGIS',priceText:'CHF 2,100',
+  property('b',{displayName:'Wohnung TOP B mieten',address:'Penthouse mieten Stationsstrasse 12 / 7206 IGIS',priceText:'CHF 2,100',
     evidence:[{sourceId:'second-source',url:'https://second.example/listing',quote:'4.5 rooms, 95 m²'}]})
  ]);
  assert.equal(rows.length,1);
