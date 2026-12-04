@@ -326,9 +326,13 @@ export function renderPropertyCardsHtml(
     const sources = model.sources.length ? '<div class="extra-block"><strong>Источники:</strong><ul>' +
       model.sources.map(source => '<li>' + htmlLink(source.url, source.title) + '</li>').join('') + '</ul></div>' : '';
     const flags = card.reviewFlags?.length ? '<p><strong>Флаги проверки:</strong> ' + htmlEscape(card.reviewFlags.join('; ')) + '</p>' : '';
-    const primaryFields = new Set(['id', 'propertyId', 'localityId', 'title', 'displayName', 'locality', 'unitType',
-      'address', 'rooms', 'areaSqm', 'priceText', 'askingRentCHF', 'askingRentPeriod', 'description', 'excerpt', 'mapReference']);
-    const additionalRecord = Object.fromEntries(Object.entries(card).filter(([key]) => !primaryFields.has(key)));
+    const aliases = card.aliases?.length ? '<p><strong>Другие названия объекта:</strong> ' + htmlEscape(card.aliases.join('; ')) + '</p>' : '';
+    const contactProvenance = card.contacts?.length ? '<div class="extra-block"><strong>Роли и происхождение контактов:</strong><ul>' +
+      card.contacts.map(item => '<li>' + htmlEscape([item.type, item.value, item.role, item.directness].filter(Boolean).join(' — ')) +
+        (item.source?.url ? ' · ' + htmlLink(item.source.url, item.source.title || 'Источник') : '') + '</li>').join('') + '</ul></div>' : '';
+    const backupDetails = ['backupCharacteristics', 'backupOtherParties', 'backupRentalHistory', 'recoverySources', 'officialGwr', 'fieldEvidence', 'extraction']
+      .filter(key => (card as any)[key] != null)
+      .map(key => '<p><strong>' + htmlEscape(key) + ':</strong> ' + htmlEscape(JSON.stringify((card as any)[key])) + '</p>').join('');
     const evidence = card.evidence?.length ? '<div class="extra-block"><strong>Фрагменты доказательств:</strong><ul>' +
       card.evidence.map(item => '<li>' + (item.url ? htmlLink(item.url, item.title || item.entry || 'Источник') : htmlEscape(item.title || 'Источник')) +
       (item.page != null ? ' · стр. ' + htmlEscape(item.page) : '') +
@@ -347,8 +351,7 @@ export function renderPropertyCardsHtml(
       '<p><strong>Статус:</strong> ' + htmlEscape(model.marketingStatus) + '</p>' +
       '<p><strong>Проверка:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
       '<p><strong>Последняя проверка:</strong> ' + htmlEscape(model.lastChecked || 'Не указана') + '</p>' +
-      flags + sources + evidence +
-      '<details class="raw"><summary>Полная дополнительная информация</summary><pre>' + htmlEscape(JSON.stringify(additionalRecord)) + '</pre></details>' +
+      aliases + contactProvenance + flags + sources + evidence + backupDetails +
       '</div></details></article>';
   };
   const sections = groups.map(group => '<section class="locality" id="locality-' + htmlEscape(group.id) + '">' +
