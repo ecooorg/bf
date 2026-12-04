@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-04T17:07:57.287Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-e52ca844c8a419e9",
+      "localityId": "mastrils",
+      "name": "Wayback snapshot candidate for Mastrils: /kultur-freizeit/kirchen/evang-kirchgemeinde-mastrils/",
+      "canonicalUrl": "https://web.archive.org/web/20140330184315id_/http://www.landquart.ch/kultur-freizeit/kirchen/evang-kirchgemeinde-mastrils/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T20:40:32.218Z",
+      "lastCheckedAt": "2026-12-04T20:40:32.218Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
