@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:53:49.409Z",
+  "generatedAt": "2026-12-04T13:53:54.037Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6933,8 +6933,8 @@
     "summaprada": {
       "queue": {
         "total": 15,
-        "pending": 10,
-        "captured": 4,
+        "pending": 9,
+        "captured": 5,
         "metadata_only": 1,
         "manual_review": 0,
         "error": 0,
@@ -6951,8 +6951,8 @@
           "total": 1
         },
         "rental_portals": {
-          "pending": 10,
-          "captured": 4,
+          "pending": 9,
+          "captured": 5,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -6960,7 +6960,7 @@
           "total": 14
         }
       },
-      "documents": 4,
+      "documents": 5,
       "manualDocuments": 0,
       "propertyCandidates": 1,
       "yearCoverage": {
