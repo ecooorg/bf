@@ -191,6 +191,18 @@
       "lastCheckedAt": "2026-12-04T14:02:51.504Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5cc498ea67b5ead9",
+      "localityId": "domat-ems",
+      "name": "Русский",
+      "canonicalUrl": "https://chalet.myswitzerland.com/holiday-rentals-ru/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-04T14:02:56.070Z",
+      "lastCheckedAt": "2026-12-04T14:02:56.070Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
