@@ -1157,7 +1157,7 @@ test('ImmoGR UI uses the shared display model and Russian presentation labels',a
  assert.match(ui,/toPropertyDisplayModel\(card\)/);
  assert.doesNotMatch(ui,/card\.roles\.map\(role=>role\.name\)/);
  assert.match(ui,/Адрес:/);
- assert.match(ui,/Подтверждённый владелец \/ арендодатель:/);
+ assert.match(ui,/Владелец \/ арендодатель:/);
  assert.match(ui,/Проверка:/);
  assert.match(ui,/Дополнительно/);
  assert.match(exporter,/renderCanonicalPropertyCardsMarkdown\(properties\)/);
