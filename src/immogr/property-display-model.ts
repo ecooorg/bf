@@ -50,6 +50,7 @@ export type PropertyDisplayModel = {
   lastChecked: string | null;
   description: string | null;
   sources: Array<{ title: string; url: string }>;
+  mapUrl: string | null;
 };
 
 export const PROPERTY_CARD_DISPLAY_LIMITS = {
@@ -81,6 +82,52 @@ function cleanPropertyTitle(value: string): string {
   const normalized = value.replace(/\s+/gu, ' ').trim();
   const descriptor = /\s+(?:STANDARD[- ]WOHNUNG|KOMFORT[- ]WOHNUNG|Zufriedenstellende Infrastruktur|Zweckmässige Ausstattung|Funktionalität im Vordergrund|Solider Gesamteindruck|Superior[- ]Kategorie?).*$/iu;
   return compactDisplayText(normalized.replace(descriptor, '').trim(), PROPERTY_CARD_DISPLAY_LIMITS.title);
+}
+
+
+/** Convert Swiss LV95 (EPSG:2056) or LV03 (EPSG:21781) grid coordinates to WGS84. */
+export function swissGridToWgs84(easting: number, northing: number, system?: 'LV95' | 'LV03'): { latitude: number; longitude: number } | null {
+  if (!Number.isFinite(easting) || !Number.isFinite(northing)) return null;
+  const grid = system || (easting >= 2_000_000 ? 'LV95' : 'LV03');
+  let y: number, x: number;
+  if (grid === 'LV95') {
+    if (easting < 2_400_000 || easting > 2_900_000 || northing < 1_000_000 || northing > 1_400_000) return null;
+    y = (easting - 2_600_000) / 1_000_000;
+    x = (northing - 1_200_000) / 1_000_000;
+  } else {
+    if (easting < 400_000 || easting > 900_000 || northing < 0 || northing > 400_000) return null;
+    y = (easting - 600_000) / 1_000_000;
+    x = (northing - 200_000) / 1_000_000;
+  }
+  const latitude = (16.9023892 + 3.238272 * x - 0.270978 * y * y - 0.002528 * x * x
+    - 0.0447 * y * y * x - 0.0140 * x * x * x) * 100 / 36;
+  const longitude = (2.6779094 + 4.728982 * y + 0.791484 * y * x + 0.1306 * y * x * x
+    - 0.0436 * y * y * y) * 100 / 36;
+  if (latitude < 45.7 || latitude > 47.9 || longitude < 5.7 || longitude > 10.7) return null;
+  return { latitude: Number(latitude.toFixed(6)), longitude: Number(longitude.toFixed(6)) };
+}
+
+/** Return a Google Maps URL only for valid Swiss national-grid coordinates. */
+export function googleMapsUrlFromSwissGrid(reference: unknown): string | null {
+  let easting: number, northing: number, system: 'LV95' | 'LV03' | undefined;
+  if (reference && typeof reference === 'object') {
+    const value = reference as Record<string, unknown>;
+    easting = Number(value.easting ?? value.eastLV95 ?? value.east ?? value.EAST);
+    northing = Number(value.northing ?? value.northLV95 ?? value.north ?? value.NORTH);
+    const label = String(value.system ?? value.crs ?? value.coordinateSystem ?? '');
+    system = /LV03|21781|CH1903(?!\+)/i.test(label) ? 'LV03' : /LV95|2056|CH1903\+/i.test(label) ? 'LV95' : undefined;
+  } else {
+    const text = String(reference ?? '');
+    const match = text.match(/([0-9][0-9'’]*(?:\.[0-9]+)?)\s*[,;]\s*([0-9][0-9'’]*(?:\.[0-9]+)?)/);
+    if (!match) return null;
+    easting = Number(match[1].replace(/['’]/g, ''));
+    northing = Number(match[2].replace(/['’]/g, ''));
+    system = /LV03|21781|CH1903(?!\+)/i.test(text) ? 'LV03' : /LV95|2056|CH1903\+/i.test(text) ? 'LV95' : undefined;
+  }
+  const point = swissGridToWgs84(easting, northing, system);
+  if (!point) return null;
+  return 'https://www.google.com/maps/search/?api=1&query='
+    + encodeURIComponent(point.latitude + ',' + point.longitude);
 }
 
 export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplayModel {
@@ -119,8 +166,7 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     clean(card.buildingCategoryText) ? 'Building category: ' + String(card.buildingCategoryText) : null,
     clean(card.buildingClassText) ? 'Building class: ' + String(card.buildingClassText) : null,
     clean(card.dwellingFloorText) ? 'Dwelling floor: ' + String(card.dwellingFloorText) : null,
-    clean(card.dwellingStatusText) ? 'Dwelling register status: ' + String(card.dwellingStatusText) : null,
-    clean(card.mapReference)
+    clean(card.dwellingStatusText)
   ].filter((value): value is string => Boolean(value)))];
   const rentalHistory = [...new Set((card.rentalEpisodes || []).map(item => {
     const period = [clean(item.from), clean(item.to)].filter(Boolean).join('–');
@@ -159,7 +205,8 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     reviewStatus: compactDisplayText(reviewStatus, PROPERTY_CARD_DISPLAY_LIMITS.status),
     lastChecked: lastCheckedValues.at(-1) || null,
     description: clean(card.excerpt),
-    sources: [...sourceMap.values()]
+    sources: [...sourceMap.values()],
+    mapUrl: googleMapsUrlFromSwissGrid(card.mapReference)
   };
 }
 
@@ -176,6 +223,7 @@ export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string 
     '## ' + compactDisplayText(model.title, limits.title),
     '- **Locality:** ' + compactDisplayText(model.locality, 64),
     '- **Property address:** ' + (model.address ? compactDisplayText(model.address, limits.address) : 'Not recorded'),
+    ...(model.mapUrl ? ['- **Google Maps:** [Open property location](' + model.mapUrl + ')'] : []),
     '- **Property type and characteristics:** ' + (model.characteristics.length
       ? listText(model.characteristics, limits.characteristicItems, item => compactDisplayText(item, limits.characteristicText), ' · ')
       : 'Not recorded'),
