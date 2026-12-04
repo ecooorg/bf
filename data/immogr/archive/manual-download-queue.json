@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:34:35.491Z",
-  "totalManualReview": 120,
+  "generatedAt": "2026-12-04T07:34:39.131Z",
+  "totalManualReview": 121,
   "manualDownloadCandidates": 1,
-  "manualAccessCheckCandidates": 45,
-  "manualActionRequiredCandidates": 28,
+  "manualAccessCheckCandidates": 46,
+  "manualActionRequiredCandidates": 29,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -784,6 +784,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "jenins",
+      "title": "3 Immobilien mieten in Jenins - comparis.ch",
+      "url": "https://www.comparis.ch/immobilien/marktplatz/jenins/mieten",
+      "sourceFamily": "rental_portals",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_403",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T07:34:39.131Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": true,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
