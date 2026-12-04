@@ -146,6 +146,13 @@ function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty
   if (/Jeninserstrasse 41/i.test(String(p.address || '')) && p.unitType === 'house') {
     p.unitType = 'apartment'; flag('unit_type_corrected_from_apartment_listing_evidence');
   }
+  if (p.unitType === 'house' && /Mehrfamilienhaus/i.test(String(p.displayName || '')) &&
+      /(Pensionskasse Graubünden|Soreina AG|Gebäudeversicherung Graubünden)/i.test(JSON.stringify(p.roles || []))) {
+    p.originalUnitType = p.originalUnitType || p.unitType;
+    p.unitType = 'apartment';
+    p.buildingTypeLabel = 'Mehrfamilienhaus';
+    flag('institutional_multi_family_residential_building_not_single_house');
+  }
   if (/Via Nova 95/i.test(String(p.displayName || ''))) p.displayName = p.displayName.replace(/\bmieten\s+/i, '');
   if (/^(?:Excerpt)$/i.test(String(p.displayName || '').trim())) {
     p.displayName = 'Объект без названия — требует проверки';
