@@ -50,8 +50,7 @@ function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolea
 export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
   const context = (p as any).buildingContext || {};
   const text = [p.displayName, p.address, p.description, ...(p.aliases || []), context.category, context.class,
-    (p as any).buildingCategoryText, (p as any).buildingClassText,
-    ...(p.evidence || []).map(e => [e.title, e.entry, e.quote].join(' '))].join(' ');
+    (p as any).buildingCategoryText, (p as any).buildingClassText].join(' ');
   if (nonResidentialWords.test(text) || hasNonResidentialBuildingContext(p)) return false;
   return normalizedUnitType(p) !== 'unknown';
 }
