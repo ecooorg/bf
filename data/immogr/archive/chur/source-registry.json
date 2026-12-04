@@ -2975,6 +2975,18 @@
       "lastCheckedAt": "2026-12-04T20:56:43.288Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9705b62a053ea2d1",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Hoch drob'n auf dem Berg - Metropol Vokalisten (Die singenden Kameraden)",
+      "canonicalUrl": "https://archive.org/details/hoch-drobn-auf-dem-berg-die-singenden-kameraden-metropol-vokalisten-kurt-bangert-orchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T20:56:51.232Z",
+      "lastCheckedAt": "2026-12-04T20:56:51.232Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
