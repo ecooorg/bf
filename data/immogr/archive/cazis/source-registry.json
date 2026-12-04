@@ -107,6 +107,18 @@
       "lastCheckedAt": "2026-12-04T21:34:23.466Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-fddc2d60253a5b68",
+      "localityId": "cazis",
+      "name": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Shop/",
+      "canonicalUrl": "https://web.archive.org/web/20200810085322id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Shop/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T21:34:29.303Z",
+      "lastCheckedAt": "2026-12-04T21:34:29.303Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
