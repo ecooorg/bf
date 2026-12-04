@@ -34,7 +34,10 @@ export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
   return normalizedUnitType(p) !== 'unknown';
 }
 function addressKey(p: CanonicalProperty): string {
-  const a = fold(p.address);
+  // Recovery/import pipelines sometimes prepend a dwelling label to the postal address.
+  // Strip only known listing descriptors; retain the street, house number and postal locality.
+  const raw = String(p.address || '').replace(/^\s*(?:(?:penthouse|dachwohnung|wohnung|apartment|appartement|maisonette|studio|ferienwohnung|ferienhaus|chalet)\s+)+(?:mieten\s+)?/i, '');
+  const a = fold(raw);
   return a.length >= 8 ? p.localityId + '|' + a : '';
 }
 function dwellingIdentityKey(p: CanonicalProperty): string {
