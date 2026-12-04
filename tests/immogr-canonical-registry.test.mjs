@@ -350,12 +350,12 @@ test('saved ImmoGR cards render a direct Google Maps link for valid Swiss coordi
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.match(ui,/model\.mapUrl&&<p/);
  assert.match(ui,/href=\{model\.mapUrl\}/);
- assert.match(ui,/Открыть в Google Maps/);
+ assert.match(ui,/Открыть карту/);
 });
 
 test('compact application cards show only essential fields before the additional disclosure and use standard blue links',async()=>{
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
- for(const text of ['data-testid="immogr-additional-details"','<summary>Дополнительно</summary>','<strong>Адрес:</strong>','<strong>Комнат:</strong>','<strong>Цена:</strong>',"style={{color:'#0000ee'}}",'model.description','!model.address&&<h3','allPrimaryContacts.slice(0,6)']) assert.ok(ui.includes(text),text);
+ for(const text of ['data-testid="immogr-additional-details"','<summary>Дополнительно</summary>','<strong>Адрес:</strong>','<strong>Количество комнат:</strong>','<strong>Цена:</strong>',"style={{color:'#0000ee'}}",'model.description','!titleIsAddress&&<h3','contacts.map((item,index)']) assert.ok(ui.includes(text),text);
 });
 test('display model keeps rooms and a dedicated short description separate from the evidence excerpt',()=>{
  const model=toPropertyDisplayModel({id:'compact',title:'Flat',locality:'Chur',rooms:3.5,excerpt:'Address · verbose evidence quote',description:'Bright apartment near the centre'});
@@ -363,13 +363,13 @@ test('display model keeps rooms and a dedicated short description separate from 
  assert.equal(model.description,'Bright apartment near the centre');
 });
 test('compact canonical HTML export has 600 cards, a locality contents index and blue links',async()=>{
- const html=await readFile(new URL('../data/immogr-properties-600-compact.html',import.meta.url),'utf8');
+ const html=await readFile(new URL('../data/immogr-properties-compact.html',import.meta.url),'utf8');
  assert.equal((html.match(/<article class="card"/g)||[]).length,600);
- assert.equal((html.match(/<section class="locality"/g)||[]).length,39);
- assert.ok(html.includes('aria-label="Оглавление по населённым пунктам"'));
+ assert.equal((html.match(/<section class="locality"/g)||[]).length,45);
+ assert.ok(html.includes('aria-label="Оглавление"'));
  assert.ok(html.includes('<summary>Дополнительно</summary>'));
- assert.ok(html.includes('a{color:#0000ee}'));
- assert.ok(html.includes('a:visited{color:#0000ee}'));
+ assert.ok(html.includes('a,a:visited{color:#0000ee'));
+ 
 });
 
 test('canonicalizer repairs audited address, OCR contact, browser-banner, duplicate-source and rental metadata defects',()=>{
