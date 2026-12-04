@@ -428,13 +428,10 @@ test('canonicalizer excludes hotel and non-residential collective-building listi
  ]);
  assert.equal(rows.length,0);
 });
-test('canonicalizer reclassifies institutional Mehrfamilienhaus records without losing the original type',()=>{
- const rows=canonicalizeResidentialProperties([
-  property('multi',{unitType:'house',displayName:'Mehrfamilienhaus — Austrasse 1A/1B, 7000 Chur',localityId:'chur',address:'Austrasse 1A/1B, 7000 Chur',roles:[{name:'Pensionskasse Graubünden',role:'other_party_per_source'}]})
- ]);
- assert.equal(rows[0].unitType,'apartment');
- assert.equal(rows[0].originalUnitType,'house');
- assert.equal(rows[0].buildingTypeLabel,'Mehrfamilienhaus');
+test('canonicalizer excludes institutional Mehrfamilienhaus building-level records instead of reclassifying them as apartments',()=>{
+ const multi=property('multi',{unitType:'house',displayName:'Mehrfamilienhaus — Austrasse 1A/1B, 7000 Chur',localityId:'chur',address:'Austrasse 1A/1B, 7000 Chur',roles:[{name:'Pensionskasse Graubünden',role:'other_party_per_source'}]});
+ assert.equal(isBuildingLevelCandidate(multi),true);
+ assert.equal(canonicalizeResidentialProperties([multi]).length,0);
 });
 
 test('canonicalizer normalizes mixed-language price notes without discarding the original text',()=>{

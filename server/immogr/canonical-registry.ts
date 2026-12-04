@@ -106,9 +106,10 @@ export function isBuildingLevelCandidate(property: Partial<CanonicalProperty>): 
   const price = String(property.priceText || '').trim();
   const missingPrice = !price || /^(?:not recorded|unknown|n\/a)$/i.test(price);
   const lacksUnitDetails = property.rooms == null && property.areaSqm == null && missingPrice;
+  const institutionalOwner = /(Pensionskasse Graubünden|Soreina AG|Gebäudeversicherung Graubünden)/i.test(JSON.stringify(property.roles || []));
   return flags.includes('multi_unit_building_level_candidate') ||
     flags.includes('institutional_multi_family_residential_building_not_single_house') ||
-    (/Mehrfamilienhaus/i.test(title) && lacksUnitDetails);
+    (/Mehrfamilienhaus/i.test(title) && (lacksUnitDetails || institutionalOwner));
 }
 export function hasNoCriticalPropertyFields(property: Partial<CanonicalProperty>): boolean {
   const address = String(property.address || '').trim();
