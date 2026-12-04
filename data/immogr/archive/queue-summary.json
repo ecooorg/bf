@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:18:57.332Z",
+  "generatedAt": "2026-12-04T14:19:07.086Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4293,8 +4293,8 @@
     },
     "flasch": {
       "queue": {
-        "total": 14,
-        "pending": 1,
+        "total": 13,
+        "pending": 0,
         "captured": 10,
         "metadata_only": 1,
         "manual_review": 2,
@@ -4355,15 +4355,6 @@
           "error": 0,
           "other": 0,
           "total": 3
-        },
-        "internet_archive_discovery": {
-          "pending": 1,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
-          "error": 0,
-          "other": 0,
-          "total": 1
         }
       },
       "documents": 10,
@@ -4479,8 +4470,8 @@
     },
     "flims": {
       "queue": {
-        "total": 23,
-        "pending": 3,
+        "total": 21,
+        "pending": 1,
         "captured": 19,
         "metadata_only": 1,
         "manual_review": 0,
@@ -4525,13 +4516,13 @@
           "total": 14
         },
         "internet_archive_discovery": {
-          "pending": 3,
+          "pending": 1,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 4
+          "total": 2
         }
       },
       "documents": 19,
