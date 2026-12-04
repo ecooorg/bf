@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T15:20:01.605Z",
+  "generatedAt": "2026-12-04T15:21:09.534Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4788,8 +4788,8 @@
     },
     "jenins": {
       "queue": {
-        "total": 9,
-        "pending": 0,
+        "total": 12,
+        "pending": 3,
         "captured": 3,
         "metadata_only": 1,
         "manual_review": 5,
@@ -4823,6 +4823,15 @@
           "error": 0,
           "other": 0,
           "total": 7
+        },
+        "wayback_discovery": {
+          "pending": 3,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 3
         }
       },
       "documents": 3,
@@ -4915,12 +4924,12 @@
           "propertyCandidates": 0
         },
         "2023": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
         "2024": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 1,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
