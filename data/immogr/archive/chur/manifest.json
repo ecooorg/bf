@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-01T21:12:10.825Z",
-  "updatedAt": "2026-12-04T16:47:53.923Z",
+  "updatedAt": "2026-12-04T16:48:12.553Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -258,7 +258,7 @@
     "documents": 216,
     "pages": 148,
     "entries": 0,
-    "propertyRecords": 89
+    "propertyRecords": 53
   },
   "completeness": {
     "assessedAt": null,
@@ -302,15 +302,15 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-04T16:16:38.291Z",
-    "documentsScanned": 213,
+    "lastProcessedAt": "2026-12-04T16:48:12.553Z",
+    "documentsScanned": 216,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
     "deduplicatedCards": 0,
     "removedJunkDocuments": 0,
     "manualDocuments": 0,
-    "reviewRequired": 89,
+    "reviewRequired": 53,
     "documentExtraction": {
       "doc-5918d49088773962": {
         "parserVersion": 25,
@@ -1391,6 +1391,24 @@
         "textSha256": "c770806eb854311da29abe64e40e80aa261cc76bfaf35e5ab48a1ef12c8b43c0",
         "candidateCount": 0,
         "processedAt": "2026-12-04T16:16:38.291Z"
+      },
+      "doc-71c66fe5514d6d7d": {
+        "parserVersion": 25,
+        "textSha256": "abd2fae69a889e1d6cb2b511d7aac952a45a439c79244cc95bc9d079cee6dc7b",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T16:48:12.553Z"
+      },
+      "doc-8523ff0dc33ea1b1": {
+        "parserVersion": 25,
+        "textSha256": "43af28cd4bd9149bfedef7e6d4bbceb707dfaf5e6d9f770b18be7fbba1b4bcce",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T16:48:12.553Z"
+      },
+      "doc-6ef97a9f73318755": {
+        "parserVersion": 25,
+        "textSha256": "3a175370689141b1a4d5d7190cf35c7189cf6f15e321644981df72329364bef7",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T16:48:12.553Z"
       }
     }
   },
@@ -1432,7 +1450,7 @@
     },
     "2013": {
       "sourcePeriodClaims": 0,
-      "publishedDocuments": 0,
+      "publishedDocuments": 1,
       "propertyCandidates": 0
     },
     "2014": {
