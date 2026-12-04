@@ -17431,10 +17431,15 @@
       "title": "Jura &amp; Drei-Seen-Land",
       "url": "https://chalet.myswitzerland.com/ferienwohnung/jura-drei-seen-land",
       "period": "Discovered as a linked public archive/document from Ferienwohnungen in Trin | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trin/"
+      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trin/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T14:13:27.333Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-06cb06320b53386e",
@@ -18353,7 +18358,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-04T14:13:02.507Z",
+  "lastCollectionAt": "2026-12-04T14:13:27.333Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
