@@ -17095,19 +17095,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-4a1cf1531658857f",
-      "sourceId": "src-4a1cf1531658857f",
-      "locality": "scharans",
-      "family": "rental_portals",
-      "title": "Haustier erlaubt",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_pets_allowed=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Scharans - Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/scharans/"
-    },
-    {
       "recordId": "src-78fc764441cd4d9f",
       "sourceId": "src-78fc764441cd4d9f",
       "locality": "scharans",
@@ -17584,8 +17571,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-04T08:41:14.588Z",
+  "collectionCursorLocality": "scharans",
+  "lastCollectionAt": "2026-12-04T08:41:19.899Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
