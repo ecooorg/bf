@@ -1,3 +1,17 @@
+## 2026-12-04 — P133.13 — convert Swiss grid references into Google Maps links
+
+### Change record
+
+ImmoGR property cards now convert valid Swiss LV95/LV03 building-entrance coordinates to WGS84 and show a direct Google Maps link. Original grid references remain unchanged in the canonical registry; invalid or absent coordinates do not produce a link.
+
+### Technical record
+
+- **CODE:** Added bounded LV95/LV03-to-WGS84 conversion and Google Maps URL generation to the shared property display model; added the link to the saved-card UI and Markdown export while keeping raw grid values internal.
+- **TESTS:** Added regression coverage for LV95/LV03 conversion, range rejection, map URL generation and card presentation.
+- **DOCS:** Clarified that map links are derived display values and raw coordinate references remain in the registry.
+- **VERSION:** version 133, patch 133.13; package-lock metadata synchronized.
+- **VERIFICATION:** NOT_RUN in this connector session; PR checks must validate typecheck, ImmoGR tests and production build.
+
 ## 2026-12-04 — P133.12 — correct verified-owner Markdown assertion
 
 ### Change record
