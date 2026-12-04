@@ -20558,11 +20558,16 @@
       "title": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/maerkte/",
       "url": "https://web.archive.org/web/20110720023653id_/http://www.thusis.ch:80/gewerbe-tourismus/maerkte/",
       "period": "Wayback CDX capture 2011",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.thusis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T20:52:41.619Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -20591,7 +20596,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "thusis",
-  "lastCollectionAt": "2026-12-04T20:52:17.494Z",
+  "lastCollectionAt": "2026-12-04T20:52:41.619Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:52:17.494Z",
-  "totalManualReview": 209,
+  "generatedAt": "2026-12-04T20:52:41.619Z",
+  "totalManualReview": 210,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 116,
+  "manualActionRequiredCandidates": 117,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2211,6 +2211,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T20:52:17.494Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "thusis",
+      "title": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/maerkte/",
+      "url": "https://web.archive.org/web/20110720023653id_/http://www.thusis.ch:80/gewerbe-tourismus/maerkte/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T20:52:41.619Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
