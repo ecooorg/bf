@@ -18525,11 +18525,17 @@
       "title": "Wayback snapshot candidate for Mastrils: /gesamtmelioration-mastrils/",
       "url": "https://web.archive.org/web/20191210113732id_/https://www.landquart.ch/gesamtmelioration-mastrils/",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-aeb25c24d676a306",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T17:07:46.750Z",
+      "finalUrl": "https://web.archive.org/web/20191210113732id_/https://www.landquart.ch/gesamtmelioration-mastrils/",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T17:07:46.750Z"
     },
     {
       "recordId": "src-0a243b45e169c37c",
@@ -18924,8 +18930,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malans",
-  "lastCollectionAt": "2026-12-04T17:07:40.075Z",
+  "collectionCursorLocality": "mastrils",
+  "lastCollectionAt": "2026-12-04T17:07:46.750Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

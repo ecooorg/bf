@@ -11,6 +11,18 @@
       "lastCheckedAt": "2026-12-03T09:58:55.973Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-aeb25c24d676a306",
+      "localityId": "mastrils",
+      "name": "Wayback snapshot candidate for Mastrils: /gesamtmelioration-mastrils/",
+      "canonicalUrl": "https://web.archive.org/web/20191210113732id_/https://www.landquart.ch/gesamtmelioration-mastrils/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:07:46.750Z",
+      "lastCheckedAt": "2026-12-04T17:07:46.750Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
