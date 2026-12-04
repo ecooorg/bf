@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-04T13:53:34.658Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-65c59f7ba428aed5",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: A journey from La Trappe to Rome",
+      "canonicalUrl": "https://archive.org/details/AJourneyFromLaTrappeToRome",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T14:34:16.894Z",
+      "lastCheckedAt": "2026-12-04T14:34:16.894Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
