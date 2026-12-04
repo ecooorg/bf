@@ -2,7 +2,7 @@ import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { createHash } from 'node:crypto';
-import { renderPropertyCardsMarkdown, renderPropertyCardsHtml } from '../../src/immogr/property-display-model.ts';
+import { renderPropertyCardsHtml } from '../../src/immogr/property-display-model.ts';
 
 type Contact = Record<string, any> & { type?: string; value?: string; role?: string };
 type Evidence = Record<string, any> & { url?: string; sourceId?: string };
@@ -28,7 +28,7 @@ function normalizedUnitType(p: Partial<CanonicalProperty>): 'apartment'|'house'|
  if(/\b(wohnhaus|einfamilienhaus|mehrfamilienhaus|haus|walserhaus|maiensaess|maiensäss|ferienhaus|gaestehaus|gästehaus|guesthouse)\b/i.test(text))return 'house';
  return 'unknown';
 }
-export export function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolean {
+export function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolean {
   const context = (p as any).buildingContext || {};
   const text = [context.category, context.class, (p as any).buildingCategoryText, (p as any).buildingClassText].join(' ');
   const locality = String(p.localityId || '');
@@ -391,40 +391,6 @@ function completeCanonicalPropertyShape(properties: CanonicalProperty[]): string
     }
   }
   return fields;
-}
-
-export function renderCanonicalPropertyCardsMarkdown(properties: CanonicalProperty[]): string {
-  const displayCards = (Array.isArray(properties) ? properties : []).map(property => {
-    const buildingContext = property.buildingContext || {};
-    const buildingAreaText = String(buildingContext.buildingAreaText || '');
-    const buildingArea = buildingAreaText.match(/([0-9]+(?:[.,][0-9]+)?)/);
-    const mapReference = typeof property.mapReference === 'string' ? property.mapReference
-      : property.mapReference && typeof property.mapReference === 'object'
-        ? 'LV95 entrance coordinates: ' + String(property.mapReference.easting ?? '') + ', ' + String(property.mapReference.northing ?? '')
-        : null;
-    return {
-      id: property.propertyId, title: property.displayName,
-      locality: localityNames.get(property.localityId) || property.localityId,
-      address: property.address, unitType: property.unitType,
-      rooms: property.rooms, areaSqm: property.areaSqm,
-      priceText: property.priceText || null,
-      askingRentCHF: property.askingRentCHF ?? null,
-      askingRentPeriod: property.askingRentPeriod || null,
-      buildingYear: property.buildingYear ?? buildingContext.year ?? null,
-      buildingAreaSqm: property.buildingAreaSqm ?? (buildingArea ? parseMarkdownNumber(buildingArea[1]) : null),
-      buildingFloors: property.buildingFloors ?? buildingContext.floors ?? null,
-      buildingCategoryText: property.buildingCategoryText ?? buildingContext.category ?? null,
-      buildingClassText: property.buildingClassText ?? buildingContext.class ?? null,
-      dwellingFloorText: property.dwellingFloorText ?? null,
-      dwellingStatusText: property.dwellingStatusText ?? null,
-      mapReference, reviewFlags: property.reviewFlags || [],
-      excerpt: property.description || null, status: property.status || property.reviewStatus || null,
-      roles: property.roles || [], contacts: (property.contacts || []).filter(contact => contact.type && contact.value).map(contact => ({ type: String(contact.type), value: String(contact.value), role: contact.role || null, directness: contact.directness || null })),
-      rentalEpisodes: property.rentalEpisodes || [], evidence: property.evidence || []
-    };
-  });
-  displayCards.sort((a,b) => a.locality.localeCompare(b.locality) || a.title.localeCompare(b.title, 'de-CH'));
-  return renderPropertyCardsMarkdown(displayCards);
 }
 
 export function renderCanonicalPropertyCardsHtml(properties: CanonicalProperty[]): string {
@@ -844,7 +810,11 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     canonicalPropertyFieldCount: canonicalPropertyFields.length,
     canonicalPropertyFields,
     canonicalPropertyShape: 'Every JSONL record has the same top-level key set; missing optional arrays are empty arrays and missing scalar/object fields are null.',
-    contactPolicy: 'union of unique public contacts, preserving role, source and review status'
+    sourceOfTruth: 'data/immogr/registry/properties.jsonl',
+    derivedCardOutputs: ['data/immogr-properties-compact.html', 'ImmoGR application screen'],
+    retiredCardOutputs: ['data/PROPERTY_CARDS_ARCHIVE_401.md', 'data/immogr-properties-607.html', 'data/immogr/saved-cards.json'],
+    excludedRecordsAuditCount: excludedById.size,
+    contactPolicy: 'unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced'
   };
   await writeFile(path.join(directory, 'manifest.json'), JSON.stringify(summary, null, 2) + '\n', 'utf8');
   await writeFile(path.join(root, 'data/immogr-properties-compact.html'), renderCanonicalPropertyCardsHtml(properties), 'utf8');

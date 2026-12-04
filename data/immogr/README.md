@@ -10,7 +10,7 @@ The scheduled extraction workflow updates locality staging, then rebuilds the ca
 
 ## Recovery source and provenance
 
-The immutable original 401-card source remains at `data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md` for audit/provenance and one-time recovery. It is not a runtime card source. Every card presented to the user must exist in `registry/properties.jsonl`; the UI and HTML must not read the recovery source or locality staging directly. `excluded-properties.jsonl` is an audit ledger of records withheld from the canonical residential register, not a second card source.
+The immutable original 401-card document remains at `data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md` for audit/provenance only. Its one-time migration is complete; current rebuilds and runtime rendering never read it. Every card presented to the user must exist in `registry/properties.jsonl`; the UI and HTML must not read the recovery source or locality staging directly. `excluded-properties.jsonl` is an audit ledger of records withheld from the canonical residential register, not a second card source.
 
 The recovery manifest records source-section counts, recovered residential records, excluded records and source SHA-256. Unclassified records remain available for manual review; known non-residential records and aggregate catalogue rows are excluded from the runtime registry. Shared brochure/catalogue URLs are evidence only and cannot be used as dwelling identity.
 
