@@ -18206,19 +18206,6 @@
       "capturedAt": "2026-12-04T14:34:16.894Z"
     },
     {
-      "recordId": "src-927acf456468e373",
-      "sourceId": "src-927acf456468e373",
-      "locality": "valbella",
-      "family": "rental_portals",
-      "title": "Minusio",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/minusio",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Valbella | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/valbella/"
-    },
-    {
       "recordId": "src-5787e97d928873ad",
       "locality": "chur",
       "family": "internet_archive_discovery",
@@ -18437,7 +18424,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "valbella",
-  "lastCollectionAt": "2026-12-04T16:11:06.819Z",
+  "lastCollectionAt": "2026-12-04T16:11:12.944Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
