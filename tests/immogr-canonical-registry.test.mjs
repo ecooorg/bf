@@ -4,7 +4,7 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, isAggregateCatalogueRecord, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
-import { PROPERTY_CARD_DISPLAY_LIMITS, renderPropertyCardMarkdown, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
+import { PROPERTY_CARD_DISPLAY_LIMITS, googleMapsUrlFromSwissGrid, renderPropertyCardMarkdown, swissGridToWgs84, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 
 const property = (id, overrides = {}) => ({
@@ -322,4 +322,26 @@ test('canonical registry builder writes parseable JSONL with one record per line
  } finally {
   await rm(root, { recursive:true, force:true });
  }
+});
+
+test('converts LV95 and LV03 Swiss grid references into validated Google Maps links', () => {
+ const lv95=swissGridToWgs84(2749599.339,1185600.675,'LV95');
+ assert.deepEqual(lv95,{latitude:46.804749,longitude:9.398653});
+ const lv03=swissGridToWgs84(749599.339,185600.675,'LV03');
+ assert.ok(lv03);
+ assert.ok(Math.abs(lv03.latitude-lv95.latitude)<0.0001);
+ assert.ok(Math.abs(lv03.longitude-lv95.longitude)<0.0001);
+ const url=googleMapsUrlFromSwissGrid('LV95 entrance coordinates: 2749599.339, 1185600.675');
+ assert.match(url,/google\.com\/maps\/search/);
+ assert.match(decodeURIComponent(url),/46\.804749,9\.398653/);
+ assert.equal(googleMapsUrlFromSwissGrid('LV95 entrance coordinates: 123, 456'),null);
+ assert.equal(googleMapsUrlFromSwissGrid(null),null);
+});
+test('property display exposes a Google Maps link but does not show raw national-grid coordinates', () => {
+ const card=property('mapped',{mapReference:'LV95 entrance coordinates: 2749599.339, 1185600.675'});
+ const model=toPropertyDisplayModel({id:card.propertyId,title:card.displayName,locality:'Igis',mapReference:card.mapReference});
+ assert.match(model.mapUrl,/google\.com\/maps/);
+ assert.equal(model.characteristics.some(value=>value.includes('2749599')),false);
+ const markdown=renderPropertyCardMarkdown(model);
+ assert.match(markdown,/Google Maps.*Open property location/);
 });
