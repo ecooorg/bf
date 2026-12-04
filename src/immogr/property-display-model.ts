@@ -279,8 +279,8 @@ function htmlLink(url: string, label: string): string {
 function htmlContact(contact: DisplayContact): string {
   const value = compactDisplayText(contact.value, PROPERTY_CARD_DISPLAY_LIMITS.contactValue);
   if (contact.type === 'email') return htmlLink('mailto:' + contact.value, value);
-  if (contact.type === 'phone') return htmlLink('tel:' + contact.value.replace(/[^+\\d]/g, ''), value);
-  if (contact.type === 'website' && /^https?:\\/\\//i.test(contact.value)) return htmlLink(contact.value, value);
+  if (contact.type === 'phone') return htmlLink('tel:' + contact.value.replace(/[^+\d]/g, ''), value);
+  if (contact.type === 'website' && /^https?:\/\//i.test(contact.value)) return htmlLink(contact.value, value);
   return htmlEscape(value);
 }
 
