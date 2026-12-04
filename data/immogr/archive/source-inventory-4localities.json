@@ -17113,19 +17113,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-a4b4cc079c7f4e8d",
-      "sourceId": "src-a4b4cc079c7f4e8d",
-      "locality": "sils-im-domleschg",
-      "family": "rental_portals",
-      "title": "Leukerbad",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/leukerbad",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Sils im Domleschg | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/sils-im-domleschg/"
-    },
-    {
       "recordId": "src-f9c8ff6fedd58140",
       "sourceId": "src-f9c8ff6fedd58140",
       "locality": "sils-im-domleschg",
@@ -17884,8 +17871,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malans",
-  "lastCollectionAt": "2026-12-04T13:43:10.692Z",
+  "collectionCursorLocality": "sils-im-domleschg",
+  "lastCollectionAt": "2026-12-04T13:52:14.402Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
