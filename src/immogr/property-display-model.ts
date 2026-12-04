@@ -1,6 +1,6 @@
 /**
  * Canonical user-facing ImmoGR property card model.
- * Full evidence remains in the registry; this module defines the compact screen and HTML presentation contract.
+ * Full evidence remains in the registry; this module defines the canonical compact screen and HTML presentation contract.
  */
 export type PropertyCardInput = {
   id: string;
