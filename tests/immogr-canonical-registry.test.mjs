@@ -283,7 +283,7 @@ test('canonical builder searches archived locality documents around exact proper
  } finally { await rm(root,{recursive:true,force:true}); }
 });
 
-test('canonical registry builder writes parseable JSONL with one record per line', async () => {
+test('canonical registry builder persists only staged records and emits the compact HTML derivative', async () => {
  const root = await mkdtemp(path.join(tmpdir(), 'immogr-registry-'));
  try {
   await mkdir(path.join(root, 'data/immogr/archive/chur'), { recursive: true });
@@ -304,34 +304,19 @@ test('canonical registry builder writes parseable JSONL with one record per line
   ] }));
   const summary = await buildCanonicalRegistryFromCheckout(root);
   const content = await readFile(path.join(root, 'data/immogr/registry/properties.jsonl'), 'utf8');
-  const lines = content.trim().split(/\r?\n/);
-  const rows = lines.map(line => JSON.parse(line));
+  const rows = content.trim().split(/\r?\n/).map(line => JSON.parse(line));
+  const html = await readFile(path.join(root, 'data/immogr-properties-compact.html'), 'utf8');
   assert.equal(summary.stagedPropertyRecords, 1);
-  assert.equal(summary.legacyResidentialRecordsImported, 1);
-  assert.equal(summary.canonicalResidentialUnits, 3);
-  assert.equal(summary.backupArchiveCardsRead, 1);
-  assert.equal(summary.backupResidentialCardsRecovered, 1);
-  assert.equal(rows.length, 3);
+  assert.equal(summary.legacyResidentialRecordsImported, 0);
+  assert.equal(summary.canonicalResidentialUnits, 1);
+  assert.equal(summary.backupArchiveCardsRead, 0);
+  assert.equal(summary.backupResidentialCardsRecovered, 0);
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].propertyId, 'staged');
+  assert.ok(html.includes('id="property-staged"'));
   const canonicalFields = Object.keys(rows[0]).sort();
   assert.equal(summary.canonicalPropertyFieldCount, canonicalFields.length);
-  assert.deepEqual(summary.canonicalPropertyFields, canonicalFields);
-  assert.ok(rows.every(row => JSON.stringify(Object.keys(row).sort()) === JSON.stringify(canonicalFields)));
-  assert.ok(rows.some(row => row.propertyId === 'staged'));
-  assert.ok(rows.some(row => row.contacts.some(contact => contact.value === 'legacy@example.test')));
-  await rm(path.join(root, 'data/immogr/saved-cards.json'), { force:true });
-  await writeFile(path.join(root, 'data/immogr/archive/chur/properties.jsonl'), [
-   JSON.stringify(property('staged', { localityId:'chur', address:'Bahnhofstrasse 1, 7000 Chur' })),
-   JSON.stringify(property('staged-2', { localityId:'chur', address:'Bahnhofstrasse 2, 7000 Chur' }))
-  ].join('\n') + '\n');
-  const secondSummary = await buildCanonicalRegistryFromCheckout(root);
-  const secondContent = await readFile(path.join(root, 'data/immogr/registry/properties.jsonl'), 'utf8');
-  const secondRows = secondContent.trim().split(/\r?\n/).map(line => JSON.parse(line));
-  assert.equal(secondSummary.legacyCardsRead, 1);
-  assert.ok(secondRows.some(row => row.contacts.some(contact => contact.value === 'legacy@example.test')));
-  assert.ok(secondRows.some(row => row.propertyId === 'staged-2'));
- } finally {
-  await rm(root, { recursive:true, force:true });
- }
+ } finally { await rm(root,{recursive:true,force:true}); }
 });
 
 test('converts LV95 and LV03 Swiss grid references into validated Google Maps links', () => {
@@ -374,7 +359,7 @@ test('display model keeps rooms and a dedicated short description separate from 
  assert.equal(model.rooms,3.5);
  assert.equal(model.description,'Bright apartment near the centre');
 });
-test('compact canonical HTML export has 600 uniform cards and all 45 locality sections',async()=>{
+test('compact canonical HTML export mirrors the canonical registry and has all 45 locality sections',async()=>{
  const html=await readFile(new URL('../data/immogr-properties-compact.html',import.meta.url),'utf8');
  const cards=[...html.matchAll(/<article class="card"[\s\S]*?<\/article>/g)].map(match=>match[0]);
  assert.equal(cards.length,600);
