@@ -1,3 +1,15 @@
+## 2026-12-04 — P133.8 — clarify multilingual data-directory examples
+
+### Change record
+
+Keep the repository governance contract explicit by listing representative scripts supported under the repository-level data directory.
+
+### Technical record
+
+- **DOCS:** Clarified the AGENTS.md data-directory rule with multilingual examples, including Russian, German, French, Italian, Romansh, Ukrainian, Arabic and Japanese.
+- **VERSION:** version 133, patch 133.8; package-lock metadata synchronized.
+- **VERIFICATION:** CI for P133.7 is still running; this documentation-only follow-up is not represented as tested until its own CI completes.
+
 ## 2026-12-04 — P133.7 — align governance test with runtime language boundary
 
 ### Change record
