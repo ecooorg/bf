@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:18:31.962Z",
-  "totalManualReview": 254,
+  "generatedAt": "2026-12-04T22:18:59.583Z",
+  "totalManualReview": 252,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 161,
+  "manualActionRequiredCandidates": 159,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2367,32 +2367,6 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T17:11:30.732Z",
-      "manualDownloadRequired": false,
-      "manualAccessCheckRequired": false,
-      "manualActionRequired": true,
-      "originalAlreadyArchived": false
-    },
-    {
-      "locality": "scharans",
-      "title": "Wayback snapshot candidate for Scharans: /ferien-freizeit/",
-      "url": "https://web.archive.org/web/20090813025006id_/http://www.scharans.ch:80/ferien-freizeit/",
-      "sourceFamily": "wayback_discovery",
-      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-04T22:18:08.658Z",
-      "manualDownloadRequired": false,
-      "manualAccessCheckRequired": false,
-      "manualActionRequired": true,
-      "originalAlreadyArchived": false
-    },
-    {
-      "locality": "scharans",
-      "title": "Wayback snapshot candidate for Scharans: /ferien-freizeit/erlebnisse-in-der-region.php",
-      "url": "https://web.archive.org/web/20100314020443id_/http://www.scharans.ch:80/ferien-freizeit/erlebnisse-in-der-region.php",
-      "sourceFamily": "wayback_discovery",
-      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
-      "attempts": 1,
-      "lastAttemptAt": "2026-12-04T22:18:31.962Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
