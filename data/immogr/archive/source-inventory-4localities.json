@@ -18398,19 +18398,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/haldenstein/"
     },
     {
-      "recordId": "src-59f373dbd724d582",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Chur: Sect. 181. Theil von Baiern = Partie de la Baviere. Weimar, im Verlage des Geographischen Institut. (to accompany) Topographisch-militairische Charte von Teutschland : in 204 Sectionen ... 1807. = Carte topographique et militaire de L'Allemagne ... 1807-1813.",
-      "url": "https://archive.org/details/dr_sect-181-theil-von-baiern--partie-de-la-baviere-weimar-im-verlage-des-11803194",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
       "recordId": "src-982be412c3641b73",
       "locality": "chur",
       "family": "internet_archive_discovery",
@@ -18462,8 +18449,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "valbella",
-  "lastCollectionAt": "2026-12-04T16:11:12.944Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-04T16:16:01.578Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
