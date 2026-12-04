@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { PROPERTY_CARD_DISPLAY_LIMITS, compactDisplayText, toPropertyDisplayModel, type PropertyCardInput } from './immogr/property-display-model';
 type ArchiveCard = PropertyCardInput & {
   supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt?: string; sourceFamily?: string; pageCount?: number; sha256?: string }>;
-  id: string; url: string; host: string; sourceId: string; excerpt: string;
+  id: string; localityId?: string; url: string; host: string; sourceId: string; excerpt: string;
   evidence: NonNullable<PropertyCardInput['evidence']>;
   rentalEpisodes: NonNullable<PropertyCardInput['rentalEpisodes']>;
   roles: NonNullable<PropertyCardInput['roles']>;
@@ -62,47 +62,44 @@ const rowStyle = { margin: '6px 0', lineHeight: 1.42, fontSize: 13, overflowWrap
 function Missing({children}:{children:string}) { return <span style={{color:red}}>{children}</span>; }
 function PropertyCard({card}:{card:ArchiveCard}) {
  const model=toPropertyDisplayModel(card);
- const allPrimaryContacts=model.contacts.filter(item=>['phone','email','website'].includes(item.type));
- const contacts=allPrimaryContacts.slice(0,6);
- const extraContacts=[...allPrimaryContacts.slice(6),...model.contacts.filter(item=>!['phone','email','website'].includes(item.type))];
+ const contacts=model.contacts;
  const renderContact=(item:typeof contacts[number])=>{
   const value=compactDisplayText(item.value,PROPERTY_CARD_DISPLAY_LIMITS.contactValue);
   if(item.type==='email')return <a href={'mailto:'+item.value} style={{color:'#0000ee'}}>{value}</a>;
-  if(item.type==='phone')return <a href={'tel:'+item.value.replace(/[^+\d]/g,'')} style={{color:'#0000ee'}}>{value}</a>;
-  if(item.type==='website'&&item.value.startsWith('http'))return <a href={item.value} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{value}</a>;
+  if(item.type==='phone')return <a href={'tel:'+item.value.replace(/[^+\\d]/g,'')} style={{color:'#0000ee'}}>{value}</a>;
+  if(item.type==='website'&&/^https?:\\/\\//i.test(item.value))return <a href={item.value} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{value}</a>;
   return <span>{value}</span>;
  };
- const sources=model.sources.slice(0,PROPERTY_CARD_DISPLAY_LIMITS.sources);
- const extraSources=model.sources.slice(PROPERTY_CARD_DISPLAY_LIMITS.sources);
- return <article data-testid="immogr-property-card" style={{border:'1px solid #d6dce3',borderRadius:8,background:'#fff',color:'#202124',padding:'13px 15px',minWidth:0,width:'100%',maxWidth:560,boxShadow:'0 1px 3px rgba(0,0,0,.08)',overflowWrap:'anywhere'}}>
-  <p style={{...rowStyle,marginTop:0,marginBottom:5,fontWeight:700,color:'#526b83'}}>{model.locality}</p>
-  {!model.address&&<h3 style={{fontSize:17,fontWeight:700,margin:'0 0 9px',lineHeight:1.3,overflowWrap:'anywhere'}}>{model.title}</h3>}
+ const mapUrl=model.mapUrl||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([model.address,model.locality].filter(Boolean).join(', ')||model.title));
+ const sources=model.sources;
+ const titleIsAddress=Boolean(model.address&&model.title.toLocaleLowerCase('de-CH').includes(model.address.toLocaleLowerCase('de-CH')));
+ return <article data-testid="immogr-property-card" style={{border:'1px solid #d6dce3',borderRadius:8,background:'#fff',color:'#202124',padding:'13px 15px',minWidth:0,width:'100%',maxWidth:760,boxShadow:'0 1px 3px rgba(0,0,0,.08)',overflowWrap:'anywhere'}}>
+  {!titleIsAddress&&<h3 style={{fontSize:17,fontWeight:700,margin:'0 0 8px',lineHeight:1.3,overflowWrap:'anywhere'}}>{model.title}</h3>}
   <p style={rowStyle}><strong>Адрес:</strong> {model.address||<Missing>Не указан</Missing>}</p>
-  <p style={rowStyle}><strong>Комнат:</strong> {model.rooms==null?<Missing>Не указано</Missing>:model.rooms}</p>
+  <p style={rowStyle}><strong>Количество комнат:</strong> {model.rooms==null?<Missing>Не указано</Missing>:model.rooms}</p>
   <p style={rowStyle}><strong>Цена:</strong> {model.price||<Missing>Не указана</Missing>}</p>
-  {model.mapUrl&&<p style={rowStyle}><a href={model.mapUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>Открыть в Google Maps</a></p>}
-  <p style={rowStyle}><strong>Контакты:</strong> {contacts.length?contacts.map((item,index)=><span key={item.type+item.value}>{index?'; ':''}{item.type==='phone'?'Тел. ':item.type==='email'?'Email ':'Сайт '}{renderContact(item)}</span>):<Missing>Не указаны</Missing>}</p>
-  <p style={{...rowStyle,marginBottom:8}}><strong>Описание:</strong> {model.description?compactDisplayText(model.description,PROPERTY_CARD_DISPLAY_LIMITS.description):<Missing>Описание отсутствует</Missing>}</p>
+  <p style={rowStyle}><strong>Google Maps:</strong> <a href={mapUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>Открыть карту</a></p>
+  <p style={rowStyle}><strong>Контактная информация:</strong> {contacts.length?contacts.map((item,index)=><span key={item.type+item.value}>{index?'; ':''}{item.type==='phone'?'Тел. ':item.type==='email'?'Email ':item.type==='website'?'Сайт ':item.type+': '}{renderContact(item)}</span>):<Missing>Не указана</Missing>}</p>
+  <p style={{...rowStyle,marginBottom:8}}><strong>Описание:</strong> {model.description||<Missing>Описание не указано</Missing>}</p>
   <details data-testid="immogr-additional-details">
-   <summary>Дополнительно</summary>
+   <summary style={{color:'#0000ee',cursor:'pointer'}}>Дополнительно</summary>
    <div style={{paddingTop:8}}>
-    <p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics.filter(value=>!value.toLowerCase().endsWith(' rooms'))].filter(Boolean).join(' · ')||'Не указано'}</p>
+    <p style={rowStyle}><strong>Тип и характеристики:</strong> {[model.propertyType,...model.characteristics].filter(Boolean).join(' · ')||'Не указаны'}</p>
     <p style={rowStyle}><strong>Владелец / арендодатель:</strong> {model.ownerOrLandlord.length?model.ownerOrLandlord.join('; '):'Не установлен'}</p>
-    {model.ownerPostalAddresses.length>0&&<p style={rowStyle}><strong>Адрес владельца / арендодателя:</strong> {model.ownerPostalAddresses.map(item=>item.name+': '+item.address).join('; ')}</p>}
+    {model.ownerPostalAddresses.length>0&&<p style={rowStyle}><strong>Почтовый адрес владельца:</strong> {model.ownerPostalAddresses.map(item=>item.name+': '+item.address).join('; ')}</p>}
     <p style={rowStyle}><strong>Другие лица и организации:</strong> {model.otherParties.length?model.otherParties.map(item=>[item.name,item.role,item.postalAddress].filter(Boolean).join(' — ')).join('; '):'Не указаны'}</p>
-    {extraContacts.length>0&&<p style={rowStyle}><strong>Дополнительные контакты:</strong> {extraContacts.map(item=>item.type+': '+item.value).join('; ')}</p>}
     <p style={rowStyle}><strong>История аренды:</strong> {model.rentalHistory.length?model.rentalHistory.join('; '):'Не указана'}</p>
     <p style={rowStyle}><strong>Статус:</strong> {model.marketingStatus}</p>
     <p style={rowStyle}><strong>Проверка:</strong> {model.reviewStatus}</p>
     <p style={rowStyle}><strong>Последняя проверка:</strong> {model.lastChecked||'Не указана'}</p>
-    <p style={{...rowStyle,marginBottom:0}}><strong>Источники:</strong> {sources.length?sources.map((source,index)=><span key={source.url}>{index?'; ':''}<a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(source.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></span>):'Не указаны'}
-     {extraSources.length>0&&<details data-testid="immogr-more-sources"><summary>Ещё источники ({extraSources.length})</summary>{extraSources.map(source=><p key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{source.title}</a></p>)}</details>}
-     {card.supportingDocuments?.length ? <details data-testid="immogr-manual-supporting-documents"><summary>Документы ({card.supportingDocuments.length})</summary>{card.supportingDocuments.slice(0,5).map(doc=><p key={doc.id}><a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(doc.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></p>)}</details> : null}
-    </p>
+    <p style={rowStyle}><strong>Источники:</strong> {sources.length?sources.map((source,index)=><span key={source.url}>{index?'; ':''}<a href={source.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(source.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></span>):'Не указаны'}</p>
+    {card.supportingDocuments?.length ? <p style={rowStyle}><strong>Дополнительные документы:</strong> {card.supportingDocuments.map((doc,index)=><span key={doc.id}>{index?'; ':''}<a href={doc.url} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{compactDisplayText(doc.title,PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)}</a></span>)}</p> : null}
+    <details><summary style={{color:'#0000ee',cursor:'pointer'}}>Полная исходная запись</summary><pre style={{whiteSpace:'pre-wrap',overflowWrap:'anywhere',maxHeight:420,overflow:'auto',fontSize:11}}>{JSON.stringify(card,null,2)}</pre></details>
    </div>
   </details>
  </article>;
 }
+const SORTED_LOCALITIES=[...LOCALITIES].sort((a,b)=>a[1].localeCompare(b[1],'de-CH'));
 export default function ImmoGR() {
  const [selected,setSelected]=useState('all'),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
  const [report,setReport]=useState<ArchiveReport|null>(null),[error,setError]=useState('');
@@ -144,7 +141,12 @@ export default function ImmoGR() {
   finally { if(sequence===requestSequence.current)setBusy(false); }
  }
  const cards=report?.localityId===selected?report.cards||[]:[];
- const localityName=LOCALITIES.find(([id])=>id===selected)?.[1]||'Tschiertschen';
+ const allCards=reportCache.current.get('all')?.cards|| (selected==='all'?cards:[]);
+ const localityCounts=new Map<string,number>(SORTED_LOCALITIES.map(([id])=>[id,0]));
+ for(const card of allCards){const id=card.localityId||String(card.id||'').split(':')[0];if(localityCounts.has(id))localityCounts.set(id,(localityCounts.get(id)||0)+1);}
+ const sections=(selected==='all'?SORTED_LOCALITIES:SORTED_LOCALITIES.filter(([id])=>id===selected)).map(([id,name])=>({
+  id,name,cards:cards.filter(card=>(card.localityId||selected)===id).sort((a,b)=>a.title.localeCompare(b.title,'de-CH'))
+ }));
  return <main data-testid="immogr-root" style={{maxWidth:1160,margin:'0 auto',padding:'12px',fontFamily:'system-ui,sans-serif'}}>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
    <label data-testid="immogr-locality-select" style={{flex:'1 1 190px',minHeight:48,display:'flex',alignItems:'center',gap:8,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}><span>Show cards:</span><select aria-label="Show cards" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>setSelected(e.target.value)} style={{flex:1,minWidth:0,minHeight:46,appearance:'none',border:0,outline:0,background:'transparent',color:'#eef4ff',font:'inherit',cursor:'pointer'}}><option value="all" style={{background:'#14283e',color:'#eef4ff'}}>All 45 localities</option>{LOCALITIES.map(([id,name])=><option key={id} value={id} style={{background:'#14283e',color:'#eef4ff'}}>{name}</option>)}</select><span aria-hidden="true">▾</span></label>
@@ -155,13 +157,23 @@ export default function ImmoGR() {
    {processingReport.status==='idle'?' No new cards found.':''}
   </p>}
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
-  {report?.localityId==='all'&&<p data-testid="immogr-all-localities-summary" style={{margin:'8px 0 14px',fontWeight:700,color:'#dce9f5'}}>Saved cards: {cards.length}. Localities with cards: {Number(report.summary.localitiesWithCards||0)} of 45.</p>}
+  <nav data-testid="immogr-locality-toc" aria-label="Оглавление по населённым пунктам" style={{background:'#fff',border:'1px solid #d6dce3',borderRadius:9,padding:12,marginBottom:16}}>
+   <h2 style={{fontSize:17,margin:'0 0 9px'}}>Оглавление</h2>
+   <div style={{display:'grid',gridTemplateColumns:'repeat(4,minmax(0,1fr))',gap:'4px 12px'}}>
+    {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'){event.preventDefault();setSelected(id);}}} style={{display:'flex',justifyContent:'space-between',gap:6,color:'#0000ee',overflowWrap:'anywhere'}}>
+     <span>{name}</span><b style={{fontWeight:600}}>{localityCounts.get(id)||0}</b>
+    </a>)}
+   </div>
+  </nav>
   <section aria-label="Property cards" aria-live="polite">
    {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Loading previously saved cards…</p>}
    {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">{selected==='all'?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for this locality yet.'}</p>}
-   {cards.length>0&&<div data-testid="immogr-candidate-cards" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,440px),1fr))',gap:14,alignItems:'stretch'}}>
-    {cards.map(card=><PropertyCard key={card.id} card={card}/>)}
-   </div>}
+   {sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:24}}>
+    <h2 style={{fontSize:20,borderBottom:'2px solid #d6dce3',paddingBottom:7,margin:'0 0 12px'}}>{section.name} <span style={{fontSize:14,fontWeight:400,color:'#65717d'}}>({section.cards.length})</span></h2>
+    {section.cards.length>0?<div data-testid="immogr-candidate-cards" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,440px),1fr))',gap:14,alignItems:'stretch'}}>
+     {section.cards.map(card=><PropertyCard key={card.id} card={card}/>)}
+    </div>:<p style={{color:'#65717d'}}>Объектов пока нет.</p>}
+   </section>)}
   </section>
  </main>;
 }
