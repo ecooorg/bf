@@ -1,18 +1,6 @@
 name: ImmoGR scheduled archive collection
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/immogr-archive-collect.mjs'
-      - 'server/immogr/archive-collector.ts'
-      - 'server/immogr/archive-locality-config.ts'
-      - 'server/immogr/manual-upload-index.ts'
-      - '.github/workflows/immogr-archive-collector.yml'
-      - 'scripts/immogr-contact-audit.mjs'
-      - 'tests/immogr-archive-collector.test.mjs'
-  schedule:
-    - cron: '*/5 * * * *'
 
 permissions:
   contents: write
