@@ -143,6 +143,18 @@
       "lastCheckedAt": "2026-12-04T22:41:14.714Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ae9c547f1ff4b081",
+      "localityId": "landquart",
+      "name": "Wayback snapshot candidate for Landquart: /landquart-online/publikationen/",
+      "canonicalUrl": "https://web.archive.org/web/20140330183855id_/http://www.landquart.ch/landquart-online/publikationen/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T22:41:19.132Z",
+      "lastCheckedAt": "2026-12-04T22:41:19.132Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
