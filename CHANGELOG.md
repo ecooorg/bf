@@ -6,7 +6,7 @@ Repair the copy-lint false positive and its intentional multilingual runtime bou
 
 ### Technical record
 
-- **CI:** Ignore HTML string-concatenation fragments in visible-copy extraction; explicitly allow the bilingual ImmoGR UI and canonical registry runtime strings. Corrected the language-policy violations in AGENTS.md and maintained ImmoGR technical docs.
+- **CI:** Ignore HTML string-concatenation fragments in visible-copy extraction; explicitly allow the bilingual ImmoGR UI and canonical registry runtime strings. Corrected the language-policy violations in AGENTS.md and maintained ImmoGR technical docs. Added `npm run lint:copy` to the push-based Core CI so this policy is checked on every main update.
 - **DATA:** Researched canonical positions 131–180. Added source-backed listing details and public booking/agency context only where exact property pages corroborated the unit; unresolved/ambiguous candidates remain unchanged and are documented in the progress ledger.
 - **RENDER:** Keep the compact HTML workflow manual-only as required by repository policy; run it after each registry enrichment, then verify one compact card per canonical record.
 - **VERSION:** Patch metadata advanced to 133.14b in package.json and package-lock.json.
