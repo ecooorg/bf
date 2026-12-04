@@ -10,7 +10,7 @@ Repair the copy-lint false positive and its intentional multilingual runtime bou
 - **DATA:** Researched canonical positions 131–180. Added source-backed listing details and public booking/agency context only where exact property pages corroborated the unit; unresolved/ambiguous candidates remain unchanged and are documented in the progress ledger.
 - **RENDER:** Keep the compact HTML workflow manual-only as required by repository policy; run it after each registry enrichment, then verify one compact card per canonical record.
 - **VERSION:** Patch metadata advanced to 133.14b in package.json and package-lock.json.
-- **VERIFY:** CI rerun and compact-render result are recorded after the workflow completes.
+- **VERIFY:** Push-based Core CI run #2261 (`47426429887`) passed, including `lint:copy`, typecheck, core/model tests, source-first smoke and production build. Manual compact-render rerun succeeded; generated HTML commit `dfcfe7e`. Render deploy `dep-dc9ipqqbe2pc73f9gk50` is live.
 
 ## 2026-12-04 — P133.14a — ImmoGR next-50 manual enrichment and compact-view synchronization
 
