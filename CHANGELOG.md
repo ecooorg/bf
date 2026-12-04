@@ -1,3 +1,17 @@
+## 2026-12-04 — P133.14c — ImmoGR manual research positions 181–230 (partial)
+
+### Change record
+
+Researched the next 50 canonical property cards (positions 181–230). Added corroborated unit characteristics, addresses and public listing-contact evidence to verified cards; unresolved candidates and intermediary roles remain explicitly unconfirmed.
+
+### Technical record
+
+- **DATA:** Registry remains 525 cards in canonical order. Twelve detail-page research passes are COMPLETE; 38 are PARTIAL. Progress cursor advances only through position 184 and stops before the first PARTIAL card (185).
+- **SOURCES:** Inspected exact property pages from Switzerland Tourism/Graubünden Ferien, Flims Laax Falera, Airbnb, local.ch and Homegate. Added provenance to each new fact; no ownership inferred from booking or listing contacts.
+- **VERSION:** Non-product patch advanced to 133.14c; package-lock root metadata synchronized.
+- **RENDER:** No service settings or deployment changed. Compact HTML export was NOT_RUN because this connector session cannot execute the repository npm export script; derived HTML is not claimed synchronized.
+- **VERIFY:** GitHub write-through directly to main; local npm tests and compact export NOT_RUN. Remote re-fetch follows.
+
 ## 2026-12-04 — P133.14b — repair CI copy lint and enrich ImmoGR cards 131–180
 
 ### Change record
