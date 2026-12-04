@@ -737,7 +737,6 @@ async function enrichArchivedPropertyContacts(properties: CanonicalProperty[], r
 }
 
 export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
-  const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
   const directory = path.join(root, 'data/immogr/registry');
   let previousManifest: any = null;
   try { previousManifest = JSON.parse(await readFile(path.join(directory, 'manifest.json'), 'utf8')); } catch {}
@@ -828,18 +827,19 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     schemaVersion: 1, registryType: 'immogr-canonical-residential-property-registry',
     generatedAt: new Date().toISOString(), localities: IMMOGR_LOCALITIES.length,
     stagedPropertyRecords: staged.length,
-    legacyCardsRead: previousManifest?.legacyCardsRead ?? legacy.length,
-    legacyResidentialRecordsImported: previousManifest?.legacyResidentialRecordsImported ?? importedLegacy.length,
-    backupArchiveCardsRead: backupRecovery.totalCards,
-    backupResidentialCardsRecovered: backupRecovery.properties.length,
-    backupCardsExcludedFromResidentialRegistry: backupRecovery.excluded,
+    legacyCardsRead: previousManifest?.legacyCardsRead ?? 0,
+    legacyResidentialRecordsImported: previousManifest?.legacyResidentialRecordsImported ?? 0,
+    backupArchiveCardsRead: previousManifest?.backupArchiveCardsRead ?? 0,
+    backupResidentialCardsRecovered: previousManifest?.backupResidentialCardsRecovered ?? 0,
+    backupCardsExcludedFromResidentialRegistry: previousManifest?.backupCardsExcludedFromResidentialRegistry ?? 0,
     backupArchivePath: 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md',
-    backupArchiveSha256: backupMarkdown ? createHash('sha256').update(backupMarkdown).digest('hex') : null,
+    backupArchiveSha256: previousManifest?.backupArchiveSha256 ?? null,
+    backupArchiveUsage: 'audit-only; never read during canonical registry rebuild or runtime rendering',
     canonicalResidentialUnits: properties.length,
     excludedAggregateCatalogueRecords: aggregateById.size,
     excludedKnownContaminatedOrOutOfScopeRecords: knownRejected.length,
     excludedKnownNonResidentialBuildingRecords: knownNonResidential.length,
-    excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
+    excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? 0,
     deduplication: 'true listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings',
     canonicalPropertyFieldCount: canonicalPropertyFields.length,
     canonicalPropertyFields,
