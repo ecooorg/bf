@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:29:37.356Z",
+  "generatedAt": "2026-12-04T21:30:01.553Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3067,10 +3067,10 @@
     "trimmis": {
       "queue": {
         "total": 19,
-        "pending": 1,
+        "pending": 0,
         "captured": 6,
         "metadata_only": 1,
-        "manual_review": 11,
+        "manual_review": 12,
         "error": 0,
         "other": 0
       },
@@ -3103,10 +3103,10 @@
           "total": 8
         },
         "wayback_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 3,
           "metadata_only": 0,
-          "manual_review": 5,
+          "manual_review": 6,
           "error": 0,
           "other": 0,
           "total": 9
