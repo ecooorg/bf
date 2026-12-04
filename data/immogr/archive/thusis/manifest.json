@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-04T17:15:34.433Z",
+  "updatedAt": "2026-12-04T17:15:43.522Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -282,8 +282,8 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-04T16:45:54.691Z",
-    "documentsScanned": 15,
+    "lastProcessedAt": "2026-12-04T17:15:43.522Z",
+    "documentsScanned": 17,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
@@ -381,6 +381,18 @@
         "textSha256": "9c34dc505be1c02610df0d341e0e4ee4d5f01e744b34cc3e6475c1b6a9a5a08d",
         "candidateCount": 0,
         "processedAt": "2026-12-04T13:55:23.173Z"
+      },
+      "doc-e0b750876b3f1e08": {
+        "parserVersion": 25,
+        "textSha256": "e8d22bca41711e2c10d530f791ca910f560c7d959c6d2d245c5690e2c43d541e",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T17:15:43.522Z"
+      },
+      "doc-efdc9d701e59965b": {
+        "parserVersion": 25,
+        "textSha256": "2bbc65184e0aea8446c1b452eb1a906aabf0fa8c7e8b0bb67c5583b7ca043402",
+        "candidateCount": 1,
+        "processedAt": "2026-12-04T17:15:43.522Z"
       }
     }
   },
@@ -416,7 +428,7 @@
       "propertyCandidates": 0
     },
     "2012": {
-      "sourcePeriodClaims": 1,
+      "sourcePeriodClaims": 2,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
@@ -426,7 +438,7 @@
       "propertyCandidates": 0
     },
     "2014": {
-      "sourcePeriodClaims": 0,
+      "sourcePeriodClaims": 1,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
