@@ -17675,11 +17675,16 @@
       "title": "Wayback snapshot candidate for Domleschg: /pdfdateien/u260/rz_neuzuz%C3%BCgerbrosch%C3%BCre_gemeinde-domleschg_doppelseiten.pdf",
       "url": "https://web.archive.org/web/20230325091213id_/http://www.domleschg.ch/pdfdateien/u260/rz_neuzuz%C3%BCgerbrosch%C3%BCre_gemeinde-domleschg_doppelseiten.pdf",
       "period": "Wayback CDX capture 2023",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domleschg.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T07:01:26.197Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-2300df633ed7892c",
@@ -17721,7 +17726,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "domleschg",
-  "lastCollectionAt": "2026-12-04T07:01:20.857Z",
+  "lastCollectionAt": "2026-12-04T07:01:26.197Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

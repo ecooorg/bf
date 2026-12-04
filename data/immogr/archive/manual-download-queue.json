@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:01:20.857Z",
-  "totalManualReview": 117,
+  "generatedAt": "2026-12-04T07:01:26.197Z",
+  "totalManualReview": 118,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 44,
-  "manualActionRequiredCandidates": 25,
+  "manualActionRequiredCandidates": 26,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -677,6 +677,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: Invalid PDF structure.",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T07:01:20.857Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "domleschg",
+      "title": "Wayback snapshot candidate for Domleschg: /pdfdateien/u260/rz_neuzuz%C3%BCgerbrosch%C3%BCre_gemeinde-domleschg_doppelseiten.pdf",
+      "url": "https://web.archive.org/web/20230325091213id_/http://www.domleschg.ch/pdfdateien/u260/rz_neuzuz%C3%BCgerbrosch%C3%BCre_gemeinde-domleschg_doppelseiten.pdf",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T07:01:26.197Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
