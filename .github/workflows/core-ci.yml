@@ -26,6 +26,8 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
+      - name: Repository copy and language policy
+        run: npm run lint:copy
       - name: TypeScript typecheck
         run: npm run typecheck
       - name: Core tests
