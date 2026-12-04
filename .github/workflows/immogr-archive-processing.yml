@@ -72,8 +72,8 @@ jobs:
             git reset --hard origin/main
             python3 scripts/immogr-second-pass-enrichment.py
             python3 scripts/immogr-contact-enrichment.py
-            node --import tsx scripts/immogr-property-card-export.mjs
             node --import tsx -e "import { buildCanonicalRegistryFromCheckout } from './server/immogr/canonical-registry.ts'; const summary = await buildCanonicalRegistryFromCheckout(); console.log('[ImmoGRCanonicalRegistry]', JSON.stringify(summary));"
+            node --import tsx scripts/immogr-property-card-export.mjs
             git add data/immogr/archive data/immogr/registry data/immogr-properties-compact.html
             if git diff --cached --quiet; then
               echo "No enrichment or canonical registry changes to commit."
