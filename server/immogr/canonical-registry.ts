@@ -45,7 +45,7 @@ function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>): boolea
   const knownAgriculturalBuilding = locality === 'cazis' &&
     (address.includes('bahnhofstrasse 3') || title.includes('bahnhofstrasse 3')) &&
     /landwirtschaftliche betriebsgebaeude|gebaeude ohne wohnnutzung/i.test(text + ' ' + evidence);
-  return nonResidentialWords.test(text) || knownHotelRoom || knownCollectiveAccommodation || knownHotelComplex || knownAgriculturalBuilding;
+  return nonResidentialWords.test(text + ' ' + evidence) || knownHotelRoom || knownCollectiveAccommodation || knownHotelComplex || knownAgriculturalBuilding;
 }
 export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
   const context = (p as any).buildingContext || {};
