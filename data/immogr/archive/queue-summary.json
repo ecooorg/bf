@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T09:53:55.205Z",
+  "generatedAt": "2026-12-04T09:58:09.288Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -6324,15 +6324,25 @@
     },
     "says": {
       "queue": {
-        "total": 0,
-        "pending": 0,
+        "total": 1,
+        "pending": 1,
         "captured": 0,
         "metadata_only": 0,
         "manual_review": 0,
         "error": 0,
         "other": 0
       },
-      "byFamily": {},
+      "byFamily": {
+        "rental_portals": {
+          "pending": 1,
+          "captured": 0,
+          "metadata_only": 0,
+          "manual_review": 0,
+          "error": 0,
+          "other": 0,
+          "total": 1
+        }
+      },
       "documents": 0,
       "manualDocuments": 0,
       "propertyCandidates": 0,
