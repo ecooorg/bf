@@ -18958,11 +18958,16 @@
       "title": "Wayback snapshot candidate for Scharans: /aktuelles/aktuelle-meldungen.php&archiv=1",
       "url": "https://web.archive.org/web/20110831003347id_/http://www.scharans.ch/aktuelles/aktuelle-meldungen.php&archiv=1",
       "period": "Wayback CDX capture 2011",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.scharans.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:10:41.962Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-6fddc9505c9701a0",
@@ -19016,8 +19021,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "rothenbrunnen",
-  "lastCollectionAt": "2026-12-04T17:10:12.785Z",
+  "collectionCursorLocality": "scharans",
+  "lastCollectionAt": "2026-12-04T17:10:41.962Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
