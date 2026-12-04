@@ -95,6 +95,18 @@
       "lastCheckedAt": "2026-12-04T21:34:16.693Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-9e37a671151d9005",
+      "localityId": "cazis",
+      "name": "Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Sehen-Hoeren/",
+      "canonicalUrl": "https://web.archive.org/web/20200810083656id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Sehen-Hoeren/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T21:34:23.466Z",
+      "lastCheckedAt": "2026-12-04T21:34:23.466Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
