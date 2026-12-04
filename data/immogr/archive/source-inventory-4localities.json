@@ -21871,11 +21871,16 @@
       "title": "Wayback snapshot candidate for Mastrils: /kultur-freizeit/kirchen/evang-kirchgemeinde-mastrils/",
       "url": "https://web.archive.org/web/20140330184315id_/http://www.landquart.ch/kultur-freizeit/kirchen/evang-kirchgemeinde-mastrils/",
       "period": "Wayback CDX capture 2014",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T23:02:25.229Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-444650eaad5b9cc4",
@@ -21929,8 +21934,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-04T23:01:59.739Z",
+  "collectionCursorLocality": "mastrils",
+  "lastCollectionAt": "2026-12-04T23:02:25.229Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
