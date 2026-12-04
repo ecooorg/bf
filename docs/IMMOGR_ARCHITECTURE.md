@@ -1,10 +1,10 @@
-## Canonical residential property registry (Owner directive 2026-12-03)
+## Canonical residential property registry (Owner directive 2026-12-04)
 
-`data/immogr/registry/properties.jsonl` is the sole runtime authority for ImmoGR property cards. Locality `properties.jsonl` files are ingestion staging only; `saved-cards.json` is migration input only. The scheduled processing workflow rebuilds the canonical file after extraction and contact enrichment, then commits it together with the staging updates. All locality and all-locality card endpoints read the canonical registry and filter by locality; no endpoint merges legacy cards at request time.
+`data/immogr/registry/properties.jsonl` is the only source of ImmoGR property cards. The application screen, search endpoints, saved-card API and compact HTML view read this full canonical registry and no other card store. Locality `properties.jsonl` files are ingestion staging only; `saved-cards.json` and the Markdown card export are retired. The only derived card file retained in the repository is `data/immogr-properties-compact.html`.
 
-Canonical identity is evidence-led: an exact normalized listing URL or unique dwelling EWID can identify the same dwelling. In addition, user-facing cards merge when locality, normalized full address, room count and dwelling area all match exactly; title, price and portal URL do not block this match. If room count or dwelling area is missing, address-based merging requires an explicit unit reference. Merging unions evidence, aliases, rental episodes, owner/manager roles and unique contacts, retaining contact source, role, directness and review status. Residential validation excludes hotel rooms, parking, lift access, offices, commercial premises and other non-dwellings.
+The screen and HTML view are generated from the canonical registry. They do not merge legacy cards, read locality staging as a fallback, or read the recovery archive directly. The immutable recovery document and per-locality staging files are source/provenance material only; `excluded-properties.jsonl` is an audit ledger, not a second source of user-facing cards.
 
-The migration imports legacy saved cards only when a residential unit can be identified from the listing title/content. Public phone/email values are extracted from saved source text and marked as unverified source contacts; they are not promoted to owner contacts. Legacy staging remains untouched for auditability but is no longer a runtime card source.
+Canonical identity is evidence-led: a property-specific listing URL or unique dwelling EWID can identify the same dwelling. In addition, merge when locality, normalized full address, room count and dwelling area all match exactly; title, price and portal URL do not block this match. If room count or dwelling area is missing, do not merge by address alone. Merging unions evidence, aliases, rental episodes, roles and unique contacts with provenance. Residential validation excludes hotel rooms, parking, lift access, offices, commercial premises and other non-dwellings.
 
 # ImmoGR — Architecture and Implementation Boundary
 
@@ -14,7 +14,7 @@ The migration imports legacy saved cards only when a residential unit can be ide
 
 `locality profile → approved source families → relevance-gated source queue → document/page capture → catalogue-entry extraction → independent residential-unit candidates → property/owner resolution → evidence-backed register`.
 
-ImmoGR is a historical-first, direct-to-owner prospect research system. The user-facing view loads saved cards immediately when a locality is selected, merging the selected locality's durable saved-run register with its canonical GitHub archive property records. The **New search** action runs property extraction immediately against already captured documents for exactly that locality, persists new/updated records, then re-reads the locality archive. It does not launch external search or source discovery. Scheduled source collection and round-robin extraction remain active separately.
+ImmoGR is a historical-first, direct-to-owner prospect research system. The user-facing view loads cards only from the full canonical registry when a locality is selected. The **New search** action runs property extraction immediately against already captured documents for exactly that locality, persists new/updated records, then re-reads the locality archive. It does not launch external search or source discovery. Scheduled source collection and round-robin extraction remain active separately.
 
 ## 2. Target components
 
@@ -50,7 +50,7 @@ Current implementation status must be verified against the current source tree a
 
 | Capability | Status | Evidence / boundary |
 |---|---|---|
-| Saved-card-first locality view | IMPLEMENTED | Application startup loads a combined register from all 45 locality `properties.jsonl` archives plus the durable saved-card register, labels cards by locality, and displays them together. The locality selector filters the same view to one locality; New search remains scoped to that locality. |
+| Canonical-registry-only locality view | IMPLEMENTED | Application startup loads the canonical registry, groups cards by locality, and filters the same records for the selected locality. Locality staging, recovery documents and legacy saved-card files are not screen read sources. |
 | 45 locality profiles | IMPLEMENTED | The locality index contains the four calibration localities plus 41 additional targets; every target has a dedicated archive workspace. |
 | Scheduled source collection | IMPLEMENTED / PARTIAL | GitHub Actions runs every five minutes; each cycle selects five localities sequentially, prioritizes empty-card archives, probes registered providers and captures up to one pending source per locality within a 240-second budget. Nine successful cycles cover the 45-locality target set in approximately 45 minutes. Render KeepAlive remains liveness-only. Coverage and source-family completeness are not yet achieved. |
 | Admission/relevance filtering | IMPLEMENTED | Whole-phrase locality signal, date-window checks, junk-title and search-index rejection run before queue admission; current-tourism links are restricted to accommodation-related sources; non-accommodation tourism pages and IIIF stubs are excluded; captured content is checked before archiving. |
@@ -103,4 +103,4 @@ Diagnostic counts distinguish source documents, extracted candidates, saved prop
 - A document extraction checkpoint records parser version, text SHA-256 and candidate count. Unchanged documents are skipped on repeated button presses; only new or changed evidence is processed. Existing property records are loaded first and merged by property identity rather than rebuilt.
 
 
-The generated `properties.jsonl` file is strict JSONL (one complete JSON object per physical line). `manifest.json` records the source-row count, legacy import/exclusion counts and final canonical residential-unit count. A successful build is not complete until both files are committed to `main` and Render is running that commit.
+The canonical `properties.jsonl` file is strict JSONL (one complete JSON object per physical line). `manifest.json` records the source-row count, exclusion counts and final canonical residential-unit count. A successful build commits the canonical registry, exclusion ledger and single compact HTML derivative to `main`.

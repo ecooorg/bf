@@ -2,28 +2,28 @@
 
 ## Canonical property registry
 
-`data/immogr/registry/properties.jsonl` is the only runtime source of property cards for every ImmoGR screen, search endpoint and internal card tool. It is strict JSONL: one complete JSON object per physical line. `manifest.json` records the source counts, legacy migration counts, final residential-unit count and build timestamp.
+`data/immogr/registry/properties.jsonl` is the **only source of property cards** for every ImmoGR screen, search endpoint and internal card tool. It is strict JSONL: one complete JSON object per physical line. `manifest.json` records the canonical field set, source counts, exclusion counts and final residential-unit count.
 
-The per-locality `archive/<locality>/properties.jsonl` files are ingestion staging and provenance inputs only. They are never served directly as property cards. The legacy `saved-cards.json` file is read only by the one-time canonical migration/build process; it is not a runtime read source and new runs do not write to it.
+The per-locality `archive/<locality>/properties.jsonl` files are ingestion staging and source-document provenance only. They are never served as property cards and are never a fallback read path. The retired `saved-cards.json` file is not read or written by current code.
 
-The scheduled extraction workflow rebuilds the canonical registry after evidence and contact enrichment. The manual locality extraction path also updates the canonical registry atomically with its archive writes. A successful registry update must commit both `properties.jsonl` and `manifest.json` to GitHub `main`.
+The scheduled extraction workflow updates locality staging, then rebuilds the canonical registry and exclusion audit ledger. The compact HTML file and application screen are generated from that canonical registry. The only derived card file committed to the repository is `data/immogr-properties-compact.html`; no Markdown card export, second/full HTML export or legacy saved-card JSON is permitted.
 
-## Recovery source and export
+## Recovery source and provenance
 
-The immutable original 401-card source is `data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md`. Every canonical-registry rebuild re-reads this file and merges its recoverable residential cards with locality staging and already-canonical records. Never overwrite or delete the original. The root-level `data/PROPERTY_CARDS_ARCHIVE_401.md` is a generated, user-facing export of the canonical registry; it is not an ingestion source. The export script reads only `registry/properties.jsonl`.
+The immutable original 401-card source remains at `data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md` for audit/provenance and one-time recovery. It is not a runtime card source. Every card presented to the user must exist in `registry/properties.jsonl`; the UI and HTML must not read the recovery source or locality staging directly. `excluded-properties.jsonl` is an audit ledger of records withheld from the canonical residential register, not a second card source.
 
-The recovery manifest records the total source-section count, imported residential count, excluded records and source SHA-256. Unclassified records remain in the immutable source and are listed for manual review; known non-residential records are not admitted to the residential registry. Shared brochure/catalogue URLs are evidence only and cannot be used as dwelling identity.
+The recovery manifest records source-section counts, recovered residential records, excluded records and source SHA-256. Unclassified records remain available for manual review; known non-residential records and aggregate catalogue rows are excluded from the runtime registry. Shared brochure/catalogue URLs are evidence only and cannot be used as dwelling identity.
 
 ## Identity and residential admission rules
 
 - Admit only independently identifiable apartments, houses and chalets. Reject hotel rooms, parking, garages, lift access, offices, commercial premises, generic accommodation search results and other non-dwellings.
-- Normalize and merge only on strong dwelling identity: the same actual listing-detail URL, a unique GWR dwelling EWID, or the same address plus an explicit unit identifier and compatible dwelling characteristics.
-- Agency contact pages, impressum pages, generic locality search/category pages, street address alone, EGID and EGAID alone are not dwelling identifiers.
-- Do not merge separate apartments in the same building. If same-address/same-size records lack a unit identifier, retain them separately and mark them for manual duplicate review.
+- Merge only on a property-specific listing-detail URL, a unique GWR dwelling EWID, or exact locality + normalized full address + exact room count + exact dwelling area. Titles, prices and portal URLs do not block an otherwise exact merge.
+- If room count or dwelling area is missing, do not merge on address alone. Agency contact pages, impressum pages, generic locality search/category pages, EGID and EGAID alone are not dwelling identifiers.
+- Do not merge separate apartments in the same building. Retain ambiguous same-address candidates for manual review.
 
 ## Contact and evidence preservation
 
-When records are merged, union unique public phone numbers, email addresses, contact roles, evidence, aliases and rental episodes. Preserve each contact's source URL, role, directness and review status. A public agency contact is not promoted to owner/landlord status. Legacy contacts extracted from saved source text remain marked as unverified and require confirmation.
+When records are merged, union unique public phone numbers, email addresses, contact roles, evidence, aliases and rental episodes. Preserve each contact's source URL, role, directness and review status. A public agency contact is not promoted to owner/landlord status. Phonebook entries, business-directory contacts, parking facilities, municipal footers and locality-wide catalogue contacts are not property contacts without a property-specific relationship.
 
 ## Diagnostic runs
 
