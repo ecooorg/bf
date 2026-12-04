@@ -780,7 +780,8 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     backupArchivePath: 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md',
     backupArchiveSha256: backupMarkdown ? createHash('sha256').update(backupMarkdown).digest('hex') : null,
     canonicalResidentialUnits: properties.length,
-    excludedAggregateCatalogueRecords: aggregateById.size,\n    excludedKnownNonResidentialBuildingRecords: knownNonResidential.length,
+    excludedAggregateCatalogueRecords: aggregateById.size,
+    excludedKnownNonResidentialBuildingRecords: knownNonResidential.length,
     excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
     deduplication: 'true listing URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; if room/area values are missing, address merges require an explicit unit reference',
     contactPolicy: 'union of unique public contacts, preserving role, source and review status'
