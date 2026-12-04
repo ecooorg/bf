@@ -3,8 +3,8 @@
   "campaign": "immogr-manual-external-enrichment",
   "inventory": "data/immogr/registry/properties.jsonl",
   "selectionOrder": "canonical JSONL order",
-  "lastConsecutiveCompletedPosition": 130,
-  "nextPosition": 131,
+  "lastConsecutiveCompletedPosition": 180,
+  "nextPosition": 181,
   "completed": [
     {
       "position": 1,
@@ -1572,8 +1572,658 @@
         "exact-name/address search and relevant public directory/index"
       ],
       "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+    },
+    {
+      "position": 131,
+      "propertyId": "backup-c2c19ae778135bba78",
+      "address": "Tircal 1, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address and attribute searches found no independently corroborated 4.5-room dwelling detail. The municipal contact and archive brochure are not property contacts; no transfer.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 132,
+      "propertyId": "backup-a046c32e9f428080f4",
+      "address": "Via Concordia 2, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Newhome search result describes a 4.5-room/148 m² attic listing at CHF 2,770; detail page is JavaScript-only and contact/availability not independently verified, so no new facts transferred.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 133,
+      "propertyId": "supplied-20261203-b2-041",
+      "address": "Plaz Cumpogna 14, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address and room/area searches did not corroborate the supplied 4.5-room/200 m² candidate or rent; no new facts.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 134,
+      "propertyId": "supplied-20261203-b2-045",
+      "address": "Via Burgaisa 3b, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Search found a different 5.5-room/131 m² listing at the address, not the candidate 4.5-room unit; no transfer and no role inferred for the address-linked company.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 135,
+      "propertyId": "supplied-20261203-b2-040",
+      "address": "Via da Munt 17, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address/attribute searches did not produce a matching detail page; existing 4.5-room/86 m² candidate retained.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 136,
+      "propertyId": "backup-7b7cd52f6f8a0d40da",
+      "address": "Via Sogn Pieder 10, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Newhome exact listing result supports 4.5 rooms/105 m² and Montana AG, but the detail page is JavaScript-only; existing contact evidence retained without new assertions.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 137,
+      "propertyId": "backup-dfe1a0ded06c63a446",
+      "address": "Scherrat 20, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Search did not corroborate an exact apartment listing or dwelling area; brochure and municipality pages do not establish a rental contact.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 138,
+      "propertyId": "backup-4bf7b86034764cc2eb",
+      "address": "Via Fravi 5, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Same-address search surfaced other 4.5-room listings at 86/89 m², not the candidate 84 m² unit; no area or rent transfer.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 139,
+      "propertyId": "backup-aec50b2e5f8f1c5099",
+      "address": "Via Nova 44, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Newhome search result supports a 4.5-room/120.5 m² listing, but detail page is JavaScript-only; existing Berger Immobilien contact retained.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 140,
+      "propertyId": "backup-f1515bbb028fc8e910",
+      "address": "Via Padrusa 7, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact ImmoScout24 detail verified 5.5 rooms/162 m², first floor, CHF 3,280 gross (2,950 + 330), availability by arrangement; DEFLORIN AG and Fabio Deflorin role corroborated.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 141,
+      "propertyId": "backup-73a27a70787db29397",
+      "address": "Via Nova 63, Domat/Ems",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact immomax listing verified 5.5 rooms/115 m², CHF 2,270/month, second floor, built 1977/renovated 2026, garage included; existing named private advertiser retained.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 142,
+      "propertyId": "backup-416514d0dd9c01cdd7",
+      "address": "Felsberg (no street address)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Search found a 1-room WG-room listing at CHF 915 with no address; multiple no-address 1-room candidates exist, so no unique card match.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 143,
+      "propertyId": "rental-61ed9d6abe1823001f",
+      "address": "Felsberg (no street address)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Same 1-room WG-room result has no street address and cannot be distinguished from adjacent no-address cards; no details transferred.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 144,
+      "propertyId": "backup-4b983858a468022329",
+      "address": "Felsberg (no street address)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "The 1-room/CHF 915 result does not establish the candidate 120 m² dwelling; 120 m² appears in the existing record as building-area context, not verified living area.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 145,
+      "propertyId": "other-072",
+      "address": "Schulstrasse 7, Felsberg",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address searches did not surface a corroborating detail page or contact for the supplied 2.5-room/56 m² candidate.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 146,
+      "propertyId": "backup-3b2cb711dbcf7a0075",
+      "address": "Bahnhofstrasse 4, Felsberg",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Homegate exact listing confirms 3 rooms and CHF 1,660; its page says 68 m² while Newhome source says 70 m². Discrepancy retained; listing's availability date is historical.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 147,
+      "propertyId": "backup-0f0bac2e4a8b3ea97f",
+      "address": "Vordere Gasse 49, Felsberg",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact same-address listing confirms 3.5 rooms and CHF 1,810 gross (1,680 + 130), available immediately; 6193 Immo AG / Gabi Hänni. Similar recovered cards kept separate pending deduplication.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 148,
+      "propertyId": "backup-a6a921df0f8b324538",
+      "address": "Vordere Gasse 49, Felsberg",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Same-address/room-count listing is a possible match, but three recovered cards exist and no unique dwelling identity was established; no contact or fields transferred.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 149,
+      "propertyId": "backup-354599435bc7157166",
+      "address": "Vordere Gasse 49, Felsberg",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Same-address listing corroborates a 3.5-room candidate and 6193 Immo AG/Gabi Hänni; card-level duplicate identity remains unresolved.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 150,
+      "propertyId": "backup-d16e1112b452ce47e3",
+      "address": "Felsberg (no street address)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "RealAdvisor index shows a 4.5-room/120 m² listing at CHF 2,800 but no address; no unique match to the no-address card.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 151,
+      "propertyId": "backup-b4bc1950e34472ccd7",
+      "address": "Ausserdorf 1, Fläsch",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact RealAdvisor detail verifies a furnished 1-room attic studio, CHF 1,254 displayed, availability by arrangement, Tamara Hagenbuch and Hagenbuch Immobilien. Cost fields are internally inconsistent; no gross total inferred.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 152,
+      "propertyId": "backup-71025608acb1273093",
+      "address": "Ausserdorf 1, Fläsch",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "No separate exact detail page found for this second 1-room card; its 149 m² value is not treated as dwelling area and no details transferred.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 153,
+      "propertyId": "backup-49a062dc4f35686782",
+      "address": "Ausserdorf 1, Fläsch",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact immomax listing verifies furnished 1.5-room attic apartment, CHF 1,243 gross (1,143 + 100), availability by arrangement; lift and parking, optional outdoor parking CHF 52.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 154,
+      "propertyId": "backup-3787c41fa250995299",
+      "address": "Ausserdorf 1, Fläsch",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Search found the Hagenbuch 1.5-room listing at the same address, but this card is linked to a different Properti contact candidate; no cross-agency contact transfer.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 155,
+      "propertyId": "backup-c17ef97ee7344e4247",
+      "address": "Unterdorf 12a, Fläsch",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "RealAdvisor index lists a 2.5-room/56.8 m² unit at CHF 1,550 under BHP/newhome; detail page not independently opened, so index-only evidence retained and no further fields promoted.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 156,
+      "propertyId": "backup-4f474c53d6c165524e",
+      "address": "Krüzgass 9, Fläsch",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "RealAdvisor index lists a 3.5-room/96 m² listing at CHF 1,790 with a stove and two bathrooms; click-through did not expose a detail page, so no contact transfer.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 157,
+      "propertyId": "backup-23a2f91209211cb4f4",
+      "address": "Unterdorf 12a, Fläsch",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Erstbezug project detail verifies 3.5 rooms, 73 m², CHF 1,880 gross (1,700 + 180), ground floor, new-build 2027 and 1 July 2027 start; existing 73.6 m² preserved due source discrepancy.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 158,
+      "propertyId": "backup-125b080ebb6b34cc48",
+      "address": "Fläsch (no street address)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "RealAdvisor index lists a 4.5-room/115 m² Fläsch unit at CHF 2,760 but does not publish a street address; no unique card match.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 159,
+      "propertyId": "backup-8d412fbe18d775441f",
+      "address": "Steigstrasse 46, Fläsch",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact immomax detail verifies 4.5 rooms/124 m², CHF 2,420 gross (2,200 + 220), attic, 1 March 2027 start, building year 2019 and RIVAG agency.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 160,
+      "propertyId": "backup-7a3d508889575ca7f1",
+      "address": "Fläsch (no street address)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "RealAdvisor index lists a 5.5-room/133 m² maisonette at CHF 2,990, but no street address is shown; no unique card match.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 161,
+      "propertyId": "backup-6b54edbd1ae0103171",
+      "address": "Unterdorf 12a, Fläsch",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact RealAdvisor/project pages verify 6.5 rooms/149 m², CHF 3,450 gross (3,200 + 250), new-build 2027 and BHP agency; project availability 1 July 2027 vs RealAdvisor by-arrangement retained.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 162,
+      "propertyId": "supplied-20261203-b1-010",
+      "address": "Via Nova 54A, Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Second exact portal page confirms furnished 1-room/20 m² studio, CHF 1,110 gross (1,010 + 100), first floor, immediate availability and Euro Estates/S. Halonbrenner.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 163,
+      "propertyId": "supplied-20261203-b2-047",
+      "address": "Via Nova 22, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Monthly-room listing found at exact address, but unit type/identity not established as the candidate 1.5-room apartment; existing WhatsApp lead retained without transfer.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 164,
+      "propertyId": "supplied-20261203-b2-049",
+      "address": "Via Nova 70, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address search finds CHOPP Snowboardshop, not a corroborating residential listing; business contacts remain address-level only.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 165,
+      "propertyId": "supplied-20261203-b2-048",
+      "address": "Via Prau Giosch 1, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address/attribute searches did not produce a corroborating 1.5-room/25 m² detail page or contact.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 166,
+      "propertyId": "supplied-20261203-b1-011",
+      "address": "Via Caglims 13A, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Homegate detail verifies 2.5 rooms/48 m², CHF 2,100/month, ground floor, built 1989/renovated 2022, by arrangement; D. Huber +41 79 419 98 13; garage optional.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 167,
+      "propertyId": "supplied-20261203-b2-050",
+      "address": "Via Caglims 7D, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Homegate indexed result matches 2.5 rooms/60 m², CHF 1,950, fourth floor, built 1978/renovated 2019; direct page now redirects to Flims search results, so current availability not confirmed.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 168,
+      "propertyId": "supplied-20261203-b2-052",
+      "address": "Via Sur Rieven 5b, Flims Waldhaus",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "ImmoScout24 listing ID redirects to current Flims Waldhaus results; no property-specific current details could be reconfirmed.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 169,
+      "propertyId": "supplied-20261203-b2-057",
+      "address": "Via Nova 15, Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Homegate detail confirms 3 rooms/50 m² and CHF 1,980 at Via Nova 15; page now redirects to search results and existing Post Immobilien/Carmen Monn contact remains.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 170,
+      "propertyId": "supplied-20261203-b2-056",
+      "address": "Via Nova 39, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Comparis detail verifies 3 rooms/100 m², first floor, CHF 2,100 gross (1,720 + 380), built 1963/renovated 2024 and immediate availability.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 171,
+      "propertyId": "supplied-20261203-b2-055",
+      "address": "Via Fischeisch 15, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Comparis detail verifies 3.5 rooms/70 m², third-floor attic, CHF 2,200 gross (2,000 + 200), built 1984/renovated 2026, by arrangement.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 172,
+      "propertyId": "supplied-20261203-b2-053",
+      "address": "Via Sorts Sura 2e, Flims Waldhaus",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address search did not corroborate the 4-room/120 m² candidate or a public contact.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 173,
+      "propertyId": "supplied-20261203-b2-051",
+      "address": "Via Fischeisch 8A, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-address search did not corroborate the supplied 4.5-room/74 m² candidate; no transfer.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 174,
+      "propertyId": "supplied-20261203-b2-054",
+      "address": "Via Prau da Monis 3, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact Comparis detail verifies 4.5 rooms/89 m², first floor, CHF 2,980/month, built 1985/renovated 2026 and immediate availability; listing names Claudia Zumstein.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 175,
+      "propertyId": "backup-1ca938dba63c742b70",
+      "address": "Via La Quadra 6, Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Switzerland Tourism page verifies Arcula as 3.5 rooms/105 m², two bedrooms, five-person capacity, features and booking contact.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 176,
+      "propertyId": "backup-3fe49a4dc0a8c5a391",
+      "address": "Via Prau da Monis 2, Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Switzerland Tourism page verifies ARENA Penthouse at Hotel Arena Guesthouse, four bedrooms, six-person capacity, two garage spaces and reservation contact.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 177,
+      "propertyId": "backup-7da2b6e3ce0ffb3262",
+      "address": "Flims (no street address)",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Search did not surface a property-specific detail page for Berghütte Foppa - Tegia Fritz; retained as an unresolved accommodation candidate.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 178,
+      "propertyId": "backup-c7cfff851509f78fb6",
+      "address": "Via Cangina 8B, Flims",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Exact-name/address searches found no property-specific Casa Admisa detail page; existing unverified public contact leads retained.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 179,
+      "propertyId": "backup-4a8607a93a26972cd8",
+      "address": "Via las Pleuncas 7, Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Switzerland Tourism page verifies Casa Ariana as a 4.5-room holiday flat, three bedrooms, six-person capacity and two bathrooms.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+    },
+    {
+      "position": 180,
+      "propertyId": "backup-11c7cfd7099b59573a",
+      "address": "Via Prau Curtgin 1, Flims Dorf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-04",
+      "outcome": "Official Switzerland Tourism page verifies Casa Daida as a 3.5-room/115 m² holiday home, two bedrooms, four-person capacity and facilities.",
+      "sourcesChecked": [
+        "German/English exact-name/address and room/area searches",
+        "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
+      ],
+      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
     }
   ],
-  "note": "Manual external research batches 1-10, 11-30, and 31-80 completed and documented in the corresponding batch reports. The canonical inventory order is the sole cursor basis.",
-  "lastUpdatedAt": "2026-12-04T21:20:00+01:00"
+  "note": "Manual external research batches 1-10, 11-30, 31-80, 81-130, and 131-180 completed and documented. Exact listing facts are promoted only where property-specific pages corroborate identity; category-index-only and ambiguous candidates remain explicitly unresolved.",
+  "lastUpdatedAt": "2026-12-04T22:15:00+01:00"
 }
