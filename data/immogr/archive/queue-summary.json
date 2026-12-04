@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:20:36.904Z",
+  "generatedAt": "2026-12-04T18:20:49.834Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -733,8 +733,8 @@
     "chur": {
       "queue": {
         "total": 292,
-        "pending": 6,
-        "captured": 235,
+        "pending": 5,
+        "captured": 236,
         "metadata_only": 8,
         "manual_review": 43,
         "error": 0,
@@ -886,8 +886,8 @@
           "total": 4
         },
         "wayback_discovery": {
-          "pending": 3,
-          "captured": 0,
+          "pending": 2,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
@@ -895,7 +895,7 @@
           "total": 6
         }
       },
-      "documents": 221,
+      "documents": 222,
       "manualDocuments": 0,
       "propertyCandidates": 53,
       "yearCoverage": {

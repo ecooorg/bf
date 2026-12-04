@@ -2831,6 +2831,18 @@
       "lastCheckedAt": "2026-12-04T17:43:29.644Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-7b82ae92d09c3c81",
+      "localityId": "chur",
+      "name": "Wayback snapshot candidate for Chur: /_docn/6456686/20260101_Abfallbrosch%C3%BCre_Stadt_Chur_2026.pdf",
+      "canonicalUrl": "https://web.archive.org/web/20260105224324id_/https://www.chur.ch/_docn/6456686/20260101_Abfallbrosch%C3%BCre_Stadt_Chur_2026.pdf",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T18:20:49.834Z",
+      "lastCheckedAt": "2026-12-04T18:20:49.834Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

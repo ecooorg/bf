@@ -19758,11 +19758,17 @@
       "title": "Wayback snapshot candidate for Chur: /_docn/6456686/20260101_Abfallbrosch%C3%BCre_Stadt_Chur_2026.pdf",
       "url": "https://web.archive.org/web/20260105224324id_/https://www.chur.ch/_docn/6456686/20260101_Abfallbrosch%C3%BCre_Stadt_Chur_2026.pdf",
       "period": "Wayback CDX capture 2026",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.chur.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-7b82ae92d09c3c81",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T18:20:49.834Z",
+      "finalUrl": "https://web.archive.org/web/20260105224324id_/https://www.chur.ch/_docn/6456686/20260101_Abfallbrosch%C3%BCre_Stadt_Chur_2026.pdf",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T18:20:49.834Z"
     },
     {
       "recordId": "src-2fcbe94eecfa2fd5",
@@ -19855,8 +19861,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-04T18:19:05.945Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-04T18:20:49.834Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
