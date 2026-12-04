@@ -160,7 +160,7 @@ export default function ImmoGR() {
   <nav data-testid="immogr-locality-toc" aria-label="Оглавление по населённым пунктам" style={{background:'#fff',border:'1px solid #d6dce3',borderRadius:9,padding:12,marginBottom:16}}>
    <h2 style={{fontSize:17,margin:'0 0 9px'}}>Оглавление</h2>
    <div style={{display:'grid',gridTemplateColumns:'repeat(4,minmax(0,1fr))',gap:'4px 12px'}}>
-    {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'){event.preventDefault();setSelected(id);}}} style={{display:'flex',justifyContent:'space-between',gap:6,color:'#0000ee',overflowWrap:'anywhere'}}>
+    {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'&&selected!==id){event.preventDefault();setSelected(id);}}} style={{display:'flex',justifyContent:'space-between',gap:6,color:'#0000ee',overflowWrap:'anywhere'}}>
      <span>{name}</span><b style={{fontWeight:600}}>{localityCounts.get(id)||0}</b>
     </a>)}
    </div>
@@ -168,7 +168,7 @@ export default function ImmoGR() {
   <section aria-label="Property cards" aria-live="polite">
    {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Loading previously saved cards…</p>}
    {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">{selected==='all'?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for this locality yet.'}</p>}
-   {sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:24}}>
+   {cards.length>0&&sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:24}}>
     <h2 style={{fontSize:20,borderBottom:'2px solid #d6dce3',paddingBottom:7,margin:'0 0 12px'}}>{section.name} <span style={{fontSize:14,fontWeight:400,color:'#65717d'}}>({section.cards.length})</span></h2>
     {section.cards.length>0?<div data-testid="immogr-candidate-cards" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,440px),1fr))',gap:14,alignItems:'stretch'}}>
      {section.cards.map(card=><PropertyCard key={card.id} card={card}/>)}
