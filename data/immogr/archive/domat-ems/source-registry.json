@@ -179,6 +179,18 @@
       "lastCheckedAt": "2026-12-04T14:02:46.908Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1b06620d4a658efd",
+      "localityId": "domat-ems",
+      "name": "Nederlands",
+      "canonicalUrl": "https://chalet.myswitzerland.com/vakantieappartement/domatems/?cloudinaryBaseUrl=https%3A%2F%2Fmedia.myswitzerland.com%2Fimage%2Ffetch%2F",
+      "canonicalDomain": "chalet.myswitzerland.com",
+      "sourceFamily": "rental_portals",
+      "firstSeenAt": "2026-12-04T14:02:51.504Z",
+      "lastCheckedAt": "2026-12-04T14:02:51.504Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
