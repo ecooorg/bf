@@ -328,9 +328,13 @@ export function renderPropertyCardsHtml(
     const flags = card.reviewFlags?.length ? '<p><strong>Флаги проверки:</strong> ' + htmlEscape(card.reviewFlags.join('; ')) + '</p>' : '';
     const aliases = card.aliases?.length ? '<p><strong>Другие названия объекта:</strong> ' + htmlEscape(card.aliases.join('; ')) + '</p>' : '';
     const contactProvenance = card.contacts?.length ? '<div class="extra-block"><strong>Роли и происхождение контактов:</strong><ul>' +
-      card.contacts.map(item => '<li>' + htmlEscape([item.type, item.value, item.role, item.directness].filter(Boolean).join(' — ')) +
-        (item.source?.url ? ' · ' + htmlLink(item.source.url, item.source.title || 'Источник') : '') + '</li>').join('') + '</ul></div>' : '';
-    const backupDetails = ['backupCharacteristics', 'backupOtherParties', 'backupRentalHistory', 'recoverySources', 'officialGwr', 'fieldEvidence', 'extraction']
+      card.contacts.map(item => {
+        const sources = [...(item.sources || []), ...(item.source ? [item.source] : [])];
+        return '<li>' + htmlEscape([item.type, item.value, item.role, item.directness].filter(Boolean).join(' — ')) +
+          (sources.length ? ' · ' + sources.map(source => source.url ? htmlLink(source.url, source.title || 'Источник') : '').filter(Boolean).join(', ') : '') + '</li>';
+      }).join('') + '</ul></div>' : '';
+    const backupDetails = ['backupCharacteristics', 'backupOtherParties', 'backupRentalHistory', 'buildingContext', 'contactPostalAddress',
+      'originalUnitType', 'priceTextRaw', 'registryStatus', 'reviewStatusRaw', 'updatedAt', 'recoverySources', 'officialGwr', 'fieldEvidence', 'extraction']
       .filter(key => (card as any)[key] != null)
       .map(key => '<p><strong>' + htmlEscape(key) + ':</strong> ' + htmlEscape(JSON.stringify((card as any)[key])) + '</p>').join('');
     const evidence = card.evidence?.length ? '<div class="extra-block"><strong>Фрагменты доказательств:</strong><ul>' +
