@@ -21541,11 +21541,17 @@
       "title": "Internet Archive record for Chur: Die Regesten der Landschaft Schanfigg im Canton Graubünden. Bd. 1, H. 3, [3]",
       "url": "https://archive.org/details/10361998bsb",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-cc629f1f2799e0de",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-04T22:31:27.977Z",
+      "finalUrl": "https://archive.org/details/10361998bsb",
+      "captureReason": null,
+      "capturedAt": "2026-12-04T22:31:27.977Z"
     },
     {
       "recordId": "src-5cce2ec4617b9731",
@@ -21586,8 +21592,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-04T22:26:25.311Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-04T22:31:27.977Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

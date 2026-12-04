@@ -3011,6 +3011,18 @@
       "lastCheckedAt": "2026-12-04T21:52:36.317Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-cc629f1f2799e0de",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Die Regesten der Landschaft Schanfigg im Canton Graubünden. Bd. 1, H. 3, [3]",
+      "canonicalUrl": "https://archive.org/details/10361998bsb",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T22:31:27.977Z",
+      "lastCheckedAt": "2026-12-04T22:31:27.977Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
