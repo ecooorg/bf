@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:43:07.282Z",
-  "totalManualReview": 148,
+  "generatedAt": "2026-12-04T14:43:14.787Z",
+  "totalManualReview": 149,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 46,
-  "manualActionRequiredCandidates": 56,
+  "manualActionRequiredCandidates": 57,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -680,6 +680,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "domat-ems",
+      "title": "Wayback snapshot candidate for Domat/Ems: /archiv/1762876",
+      "url": "https://web.archive.org/web/20240605023636id_/https://www.domat-ems.ch/archiv/1762876",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T14:43:14.787Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
