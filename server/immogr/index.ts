@@ -1,5 +1,5 @@
 import { invalidateLocalityArchiveCache, readLocalityArchiveStatus, searchAllLocalitiesArchive, searchLocalityArchive } from './locality-archive.ts';
-import { runArchivePropertyProcessingCycle, runArchiveSearchCycle, runArchiveScheduledCycle } from './archive-collector.ts';
+import { dispatchArchiveScheduledWorkflow, runArchivePropertyProcessingCycle, runArchiveSearchCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
 import { timingSafeEqual } from 'node:crypto';
@@ -462,5 +462,5 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   // Temporary owner-token pilot: four localities × four selected sources, sequentially.
   // It uses search-engine grounding only; it never fetches source listing pages.
   app.post('/api/immogr/pilot', (req, res) => { if (!requireOwner(req, res)) return; return res.status(410).json({ success: false, code: 'LEGACY_SEARCH_DISABLED', error: 'Provider-based pilot search is disabled.' }); });
-  return async () => { const result = await runArchiveScheduledCycle(); console.info('[ImmoGRArchive] scheduled discovery-capture-extraction cycle', result); }; // Required five-minute sequence: discover, capture to GitHub, then extract cards.
+  return async () => { const result = await dispatchArchiveScheduledWorkflow(); console.info('[ImmoGRArchive] KeepAlive dispatched ordered discovery-capture-extraction workflow', result); if (result.status !== 'dispatched') throw new Error(String(result.reason || result.status)); }; // KeepAlive is the five-minute scheduler; the GitHub runner owns the write-scoped archive cycle.
 }
