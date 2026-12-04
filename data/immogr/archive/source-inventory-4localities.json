@@ -18219,19 +18219,6 @@
       "capturedAt": "2026-12-04T14:34:16.894Z"
     },
     {
-      "recordId": "src-a4b4cc079c7f4e8d",
-      "sourceId": "src-a4b4cc079c7f4e8d",
-      "locality": "valbella",
-      "family": "rental_portals",
-      "title": "Leukerbad",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/leukerbad",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Valbella | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/valbella/"
-    },
-    {
       "recordId": "src-f9c8ff6fedd58140",
       "sourceId": "src-f9c8ff6fedd58140",
       "locality": "valbella",
@@ -18605,8 +18592,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-04T15:28:49.833Z",
+  "collectionCursorLocality": "valbella",
+  "lastCollectionAt": "2026-12-04T15:28:56.508Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
