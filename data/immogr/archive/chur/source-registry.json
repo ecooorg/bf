@@ -3023,6 +3023,18 @@
       "lastCheckedAt": "2026-12-04T22:31:27.977Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5cce2ec4617b9731",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Gründliche Darstellung der Landesherrlichen Rechtsamen der hohen und Souverainen Republik Graubünden, über die Provinzen Veltlin und Clefen: als eine Beleuchtung des \"Raggionamento giuridico politico sopra la Constituzione della Valltellina e del Contado di Chiavenna e sopra i loro rispettivi diritti fissati, e garantiti dal Capitolato di Milano, 3. Settembre 1639\"",
+      "canonicalUrl": "https://archive.org/details/10454520bsb",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T22:31:34.655Z",
+      "lastCheckedAt": "2026-12-04T22:31:34.655Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
