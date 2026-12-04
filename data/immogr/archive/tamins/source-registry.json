@@ -35,6 +35,18 @@
       "lastCheckedAt": "2026-12-04T17:24:18.519Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-02e1ef5202500dec",
+      "localityId": "tamins",
+      "name": "Wayback snapshot candidate for Tamins: /baupublikationen/1861507",
+      "canonicalUrl": "https://web.archive.org/web/20230605172322id_/https://www.tamins.ch/baupublikationen/1861507",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T17:24:23.783Z",
+      "lastCheckedAt": "2026-12-04T17:24:23.783Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
