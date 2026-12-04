@@ -2759,6 +2759,18 @@
       "lastCheckedAt": "2026-12-04T16:47:46.819Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-6ef97a9f73318755",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Rick Steves' Switzerland",
+      "canonicalUrl": "https://archive.org/details/rickstevesswitze0000stev",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T16:47:53.923Z",
+      "lastCheckedAt": "2026-12-04T16:47:53.923Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
