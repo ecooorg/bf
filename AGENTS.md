@@ -4,7 +4,7 @@ This section is the execution contract for every new assistant session and every
 
 ## Trigger and exact scope
 
-When the user says, for example, "find additional data for the next 20 properties", "enrich the next N cards", or gives an equivalent explicit count:
+When the user says, for example, "find additional data for the next N properties", "enrich the next N cards", or gives an equivalent explicit count:
 
 1. Treat the number as an instruction to complete exactly that many **next not-yet-researched canonical cards**, not as a suggestion or a request for a plan. Do not ask for confirmation, propose a pilot instead, or stop after reporting findings.
 2. Use `data/immogr/registry/properties.jsonl` as the sole inventory and write target. Preserve the existing canonical order. Use `data/immogr/enrichment/manual-research/progress.json` as the durable cursor and completed-card ledger. Select the next N card IDs after the cursor, skipping IDs already recorded as completed; never silently skip an unresolved card. If the ledger is missing or inconsistent, reconcile it against Git history and the canonical registry before researching; do not guess the cursor.
