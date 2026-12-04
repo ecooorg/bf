@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:57:09.352Z",
+  "generatedAt": "2026-12-04T13:57:18.932Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -12,9 +12,9 @@
   "localities": {
     "tschiertschen": {
       "queue": {
-        "total": 127,
-        "pending": 1,
-        "captured": 109,
+        "total": 130,
+        "pending": 3,
+        "captured": 110,
         "metadata_only": 8,
         "manual_review": 9,
         "error": 0,
@@ -166,13 +166,13 @@
           "total": 14
         },
         "rental_portals": {
-          "pending": 1,
-          "captured": 0,
+          "pending": 3,
+          "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 1
+          "total": 4
         }
       },
       "documents": 89,
@@ -732,8 +732,8 @@
     },
     "chur": {
       "queue": {
-        "total": 274,
-        "pending": 9,
+        "total": 273,
+        "pending": 8,
         "captured": 221,
         "metadata_only": 8,
         "manual_review": 36,
@@ -823,13 +823,13 @@
           "total": 7
         },
         "internet_archive_discovery": {
-          "pending": 3,
+          "pending": 2,
           "captured": 29,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 32
+          "total": 31
         },
         "openalex_discovery": {
           "pending": 0,
