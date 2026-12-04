@@ -11,7 +11,7 @@ ImmoGR cards now show a bounded type-and-characteristics summary and a direct li
 - **DOCS:** Updated the binding ImmoGR compact-card directive to match the approved primary fields.
 - **TESTS:** Add regression coverage for detail-route classification, address matching, ambiguity rejection and visible primary fields.
 - **VERSION:** version 133, patch 133.15; package-lock metadata synchronized.
-- **VERIFICATION:** NOT_RUN in this branch; GitHub Actions checks and production deployment remain pending.
+- **VERIFICATION:** OBSERVED — all 365 cards contain both visible fields; 113 object links match canonical evidence and avoid known feed/contact routes. NOT_RUN — npm tests, typecheck and production build; production deploy awaits Owner authorization.
 
 ## 2026-12-04 — P133.14 — compact and alphabetise all ImmoGR property cards
 
