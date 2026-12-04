@@ -15,3 +15,6 @@ Do not hand-edit generated `properties.jsonl`. Change source records or canonica
 ## Aggregate catalogue records
 
 A source document can describe many independent dwellings. A row with aggregate-scale aliases, parties and contacts is not a single dwelling and must not be served as a property card. Such records are retained in `excluded-properties.jsonl` with an explicit reason; source archive documents and recovery originals remain unchanged. A shared brochure/PDF URL is provenance and never a property identity.
+
+
+All records in `properties.jsonl` share one top-level field set per registry build. When a source record omits an optional field, array-valued fields are represented as `[]`; scalar and object fields are represented as `null`. The manifest records the exact field list and count. This keeps the canonical JSONL structurally uniform without inventing property facts.
