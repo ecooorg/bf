@@ -21967,7 +21967,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:09:10.647Z",
+      "lastProbedAt": "2026-12-04T20:46:26.579Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -21988,12 +21988,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:09:10.647Z"
+      "lastWaybackProbedAt": "2026-12-04T20:46:26.579Z"
     },
     {
       "locality": "rodels",
@@ -22007,7 +22007,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:09:10.647Z",
+      "lastProbedAt": "2026-12-04T20:46:26.579Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -22028,12 +22028,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:09:10.647Z"
+      "lastWaybackProbedAt": "2026-12-04T20:46:26.579Z"
     },
     {
       "locality": "rothenbrunnen",
@@ -22047,7 +22047,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:09:10.647Z",
+      "lastProbedAt": "2026-12-04T20:46:26.579Z",
       "leadsAdded": 27,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -22068,12 +22068,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:09:10.647Z"
+      "lastWaybackProbedAt": "2026-12-04T20:46:26.579Z"
     },
     {
       "locality": "says",
@@ -22087,7 +22087,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:09:10.647Z",
+      "lastProbedAt": "2026-12-04T20:46:26.579Z",
       "leadsAdded": 115,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -22108,12 +22108,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:09:10.647Z"
+      "lastWaybackProbedAt": "2026-12-04T20:46:26.579Z"
     },
     {
       "locality": "scharans",
@@ -22127,7 +22127,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-04T20:09:10.647Z",
+      "lastProbedAt": "2026-12-04T20:46:26.579Z",
       "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -22148,12 +22148,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-04T20:09:10.647Z"
+      "lastWaybackProbedAt": "2026-12-04T20:46:26.579Z"
     },
     {
       "locality": "sils-im-domleschg",
@@ -22348,8 +22348,8 @@
       "lastWaybackProbedAt": "2026-12-04T20:13:41.488Z"
     }
   ],
-  "discoveryCursorLocality": "parpan",
-  "lastDiscoveryAt": "2026-12-04T20:42:55.193Z",
+  "discoveryCursorLocality": "scharans",
+  "lastDiscoveryAt": "2026-12-04T20:46:26.579Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
