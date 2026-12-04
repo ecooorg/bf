@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-04T20:05:16.137Z",
+  "updatedAt": "2026-12-04T20:05:36.734Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -282,8 +282,8 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-04T17:29:32.767Z",
-    "documentsScanned": 19,
+    "lastProcessedAt": "2026-12-04T20:05:36.734Z",
+    "documentsScanned": 24,
     "extractedCandidates": 0,
     "newCards": 0,
     "updatedCards": 0,
@@ -405,6 +405,36 @@
         "textSha256": "67fa94adadec9946eff68f72cb60cdd15f3e518cc80caa4d094980113319d173",
         "candidateCount": 0,
         "processedAt": "2026-12-03T11:59:27.664Z"
+      },
+      "doc-f5a7aa6279de653a": {
+        "parserVersion": 25,
+        "textSha256": "e3b2cb25f8c6b35e9e16e5a981f6fd86fef8cfabba899af27e06144e10f823e4",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T20:05:36.734Z"
+      },
+      "doc-387c7e7c51ae280c": {
+        "parserVersion": 25,
+        "textSha256": "e3b2cb25f8c6b35e9e16e5a981f6fd86fef8cfabba899af27e06144e10f823e4",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T20:05:36.734Z"
+      },
+      "doc-2f991249d4171740": {
+        "parserVersion": 25,
+        "textSha256": "4d3d1bad862641a27a43b66730ad238c3a7848b0e34340421db182593f00052e",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T20:05:36.734Z"
+      },
+      "doc-1bba2d826375aaf5": {
+        "parserVersion": 25,
+        "textSha256": "dcb4a9baf286d30a3e206887ccba4cb783734e59cea62ee223c328e9bb6328ea",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T20:05:36.734Z"
+      },
+      "doc-e744e5ab2a301506": {
+        "parserVersion": 25,
+        "textSha256": "912b5b8af79a05bd832c2c12d393aeca567f7bfd82355b8de93a5c38949e9233",
+        "candidateCount": 0,
+        "processedAt": "2026-12-04T20:05:36.734Z"
       }
     }
   },
@@ -475,7 +505,7 @@
       "propertyCandidates": 0
     },
     "2019": {
-      "sourcePeriodClaims": 0,
+      "sourcePeriodClaims": 1,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
@@ -500,7 +530,7 @@
       "propertyCandidates": 0
     },
     "2024": {
-      "sourcePeriodClaims": 0,
+      "sourcePeriodClaims": 2,
       "publishedDocuments": 0,
       "propertyCandidates": 0
     },
