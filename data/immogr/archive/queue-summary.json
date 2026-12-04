@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:23:19.736Z",
+  "generatedAt": "2026-12-04T14:23:44.042Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5602,10 +5602,10 @@
     "mastrils": {
       "queue": {
         "total": 5,
-        "pending": 2,
+        "pending": 1,
         "captured": 1,
         "metadata_only": 1,
-        "manual_review": 1,
+        "manual_review": 2,
         "error": 0,
         "other": 0
       },
@@ -5629,10 +5629,10 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 2,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 2,
           "error": 0,
           "other": 0,
           "total": 3
