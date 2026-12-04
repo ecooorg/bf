@@ -71,6 +71,18 @@
       "lastCheckedAt": "2026-12-04T16:51:47.955Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-1ef31525671ace06",
+      "localityId": "igis",
+      "name": "Wayback snapshot candidate for Igis: /29-november-einladung-buergergemeindeversammlung-20-00-uhr-im-buergersaal-igis-unterdorfstrasse-8/",
+      "canonicalUrl": "https://web.archive.org/web/20231130104358id_/https://www.landquart.ch/29-november-einladung-buergergemeindeversammlung-20-00-uhr-im-buergersaal-igis-unterdorfstrasse-8/",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T22:02:44.681Z",
+      "lastCheckedAt": "2026-12-04T22:02:44.681Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

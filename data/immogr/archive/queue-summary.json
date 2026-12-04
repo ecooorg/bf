@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:02:34.410Z",
+  "generatedAt": "2026-12-04T22:02:44.681Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1945,8 +1945,8 @@
     "igis": {
       "queue": {
         "total": 11,
-        "pending": 3,
-        "captured": 6,
+        "pending": 2,
+        "captured": 7,
         "metadata_only": 1,
         "manual_review": 1,
         "error": 0,
@@ -1981,8 +1981,8 @@
           "total": 3
         },
         "wayback_discovery": {
-          "pending": 3,
-          "captured": 3,
+          "pending": 2,
+          "captured": 4,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
@@ -1990,7 +1990,7 @@
           "total": 6
         }
       },
-      "documents": 6,
+      "documents": 7,
       "manualDocuments": 0,
       "propertyCandidates": 3,
       "yearCoverage": {
@@ -2580,8 +2580,8 @@
     },
     "reichenau": {
       "queue": {
-        "total": 8,
-        "pending": 1,
+        "total": 7,
+        "pending": 0,
         "captured": 5,
         "metadata_only": 1,
         "manual_review": 1,
@@ -2621,15 +2621,6 @@
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 1,
-          "error": 0,
-          "other": 0,
-          "total": 1
-        },
-        "internet_archive_discovery": {
-          "pending": 1,
-          "captured": 0,
-          "metadata_only": 0,
-          "manual_review": 0,
           "error": 0,
           "other": 0,
           "total": 1
