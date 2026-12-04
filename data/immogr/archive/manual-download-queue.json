@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:17:08.317Z",
-  "totalManualReview": 176,
+  "generatedAt": "2026-12-04T17:17:14.600Z",
+  "totalManualReview": 177,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 48,
-  "manualActionRequiredCandidates": 84,
+  "manualActionRequiredCandidates": 85,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -472,6 +472,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "chur",
+      "title": "Wayback snapshot candidate for Chur: /_docn/1194374/Wahlbroschuere_Gemeinderat.pdf",
+      "url": "https://web.archive.org/web/20240418100030id_/https://www.chur.ch/_docn/1194374/Wahlbroschuere_Gemeinderat.pdf",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:17:14.600Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {
