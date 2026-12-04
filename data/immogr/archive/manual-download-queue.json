@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:51:47.250Z",
-  "totalManualReview": 207,
+  "generatedAt": "2026-12-04T20:51:53.277Z",
+  "totalManualReview": 208,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 114,
+  "manualActionRequiredCandidates": 115,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2185,6 +2185,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T17:15:10.557Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "thusis",
+      "title": "Wayback snapshot candidate for Thusis: /gewerbe-tourismus/gewerbe/",
+      "url": "https://web.archive.org/web/20140722153957id_/http://www.thusis.ch:80/gewerbe-tourismus/gewerbe/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T20:51:53.277Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
