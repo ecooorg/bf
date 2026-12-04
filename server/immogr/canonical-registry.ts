@@ -84,8 +84,15 @@ function sameUnit(a: CanonicalProperty, b: CanonicalProperty): boolean {
   if (ga && ga === gb && compatibleSize && (!an || !bn || an === bn)) return true;
   const aa = addressKey(a), ab = addressKey(b);
   if (!aa || aa !== ab) return false;
-  // A shared street address/EGID and matching floorplan are not enough to prove one dwelling.
-  // Merge by address only when both records carry the same explicit unit identifier.
+  // Owner rule: identical locality + normalized full address + exact rooms + exact dwelling area
+  // is one display property, regardless of title, price, portal URL or unit-label wording.
+  // Missing room/area values are never treated as a match.
+  const sameMeasuredDwelling = a.rooms != null && b.rooms != null &&
+    a.areaSqm != null && b.areaSqm != null &&
+    Number(a.rooms) === Number(b.rooms) &&
+    Number(a.areaSqm) === Number(b.areaSqm);
+  if (sameMeasuredDwelling) return true;
+  // Otherwise, require the same explicit unit identifier and compatible characteristics.
   return Boolean(an && bn && an === bn && compatibleSize);
 }
 function mergeUnique<T>(a: T[] = [], b: T[] = [], key: (v: T) => string): T[] {
@@ -591,7 +598,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     canonicalResidentialUnits: properties.length,
     excludedAggregateCatalogueRecords: aggregateById.size,
     excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
-    deduplication: 'true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings',
+    deduplication: 'true listing URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; if room/area values are missing, address merges require an explicit unit reference',
     contactPolicy: 'union of unique public contacts, preserving role, source and review status'
   };
   await writeFile(path.join(directory, 'manifest.json'), JSON.stringify(summary, null, 2) + '\n', 'utf8');
