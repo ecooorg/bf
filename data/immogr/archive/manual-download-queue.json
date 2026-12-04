@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:37:21.611Z",
-  "totalManualReview": 156,
+  "generatedAt": "2026-12-04T16:37:54.121Z",
+  "totalManualReview": 157,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 46,
-  "manualActionRequiredCandidates": 64,
+  "manualActionRequiredCandidates": 65,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1158,6 +1158,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T13:43:10.692Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "malans",
+      "title": "Wayback snapshot candidate for Malans: /de/bildungprojekt/ferienplan/",
+      "url": "https://web.archive.org/web/20160110215449id_/http://www.malans.ch:80/de/bildungprojekt/ferienplan/?print=print",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T16:37:54.121Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,

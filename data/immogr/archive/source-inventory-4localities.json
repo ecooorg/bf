@@ -18470,11 +18470,16 @@
       "title": "Wayback snapshot candidate for Malans: /de/bildungprojekt/ferienplan/",
       "url": "https://web.archive.org/web/20160110215449id_/http://www.malans.ch:80/de/bildungprojekt/ferienplan/?print=print",
       "period": "Wayback CDX capture 2016",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.malans.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T16:37:54.121Z",
+      "lastError": "SOURCE_HTTP_404",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-d71599c6bda4aa22",
@@ -18567,8 +18572,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-04T16:37:21.611Z",
+  "collectionCursorLocality": "malans",
+  "lastCollectionAt": "2026-12-04T16:37:54.121Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
