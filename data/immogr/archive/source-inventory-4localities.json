@@ -18092,19 +18092,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/maladers/"
     },
     {
-      "recordId": "src-6309eccf75e12ab0",
-      "sourceId": "src-6309eccf75e12ab0",
-      "locality": "maladers",
-      "family": "rental_portals",
-      "title": "Jungfrau Region",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/jungfrau-region",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Maladers | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/maladers/"
-    },
-    {
       "recordId": "src-dfddbef0e3f45945",
       "locality": "untervaz",
       "family": "wayback_discovery",
@@ -18600,7 +18587,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "maladers",
-  "lastCollectionAt": "2026-12-04T15:12:53.661Z",
+  "lastCollectionAt": "2026-12-04T15:13:01.735Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
