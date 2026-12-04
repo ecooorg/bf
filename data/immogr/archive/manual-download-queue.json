@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:02:44.681Z",
-  "totalManualReview": 238,
+  "generatedAt": "2026-12-04T22:03:00.564Z",
+  "totalManualReview": 239,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 145,
+  "manualActionRequiredCandidates": 146,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1356,6 +1356,19 @@
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "igis",
+      "title": "Wayback snapshot candidate for Igis: /ankuendigung-verkehrseinschraenkung-strassensperrung-rebhaldenweg-igis/",
+      "url": "https://web.archive.org/web/20220401052851id_/https://www.landquart.ch/ankuendigung-verkehrseinschraenkung-strassensperrung-rebhaldenweg-igis/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:03:00.564Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
     {

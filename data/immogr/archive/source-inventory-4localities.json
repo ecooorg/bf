@@ -21328,11 +21328,16 @@
       "title": "Wayback snapshot candidate for Igis: /ankuendigung-verkehrseinschraenkung-strassensperrung-rebhaldenweg-igis/",
       "url": "https://web.archive.org/web/20220401052851id_/https://www.landquart.ch/ankuendigung-verkehrseinschraenkung-strassensperrung-rebhaldenweg-igis/",
       "period": "Wayback CDX capture 2022",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.landquart.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T22:03:00.564Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-c79fe9e0c19df5f7",
@@ -21374,7 +21379,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "igis",
-  "lastCollectionAt": "2026-12-04T22:02:44.681Z",
+  "lastCollectionAt": "2026-12-04T22:03:00.564Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
