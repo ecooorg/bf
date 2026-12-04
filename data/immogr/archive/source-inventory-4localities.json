@@ -18434,11 +18434,16 @@
       "title": "Wayback snapshot candidate for Maienfeld: /de/portrait/geschichtefs/",
       "url": "https://web.archive.org/web/20160608142553id_/http://www.maienfeld.ch:80/de/portrait/geschichtefs/?print=print",
       "period": "Wayback CDX capture 2016",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.maienfeld.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T16:35:27.828Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-97ff360e03c031d4",
@@ -18597,7 +18602,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-04T16:35:18.804Z",
+  "lastCollectionAt": "2026-12-04T16:35:27.828Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
