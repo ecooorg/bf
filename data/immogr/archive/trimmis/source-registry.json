@@ -59,6 +59,18 @@
       "lastCheckedAt": "2026-12-04T21:06:38.003Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-4883e969d119bef5",
+      "localityId": "trimmis",
+      "name": "Wayback snapshot candidate for Trimmis: /de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/",
+      "canonicalUrl": "https://web.archive.org/web/20190920184039id_/http://www.trimmis.ch/de/gesellschaftundfreizeitundwirtschaft/tourismus/hotels/?print=print",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-04T21:29:20.499Z",
+      "lastCheckedAt": "2026-12-04T21:29:20.499Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
