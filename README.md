@@ -25,6 +25,6 @@ Historical crawler reports, old prompts, benchmark files, portal registries, and
 
 ## Repository conventions
 
-- Maintained repository files outside the top-level `data/` directory use English only. Non-English and multilingual source content belongs under `data/`.
+- New and modified repository files outside the top-level `data/` directory use English only. Non-English and multilingual source content belongs under `data/`.
 - Nested directories are allowed at any depth within approved top-level project directories. Unsafe paths and unapproved top-level directories remain prohibited.
 - These conventions are enforced by patch preflight and regression tests in `tests/providers-models.test.mjs`.
