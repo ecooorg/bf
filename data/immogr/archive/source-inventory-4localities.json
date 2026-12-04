@@ -21215,10 +21215,15 @@
       "title": "Geschichte",
       "url": "https://web.archive.org/Direktlinks/Kulturarchiv/Kulturarchiv/Geschichte",
       "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Cazis: /Direktlinks/Kulturarchiv/Kulturarchiv/Shop/",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://web.archive.org/web/20200810085322id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Shop/"
+      "discoveredFrom": "https://web.archive.org/web/20200810085322id_/https://www.cazis.ch/Direktlinks/Kulturarchiv/Kulturarchiv/Shop/",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:36:57.646Z",
+      "lastError": "SOURCE_HTTP_404",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     },
     {
       "recordId": "src-ab4a2cd86fe9b44e",
@@ -21286,7 +21291,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "cazis",
-  "lastCollectionAt": "2026-12-04T21:36:53.549Z",
+  "lastCollectionAt": "2026-12-04T21:36:57.646Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

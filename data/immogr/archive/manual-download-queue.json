@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:36:53.549Z",
-  "totalManualReview": 237,
+  "generatedAt": "2026-12-04T21:36:57.646Z",
+  "totalManualReview": 238,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 144,
+  "manualActionRequiredCandidates": 145,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -53,6 +53,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T21:34:34.687Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "cazis",
+      "title": "Geschichte",
+      "url": "https://web.archive.org/Direktlinks/Kulturarchiv/Kulturarchiv/Geschichte",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T21:36:57.646Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,

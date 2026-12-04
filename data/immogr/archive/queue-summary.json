@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T21:36:53.549Z",
+  "generatedAt": "2026-12-04T21:36:57.646Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4039,10 +4039,10 @@
     "cazis": {
       "queue": {
         "total": 34,
-        "pending": 4,
+        "pending": 3,
         "captured": 10,
         "metadata_only": 1,
-        "manual_review": 19,
+        "manual_review": 20,
         "error": 0,
         "other": 0
       },
@@ -4066,10 +4066,10 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 4,
+          "pending": 3,
           "captured": 7,
           "metadata_only": 0,
-          "manual_review": 13,
+          "manual_review": 14,
           "error": 0,
           "other": 0,
           "total": 24
