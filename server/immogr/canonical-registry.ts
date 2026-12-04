@@ -434,7 +434,8 @@ export function renderCanonicalPropertyCardsHtml(properties: CanonicalProperty[]
     ...property, id: property.propertyId, title: property.displayName,
     locality: localityNames.get(property.localityId) || property.localityId,
     priceText: property.priceText || null, status: property.status || property.reviewStatus || null,
-    excerpt: property.description || null
+    excerpt: property.description || null,
+    contacts: (property.contacts || []).filter(contact => contact.type && contact.value).map(contact => ({ ...contact, type: String(contact.type), value: String(contact.value) }))
   }));
   return renderPropertyCardsHtml(displayCards, IMMOGR_LOCALITIES);
 }

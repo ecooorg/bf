@@ -18,7 +18,7 @@ on:
       - 'scripts/scripts-integrity.mjs'
       - 'docs/IMMOGR_DATA_MODEL.md'
       - 'docs/IMMOGR_QUALITY_STANDARD.md'
-      - 'data/PROPERTY_CARDS_ARCHIVE_401.md'
+      - 'data/immogr-properties-compact.html'
       - 'data/immogr/recovery/**'
       - 'package.json'
       - 'package-lock.json'
