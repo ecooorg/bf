@@ -2807,6 +2807,18 @@
       "lastCheckedAt": "2026-12-04T17:39:19.876Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c4a0cd178506f2ec",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Visionaries Art of the Fantastic QCC Art Gallery, City University of New York",
+      "canonicalUrl": "https://archive.org/details/biens-journey-wah-salon-2_202510",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T17:39:26.330Z",
+      "lastCheckedAt": "2026-12-04T17:39:26.330Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
