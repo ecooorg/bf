@@ -2951,6 +2951,18 @@
       "lastCheckedAt": "2026-12-04T20:16:19.199Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ecc7b602d5745148",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Chemische Untersuchung der Heilquellen zu Schuls und Tarasp im Kanton Graubünden",
+      "canonicalUrl": "https://archive.org/details/11425316bsb",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-04T20:56:36.251Z",
+      "lastCheckedAt": "2026-12-04T20:56:36.251Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
