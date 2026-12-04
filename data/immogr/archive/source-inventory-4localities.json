@@ -18219,19 +18219,6 @@
       "capturedAt": "2026-12-04T14:34:16.894Z"
     },
     {
-      "recordId": "src-7ca458d6232e8c2f",
-      "sourceId": "src-7ca458d6232e8c2f",
-      "locality": "valbella",
-      "family": "rental_portals",
-      "title": "Flumserberg",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/flumserberg",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Valbella | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/valbella/"
-    },
-    {
       "recordId": "src-0b25db8257038b0d",
       "sourceId": "src-0b25db8257038b0d",
       "locality": "valbella",
@@ -18554,7 +18541,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "valbella",
-  "lastCollectionAt": "2026-12-04T15:29:10.475Z",
+  "lastCollectionAt": "2026-12-04T15:29:16.206Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
