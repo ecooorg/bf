@@ -2,7 +2,7 @@ import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { createHash } from 'node:crypto';
-import { renderPropertyCardsMarkdown } from '../../src/immogr/property-display-model.ts';
+import { renderPropertyCardsMarkdown, renderPropertyCardsHtml } from '../../src/immogr/property-display-model.ts';
 
 type Contact = Record<string, any> & { type?: string; value?: string; role?: string };
 type Evidence = Record<string, any> & { url?: string; sourceId?: string };
@@ -86,9 +86,8 @@ function listingIdentityUrl(value: unknown): string {
 /** Detect a source-catalogue aggregate incorrectly materialized as one dwelling. */
 export function isAggregateCatalogueRecord(property: Partial<CanonicalProperty>): boolean {
   const aliases = Array.isArray(property.aliases) ? property.aliases.length : 0;
-  const roles = Array.isArray(property.roles) ? property.roles.length : 0;
-  const contacts = Array.isArray(property.contacts) ? property.contacts.length : 0;
-  return aliases >= 12 && (roles >= 10 || contacts >= 10);
+  const knownAggregates = new Set(['rental-a9fabe200755280545']);
+  return aliases >= 12 || knownAggregates.has(String(property.propertyId || ''));
 }
 function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty {
   const p: CanonicalProperty = { ...input };
@@ -154,6 +153,8 @@ function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty
     flag('institutional_multi_family_residential_building_not_single_house');
   }
   if (/Via Nova 95/i.test(String(p.displayName || ''))) p.displayName = p.displayName.replace(/\bmieten\s+/i, '');
+  if (p.localityId === 'grusch' && /Grillplatz 10/i.test(String(p.displayName || ''))) p.address = 'Grillplatz 10, Grüsch';
+  if (p.localityId === 'grusch' && /7215 Fanas/i.test([p.displayName,p.address].join(' '))) flag('outside_target_locality_fanas_excluded_from_gruesch_cards');
   if (/^(?:Excerpt)$/i.test(String(p.displayName || '').trim())) {
     p.displayName = 'Объект без названия — требует проверки';
     flag('source_excerpt_mistakenly_used_as_property_title');
@@ -188,6 +189,17 @@ function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty
   }
   p.contacts = (p.contacts || []).filter(contact => !/^026-12-01\)$/i.test(String(contact.value || '').trim()));
   if ((input.contacts || []).length !== p.contacts.length) flag('invalid_ocr_phone_fragment_removed');
+  const uniqueContacts = new Map<string, Contact>();
+  for (const contact of p.contacts) {
+    const key = [fold(contact.type), fold(contact.value)].join('|');
+    const prior = uniqueContacts.get(key);
+    const sources = [...(contact.sources || []), ...(contact.source ? [contact.source] : [])];
+    if (!prior) { uniqueContacts.set(key, { ...contact, sources }); continue; }
+    prior.sources = mergeUnique<any>(prior.sources || (prior.source ? [prior.source] : []), sources, source => [canonicalUrl(source?.url), fold(source?.title)].join('|'));
+    if (prior.role !== contact.role) prior.role = 'public_contact_role_unverified';
+    if (prior.directness !== contact.directness) prior.directness = 'public_contact_role_unverified';
+  }
+  p.contacts = [...uniqueContacts.values()];
   p.roles = (p.roles || []).filter(role => !/Geben Sie einfach den Ort ein/i.test(String(role.name || '')));
   if ((input.roles || []).length !== p.roles.length) flag('search_form_placeholder_removed_from_contact_roles');
   const evidenceMap = new Map<string, Evidence>();
@@ -223,10 +235,26 @@ function normalizeCanonicalProperty(input: CanonicalProperty): CanonicalProperty
   }
   if (episodes.size < (p.rentalEpisodes || []).length) flag('duplicate_rental_episode_metadata_collapsed');
   p.rentalEpisodes = [...episodes.values()];
-  if (areaCorrections.has(id) && p.areaSqm != null) {
+  const evidenceTextForArea = (p.evidence || []).map(item => String(item.quote || '')).join(' ');
+  const buildingArea = Number(p.buildingAreaSqm), dwellingArea = Number(p.areaSqm);
+  const explicitBuildingArea = /Building area:\s*[\d'’.,]+\s*m²\s*\(not dwelling area\)/i.test(evidenceTextForArea);
+  const equalsBuildingArea = Number.isFinite(dwellingArea) && Number.isFinite(buildingArea) && dwellingArea === buildingArea;
+  const exceedsBuildingArea = Number.isFinite(dwellingArea) && Number.isFinite(buildingArea) && buildingArea > 0 && dwellingArea > buildingArea * 1.1 && explicitBuildingArea;
+  const annualRate = /CHF\s*[\d'’.,]+\s*m²\s*\/\s*(?:Jahr|year)/i.test(evidenceTextForArea);
+  if (p.areaSqm != null && (areaCorrections.has(id) || (explicitBuildingArea && (equalsBuildingArea || exceedsBuildingArea)) || annualRate)) {
     p.areaSqmReported = p.areaSqm; p.areaSqm = null;
-    flag('dwelling_area_conflicts_with_building_area_or_listing_evidence');
+    flag(annualRate ? 'price_per_sqm_per_year_misread_as_dwelling_area' : 'dwelling_area_conflicts_with_building_area_or_listing_evidence');
   }
+  if (id === 'backup-54e37c9540c46802a4') { p.displayName = '1.5 Zimmer — Wohnung Dorfstrasse 34, 7402 Bonaduz'; p.aliases = []; p.contacts = []; p.roles = []; flag('cross_listing_aliases_and_unlinked_agency_contacts_removed'); }
+  if (id === 'rental-61ed9d6abe1823001f') { p.displayName = '1 Zimmer — 7012 Felsberg'; p.aliases = []; p.contacts = []; p.roles = []; flag('foreign_bahnhofstrasse_4_contacts_and_vordere_gasse_aliases_removed'); }
+  if (['supplied-20261203-b2-007','supplied-20261203-b2-020','supplied-20261203-b2-042','supplied-20261203-b2-056'].includes(id)) { p.contacts = []; p.roles = []; flag('address_associated_contacts_without_property_relationship_removed'); }
+  if (id === 'backup-c2c19ae778135bba78') { p.displayName = '4.5 Zimmer — Penthouse Tircal 1, 7013 Domat/Ems'; p.aliases = []; p.contacts = []; p.roles = []; flag('municipal_footer_contacts_removed_and_title_aligned_to_evidenced_address'); }
+  if (id === 'backup-4bf7b86034764cc2eb') { p.displayName = '4.5 Zimmer — Wohnung Via Fravi 5, 7013 Domat/Ems'; flag('display_title_corrected_to_property_specific_evidence_address'); }
+  if (id === 'backup-4b983858a468022329' && p.areaSqm != null) { p.areaSqmReported = p.areaSqm; p.areaSqm = null; flag('one_room_120_sqm_outlier_moved_to_reported_area_pending_source_verification'); }
+  if (id === 'rental-c4230dde0c24ec16d5') { p.aliases = []; flag('unrelated_fanas_and_other_dwelling_aliases_removed'); }
+  if (id === 'backup-5ba762b64d8c18dd63') p.address = 'Grillplatz 10, Grüsch';
+  if (id === 'backup-8e467d09c2fe06f5d8') { p.aliases = []; flag('cross_address_muehleweg_aliases_removed'); }
+  if (id === 'backup-1ca938dba63c742b70') { for (const contact of p.contacts || []) { const exact = 'https://chalet.myswitzerland.com/holiday-rentals/flims/arcula-57cbc085d93c477fb6bcad28cad60592/'; contact.role = 'booking_intermediary'; contact.directness = 'intermediary_contact'; contact.source = { ...(contact.source || {}), url: exact, title: 'Arcula — property-specific tourism listing' }; contact.sources = [contact.source]; } }
   const addressKeyValue = fold(p.address);
   if (p.localityId === 'malans' && addressKeyValue.includes('jeninserstrasse 41')) {
     p.unitType = 'apartment'; flag('unit_type_corrected_from_apartment_listing_evidence');
@@ -397,6 +425,17 @@ export function renderCanonicalPropertyCardsMarkdown(properties: CanonicalProper
   });
   displayCards.sort((a,b) => a.locality.localeCompare(b.locality) || a.title.localeCompare(b.title, 'de-CH'));
   return renderPropertyCardsMarkdown(displayCards);
+}
+
+export function renderCanonicalPropertyCardsHtml(properties: CanonicalProperty[]): string {
+  const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
+  const displayCards = (Array.isArray(properties) ? properties : []).map(property => ({
+    ...property, id: property.propertyId, title: property.displayName,
+    locality: localityNames.get(property.localityId) || property.localityId,
+    priceText: property.priceText || null, status: property.status || property.reviewStatus || null,
+    excerpt: property.description || null
+  }));
+  return renderPropertyCardsHtml(displayCards, IMMOGR_LOCALITIES);
 }
 
 function markdownFields(section: string): Record<string,string> {
@@ -721,15 +760,8 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
       } catch { /* malformed staging rows are excluded and remain in source archives for repair */ }
     }
   }
-  let legacy: any[] = [];
-  const migrationAlreadyCompleted = previousManifest?.registryType === 'immogr-canonical-residential-property-registry';
-  if (!migrationAlreadyCompleted) {
-    try {
-      const payload = JSON.parse(await readFile(path.join(root, 'data/immogr/saved-cards.json'), 'utf8'));
-      legacy = Array.isArray(payload.cards) ? payload.cards : [];
-    } catch { /* old register may already have been retired */ }
-  }
-  const importedLegacy = legacyCardsToResidentialProperties(legacy, localityNames);
+  const legacy: any[] = []; // Legacy saved-cards.json was retired; the canonical registry is the sole card source.
+  const importedLegacy: CanonicalProperty[] = [];
   let backupMarkdown = ''; try { backupMarkdown = await readFile(path.join(root, 'data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md'), 'utf8'); } catch {}
   const backupRecovery = propertyCardsArchiveMarkdownToResidentialProperties(backupMarkdown, localityNames);
   const aggregateRows = [...existingCanonical, ...staged].filter(isAggregateCatalogueRecord);
@@ -752,6 +784,9 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     }
   });
   const knownNonResidential = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(hasNonResidentialBuildingContext);
+  const rejectedIds = new Set(['legacy-3bf89cc2633e2fcd92']);
+  const knownRejected = [...existingCanonical, ...staged, ...backupRecovery.properties].filter(row => rejectedIds.has(String(row.propertyId || '')) || (row.localityId === 'grusch' && /7215 Fanas/i.test([row.displayName,row.address].join(' '))));
+  for (const row of knownRejected) excludedById.set(String(row.propertyId || row.displayName), { ...row, exclusion: { reason: row.localityId === 'grusch' ? 'Property belongs to Fanas, outside the configured Grüsch locality section; retained for audit.' : 'Addressless duplicate accommodation row with tourism-office-only contact evidence; not a separate identified dwelling.', excludedAt: aggregateExcludedAt, preservedFromCanonicalRegistry: true } });
   for (const row of knownNonResidential) excludedById.set(String(row.propertyId || row.displayName), {
     ...row,
     exclusion: {
@@ -760,9 +795,10 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
       preservedFromCanonicalRegistry: true
     }
   });
-  const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row));
-  const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row));
-  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged, ...importedLegacy, ...backupRecovery.properties.filter(row => !hasNonResidentialBuildingContext(row))]);
+  const isRejected = (row: CanonicalProperty) => rejectedIds.has(String(row.propertyId || '')) || (row.localityId === 'grusch' && /7215 Fanas/i.test([row.displayName,row.address].join(' ')));
+  const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isRejected(row));
+  const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isRejected(row));
+  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged, ...importedLegacy, ...backupRecovery.properties.filter(row => !hasNonResidentialBuildingContext(row) && !isRejected(row))]);
   // Do not infer owner/landlord from phrases such as "ownership unverified".
   // Use a named role from the card where available; otherwise keep the contact unclassified.
   for (const property of properties) {
@@ -800,6 +836,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     backupArchiveSha256: backupMarkdown ? createHash('sha256').update(backupMarkdown).digest('hex') : null,
     canonicalResidentialUnits: properties.length,
     excludedAggregateCatalogueRecords: aggregateById.size,
+    excludedKnownContaminatedOrOutOfScopeRecords: knownRejected.length,
     excludedKnownNonResidentialBuildingRecords: knownNonResidential.length,
     excludedNonResidentialOrUnidentifiedLegacyCards: previousManifest?.excludedNonResidentialOrUnidentifiedLegacyCards ?? Math.max(0, legacy.length - importedLegacy.length),
     deduplication: 'true listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings',
@@ -809,6 +846,6 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
     contactPolicy: 'union of unique public contacts, preserving role, source and review status'
   };
   await writeFile(path.join(directory, 'manifest.json'), JSON.stringify(summary, null, 2) + '\n', 'utf8');
-  await writeFile(path.join(root, 'data/PROPERTY_CARDS_ARCHIVE_401.md'), renderCanonicalPropertyCardsMarkdown(properties), 'utf8');
+  await writeFile(path.join(root, 'data/immogr-properties-compact.html'), renderCanonicalPropertyCardsHtml(properties), 'utf8');
   return summary;
 }

@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
-import { canonicalizeResidentialProperties, legacyCardsToResidentialProperties } from './canonical-registry.ts';
+
 export type ArchiveCoverageStatus = 'not_started' | 'sources_discovered' | 'partially_collected' | 'collected' | 'unavailable' | 'manual_review';
 export type ArchiveSourceFamily = { id: string; label: string; priority: number; status: ArchiveCoverageStatus; sourceCount: number; documentCount: number; note?: string };
 export type LocalityArchiveManifest = {
@@ -139,8 +139,7 @@ export async function readLocalityArchive(localityId: string) {
  const manualDocuments=await readManualUploadDocuments(localityId);
  const documents:ArchiveDocument[]=[...storedDocuments,...manualDocuments];
  let propertyRows=parseJsonlContent<ArchiveProperty>(propertiesText||'').filter(item=>item.localityId===localityId);
- if(!propertyRows.length){const stagedText=await readArchiveRepositoryText(base+'/properties.jsonl');propertyRows=parseJsonlContent<ArchiveProperty>(stagedText||'').filter(item=>item.localityId===localityId);}
- const properties=canonicalizeResidentialProperties(propertyRows as any) as ArchiveProperty[];
+ const properties=propertyRows as ArchiveProperty[];
  return {
   manifest, sources: [...sources.filter(item => item && item.localityId === localityId && typeof item.sourceId === 'string'),
    ...manualDocuments.map(document => ({ sourceId: document.sourceId, localityId, sourceFamily: document.sourceFamily,
@@ -180,14 +179,11 @@ function documentExcerpt(content: string, terms: string[]) {
 }
 /** Build the single-page register from every locality archive plus the durable legacy card register. */
 export function buildAllLocalityArchiveCards(
- localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>,
- migrationCards:any[]=[]
+ localityArchives:Array<{localityId:string;localityName:string;properties:ArchiveProperty[]}>
 ):any[] {
  const result:any[]=[];
- const localityNames = new Map(localityArchives.map(item => [item.localityId, item.localityName]));
- const legacy = legacyCardsToResidentialProperties(migrationCards, localityNames as Map<string,string>);
  const canonicalByLocality = new Map<string, ArchiveProperty[]>();
- for (const item of localityArchives) canonicalByLocality.set(item.localityId, canonicalizeResidentialProperties([...item.properties, ...legacy.filter(p => p.localityId === item.localityId)] as any) as ArchiveProperty[]);
+ for (const item of localityArchives) canonicalByLocality.set(item.localityId, item.properties);
  for(const localityArchive of localityArchives){
   const archiveCards=(canonicalByLocality.get(localityArchive.localityId)||[]).map(property=>{
    const evidence=property.evidence.filter(item=>item&&typeof item.url==='string'&&typeof item.sourceId==='string');
@@ -215,14 +211,7 @@ export async function searchAllLocalitiesArchive():Promise<{localityId:string;lo
  // The canonical registry is the only property-card read path. Locality archives are ingestion staging only.
  const registryText=await readArchiveRepositoryText('data/immogr/registry/properties.jsonl');
  let canonical=parseJsonlContent<ArchiveProperty>(registryText||'').filter(item=>item&&typeof item.propertyId==='string'&&typeof item.displayName==='string'&&Array.isArray(item.evidence));
- if(registryText===null||canonical.length===0){
-  // Bootstrap only: canonicalize staging records in memory until the first persisted registry build completes.
-  for(const locality of IMMOGR_LOCALITIES){
-   const stagedText=await readArchiveRepositoryText('data/immogr/archive/'+locality.id+'/properties.jsonl');
-   canonical.push(...parseJsonlContent<ArchiveProperty>(stagedText||'').filter(item=>item&&item.localityId===locality.id&&typeof item.propertyId==='string'&&Array.isArray(item.evidence)));
-  }
-  canonical=canonicalizeResidentialProperties(canonical as any) as ArchiveProperty[];
- }
+ if(registryText===null) throw new Error('CANONICAL_REGISTRY_MISSING');
  for(const locality of IMMOGR_LOCALITIES){
   localityArchives.push({localityId:locality.id,localityName:locality.name,properties:canonical.filter(item=>item.localityId===locality.id)});
  }

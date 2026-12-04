@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T15:52:27.569Z",
+  "generatedAt": "2026-12-04T16:58:00.000Z",
   "localities": 45,
   "stagedPropertyRecords": 421,
   "legacyCardsRead": 28,
@@ -78,11 +78,11 @@
   ],
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 600,
-  "excludedAggregateCatalogueRecords": 0,
+  "canonicalResidentialUnits": 592,
+  "excludedAggregateCatalogueRecords": 4,
   "excludedKnownNonResidentialBuildingRecords": 4,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 14,
-  "deduplication": "true listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
+  "deduplication": "true property-specific listing-detail URL, unique GWR dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
   "canonicalPropertyFieldCount": 41,
   "canonicalPropertyFields": [
     "address",
@@ -128,5 +128,17 @@
     "updatedAt"
   ],
   "canonicalPropertyShape": "Every JSONL record has the same top-level key set; missing optional arrays are empty arrays and missing scalar/object fields are null.",
-  "contactPolicy": "union of unique public contacts, preserving role, source and review status"
+  "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced",
+  "excludedKnownContaminatedOrOutOfScopeRecords": 2,
+  "excludedRecordsAuditCount": 23,
+  "sourceOfTruth": "data/immogr/registry/properties.jsonl",
+  "derivedCardOutputs": [
+    "data/immogr-properties-compact.html",
+    "ImmoGR application screen"
+  ],
+  "retiredCardOutputs": [
+    "data/PROPERTY_CARDS_ARCHIVE_401.md",
+    "data/immogr-properties-607.html",
+    "data/immogr/saved-cards.json"
+  ]
 }

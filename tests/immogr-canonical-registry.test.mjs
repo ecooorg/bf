@@ -26,7 +26,7 @@ test('merges same residential unit and retains all distinct evidence and contact
  assert.equal(rows[0].aliases.includes('Loft TOP A301 mieten Stationsstrasse 12'),true);
 });
 
-test('shared brochure URLs are provenance, not proof of one dwelling identity',()=>{
+test('aggregate catalogue rows with twelve or more unrelated aliases are excluded even without contact rows',()=>{\n const aggregate=property('aggregate-alias-only',{aliases:Array.from({length:12},(_,i)=>'Unrelated property '+i)});\n assert.equal(isAggregateCatalogueRecord(aggregate),true);\n assert.equal(canonicalizeResidentialProperties([aggregate]).length,0);\n});\n\ntest('shared brochure URLs are provenance, not proof of one dwelling identity',()=>{
  const brochure='https://expydoc.com/doc/5573966/unterkunftsbroschüre';
  const rows=canonicalizeResidentialProperties([
   property('brochure-a',{address:null,displayName:'Aegerta',rooms:3,areaSqm:75,evidence:[{sourceId:'brochure',url:brochure,identityEligible:true,quote:'Aegerta'}]}),
@@ -434,4 +434,16 @@ test('display model hides boilerplate descriptions and exposes reported area and
  assert.equal(model.description,null);
  assert.equal(model.propertyType,'Mehrfamilienhaus');
  assert.ok(model.characteristics.some(value=>value.includes('234 m²')&&value.includes('not confirmed as dwelling area')));
+});
+
+
+test('GWR building area and annual price-per-square-metre are never exposed as dwelling area',()=>{
+ const rows=canonicalizeResidentialProperties([
+  property('area-building',{areaSqm:281,buildingAreaSqm:281,evidence:[{sourceId:'gwr',url:'https://example.test/property',quote:'Building area: 281 m² (not dwelling area)'}]}),
+  property('area-rate',{areaSqm:285,evidence:[{sourceId:'rate',url:'https://example.test/rate',quote:'CHF 285 m² / Jahr'}]})
+ ]);
+ assert.equal(rows.find(row=>row.propertyId==='area-building').areaSqm,null);
+ assert.equal(rows.find(row=>row.propertyId==='area-building').areaSqmReported,281);
+ assert.equal(rows.find(row=>row.propertyId==='area-rate').areaSqm,null);
+ assert.equal(rows.find(row=>row.propertyId==='area-rate').areaSqmReported,285);
 });
