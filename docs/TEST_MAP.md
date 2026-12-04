@@ -47,6 +47,6 @@ These are imported by category suites; they are not run directly.
 
 ## Repository path and language policy
 
-- Repository text outside the top-level `data/` directory must be written in English. Non-English letters and multilingual source material are permitted only under `data/`.
+- New or modified repository text outside the top-level `data/` directory must be written in English. Non-English letters and multilingual source material are permitted only under `data/`.
 - Nested directories are permitted at any depth beneath approved top-level project directories; the patch preflight still rejects unsafe paths and unapproved top-level directories.
 - Regression coverage lives in `tests/providers-models.test.mjs` (patch preflight contract). It verifies English-only content outside `data/`, multilingual data under `data/`, arbitrary allowed nesting, and unsafe-path rejection.
