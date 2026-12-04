@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T14:35:11.372Z",
+  "generatedAt": "2026-12-04T00:00:00.000Z",
   "localities": 45,
   "stagedPropertyRecords": 427,
   "legacyCardsRead": 28,
@@ -29,8 +29,21 @@
     }
   ],
   "backupArchiveSha256": "87e898fdcefbc5bf71e1e5925965893c798046f00b3e830c9e5efc5e1a992951",
-  "canonicalResidentialUnits": 606,
-  "excludedNonResidentialOrUnidentifiedLegacyCards": 8,
-  "deduplication": "true listing URL, unique dwelling EWID, or same address plus explicit unit reference; agency/search pages, address, EGID and EGAID alone never merge dwellings",
-  "contactPolicy": "union unique public contacts with source, role, directness and review provenance"
+  "canonicalResidentialUnits": 600,
+  "excludedNonResidentialOrUnidentifiedLegacyCards": 14,
+  "deduplication": "true listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area never merges by address alone",
+  "contactPolicy": "union unique public contacts with source, role, directness and review provenance",
+  "excludedKnownNonResidentialBuildingRecords": 6,
+  "dataQualityCorrections": {
+    "auditedAt": "2026-12-04T00:00:00.000Z",
+    "invalidAddressesCorrected": 49,
+    "browserDescriptionsCleared": 12,
+    "ocrPhoneFragmentsRemoved": 12,
+    "placeholderRolesRemoved": 1,
+    "duplicateSourceRowsConsolidated": 65,
+    "rentalMetadataDeduplicated": 41,
+    "nonResidentialRecordsMovedToExcluded": 6,
+    "localityAssignmentsCorrected": 3,
+    "dwellingAreasCleared": 17
+  }
 }
