@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T13:54:56.613Z",
+  "generatedAt": "2026-12-04T13:55:01.039Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -7073,8 +7073,8 @@
     },
     "thusis": {
       "queue": {
-        "total": 24,
-        "pending": 6,
+        "total": 23,
+        "pending": 5,
         "captured": 17,
         "metadata_only": 1,
         "manual_review": 0,
@@ -7119,13 +7119,13 @@
           "total": 2
         },
         "rental_portals": {
-          "pending": 6,
+          "pending": 5,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 7
+          "total": 6
         },
         "wayback_discovery": {
           "pending": 0,

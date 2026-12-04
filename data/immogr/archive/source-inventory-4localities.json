@@ -18106,19 +18106,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/thusis/"
     },
     {
-      "recordId": "src-6270856fd0340989",
-      "sourceId": "src-6270856fd0340989",
-      "locality": "thusis",
-      "family": "rental_portals",
-      "title": "familienfreundlich",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/?feature_stv_familyfriendly=true&noidx=1",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Thusis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/thusis/"
-    },
-    {
       "recordId": "src-78fc764441cd4d9f",
       "sourceId": "src-78fc764441cd4d9f",
       "locality": "thusis",
@@ -18197,7 +18184,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "thusis",
-  "lastCollectionAt": "2026-12-04T13:54:56.613Z",
+  "lastCollectionAt": "2026-12-04T13:55:01.039Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
