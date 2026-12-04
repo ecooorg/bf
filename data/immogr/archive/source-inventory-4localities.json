@@ -17507,19 +17507,6 @@
       "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trimmis/"
     },
     {
-      "recordId": "src-448b8d71dfdf022d",
-      "sourceId": "src-448b8d71dfdf022d",
-      "locality": "trimmis",
-      "family": "rental_portals",
-      "title": "Ostschweiz / Liechtenstein",
-      "url": "https://chalet.myswitzerland.com/ferienwohnung/ostschweiz-liechtenstein",
-      "period": "Discovered as a linked public archive/document from Ferienwohnungen in Trimmis | Schweiz Tourismus",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://chalet.myswitzerland.com/ferienwohnung/trimmis/"
-    },
-    {
       "recordId": "src-7aa89d5b4eb6a20d",
       "sourceId": "src-7aa89d5b4eb6a20d",
       "locality": "trimmis",
@@ -17611,7 +17598,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "trimmis",
-  "lastCollectionAt": "2026-12-04T13:12:48.193Z",
+  "lastCollectionAt": "2026-12-04T13:12:53.538Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
