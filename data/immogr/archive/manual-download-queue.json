@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T17:27:03.951Z",
-  "totalManualReview": 183,
+  "generatedAt": "2026-12-04T17:27:31.250Z",
+  "totalManualReview": 184,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 49,
-  "manualActionRequiredCandidates": 91,
+  "manualActionRequiredCandidates": 92,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -898,6 +898,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T07:01:49.532Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "domleschg",
+      "title": "Wayback snapshot candidate for Domleschg: /tourismus.phtml",
+      "url": "https://web.archive.org/web/20110326024017id_/http://www.domleschg.ch:80/tourismus.phtml",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-04T17:27:31.250Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
