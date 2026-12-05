@@ -104,7 +104,7 @@ BiForge succeeds when a real user completes a meaningful task and receives a cor
 - User outcomes are primary. Report tests, CI and deployment separately from product results.
 - Requirements remain traceable from specification to roadmap, implementation, tests and user evidence. Do not silently drop requirements or report mock-only work as complete.
 - Preserve completed roadmap stages and historical evidence. Add current status; do not rewrite the past.
-- Exactly three core chat agents are defined: Conversational, Expert and Architect (their normative behaviour is specified in `TECHNICAL_SPECIFICATION.md`). Separate domain modules (such as ImmoGR) maintain their own scoped UI workflows and rules without altering the three core chat agents.
+- Exactly three user-facing agents are defined: Conversational, Expert and Architect (their normative behaviour is specified in `TECHNICAL_SPECIFICATION.md`). ImmoGR is a product module, not a fourth agent; it maintains its own scoped UI workflow and rules without altering the three core chat agents.
 - Architect has one agent, one state machine, one user flow and one completion contract; no novice/professional mode switch. On success it produces a useful validated downloadable artifact; otherwise report honest SUCCESS / PARTIAL / FAILED status.
 - Client file workspace and Google Drive are distinct product capabilities and both must be kept:
   - `src/workspace/` + `WorkspacePanel`: browser-side local workspace (folder/archive/files → IndexedDB → privacy-gated attachments to Simple/Expert/Project → agent ChangeSet parse/apply/export).
@@ -264,6 +264,7 @@ Cycle `C<major>` uses product `version` `<major>`. Patch identifiers are `P<majo
 - Add new records at the top; keep them concise, factual and evidence-bounded.
 - Change record: 1–5 concise sentences covering problem, user/product change and patch scope.
 - Technical record: 1–5 concise sentences covering implementation, affected components, verification and known limits. Prefer OBSERVED / CHANGE / NOT_RUN / KNOWN labels where useful.
+- A CHANGELOG entry is mandatory for every delivered product-code patch; add a concise, evidence-bounded top entry for CI/governance repairs when the work warrants a delivery record.
 - Do not omit a required top entry for a delivered patch.
 - Do not rewrite older entries to compensate for a weak new entry.
 - Bulk compression of past history requires explicit Owner approval in that session; it is not a standing task.
