@@ -1,3 +1,11 @@
+## 2026-12-05 — P133.17 — ImmoGR manual research (next 50 not-yet-complete cards)
+
+- Selected exactly 50 cards by current canonical registry order and stable propertyId: 20 previously untracked records and 30 previously PARTIAL records.
+- Researched public property/listing and official tourism sources; captured unit facts and public listing/host contacts where exact pages supported them. Conflicting addresses, same-address distinct IDs, duplicate candidates, commercial/aggregate records and unresolved contacts remain explicitly flagged; no cards merged or suppressed.
+- Outcome: 6 COMPLETE, 44 PARTIAL, 0 BLOCKED. Canonical integration is pending the serialized compact-render workflow; all 558 pre-existing property IDs remain the preservation baseline.
+- Reconciled 20 duplicate progress-ledger rows by propertyId, retaining the latest status/outcome and unioning source coverage; reindexed retained entries to current canonical order. The previous cursor 435 was stale; corrected it to 11, with the first unresolved card at position 12.
+- Version patch advanced to 133.17; package-lock root patch synchronized. No Render settings changed. CI, registry integration and Render deployment remain pending verification.
+
 ## 2026-12-05 — P133.16 — Atomic ImmoGR manual research integration
 
 ### Change record
