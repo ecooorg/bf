@@ -1,3 +1,9 @@
+## 2026-12-05 — ImmoGR low-count locality rental discovery
+
+- Identified and staged five additional rental-history property candidates across Felsberg, Grüsch, Malans and Rodels using regional tourism catalogues, a tourism long-term-rental directory and a project-specific rental page.
+- Added a guarded additive integration step that preserves every existing propertyId, rejects duplicate IDs and regenerates the canonical compact HTML through the existing workflow.
+- Recorded source evidence, host/intermediary role distinctions, address/unit uncertainty and bounded-search limitations in `data/immogr/reports/low-count-locality-discovery-2026-12-05.md`.
+
 ## 2026-12-05 — P133.26 — ImmoGR semantic property-card colors
 
 - Set property field labels to green, clickable links to blue, missing-value messages to red, and ordinary card text to black in both the live application and generated compact HTML catalogue.
