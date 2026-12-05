@@ -31,7 +31,7 @@ test('ImmoGR button searches only the canonical residential registry', async () 
   const allProperties = canonicalProperties.filter(property => activeTargets.some(target => target.id === property.localityId));
   const allDocuments = archives.flatMap(row => row.documents);
 
-  assert.ok(ui.includes("fetch('/api/immogr/search'"));
+  assert.ok(ui.includes("fetch('/api/immogr/search-all'"));
   assert.ok(ui.includes('Select a locality'));
   assert.ok(ui.includes('New search'));
   assert.ok(ui.includes('immogr-candidate-cards'));

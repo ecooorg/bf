@@ -136,15 +136,17 @@ test('evidence quote matching is case-insensitive and whitespace-normalized', ()
 });
 
 
-test('search UI never publishes unverified discovery leads as result cards', () => {
+test('ImmoGR screen renders only canonical registry snapshots and never publishes unverified discovery leads', () => {
  const ui = readFileSync(new URL('../src/ImmoGR.tsx', import.meta.url), 'utf8');
- const discovery = ui.indexOf("fetch('/api/immogr/discovery'");
- const publish = ui.indexOf('setLeads([])', discovery);
- const acquire = ui.indexOf("fetch('/api/immogr/search'", publish);
- assert.ok(discovery >= 0 && publish > discovery && acquire > publish);
- assert.doesNotMatch(ui, /setLeads\\(discoveredLeads\\)/);
- assert.match(ui, /qualification === 'qualified_candidate'/);
- assert.match(ui, /discoveryLeads: discoveredLeads/);
+ const startup = ui.indexOf("fetch('/api/immogr/search-all'");
+ const process = ui.indexOf("fetch('/api/immogr/process'");
+ const refresh = ui.indexOf("fetch('/api/immogr/search-all'", process);
+ assert.ok(startup >= 0 && process > startup && refresh > process);
+ assert.match(ui, /REGISTRY_SNAPSHOT_KEY/);
+ assert.match(ui, /sessionStorage\.setItem/);
+ assert.match(ui, /const cards=allCards\.filter/);
+ assert.doesNotMatch(ui, /fetch\('\/api\/immogr\/discovery'/);
+ assert.doesNotMatch(ui, /setLeads\(discoveredLeads\)/);
  const server = readFileSync(new URL('../server/immogr/index.ts', import.meta.url), 'utf8');
  assert.match(server, /Array\.isArray\(req\.body\?\.discoveryLeads\)/);
 });
