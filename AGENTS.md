@@ -251,7 +251,7 @@ Cycle `C<major>` uses product `version` `<major>`. Patch identifiers are `P<majo
 
 - Product patches (behaviour, measurement instrument advancing the plan, user-visible work): numeric only — `127.1`, `127.2`, … `127.99`. Every product-code delivery MUST advance `package.json` `patch` by exactly one 0.1 step in the patch sequence (for example `133.14` → `133.15`); keep `version` as the cycle major and synchronize `package-lock.json` in the same commit. Never insert an extra `.0`.
 - Non-product patches (CI green, allowlist, docs-only, harness typo): same numeric stem plus one Latin letter — `127.1a`, `127.2b`. The letter does not advance the product sequence. The next product patch after `127.2` / `127.2a` is `127.3` only when the next product step ships.
-- Sync root lockfile version metadata with `version:sync` / `version:check` when a version/patch bump is required.
+- When `npm` is available, use `version:sync` / `version:check` to synchronize and validate root lockfile version metadata. When it is unavailable, follow §11.3; do not invent or regenerate dependency metadata.
 - Documentation-only and data-only changes do not require a package version/patch bump, lockfile churn or full production build unless they alter a release contract or the Owner explicitly requests it. Product-code changes are never exempt.
 - Never hard-code the current patch number in tests; derive it from `package.json`.
 - Never rewrite historical version strings in old evidence.
