@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-05T01:39:44.167Z",
+  "updatedAt": "2026-12-05T01:39:48.944Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -65,8 +65,8 @@
       "label": "Wayback CDX discovery leads",
       "priority": 2,
       "status": "not_started",
-      "sourceCount": 6,
-      "documentCount": 6
+      "sourceCount": 7,
+      "documentCount": 7
     },
     {
       "id": "common_crawl",
@@ -238,8 +238,8 @@
     }
   ],
   "totals": {
-    "sources": 25,
-    "documents": 25,
+    "sources": 26,
+    "documents": 26,
     "pages": 0,
     "entries": 0,
     "propertyRecords": 25
