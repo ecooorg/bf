@@ -1,6 +1,6 @@
 # ImmoGR — Print-source intelligence
 
-Status: reusable primitives implemented; scheduled collector integration and production OCR verification pending.
+Status: four discovery/extraction tools implemented; PDF OCR is wired into scheduled archive capture; full OCR backfill and yield verification pending.
 
 ## Four tools
 1. Historical Web Mining: discoverHistoricalSnapshots queries Wayback CDX and preserves original URL, timestamp and digest.
@@ -24,4 +24,4 @@ Current scope: text PDFs and scanned PDF pages. Universal handwriting, Fraktur, 
 ## Production integration gates
 The six-stage runner is callback-driven. Integrate it only into the GitHub Actions collector under its existing writer lock, never Render KeepAlive or New Search. Install poppler-utils, tesseract-ocr and language packs in the runner; add scanned-PDF fixtures; route OCR text through existing archive schemas and property processing. Keep original binaries subject to existing rights and 500 MB budget gates.
 
-This increment does not claim the scheduled collector invokes these primitives, Tesseract is installed in production, or the archive has been backfilled. Those steps remain open and must be verified.
+The scheduled collector now invokes PDF OCR for newly captured PDF documents. A completed collector run confirmed that the OCR runtime installation step succeeded, but that run probed five localities and found zero new leads; it did not demonstrate OCR on a scanned PDF. Historical manual-review PDFs have not yet been backfilled. The Common Crawl and generic Swiss-catalogue adapters are available as reusable primitives but are not yet wired into the scheduled discovery fan-out. The six-stage runner is also not yet the collector's top-level orchestrator.
