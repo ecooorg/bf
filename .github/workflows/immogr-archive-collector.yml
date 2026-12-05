@@ -1,5 +1,9 @@
 name: ImmoGR scheduled archive collection
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/immogr-archive-collector.yml'
   workflow_dispatch:
   schedule:
     - cron: '1-56/5 * * * *' # five-minute source-collection cadence, offset from the hour
