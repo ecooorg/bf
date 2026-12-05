@@ -7772,54 +7772,43 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:20:49.148Z",
+  "note": "Current Chur Tourismus provider pages were reopened for three Tschiertschen holiday rentals. Exact unit floor, host identity, renovation year and published seasonal tariffs were added; no living area was inferred where none is published.",
+  "lastUpdatedAt": "2026-12-05T14:15:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T14:00:00.000Z",
-    "requestedCount": 6,
+    "date": "2026-12-05T14:15:00.000Z",
+    "requestedCount": 3,
     "newResearchCount": 0,
-    "recheckedCount": 6,
+    "recheckedCount": 3,
     "selectedPositions": [
-      295,
-      297,
-      299,
-      315,
-      542,
-      431
+      468,
+      469,
+      470
     ],
     "selectedPropertyIds": [
-      "backup-ac27f19cc7e2f45199",
-      "backup-660d0e30ee339da7bc",
-      "backup-7ab26001d5e74c0e94",
-      "backup-6b6f2480fce71a6c11",
-      "supplied-20261203-b2-061",
-      "supplied-20261203-b1-026"
+      "legacy-afa33c9007a9652ac8",
+      "legacy-3bdef18c5b8e2d33d8",
+      "legacy-7163a245fc6a3c5de9"
     ],
     "completeCount": 0,
-    "partialCount": 6,
+    "partialCount": 3,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-6-holiday-rentals.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-chur-tourism-tschiertschen-3-cards.jsonl",
     "newPositions": [],
-    "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 6,
-    "integratedAt": "2026-12-05T13:20:49.148Z"
+    "note": "Current Chur Tourismus provider pages were reopened for three Tschiertschen holiday rentals. Exact unit floor, host identity, renovation year and published seasonal tariffs were added; no living area was inferred where none is published."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-6-holiday-rentals.jsonl",
-    "integratedCount": 6,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-chur-tourism-tschiertschen-3-cards.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 6,
+    "partialCount": 3,
     "blockedCount": 0,
-    "evidenceAdded": 6,
-    "contactsAdded": 2,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:20:49.148Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8757,6 +8746,31 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-6-holiday-rentals.jsonl",
       "newPositions": [],
       "note": "Alternative holiday-rental source pass using Switzerland Tourism's chalet.myswitzerland.com directory and ImmoScout24. Weekly prices are stored as starting tariffs with date/season caveats; no fixed rent is inferred. Contact correction uses international phone format."
+    },
+    {
+      "date": "2026-12-05T14:15:00.000Z",
+      "requestedCount": 3,
+      "newResearchCount": 0,
+      "recheckedCount": 3,
+      "selectedPositions": [
+        468,
+        469,
+        470
+      ],
+      "selectedPropertyIds": [
+        "legacy-afa33c9007a9652ac8",
+        "legacy-3bdef18c5b8e2d33d8",
+        "legacy-7163a245fc6a3c5de9"
+      ],
+      "completeCount": 0,
+      "partialCount": 3,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-chur-tourism-tschiertschen-3-cards.jsonl",
+      "newPositions": [],
+      "note": "Current Chur Tourismus provider pages were reopened for three Tschiertschen holiday rentals. Exact unit floor, host identity, renovation year and published seasonal tariffs were added; no living area was inferred where none is published."
     }
   ]
 }
