@@ -178,6 +178,7 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.match(source, /npm run immogr:export-cards/);
       assert.match(source, /group: immogr-archive-main-writer/);
       assert.match(source, /queue: max/);
+      assert.match(source, /\[skip render\] \[skip ci\] ImmoGR: regenerate compact HTML/);
     } else if (name === 'immogr-gwr-enrichment.yml') {
       assert.deepEqual(events, ['workflow_dispatch', 'schedule', 'push'], 'official public GWR enrichment is scheduled and updates only its data snapshot');
       assert.match(source, /contents: write/);
