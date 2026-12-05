@@ -7523,10 +7523,10 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T12:44:11.926Z",
+  "note": "Append a uniquely keyed follow-up evidence record for each of the six PARTIAL cards rechecked in this run. The previous same-day run was integrated idempotently but reused source IDs already present from earlier same-day batches; this follow-up uses a timestamped run date to retain the new evidence without changing PARTIAL statuses.",
+  "lastUpdatedAt": "2026-12-05T12:44:30.000Z",
   "lastRun": {
-    "date": "2026-12-05",
+    "date": "2026-12-05T12:44:30.000Z",
     "requestedCount": 6,
     "newResearchCount": 0,
     "recheckedCount": 6,
@@ -7551,26 +7551,21 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554-followup.jsonl",
     "newPositions": [],
-    "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 6,
-    "integratedAt": "2026-12-05T12:44:11.926Z"
+    "note": "Append a uniquely keyed follow-up evidence record for each of the six PARTIAL cards rechecked in this run. The previous same-day run was integrated idempotently but reused source IDs already present from earlier same-day batches; this follow-up uses a timestamped run date to retain the new evidence without changing PARTIAL statuses."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554.jsonl",
-    "integratedCount": 6,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554-followup.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
     "partialCount": 6,
     "blockedCount": 0,
-    "evidenceAdded": 0,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T12:44:11.926Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8040,6 +8035,37 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554.jsonl",
       "newPositions": [],
       "note": "Rechecked all six PARTIAL cards not covered by earlier follow-up batches (positions 532, 534, 542, 547, 552, 554). Source-backed details were added where available; unresolved identity/address/contact conflicts remain PARTIAL. No property IDs merged or suppressed."
+    },
+    {
+      "date": "2026-12-05T12:44:30.000Z",
+      "requestedCount": 6,
+      "newResearchCount": 0,
+      "recheckedCount": 6,
+      "selectedPositions": [
+        532,
+        534,
+        542,
+        547,
+        552,
+        554
+      ],
+      "selectedPropertyIds": [
+        "backup-b488d183f2900b6ab1",
+        "backup-32b6be0377edfed574",
+        "supplied-20261203-b2-061",
+        "backup-59487d36373e2173d3",
+        "supplied-20261203-b2-065",
+        "supplied-20261203-b2-064"
+      ],
+      "completeCount": 0,
+      "partialCount": 6,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554-followup.jsonl",
+      "newPositions": [],
+      "note": "Append a uniquely keyed follow-up evidence record for each of the six PARTIAL cards rechecked in this run. The previous same-day run was integrated idempotently but reused source IDs already present from earlier same-day batches; this follow-up uses a timestamped run date to retain the new evidence without changing PARTIAL statuses."
     }
   ]
 }
