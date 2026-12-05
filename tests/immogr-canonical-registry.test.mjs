@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, isAggregateCatalogueRecord, isBuildingLevelCandidate, hasNoCriticalPropertyFields, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
+import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, preserveAllPropertyCards, isAggregateCatalogueRecord, isBuildingLevelCandidate, hasNoCriticalPropertyFields, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
 import { PROPERTY_CARD_DISPLAY_LIMITS, compactPropertyCharacteristics, googleMapsUrlFromSwissGrid, renderPropertyCardMarkdown, swissGridToWgs84, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 
@@ -15,6 +15,27 @@ const property = (id, overrides = {}) => ({
   ...overrides
 });
 
+test('absolute card-preservation writer never filters or merges different saved property IDs',()=>{
+ const aggregate=property('saved-aggregate',{aliases:Array.from({length:15},(_,i)=>'alias '+i)});
+ const hotel=property('saved-hotel',{localityId:'laax',displayName:'Hotelzimmer 4',buildingContext:{class:'Hotelgebäude'}});
+ const building=property('saved-building',{displayName:'Mehrfamilienhaus Austrasse 1A/1B',reviewFlags:['multi_unit_building_level_candidate']});
+ const incomplete=property('saved-incomplete',{localityId:null,displayName:'',evidence:undefined,contacts:[{type:'email',value:'old@example.test'}]});
+ const sameAddressDifferentIds=property('saved-second-unit',{displayName:'Another apartment',rooms:2.5,areaSqm:50});
+ const rows=preserveAllPropertyCards([aggregate,hotel,building,incomplete,sameAddressDifferentIds]);
+ assert.deepEqual(new Set(rows.map(row=>row.propertyId)),new Set(['saved-aggregate','saved-hotel','saved-building','saved-incomplete','saved-second-unit']));
+ assert.equal(rows.length,5);
+ assert.ok(rows.find(row=>row.propertyId==='saved-incomplete').contacts.some(contact=>contact.value==='old@example.test'));
+});
+test('preservation writer unions evidence for the same ID but does not collapse separate IDs',()=>{
+ const rows=preserveAllPropertyCards([
+  property('same-id',{evidence:[{sourceId:'old',quote:'old evidence'}]}),
+  property('same-id',{evidence:[{sourceId:'new',quote:'new evidence'}],contacts:[{type:'phone',value:'+41000000000'}]}),
+  property('different-id',{displayName:'Same address, different unit ID'})
+ ]);
+ assert.equal(rows.length,2);
+ assert.deepEqual(rows.find(row=>row.propertyId==='same-id').evidence.map(item=>item.sourceId),['old','new']);
+ assert.equal(rows.find(row=>row.propertyId==='same-id').contacts.some(item=>item.value==='+41000000000'),true);
+});
 test('merges same residential unit and retains all distinct evidence and contacts',()=>{
  const rows=canonicalizeResidentialProperties([
   property('one',{displayName:'4.5 Zimmer Wohnung TOP A301 Stationsstrasse 12'}),
