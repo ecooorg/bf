@@ -7,7 +7,7 @@ on:
       - 'data/immogr/registry/properties.jsonl'
   workflow_dispatch:
   schedule:
-    - cron: '4/10 * * * *' # separate ten-minute property-extraction cadence
+    - cron: '4,14,24,34,44,54 * * * *' # separate ten-minute property-extraction cadence
 
 permissions:
   contents: write
