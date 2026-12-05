@@ -6642,9 +6642,9 @@
       "propertyId": "legacy-afa33c9007a9652ac8",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Official Chur Tourismus confirms the Bächli 34 Ferienwohnung Bazar described on the other Bazar card: 4.5-room attic apartment, three bedrooms, hosts Kathrin & Silvio Brüesch, +41 81 373 13 03. This propertyId is preserved independently, but the exact same official listing and contact appear on position 460; probable duplicate card/one physical unit, not a second dwelling. No merge performed. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
+      "outcome": "The current Chur Tourismus property page confirms Ferienwohnung Bazar at Bächli 34, a 4.5-room attic holiday apartment with three bedrooms (two double, one single). Published seasonal tariffs are CHF 100 in summer and CHF 120 in winter; the captured page does not state the charging period. Final cleaning CHF 250 and tourist tax are extra. The page names Kathrin and Silvio Brüesch as hosts and publishes +41 81 373 13 03, which was already in the card.",
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card legacy-afa33c9007a9652ac8; evidence source manual-research-2026-12-05T13:07:00.000Z-position-468.",
+      "researchCoverage": "Integrated into canonical card legacy-afa33c9007a9652ac8; evidence source manual-research-2026-12-05T14:15:00.000Z-position-468.",
       "canonicalRegistrySync": "APPLIED",
       "sourcesChecked": [
         "Chur Tourismus — Tschiertschen accommodation directory",
@@ -6656,8 +6656,8 @@
       "propertyId": "legacy-3bdef18c5b8e2d33d8",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Chur Tourismus directory confirms Ferienwohnung Casa Irina at Aegerta 1 F and phone already present. No named owner/legal ownership added.",
-      "researchCoverage": "Integrated into canonical card legacy-3bdef18c5b8e2d33d8; evidence source manual-research-2026-12-05-position-469.",
+      "outcome": "The current Chur Tourismus page confirms Casa Irina at Aegerta 1 F as a 2.5-room holiday apartment with four sleeping places, two balconies and a sauna. The published floor is Hochparterre (raised ground floor); bookings are accepted by the week. The page names Sylvia Valois and publishes +41 79 337 72 20, already present in the card. No living area or tariff is published in the accessible page.",
+      "researchCoverage": "Integrated into canonical card legacy-3bdef18c5b8e2d33d8; evidence source manual-research-2026-12-05T14:15:00.000Z-position-469.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6666,8 +6666,8 @@
       "propertyId": "legacy-7163a245fc6a3c5de9",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Chur Tourismus directory confirms Ferienwohnung Hirt at Enderdorf 55 and existing phone. No legal ownership inference or new contact.",
-      "researchCoverage": "Integrated into canonical card legacy-7163a245fc6a3c5de9; evidence source manual-research-2026-12-05-position-470.",
+      "outcome": "The current Chur Tourismus page confirms Ferienwohnung Hirt at Enderdorf 55 as a 4.5-room attic holiday apartment, fully renovated in 2019, with three bedrooms and a possible mattress dormer. Published tariffs per day are CHF 100–130 in summer and CHF 130–160 in winter; linen/towels are an additional CHF 200 and tourist tax is extra. The page names Cécile and Pascal Hirt and publishes +41 79 723 13 89, already present in the card.",
+      "researchCoverage": "Integrated into canonical card legacy-7163a245fc6a3c5de9; evidence source manual-research-2026-12-05T14:15:00.000Z-position-470.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -7772,8 +7772,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Current Chur Tourismus provider pages were reopened for three Tschiertschen holiday rentals. Exact unit floor, host identity, renovation year and published seasonal tariffs were added; no living area was inferred where none is published.",
-  "lastUpdatedAt": "2026-12-05T14:15:00.000Z",
+  "note": "All 3 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 3 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:21:59.136Z",
   "lastRun": {
     "date": "2026-12-05T14:15:00.000Z",
     "requestedCount": 3,
@@ -7794,21 +7794,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-chur-tourism-tschiertschen-3-cards.jsonl",
     "newPositions": [],
-    "note": "Current Chur Tourismus provider pages were reopened for three Tschiertschen holiday rentals. Exact unit floor, host identity, renovation year and published seasonal tariffs were added; no living area was inferred where none is published."
+    "note": "All 3 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 3 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 3,
+    "integratedAt": "2026-12-05T13:21:59.136Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-chur-tourism-tschiertschen-3-cards.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 3,
     "completeCount": 0,
     "partialCount": 3,
     "blockedCount": 0,
+    "evidenceAdded": 3,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:21:59.136Z"
   },
   "runHistory": [
     {
