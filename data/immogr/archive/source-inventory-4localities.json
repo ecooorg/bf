@@ -22140,19 +22140,6 @@
       "capturedAt": "2026-12-05T00:00:56.083Z"
     },
     {
-      "recordId": "src-087492c0bf648f89",
-      "sourceId": "src-087492c0bf648f89",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "download 1 file",
-      "url": "https://archive.org/download/die-reblaus-hans-moser-bruno-seidler-winkler-wiener-schrammelorchester/__ia_thumb.jpg",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Die Reblaus - Hans Moser & Bruno Seidler-Winkler Wiener Schrammelorchester",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/die-reblaus-hans-moser-bruno-seidler-winkler-wiener-schrammelorchester"
-    },
-    {
       "recordId": "src-bba8b2ea77e11d6c",
       "sourceId": "src-bba8b2ea77e11d6c",
       "locality": "chur",
@@ -22192,7 +22179,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-05T00:01:02.037Z",
+  "lastCollectionAt": "2026-12-05T00:01:06.263Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
