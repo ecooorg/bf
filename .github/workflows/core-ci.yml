@@ -26,6 +26,8 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
+      - name: Install OCR test runtime
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng poppler-utils
       - name: Repository copy and language policy
         run: npm run lint:copy
       - name: TypeScript typecheck
