@@ -1339,6 +1339,26 @@ function mergeManifestAfterConflict(latestText:string,proposedText:string,docsTe
 }
 async function persistArchiveChanges(input:{parentSha:string;entries:any[];inventory:any;updates:Record<string,any>;now:string;leadUrl:string}):Promise<{commitSha:string;archiveBytes:number}>{
   let parentSha=input.parentSha;let entries=input.entries;let inventory=input.inventory;let updates:Record<string,any>={...input.updates};const {now,leadUrl}=input;
+  // Every archive write is merged with the latest tree snapshot, even when there is no Git ref conflict.
+  // A stale worker must never overwrite cards added after its initial checkout.
+  const propertyPathsAtWrite=Object.keys(updates).filter(path=>path.endsWith('/properties.jsonl'));
+  for(const propertyPath of propertyPathsAtWrite){
+    const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
+    const proposedProperties=parseJsonl(String(updates[propertyPath]||''));
+    const mergedProperties=preserveAllPropertyCards(mergeArchiveRecords(latestProperties,proposedProperties,['propertyId']));
+    const mergedIds=new Set(mergedProperties.map((row:any)=>String(row.propertyId)));
+    const missingLatestIds=latestProperties.filter((row:any)=>!mergedIds.has(String(row.propertyId))).map((row:any)=>String(row.propertyId));
+    if(missingLatestIds.length)throw new Error('IMMOGR_CARD_PRESERVATION_INVARIANT_VIOLATION: '+missingLatestIds.join(','));
+    updates[propertyPath]=jsonl(mergedProperties);
+    const propertyManifestPath=propertyPath.replace(/properties\\.jsonl$/,'manifest.json');
+    if(updates[propertyManifestPath]){
+      const raw=String(updates[propertyManifestPath]||'');let manifest:any;
+      try{manifest=JSON.parse(raw);}catch{manifest=JSON.parse(await readExistingBlobFromTree(entries,propertyManifestPath)||'{}');}
+      manifest.totals={...(manifest.totals||{}),propertyRecords:mergedProperties.length};
+      updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\\n';
+    }
+  }
+  if(propertyPathsAtWrite.length)await refreshCanonicalRegistry(entries,updates);
   for(let attempt=0;attempt<4;attempt++){
     const queueSummary=await buildArchiveQueueSummary(inventory,entries,now,updates);
      const additions:Record<string,any>={...updates,[QUEUE_SUMMARY_PATH]:queueSummary,[MANUAL_DOWNLOAD_QUEUE_PATH]:buildManualDownloadQueue(inventory.records||[],now),[INVENTORY_PATH]:JSON.stringify(inventory,null,2)+'\n'};
