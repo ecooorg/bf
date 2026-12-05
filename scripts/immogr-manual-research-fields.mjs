@@ -50,7 +50,7 @@ export function applyManualFieldUpdates(property, row) {
       if (evidence.reviewStatus === 'requires_confirmation') {
         property.reviewFlags = Array.isArray(property.reviewFlags) ? property.reviewFlags : [];
         if (!property.reviewFlags.includes('manual_field_update_requires_confirmation')) {
-          property.reviewFlags.push('требует подтверждения');
+          property.reviewFlags.push('manual_field_update_requires_confirmation');
         }
       }
       applied++;

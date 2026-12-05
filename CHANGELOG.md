@@ -1,3 +1,8 @@
+## 2026-12-05 — P133.22 — Complete source-language gate repair
+
+- Replaced the remaining Cyrillic review-flag literal in the field-update helper with its English machine flag; Unicode remains supported in stored runtime records.
+- Package patch advanced to 133.22; package-lock root metadata synchronized.
+
 ## 2026-12-05 — P133.21 — English review flag in manual field helper
 
 - Replaced the non-English source-code review flag with a stable English machine flag to satisfy the repository copy/language gate; runtime card values remain Unicode-capable.
