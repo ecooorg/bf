@@ -821,24 +821,32 @@ export async function dispatchArchiveScheduledWorkflow():Promise<Record<string,u
 }
 
 export async function runArchiveScheduledCycle():Promise<Record<string,unknown>>{
+  let collectionSnapshot:Record<string,any>|null=null;
   const pipeline=await runSixStageSourcePipeline({},{
     discover:async()=>discoverNextArchiveSources(),
-    capture:async(discovery:any)=>discovery?runArchiveCollectionCycle(undefined,discovery):({status:'blocked',discovery:{status:'discovery_failed'},localitiesProcessed:[],results:[]}),
-    extract:async(collection:any)=>(Array.isArray(collection?.results)?collection.results:[]).filter((row:any)=>row.status==='captured').map((row:any)=>({locality:row.locality,sourceId:row.sourceId,textExtractionMethod:row.textExtractionMethod,ocrPages:row.ocrPages||0,ocrNeedsReview:Boolean(row.ocrNeedsReview)})),
-    resolveCandidates:async(captured:any[])=>{
-      const localityIds=[...new Set(captured.map(row=>String(row.locality||'')).filter(Boolean))];
+    capture:async(discovery:any)=>{
+      if(!discovery)return {status:'blocked',discovery:{status:'discovery_failed'},localitiesProcessed:[],results:[]};
+      collectionSnapshot=await runArchiveCollectionCycle(undefined,discovery) as Record<string,any>;
+      return collectionSnapshot;
+    },
+    extract:async(collection:any)=>({
+      collection,
+      localitiesProcessed:Array.isArray(collection?.localitiesProcessed)?collection.localitiesProcessed:[],
+      captured:(Array.isArray(collection?.results)?collection.results:[]).filter((row:any)=>row.status==='captured').map((row:any)=>({locality:row.locality,sourceId:row.sourceId,textExtractionMethod:row.textExtractionMethod,ocrPages:row.ocrPages||0,ocrNeedsReview:Boolean(row.ocrNeedsReview)}))
+    }),
+    resolveCandidates:async(extracted:any)=>{
+      const localityIds=[...new Set((extracted?.localitiesProcessed||[]).map(String).filter(Boolean))];
       const results:Record<string,unknown>[]=[];
       for(const localityId of localityIds)results.push({localityId,...await runArchivePropertyProcessingCycle(localityId)});
       return results;
     },
     qualify:async(processed:any[])=>(processed||[]).map((row:any)=>({...row,qualityStatus:String(row.status||'unknown'),requiresReview:/review|partial|error/i.test(String(row.status||''))})),
-    persist:async(qualified:any[],trace:any[])=>({propertyProcessing:qualified,stageTrace:trace,commitReceipts:qualified.map((row:any)=>row.commitSha).filter(Boolean)})
+    persist:async(qualified:any[],trace:any[])=>({collection:collectionSnapshot,propertyProcessing:qualified,stageTrace:trace,commitReceipts:[collectionSnapshot?.discovery?.commitSha,...(collectionSnapshot?.results||[]).map((row:any)=>row.commitSha),...qualified.map((row:any)=>row.commitSha)].filter(Boolean)})
   });
-  const collectionStage=pipeline.trace.find((row:any)=>row.stage==='2_document_capture');
-  const collection=(collectionStage?.status==='complete'&&pipeline.persisted)?undefined:undefined;
+  const collection=pipeline.persisted?.collection||collectionSnapshot;
   const propertyProcessing=Array.isArray(pipeline.persisted?.propertyProcessing)?pipeline.persisted.propertyProcessing:[];
-  const localitiesProcessed=[...new Set(propertyProcessing.map((row:any)=>String(row.localityId||'')))];
-  return {status:pipeline.status==='complete'?'scheduled_cycle_completed':'scheduled_cycle_partial',localitiesProcessed,collectionStatus:collectionStage?.status||'not_run',propertyProcessing,pipeline:{status:pipeline.status,trace:pipeline.trace,persisted:pipeline.persisted}};
+  const localitiesProcessed=Array.isArray(collection?.localitiesProcessed)?collection.localitiesProcessed:[];
+  return {status:pipeline.status==='complete'?'scheduled_cycle_completed':'scheduled_cycle_partial',localitiesProcessed,collection,propertyProcessing,pipeline:{status:pipeline.status,trace:pipeline.trace,persisted:pipeline.persisted}};
 }
 
 export async function runArchiveCollectionCycle(requestedLocalityId?:string,precomputedDiscovery?:Record<string,unknown>):Promise<Record<string,unknown>>{
