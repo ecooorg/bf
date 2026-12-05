@@ -7396,3 +7396,6 @@ This unified history records implementation facts and verification evidence only
 - Added per-family lead-yield and newly-admitted-lead metrics to discovery reports; updated regression coverage for the provider fan-out and WARC framing parser.
 - Verification: archive regression and archive self-test passed for commit `9cb152a0335d900ede80f820df49905098fe80f7`; Core CI was still running at documentation update time. Render deploy for the same commit was building. No scanned-PDF OCR backfill success or real-world Common Crawl yield is claimed yet.
 - Remaining: scanned-PDF backfill needs a scheduled runtime observation; newspaper/table OCR and six-stage top-level orchestration remain partial.
+
+
+- Follow-up OCR refinement: sparse scan pages now receive a second Tesseract layout pass (PSM 6) after the default PSM 3 extraction; the selected page text and fallback-page numbers are persisted. This is an OCR robustness improvement, not proof of table or newspaper-column reconstruction. Production backfill remains unverified.
