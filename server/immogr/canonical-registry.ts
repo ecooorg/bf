@@ -93,7 +93,8 @@ function listingIdentityUrl(value: unknown): string {
       /\/(?:doc|document|documents|download|uploads?|files?|archive)(?:\/|$)/i.test(path) ||
       /\.(?:pdf|docx?|xlsx?|zip|odt|ods)(?:$|\?)/i.test(path) ||
       /\/(impressum|kontakt|contact|about|ueber-uns|über-uns|team|unternehmen|company|agency)(\/|$)/i.test(path) ||
-      /\/(wohnung|wohnungen|apartment|apartments|immobilien|angebote|search|results|listings?)(\/)?$/i.test(path)) return '';
+      /\/(wohnung|wohnungen|apartment|apartments|immobilien|angebote|search|results|listings?)(\/)?$/i.test(path) ||
+      /\/(ukv|unterkunft|unterkuenfte|accommodation|accommodations|directory|verzeichnis|tourismus)(\/)?$/i.test(path)) return '';
     return url;
   } catch { return ''; }
 }
