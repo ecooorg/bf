@@ -105,6 +105,10 @@ test('AGENTS.md binds documentation layout rule', () => {
   assert.match(agents, /nested folders under/);
   assert.match(agents, /MODEL_REGISTRY/);
   assert.match(agents, /open only on explicit Owner request|VIX-CONCEPT/);
+  assert.match(agents, /Fast-track — small, obvious, low-risk tasks/);
+  assert.match(agents, /ZIP archives are prohibited unless the Owner explicitly requests one because GitHub API access is unavailable/);
+  assert.match(agents, /If `npm` is unavailable but GitHub file access works/);
+  assert.match(agents, /The Owner may work in \*\*Navigator mode\*\*/);
 });
 
 test('scripts layout: no per-patch tools; integrity allowlist present', () => {
