@@ -1217,6 +1217,11 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
  assert.ok(html.includes('Bonaduz-2'));
  assert.ok(html.includes('Araschgen-0'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
+ assert.ok(html.includes('strong{color:#188038}'));
+ assert.ok(html.includes('.missing-value{color:#d93025}'));
+ assert.ok(html.includes('color:#000;font:14px/1.5'));
+ assert.ok(html.includes('<span class="missing-value">Не указан</span>'));
+ assert.ok(html.includes('<span class="missing-value">Описание не указано</span>'));
  assert.ok(html.includes('Google Maps:'));
  assert.ok(html.includes('Контактная информация:'));
  assert.ok(html.includes('Описание:'));
@@ -1272,10 +1277,5 @@ test('generated compact HTML file contains all canonical cards in the same six-f
  assert.ok(html.indexOf('<nav class="toc"')<html.indexOf('<section class="locality"'));
  assert.ok(html.includes('flex-wrap:wrap'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
- assert.ok(html.includes('strong{color:#188038}'));
- assert.ok(html.includes('.missing-value{color:#d93025}'));
- assert.ok(html.includes('color:#000;font:14px/1.5'));
- assert.ok(html.includes('<span class="missing-value">Не указан</span>'));
- assert.ok(html.includes('<span class="missing-value">Описание не указано</span>'));
 });
 
