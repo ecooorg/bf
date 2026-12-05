@@ -1,4 +1,4 @@
-> **Document control (2026-12-05):** This is the ImmoGR entity model. The non-destructive identity contract in `src/AGENTS.md` §4 governs all canonical writes and projections.
+> **Document control (2026-12-05):** This is the ImmoGR entity model. The non-destructive identity contract in `docs/AGENTS_IMMOGR.md` §4 governs all canonical writes and projections.
 
 # ImmoGR — Data Model
 
