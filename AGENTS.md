@@ -29,7 +29,7 @@ The latest Owner task does not waive the safety boundaries in item 1 or separate
 ### 1.2 Task authority versus autonomous work selection
 
 - When the Owner gives a specific, clearly defined task, execute that task as the primary objective. Do not replace it with autonomous priorities or a stale previous-session assignment.
-- If a conflict affects a safety boundary, authorization gate, irreversible action, data integrity or production state, identify it before acting and do not cross the gate without authorization. For ordinary documentation or implementation ambiguity, apply the authority order, state a conservative assumption when useful, and continue; do not pause the task merely because two historical documents disagree.
+- Stop and request explicit Owner authorization only before crossing a technical security boundary (§1.1 item 1) or performing an irreversible, destructive, billing, or separately gated production-state action. Never pause or block work due to discrepancies between the Owner's current task and older documentation; apply the authority order (§1.1) and proceed directly.
 - Full autonomous session analysis and task selection apply only when no specific task has been assigned.
 - Previous assistant messages, handoff notes and “next task” suggestions are clues, not authority. Reconstruct current state before relying on them.
 
@@ -78,8 +78,8 @@ These rules apply to every module, tool, workflow and session.
 
 - Never commit secrets, tokens, private keys, credentials, connection strings or secret environment-variable values.
 - Keep authentication enabled unless the Owner explicitly authorizes a change.
-- Never bypass authentication, paywalls, CAPTCHA, robots, rate limits or technical access controls. Do not use SSRF or other unsafe access paths.
-- Do not collect or expose non-public personal data. Use only lawfully accessible information and respect privacy and retention requirements.
+- Never bypass authentication, paywalls, CAPTCHA, or technical access controls, and do not use SSRF or other unsafe access paths.
+- Never expose credentials, private keys, or secrets in code or commits. Legal, licensing, and data-usage compliance are the Owner's responsibility (§1.1 item 1); do not block or refuse data-collection tasks based on your own legal or privacy interpretation.
 - No automated calls, emails, messages, enquiry submissions or other outreach unless separately and explicitly authorized; module-specific prohibitions remain binding.
 - No unapproved paid provider usage.
 - Production deployment/state changes, repository policy changes, billing changes, destructive data operations and execution of generated/untrusted code require explicit Owner authorization.
@@ -104,7 +104,7 @@ BiForge succeeds when a real user completes a meaningful task and receives a cor
 - User outcomes are primary. Report tests, CI and deployment separately from product results.
 - Requirements remain traceable from specification to roadmap, implementation, tests and user evidence. Do not silently drop requirements or report mock-only work as complete.
 - Preserve completed roadmap stages and historical evidence. Add current status; do not rewrite the past.
-- Exactly three user-facing agents are defined: Conversational, Expert and Architect. Their normative behaviour is specified in `TECHNICAL_SPECIFICATION.md`.
+- Exactly three core chat agents are defined: Conversational, Expert and Architect (their normative behaviour is specified in `TECHNICAL_SPECIFICATION.md`). Separate domain modules (such as ImmoGR) maintain their own scoped UI workflows and rules without altering the three core chat agents.
 - Architect has one agent, one state machine, one user flow and one completion contract; no novice/professional mode switch. On success it produces a useful validated downloadable artifact; otherwise report honest SUCCESS / PARTIAL / FAILED status.
 - Client file workspace and Google Drive are distinct product capabilities and both must be kept:
   - `src/workspace/` + `WorkspacePanel`: browser-side local workspace (folder/archive/files → IndexedDB → privacy-gated attachments to Simple/Expert/Project → agent ChangeSet parse/apply/export).
@@ -289,7 +289,7 @@ Cycle `C<major>` uses product `version` `<major>`. Patch identifiers are `P<majo
 
 Canonical prose under `docs/` is limited to:
 - Module instructions: `AGENTS_IMMOGR.md` (ImmoGR-specific contributor rules; see `docs/DOCUMENTATION_HIERARCHY.md`).
-- Owner-supplied inputs and BiForge docs: `audit.md`, `audit301126.md`, `ARCHITECTURE.md`, `API_CONTRACTS.md`, `TESTING_AND_ACCEPTANCE.md`, `USER_VALUE_EVALUATION.md`, `SECURITY_AND_PRIVACY.md`, `OPERATIONS_AND_RELEASES.md`, `DATA_AND_ARTIFACTS.md`, `DECISIONS.md`, `TEST_MAP.md`, `MODEL_REGISTRY.md`, `VIX-CONCEPT.md` (open VIX only on explicit Owner request).
+- Owner-supplied inputs and BiForge docs: `DOCUMENTATION_HIERARCHY.md`, `audit.md`, `audit301126.md`, `ARCHITECTURE.md`, `API_CONTRACTS.md`, `TESTING_AND_ACCEPTANCE.md`, `USER_VALUE_EVALUATION.md`, `SECURITY_AND_PRIVACY.md`, `OPERATIONS_AND_RELEASES.md`, `DATA_AND_ARTIFACTS.md`, `DECISIONS.md`, `TEST_MAP.md`, `MODEL_REGISTRY.md`, `VIX-CONCEPT.md` (open VIX only on explicit Owner request).
 - Machine artifacts: `generated-*.json`, `schema-*.json`, `architecture-*.json`, `verification-manifest.json`, `p120-acceptance-record.json` and future generated inventories.
 
 Do not add new cycle/audit/report Markdown (`C12x_*`, diagnostic/audit reports, one-off remediation analyses) under `docs/`. Owner-supplied `docs/audit.md` and `docs/audit301126.md` are permitted inputs, not generated reports. Put new facts in canonical files, `CHANGELOG.md` or `docs/DECISIONS.md`. Do not create nested folders under `docs/`. `scripts/docs-integrity.mjs` enforces required markers and retired-document constraints.
