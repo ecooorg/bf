@@ -23779,7 +23779,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T00:36:00.263Z",
+      "lastProbedAt": "2026-12-05T01:20:55.441Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -23800,12 +23800,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T00:36:00.263Z"
+      "lastWaybackProbedAt": "2026-12-05T01:20:55.441Z"
     },
     {
       "locality": "rodels",
@@ -23819,7 +23819,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T00:36:00.263Z",
+      "lastProbedAt": "2026-12-05T01:20:55.441Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -23840,12 +23840,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T00:36:00.263Z"
+      "lastWaybackProbedAt": "2026-12-05T01:20:55.441Z"
     },
     {
       "locality": "rothenbrunnen",
@@ -23859,11 +23859,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T00:36:00.263Z",
+      "lastProbedAt": "2026-12-05T01:20:55.441Z",
       "leadsAdded": 27,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -23873,19 +23873,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T00:36:00.263Z"
+      "lastWaybackProbedAt": "2026-12-05T01:20:55.441Z"
     },
     {
       "locality": "says",
@@ -23899,50 +23899,14 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T00:36:00.263Z",
+      "lastProbedAt": "2026-12-05T01:20:55.441Z",
       "leadsAdded": 118,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastProviderStatuses": {
-        "wayback": "leads_added",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
-        "swiss_newspapers": "archive_home_http_403"
-      },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T00:36:00.263Z"
-    },
-    {
-      "locality": "scharans",
-      "canonicalName": "Scharans",
-      "sourceDomains": [
-        {
-          "domain": "www.scharans.ch",
-          "localitySpecific": true,
-          "verification": "official_canton_directory",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T00:36:00.263Z",
-      "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "no_results",
+        "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastStatus": "provider_error",
@@ -23956,12 +23920,52 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
       "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T00:36:00.263Z"
+      "lastWaybackProbedAt": "2026-12-05T01:20:55.441Z"
+    },
+    {
+      "locality": "scharans",
+      "canonicalName": "Scharans",
+      "sourceDomains": [
+        {
+          "domain": "www.scharans.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-05T01:20:55.441Z",
+      "leadsAdded": 32,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProviderStatuses": {
+        "wayback": "error:fetch failed",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "swiss_newspapers": "archive_home_http_403"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:fetch failed"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-05T01:20:55.441Z"
     },
     {
       "locality": "sils-im-domleschg",
@@ -24164,8 +24168,8 @@
       "lastWaybackProbedAt": "2026-12-05T00:41:00.710Z"
     }
   ],
-  "discoveryCursorLocality": "parpan",
-  "lastDiscoveryAt": "2026-12-05T01:16:07.424Z",
+  "discoveryCursorLocality": "scharans",
+  "lastDiscoveryAt": "2026-12-05T01:20:55.441Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
