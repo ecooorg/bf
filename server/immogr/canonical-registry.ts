@@ -424,7 +424,7 @@ export function canonicalizeResidentialProperties(input: CanonicalProperty[]): C
       for (const row of [a,b]) row.reviewFlags=mergeUnique<string>(row.reviewFlags||[],['possible_duplicate_same_address_and_size'],x=>x);
     }
   }
-  return result.sort((a,b) => a.localityId.localeCompare(b.localityId) || a.displayName.localeCompare(b.displayName, 'de-CH'));
+  return result.sort((a,b) => String(a.localityId || '').localeCompare(String(b.localityId || '')) || String(a.displayName || '').localeCompare(String(b.displayName || ''), 'de-CH'));
 }
 /**
  * Non-destructive registry writer. Existing property IDs are immutable inventory
