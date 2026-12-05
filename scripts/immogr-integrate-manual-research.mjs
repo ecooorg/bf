@@ -110,7 +110,7 @@ for (const row of rows) {
   property.contacts = Array.isArray(property.contacts) ? property.contacts : [];
   for (const raw of row.contactsAdded || []) {
     const email = raw.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i)?.[0];
-    const phone = raw.match(/\+[\d\s().-]{7,}/)?.[0]?.trim().replace(/[.,;]+$/, '');
+    const phone = raw.match(/\+[\d\s().-]{7,}/)?.[0]?.trim().replace(/[.,;]+$/, '').replace(/\s*\($/, '').trim();
     const type = email ? 'email' : phone ? 'phone' : null;
     const value = email || phone;
     if (!type || !value) continue;
