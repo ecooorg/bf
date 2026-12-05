@@ -136,3 +136,8 @@ The canonical registry is larger than the reliable payload limit of GitHub's Con
 When a direct Git write is unavoidable, use a real repository checkout and ordinary Git object/commit/push operations, or the Git Data API Blob → Tree → Commit → fast-forward ref sequence. For Git Data API writes, base the tree on the latest `main`, use the exact current head as parent, and update the ref with an expected-SHA lease. If `main` moved, reload and reapply; never force-push. A single logical enrichment delivery must include the canonical registry, compact HTML and progress ledger in one verified commit.
 
 The compact-render workflow is the normal large-file writer. It is serialized with other ImmoGR archive writers and re-runs integration after rebasing on the latest `main`. The integration script is idempotent, so retries cannot duplicate evidence or contacts.
+
+
+## 11. Printed-source intelligence and six-stage collection
+
+For print-source, archive-discovery or OCR work, read `docs/IMMOGR_PRINT_SOURCE_INTELLIGENCE.md`. Discovery adapters produce bounded metadata leads, not property cards. Prefer embedded PDF text and fall back to page-rendered OCR where Poppler and Tesseract are installed. Preserve Unicode, page provenance, checksums, OCR method, language, page counts and review flags. Low OCR output is not proof that a document contains no properties. The six stages are source discovery, document capture, document intelligence, property extraction, evidence/identity review, and archive persistence/feedback. Keep New Search local-archive-only; scheduled collection remains in GitHub Actions under its writer lock. Do not store large originals without budget and rights checks.
