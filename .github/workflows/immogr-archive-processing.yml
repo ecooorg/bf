@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/immogr-archive-processing.yml'
       - 'data/immogr/registry/properties.jsonl'
+      - 'data/immogr/archive/**/properties.jsonl'
   workflow_dispatch:
   schedule:
     - cron: '4,14,24,34,44,54 * * * *' # separate ten-minute property-extraction cadence
