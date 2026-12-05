@@ -55,6 +55,12 @@ export async function discoverSwissArchiveRecords({source,locality,signal}: {sou
 export function discoverLocalWebGraph(html: string,pageUrl: string,locality: Locality,{maxLinks=100}: {maxLinks?:number} = {}){const base=urlOf(pageUrl);if(!base)return[];return links(html,base.href).filter(x=>localityHit(x.text+' '+x.url,locality)&&PROPERTY.test(x.text+' '+x.url)).slice(0,Math.min(500,Math.max(1,maxLinks))).map(x=>({...x,localityId:locality.id,family:'local_web_graph',discoveryStatus:'metadata_lead',discoveredFrom:base.href,crawlPolicy:'single_page_relevance_gate'}));}
 
 /** Print-source OCR: embedded PDF text first, Poppler/Tesseract fallback for scanned pages. */
+function parseTesseractTsv(tsv:string){
+  const rows=tsv.split(/\r?\n/);const header=(rows.shift()||'').split('\t');const index=(name:string)=>header.indexOf(name);const groups=new Map<string,any>();
+  for(const row of rows){const cells=row.split('\t');const text=String(cells[index('text')]||'').trim();if(!text||Number(cells[index('level')])!==5)continue;const page=Number(cells[index('page_num')]||1),block=Number(cells[index('block_num')]||0),paragraph=Number(cells[index('par_num')]||0),line=Number(cells[index('line_num')]||0);const key=[page,block,paragraph,line].join(':');const x=Number(cells[index('left')]||0),y=Number(cells[index('top')]||0),w=Number(cells[index('width')]||0),h=Number(cells[index('height')]||0),confidence=Number(cells[index('conf')]||0);const item=groups.get(key)||{page,x,y,right:x+w,bottom:y+h,confidence,text:[]};item.x=Math.min(item.x,x);item.y=Math.min(item.y,y);item.right=Math.max(item.right,x+w);item.bottom=Math.max(item.bottom,y+h);item.confidence=Math.min(item.confidence,confidence);item.text.push(text);groups.set(key,item);}
+  const layout=[...groups.values()].map(item=>({page:item.page,x:item.x,y:item.y,width:item.right-item.x,height:item.bottom-item.y,confidence:Math.round(item.confidence),text:item.text.join(' ')}));
+  return{text:layout.map(item=>item.text).join('\n'),layout};
+}
 export async function extractPrintedDocument(input: Uint8Array,{mimeType='application/pdf',language='deu+fra+ita+eng',maxPages=80}: {mimeType?:string;language?:string;maxPages?:number} = {}){
   const b=Buffer.from(input);if(!b.length||b.length>MAX_BYTES)throw Error('PRINT_DOCUMENT_SIZE_INVALID');
   const isPdf=/pdf/i.test(mimeType)||(b[0]===37&&b[1]===80&&b[2]===68&&b[3]===70);
@@ -66,17 +72,17 @@ export async function extractPrintedDocument(input: Uint8Array,{mimeType='applic
   try{
     const extension=isPdf?'pdf':isPng||mediaType.includes('png')?'png':isTiff||mediaType.includes('tiff')?'tiff':isBmp||mediaType.includes('bmp')?'bmp':'jpg';
     const p=join(dir,'source.'+extension);await writeFile(p,b);
-    const pages:string[]=[],ocrLayoutFallbackPages:number[]=[];
+    const pages:string[]=[],ocrLayoutFallbackPages:number[]=[],ocrLayout:any[]=[];
     if(isRaster){
-      const primary=await execFile('tesseract',[p,'stdout','-l',language,'--psm','3'],{timeout:60000,maxBuffer:4*1024*1024});let page=clean(primary.stdout);
-      if(page.length<80){try{const alternate=await execFile('tesseract',[p,'stdout','-l',language,'--psm','6'],{timeout:60000,maxBuffer:4*1024*1024});const candidate=clean(alternate.stdout);if(candidate.length>page.length){page=candidate;ocrLayoutFallbackPages.push(1);}}catch{}}
-      pages.push(page);
+      const primary=await execFile('tesseract',[p,'stdout','-l',language,'--psm','3','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const parsed=parseTesseractTsv(primary.stdout);let page=clean(parsed.text),layout=parsed.layout;
+      if(page.length<80){try{const alternate=await execFile('tesseract',[p,'stdout','-l',language,'--psm','6','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const candidate=parseTesseractTsv(alternate.stdout);if(candidate.text.length>page.length){page=clean(candidate.text);layout=candidate.layout;ocrLayoutFallbackPages.push(1);}}catch{}}
+      pages.push(page);ocrLayout.push(...layout.map((row:any)=>({...row,page:1})));
     }else{
       const prefix=join(dir,'page');await execFile('pdftoppm',['-f','1','-l',String(Math.min(pdf.numPages,maxPages)),'-r','250','-png',p,prefix],{timeout:120000,maxBuffer:1024*1024});
       const imgs=(await readdir(dir)).filter(x=>/^page-\d+\.png$/.test(x)).sort((a,b)=>Number(a.match(/\d+/)?.[0])-Number(b.match(/\d+/)?.[0]));
-      for(const img of imgs){const primary=await execFile('tesseract',[join(dir,img),'stdout','-l',language,'--psm','3'],{timeout:60000,maxBuffer:4*1024*1024});let page=clean(primary.stdout);if(page.length<80){try{const alternate=await execFile('tesseract',[join(dir,img),'stdout','-l',language,'--psm','6'],{timeout:60000,maxBuffer:4*1024*1024});const candidate=clean(alternate.stdout);if(candidate.length>page.length){page=candidate;ocrLayoutFallbackPages.push(pages.length+1);}}catch{}}pages.push(page);}
+      for(const img of imgs){const pageNumber=pages.length+1;const primary=await execFile('tesseract',[join(dir,img),'stdout','-l',language,'--psm','3','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const parsed=parseTesseractTsv(primary.stdout);let page=clean(parsed.text),layout=parsed.layout;if(page.length<80){try{const alternate=await execFile('tesseract',[join(dir,img),'stdout','-l',language,'--psm','6','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const candidate=parseTesseractTsv(alternate.stdout);if(candidate.text.length>page.length){page=clean(candidate.text);layout=candidate.layout;ocrLayoutFallbackPages.push(pageNumber);}}catch{}}pages.push(page);ocrLayout.push(...layout.map((row:any)=>({...row,page:pageNumber})));}
     }
-    const ocr=pages.join('\n\n');return{text:ocr,method:'tesseract_ocr',checksum,pageCount:isRaster?1:pdf.numPages,ocrPages:pages.length,ocrLayoutFallbackPages,language,needsReview:ocr.length<80||pages.some(page=>page.length<20)};
+    const ocr=pages.join('\n\n');return{text:ocr,method:'tesseract_ocr',checksum,pageCount:isRaster?1:pdf.numPages,ocrPages:pages.length,ocrLayoutFallbackPages,ocrLayout:ocrLayout.slice(0,500),language,needsReview:ocr.length<80||pages.some(page=>page.length<20)};
   }catch(e){return{text,method:isPdf?'pdf_text_insufficient':'image_ocr_failed',checksum,pageCount:isRaster?1:pdf?.numPages||0,language,needsReview:true,ocrError:String(e?.message||e).slice(0,120)};}
   finally{await rm(dir,{recursive:true,force:true});}
 }
