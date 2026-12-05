@@ -1,4 +1,4 @@
-> **Document control (2026-12-05):** This file records active ImmoGR Owner decisions. D-IMMOGR-052 is the current non-destructive identity directive and supersedes older conflicting merge/exclusion decisions. See `src/AGENTS.md` §4.
+> **Document control (2026-12-05):** This file records active ImmoGR Owner decisions. D-IMMOGR-052 is the current non-destructive identity directive and supersedes older conflicting merge/exclusion decisions. See `docs/AGENTS_IMMOGR.md` §4.
 
 > ImmoFinder was permanently retired on 2026-11-27. ImmoGR is the sole active property-search product. This document is part of the current ImmoGR authority set.
 
