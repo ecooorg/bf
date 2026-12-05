@@ -7776,46 +7776,45 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 2 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:30:08.847Z",
+  "note": "Cross-checks use exact ImmoScout24 and official Heidiland/Federico reference pages. The separate Kreuzgasse 63b listing is explicitly not transferred to 63; the duplicate Heidi card receives the same exact property facts without merging IDs.",
+  "lastUpdatedAt": "2026-12-05T15:30:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T15:15:00.000Z",
-    "requestedCount": 2,
+    "date": "2026-12-05T15:30:00.000Z",
+    "requestedCount": 4,
     "newResearchCount": 0,
-    "recheckedCount": 2,
+    "recheckedCount": 4,
     "selectedPositions": [
-      150,
-      503
+      28,
+      31,
+      53,
+      235
     ],
     "selectedPropertyIds": [
-      "backup-a6a921df0f8b324538",
-      "backup-3fcbba919d34f32c4a"
+      "supplied-20261203-b1-002",
+      "other-097",
+      "supplied-20261203-b2-030",
+      "rental-16438751b1cc8b5d69"
     ],
     "completeCount": 0,
-    "partialCount": 2,
+    "partialCount": 4,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-newhome-and-huusbro-two-cards.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-additional-four-card-crosschecks.jsonl",
     "newPositions": [],
-    "note": "All 2 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 2,
-    "integratedAt": "2026-12-05T13:30:08.847Z"
+    "note": "Cross-checks use exact ImmoScout24 and official Heidiland/Federico reference pages. The separate Kreuzgasse 63b listing is explicitly not transferred to 63; the duplicate Heidi card receives the same exact property facts without merging IDs."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-newhome-and-huusbro-two-cards.jsonl",
-    "integratedCount": 2,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-additional-four-card-crosschecks.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 2,
+    "partialCount": 4,
     "blockedCount": 0,
-    "evidenceAdded": 2,
-    "contactsAdded": 1,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:30:08.847Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8888,6 +8887,33 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-newhome-and-huusbro-two-cards.jsonl",
       "newPositions": [],
       "note": "Newhome and Huusbro cross-portal evidence for two exact rental addresses. Vordere Gasse 49 receives verified asking rent and public listing contact; Cosenzstrasse 2 receives an independent price/availability corroboration."
+    },
+    {
+      "date": "2026-12-05T15:30:00.000Z",
+      "requestedCount": 4,
+      "newResearchCount": 0,
+      "recheckedCount": 4,
+      "selectedPositions": [
+        28,
+        31,
+        53,
+        235
+      ],
+      "selectedPropertyIds": [
+        "supplied-20261203-b1-002",
+        "other-097",
+        "supplied-20261203-b2-030",
+        "rental-16438751b1cc8b5d69"
+      ],
+      "completeCount": 0,
+      "partialCount": 4,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-additional-four-card-crosschecks.jsonl",
+      "newPositions": [],
+      "note": "Cross-checks use exact ImmoScout24 and official Heidiland/Federico reference pages. The separate Kreuzgasse 63b listing is explicitly not transferred to 63; the duplicate Heidi card receives the same exact property facts without merging IDs."
     }
   ]
 }
