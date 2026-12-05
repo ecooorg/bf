@@ -1,3 +1,8 @@
+## 2026-12-05 — P133.25 — Placeholder matcher syntax fix
+
+- Simplified the placeholder-value matcher to a valid JavaScript regular expression while retaining support for `Not recorded`, `Not specified`, `unknown`, `na`, and dash placeholders.
+- Package patch advanced to 133.25; package-lock root metadata synchronized.
+
 ## 2026-12-05 — P133.24 — Broader verified field-update coverage
 
 - Expanded the provenance-safe field-update allowlist for price text, renovation year and agency roles; placeholder strings such as `Not recorded` now count as empty rather than blocking useful enrichment.
