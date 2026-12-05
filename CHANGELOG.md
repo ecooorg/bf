@@ -1,3 +1,18 @@
+## 2026-12-05 — P133.14f — ImmoGR manual research (next 50 unresolved cards)
+
+### Change record
+
+Researched the next 50 not-yet-COMPLETE canonical property cards. Added unit-level facts, corrected address mismatches, captured public landlord/agency/listing contacts, and preserved unresolved candidates without merging or transferring neighbouring-unit data.
+
+### Technical record
+
+- **DATA:** 38 COMPLETE, 12 PARTIAL; all 525 canonical IDs preserved. Progress cursor advances to 211 and stops at 212. Corrected Piz Fess, A301, Haus Montana, Nr.08 Haus Sursilvana and Studio 406 address/identity data; retained unresolved Mühleweg, Laax, Landquart, Penasch and Nr.55 address conflicts.
+- **CONTACTS:** Added Thoma Immo AG, Luis Krättli, Mayer Alfred / Pensionskasse Graubünden and Meier Carmen; the Im Clois 6 notice explicitly labels Meier Carmen as landlord. Booking, key-collection and public contacts remain intermediaries unless the source says otherwise. No legal-owner attribution.
+- **SOURCES:** Switzerland Tourism, Graubünden Ferien, Bestzeit Ferienwohnungen, Homegate, ImmoScout24, Newhome, Immomax, Flatfox, Guidle, Snowplaza, ServusFewo and Arosa Lenzerheide official rental notice.
+- **VERSION:** Non-product patch advanced to 133.14f; package-lock root metadata synchronized. Product cycle version remains 133 under AGENTS.md.
+- **RENDER:** No service settings changed. Compact HTML export NOT_RUN; repository shell unavailable in this connector session.
+- **VERIFY:** Registry/progress/package metadata re-fetched and integrity-checked. npm tests and compact export NOT_RUN.
+
 ## 2026-12-05 — P133.14e — ImmoGR manual research (next 50 unresolved cards)
 
 ### Change record
