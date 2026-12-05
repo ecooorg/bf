@@ -434,13 +434,13 @@ export function canonicalizeResidentialProperties(input: CanonicalProperty[]): C
 export function preserveAllPropertyCards(input: CanonicalProperty[]): CanonicalProperty[] {
   const byId = new Map<string, CanonicalProperty>();
   for (const raw of Array.isArray(input) ? input : []) {
-    if (!raw || typeof raw.propertyId !== 'string' || !raw.propertyId || !raw.localityId || !raw.displayName || !Array.isArray(raw.evidence)) continue;
+    if (!raw || typeof raw.propertyId !== 'string' || !raw.propertyId) continue;
     const id = String(raw.propertyId);
     const prior = byId.get(id);
     if (!prior) {
       byId.set(id, {
         ...raw,
-        evidence: [...raw.evidence],
+        evidence: [...(raw.evidence || [])],
         contacts: [...(raw.contacts || [])],
         roles: [...(raw.roles || [])],
         aliases: [...(raw.aliases || [])],
