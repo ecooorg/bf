@@ -67,7 +67,6 @@ For every ImmoGR search review, result analysis, quality assessment or claim tha
 6. A newer relevant commit resets the evidence boundary.
 7. Report eligible run IDs, start times, deployed SHA and per-run counters when available.
 
-For every claim that a code change improved/worsened search results, first establish the exact deployed commit and live timestamp. Only runs started after that deployment and tied to that exact commit/environment qualify as post-change evidence. Otherwise label them historical or NOT_VERIFIED. Do not mix cached cards, pre-deploy runs or old counters into post-change totals.
 
 ## 8. UI and delivery
 
