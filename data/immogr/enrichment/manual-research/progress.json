@@ -330,13 +330,13 @@
       "address": "Reichsgasse 27, Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "The exact ImmoScout24 listing confirms the 1-room apartment at Reichsgasse 27, CHF 1,130 gross/month (CHF 1,000 net + CHF 130 ancillary), ground floor, building year 1953, and availability from 1 February 2027. It names recapital Management AG and Selmani Muhamed as the public letting contact. The card already contains the matching price, year, agency and phone; this adds the explicit unit floor and availability evidence.",
+      "outcome": "Official GWR records at the exact building entrance contain 37 dwellings with the card's 1-room count; every one of those matching dwellings has the same registered area of 24 m². The unit/floor is not uniquely identified, but area is invariant across all room-count matches, so the common value is safe to apply. Building totals: 39 dwellings.",
       "sourcesChecked": [
         "ImmoScout24 exact detail page 4003601401",
         "immomax mirror of the same Homegate/ImmoScout24 listing",
         "existing recapital contact evidence"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-002; evidence source manual-research-2026-12-05T15:30:00.000Z-position-28.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-002; evidence source manual-research-2026-12-05T16:00:00.000Z-position-28.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -378,13 +378,13 @@
       "address": "Wiesentalstrasse 81, Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Federico Immobilien AG's public reference portfolio lists a 5.5-room apartment at Wiesentalstrasse 81, built in 1977 and renovated in 2005. The canonical card is a separate 2-room rental candidate in a 19-dwelling building; the reference supports a conflicting building-year candidate (1977 vs GWR 1967), but its 2005 renovation may apply only to the 5.5-room unit. Preserve 1967 and record 1977 as a conflict; do not transfer the renovation year or any unit details.",
+      "outcome": "Official GWR records at the exact building entrance contain 3 dwellings with the card's 2-room count; every one of those matching dwellings has the same registered area of 63 m². The unit/floor is not uniquely identified, but area is invariant across all room-count matches, so the common value is safe to apply. Building totals: 19 dwellings.",
       "sourcesChecked": [
         "Locabilis company/register-derived page",
         "Allbiz public business directory",
         "Comparis Chur listing index"
       ],
-      "researchCoverage": "Integrated into canonical card other-097; evidence source manual-research-2026-12-05T15:30:00.000Z-position-31.",
+      "researchCoverage": "Integrated into canonical card other-097; evidence source manual-research-2026-12-05T16:00:00.000Z-position-31.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3834,13 +3834,13 @@
       "position": 275,
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact BFS/GWR level-A match for Schulstrasse 34, 7302 Landquart. EGID 1211341, EGAID 102116794, EGRID CH510015897746, parcel 715. Building year 1932, building footprint 192 m², floors 4, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Official GWR records at the exact building entrance contain 6 dwellings with the card's 4-room count; every one of those matching dwellings has the same registered area of 110 m². The unit/floor is not uniquely identified, but area is invariant across all room-count matches, so the common value is safe to apply. Building totals: 6 dwellings.",
       "sourcesChecked": [
         "Exact-name/address search (German and English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-034; evidence source manual-research-2026-12-05T13:20:00.000Z-position-275.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-034; evidence source manual-research-2026-12-05T16:00:00.000Z-position-275.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6880,8 +6880,8 @@
       "propertyId": "backup-92922ce82041f126ab",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The current Chur Tourism page identifies Haus Sunnegga at Tumabüelstrasse 18 as containing two standard holiday apartments and lists seasonal tariffs of CHF 125/day in summer and CHF 150/day in winter. The canonical card is specifically 'Sunnegga — apartment 1', but the page does not distinguish the two units or allocate the tariff by unit. Do not transfer the house-level price or attributes to apartment 1; retain the unit-identity ambiguity. The page confirms Urs Weber-Scheffer as the current public host contact.",
-      "researchCoverage": "Integrated into canonical card backup-92922ce82041f126ab; evidence source manual-research-2026-12-05T14:45:00.000Z-position-489.",
+      "outcome": "Official GWR records at the exact building entrance contain 2 dwellings with the card's 3-room count; every one of those matching dwellings has the same registered area of 100 m². The unit/floor is not uniquely identified, but area is invariant across all room-count matches, so the common value is safe to apply. Building totals: 3 dwellings.",
+      "researchCoverage": "Integrated into canonical card backup-92922ce82041f126ab; evidence source manual-research-2026-12-05T16:00:00.000Z-position-489.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -7776,8 +7776,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Second-pass GWR enrichment applies area only when every dwelling at the exact entrance matching the card's room count has the identical registered area. Unit/floor identity remains unresolved; no floor or contact is inferred.",
-  "lastUpdatedAt": "2026-12-05T16:00:00.000Z",
+  "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:34:15.699Z",
   "lastRun": {
     "date": "2026-12-05T16:00:00.000Z",
     "requestedCount": 4,
@@ -7800,21 +7800,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-invariant-multiunit-areas.jsonl",
     "newPositions": [],
-    "note": "Second-pass GWR enrichment applies area only when every dwelling at the exact entrance matching the card's room count has the identical registered area. Unit/floor identity remains unresolved; no floor or contact is inferred."
+    "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 4,
+    "integratedAt": "2026-12-05T13:34:15.699Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-invariant-multiunit-areas.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 4,
     "completeCount": 0,
     "partialCount": 4,
     "blockedCount": 0,
+    "evidenceAdded": 4,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:34:15.699Z"
   },
   "runHistory": [
     {
