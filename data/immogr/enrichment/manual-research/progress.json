@@ -7774,54 +7774,45 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:24:55.711Z",
+  "note": "Exact provider pages for Ruggli and Seeli plus Booking.com for the named Stenna/Haus Muntogna unit. Ruggli's 120 m² and seasonal tariffs are added; Seeli receives a date-dependent starting rate; Stenna's 61 m² is unit-specific; Alp Resort area discrepancy (93 vs 95 m²) is preserved without filling.",
+  "lastUpdatedAt": "2026-12-05T15:00:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T14:45:00.000Z",
-    "requestedCount": 6,
+    "date": "2026-12-05T15:00:00.000Z",
+    "requestedCount": 4,
     "newResearchCount": 0,
-    "recheckedCount": 6,
+    "recheckedCount": 4,
     "selectedPositions": [
-      186,
-      234,
-      383,
-      494,
-      495,
-      489
+      105,
+      108,
+      193,
+      240
     ],
     "selectedPropertyIds": [
-      "backup-12f2bfab61408eb96a",
-      "backup-eff574b2d43651deec",
-      "backup-e0c2b5da6b5444e2d4",
-      "backup-dfdecee6299e2ba247",
-      "backup-dba6bac46345cfff8e",
-      "backup-92922ce82041f126ab"
+      "backup-7ed9a773143fab6e99",
+      "backup-5e8ed8f48cc5ce1fe9",
+      "backup-e75698aa88b0db77b2",
+      "backup-3cea4088a8c7c5ed0b"
     ],
     "completeCount": 0,
-    "partialCount": 6,
+    "partialCount": 4,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-official-tourism-six-more.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-bestzeit-and-flims-four-cards.jsonl",
     "newPositions": [],
-    "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 6,
-    "integratedAt": "2026-12-05T13:24:55.711Z"
+    "note": "Exact provider pages for Ruggli and Seeli plus Booking.com for the named Stenna/Haus Muntogna unit. Ruggli's 120 m² and seasonal tariffs are added; Seeli receives a date-dependent starting rate; Stenna's 61 m² is unit-specific; Alp Resort area discrepancy (93 vs 95 m²) is preserved without filling."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-official-tourism-six-more.jsonl",
-    "integratedCount": 6,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-bestzeit-and-flims-four-cards.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 6,
+    "partialCount": 4,
     "blockedCount": 0,
-    "evidenceAdded": 6,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:24:55.711Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8844,6 +8835,33 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-official-tourism-six-more.jsonl",
       "newPositions": [],
       "note": "Official Chur Tourismus, Flims Laax and Heidiland property pages used to fill exact accommodation areas, floor types, historic year, and published holiday tariffs. Host contact addresses are distinguished from accommodation addresses; multi-unit Sunnegga prices are not assigned to a single unit."
+    },
+    {
+      "date": "2026-12-05T15:00:00.000Z",
+      "requestedCount": 4,
+      "newResearchCount": 0,
+      "recheckedCount": 4,
+      "selectedPositions": [
+        105,
+        108,
+        193,
+        240
+      ],
+      "selectedPropertyIds": [
+        "backup-7ed9a773143fab6e99",
+        "backup-5e8ed8f48cc5ce1fe9",
+        "backup-e75698aa88b0db77b2",
+        "backup-3cea4088a8c7c5ed0b"
+      ],
+      "completeCount": 0,
+      "partialCount": 4,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-bestzeit-and-flims-four-cards.jsonl",
+      "newPositions": [],
+      "note": "Exact provider pages for Ruggli and Seeli plus Booking.com for the named Stenna/Haus Muntogna unit. Ruggli's 120 m² and seasonal tariffs are added; Seeli receives a date-dependent starting rate; Stenna's 61 m² is unit-specific; Alp Resort area discrepancy (93 vs 95 m²) is preserved without filling."
     }
   ]
 }
