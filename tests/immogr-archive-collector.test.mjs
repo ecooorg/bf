@@ -1259,7 +1259,7 @@ test('generated compact HTML file contains all canonical cards in the same six-f
  assert.ok(html.includes('All-'+registryCount));
  assert.ok(html.includes('class="toc-list"'));
  const toc=html.slice(html.indexOf('<div class="toc-list">'),html.indexOf('</div></nav>'));
- const localityNames=toc.split('<a href="#locality-').slice(1).map(part=>part.split('>')[1].match(/^(.*)-\d+$/)[1]);
+ const localityNames=toc.split('<a href="#locality-').slice(1).map(part=>part.split('>')[1].split('</a>')[0].match(/^(.*)-[0-9]+$/)[1]);
  assert.deepEqual(localityNames,[...localityNames].sort((a,b)=>a.localeCompare(b,'de-CH')));
  for(const card of cards){
   for(const label of ['Адрес:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'])assert.ok(card.includes('<strong>'+label+'</strong>'));
