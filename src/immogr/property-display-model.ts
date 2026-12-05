@@ -404,7 +404,7 @@ export function renderPropertyCardsHtml(
     const contacts = model.contacts.length ? model.contacts.map(htmlContact).join(' · ') : missing('Не указаны');
     const title = '';
     const characteristicText = compactPropertyCharacteristics(model);
-    const characteristics = '<p><strong>Тип и характеристики:</strong> ' + characteristicText ? htmlEscape(characteristicText) : missing('Не указаны') + '</p>';
+    const characteristics = '<p><strong>Тип и характеристики:</strong> ' + (characteristicText ? htmlEscape(characteristicText) : missing('Не указаны')) + '</p>';
     const propertyPage = model.propertyUrl
       ? '<p><strong>Страница объекта:</strong> ' + htmlLink(model.propertyUrl, model.propertyUrlTitle || 'Открыть страницу объекта') + '</p>'
       : '<p><strong>Страница объекта:</strong> ' + missing('Прямая ссылка не найдена') + '</p>';
