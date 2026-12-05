@@ -1280,11 +1280,13 @@
       "address": null,
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Opened the exact Switzerland Tourism Chalet Heidi detail page; confirms a detached house with three bedrooms, two bathrooms, garden and parking, comprehensive renovation in 2023. No address/contact verified in page excerpt.",
+      "outcome": "The exact Switzerland Tourism Chalet Heidi page confirms a detached holiday chalet with three bedrooms, maximum seven adults and two bathrooms. It states the last complete renovation was in 2023. The listed 500 m² is explicitly property/land size, not indoor living area, so it is not transferred to areaSqm. No street address or total room count is published.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-9937eeac3a23c7fddc; evidence source manual-research-2026-12-05T16:30:00.000Z-position-91.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 92,
@@ -1340,11 +1342,13 @@
       "address": null,
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Searched exact name and the official Churwalden holiday catalogue; catalogue entry exists but did not expose a defensible exact address, unit characteristics or direct contact.",
+      "outcome": "The exact ServusFewo property page identifies Haus Bettina Hafen — Wohnung EG at Witiwäg 27, Churwalden, as a 2.5-room ground-floor apartment with 60 m² living area, one bedroom, one bathroom and capacity for three guests. The exact property name and location match the canonical card.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-f06b64ef7b537427ac; evidence source manual-research-2026-12-05T16:30:00.000Z-position-96.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 97,
@@ -1366,11 +1370,13 @@
       "address": null,
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Chur Tourism page confirms Hemmadi is a central 3.5-room holiday apartment with two bedrooms; Bestzeit/Bosshard booking contact already captured, no owner inference.",
+      "outcome": "Houfy's exact Hemmadi page confirms the 3.5-room apartment has 90 m² living area, is on the 1st floor, has an elevator and two bedrooms. Graubünden Tourism independently gives the exact address Wiherwäg 9, 7075 Churwalden and the Bestzeit/Bosshard booking contact. These sources identify the same named apartment.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-48c83fc425bdcc2b4a; evidence source manual-research-2026-12-05T16:30:00.000Z-position-98.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 99,
@@ -1378,11 +1384,11 @@
       "address": "Wiherwäg 5, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Wiherwäg 5, 7075 Churwalden. EGID 101189366, EGAID 101339989, EGRID CH430877009176, parcel 21335. Building year 2003, building footprint 307 m², floors 4, registered dwellings at entrance 10. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact Graubünden Tourism listing for Im Wiher confirms the apartment at Wiherwäg 5 is on the ground floor with a private seating area. The same official page already supplies E. Wellauer's public contact; no room count or living area is published.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "Integrated into canonical card backup-3dceba20fea635d1de; evidence source manual-research-2026-12-05T13:20:00.000Z-position-99.",
+      "researchCoverage": "Integrated into canonical card backup-3dceba20fea635d1de; evidence source manual-research-2026-12-05T16:30:00.000Z-position-99.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -1445,11 +1451,13 @@
       "address": null,
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Graubünden accommodation listing confirms Raber as a 4.5-room holiday apartment in Churwalden; no exact street address was published. Existing Bestzeit booking contact retained as intermediary.",
+      "outcome": "The exact Graubünden Tourism page confirms Raber is a 4.5-room maisonette at Wiherwäg 9, 7075 Churwalden, with three bedrooms and a sunny balcony. The existing Bestzeit/Bosshard contact details are independently confirmed; the address and room count were previously missing.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-aadc3778f1479f6124; evidence source manual-research-2026-12-05T16:30:00.000Z-position-104.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 105,
@@ -1483,11 +1491,13 @@
       "address": null,
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Graubünden Tourism listing confirms Saelens is a 3.5-room maisonette with two bedrooms, terrace and separate WC; Bestzeit booking contact retained as intermediary.",
+      "outcome": "The exact Graubünden Tourism page confirms Saelens is a 3.5-room maisonette at Wiherwäg 1, 7075 Churwalden. The lower floor contains kitchen/living area, separate WC and terrace; the upper floor contains two bedrooms and bathroom. Existing Bestzeit/Bosshard contact details match the official listing.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-a841d407a1ca45ec6c; evidence source manual-research-2026-12-05T16:30:00.000Z-position-107.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 108,
@@ -1509,11 +1519,13 @@
       "address": null,
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-name search and Switzerland Tourism directory checked; only a locality catalogue entry was corroborated, with no property-specific address or contact.",
+      "outcome": "The exact Guidle accommodation page confirms Sper Prada is a 3.5-room apartment with two bedrooms and a sofa bed. Published nightly tariffs: CHF 154 (14–21 Nov 2026), CHF 232 (28 Nov–12 Dec 2026), CHF 353 (19–26 Dec 2026), CHF 270 (2–30 Jan 2027 and 27 Feb–10 Apr 2027), and CHF 154 (17–24 Apr 2027). Final cleaning CHF 240, laundry CHF 35 and local tax CHF 4.50 are additional. The page gives only Churwalden as location, not a street address.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-f503a39b4493596f96; evidence source manual-research-2026-12-05T16:30:00.000Z-position-109.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 110,
@@ -7776,8 +7788,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Alternative-source Churwalden pass: ServusFewo, Houfy/Interhome, Graubünden Tourism, Guidle and Switzerland Tourism. Exact unit address/room/area/floor and published seasonal rates are added; plot size is not mislabelled as living area.",
-  "lastUpdatedAt": "2026-12-05T16:30:00.000Z",
+  "note": "All 7 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 7 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:37:06.622Z",
   "lastRun": {
     "date": "2026-12-05T16:30:00.000Z",
     "requestedCount": 7,
@@ -7806,21 +7818,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-churwalden-official-tourism-seven-cards.jsonl",
     "newPositions": [],
-    "note": "Alternative-source Churwalden pass: ServusFewo, Houfy/Interhome, Graubünden Tourism, Guidle and Switzerland Tourism. Exact unit address/room/area/floor and published seasonal rates are added; plot size is not mislabelled as living area."
+    "note": "All 7 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 7 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 7,
+    "integratedAt": "2026-12-05T13:37:06.622Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-churwalden-official-tourism-seven-cards.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 7,
     "completeCount": 0,
     "partialCount": 7,
     "blockedCount": 0,
+    "evidenceAdded": 7,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:37:06.622Z"
   },
   "runHistory": [
     {
