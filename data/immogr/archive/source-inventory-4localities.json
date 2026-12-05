@@ -22140,37 +22140,11 @@
       "capturedAt": "2026-12-05T00:00:56.083Z"
     },
     {
-      "recordId": "src-a5c33b6fd026c61c",
-      "locality": "flims",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Flims: Off Season - Hors saison (1992) De Daniel Schmid ( 1992) – Trailer",
-      "url": "https://archive.org/details/hors-saison-de-daniel-schmid-1992-trailer",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
       "recordId": "src-d5241b81c72347f7",
       "locality": "flims",
       "family": "internet_archive_discovery",
       "title": "Internet Archive record for Flims: Stove",
       "url": "https://archive.org/details/mma_stove_191259",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-a567b6962f80f650",
-      "locality": "flims",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Flims: Hecate (1982) Cinema Suisse 360p Trailer",
-      "url": "https://archive.org/details/hecate-cinema-suisse-360p-trailer",
       "period": "Public digital archive record; locality and regional context require capture validation.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
