@@ -468,7 +468,7 @@ export function preserveAllPropertyCards(input: CanonicalProperty[]): CanonicalP
     } as CanonicalProperty);
   }
   return [...byId.values()].sort((a,b) =>
-    a.localityId.localeCompare(b.localityId) || a.displayName.localeCompare(b.displayName, 'de-CH')
+    String(a.localityId || '').localeCompare(String(b.localityId || '')) || String(a.displayName || '').localeCompare(String(b.displayName || ''), 'de-CH')
   );
 }
 
