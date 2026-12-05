@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-05T04:17:34.036Z",
+  "generatedAt": "2026-12-05T04:18:14.867Z",
   "localities": 45,
-  "stagedPropertyRecords": 270,
+  "stagedPropertyRecords": 266,
   "legacyCardsRead": 0,
   "legacyResidentialRecordsImported": 0,
   "backupArchiveCardsRead": 0,
