@@ -1097,3 +1097,10 @@ Implemented: project-scoped continuation endpoint using a verified prior ZIP, bo
 - Open inputs from the Navigator: Telegram bot token + chat id, Google service account (the folder `ImmoFinder GR` is created by the module and shared to a given email), `IMMOFINDER_RUN_SECRET`; Gemini and Serper keys come from the existing carousel.
 
 - 128.1 (EXPERIMENT): Phase 1 code shipped; live evidence `NOT_RUN`. Acceptance per EXP-IMMO-1 is checked on the first live run.
+
+
+## 2026-12-05 — ImmoGR printed-source intelligence follow-up
+
+- IMPLEMENTED: Common Crawl scheduled CDX/WARC byte-range capture; scheduled registered Swiss catalogue probing with entry-level locality checks; per-source-family discovery yield reporting; PDF OCR diagnostics and alternate PSM 6 retry for sparse pages.
+- PARTIAL: OCR runtime and legacy scanned-PDF requeue are implemented, but a successful real scanned-PDF backfill has not yet been observed. Complex multi-column newspaper and table reconstruction remains open.
+- PARTIAL: the six-stage runner is available and tested as a callback pipeline, but the current archive collector still uses its established combined capture/property-processing functions rather than the six-stage runner as its top-level orchestrator.
