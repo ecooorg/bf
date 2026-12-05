@@ -7788,56 +7788,57 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 7 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 7 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:37:06.622Z",
+  "note": "Official Flims Laax/Graubünden accommodation pages filled exact room counts, dwelling areas, addresses, floors and renovation year. Conflicting area figures for Casa Admisa (83/85 m²) and Mountain View Val Mulin 8 (68/70 m²) remain unfilled rather than guessed.",
+  "lastUpdatedAt": "2026-12-05T17:00:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T16:30:00.000Z",
-    "requestedCount": 7,
+    "date": "2026-12-05T17:00:00.000Z",
+    "requestedCount": 10,
     "newResearchCount": 0,
-    "recheckedCount": 7,
+    "recheckedCount": 10,
     "selectedPositions": [
-      96,
-      98,
-      99,
-      104,
-      107,
-      109,
-      91
+      180,
+      185,
+      190,
+      200,
+      202,
+      205,
+      241,
+      243,
+      253,
+      260
     ],
     "selectedPropertyIds": [
-      "backup-f06b64ef7b537427ac",
-      "backup-48c83fc425bdcc2b4a",
-      "backup-3dceba20fea635d1de",
-      "backup-aadc3778f1479f6124",
-      "backup-a841d407a1ca45ec6c",
-      "backup-f503a39b4493596f96",
-      "backup-9937eeac3a23c7fddc"
+      "backup-c7cfff851509f78fb6",
+      "backup-51a716773e4f61361b",
+      "backup-599c57dafe9109fc88",
+      "backup-1bde0ed3930a54bf5b",
+      "backup-3cebe741d26430051c",
+      "backup-77ec995ea1d5cd0124",
+      "backup-45e04677673508f82e",
+      "backup-922241355c206f00cf",
+      "backup-173c492af70b5b8f25",
+      "backup-0aad7205092f87b06f"
     ],
     "completeCount": 0,
-    "partialCount": 7,
+    "partialCount": 10,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-churwalden-official-tourism-seven-cards.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-flims-laax-ten-official-property-pages.jsonl",
     "newPositions": [],
-    "note": "All 7 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 7 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 7,
-    "integratedAt": "2026-12-05T13:37:06.622Z"
+    "note": "Official Flims Laax/Graubünden accommodation pages filled exact room counts, dwelling areas, addresses, floors and renovation year. Conflicting area figures for Casa Admisa (83/85 m²) and Mountain View Val Mulin 8 (68/70 m²) remain unfilled rather than guessed."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-churwalden-official-tourism-seven-cards.jsonl",
-    "integratedCount": 7,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-flims-laax-ten-official-property-pages.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 7,
+    "partialCount": 10,
     "blockedCount": 0,
-    "evidenceAdded": 7,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:37:06.622Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9018,6 +9019,45 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-churwalden-official-tourism-seven-cards.jsonl",
       "newPositions": [],
       "note": "Alternative-source Churwalden pass: ServusFewo, Houfy/Interhome, Graubünden Tourism, Guidle and Switzerland Tourism. Exact unit address/room/area/floor and published seasonal rates are added; plot size is not mislabelled as living area."
+    },
+    {
+      "date": "2026-12-05T17:00:00.000Z",
+      "requestedCount": 10,
+      "newResearchCount": 0,
+      "recheckedCount": 10,
+      "selectedPositions": [
+        180,
+        185,
+        190,
+        200,
+        202,
+        205,
+        241,
+        243,
+        253,
+        260
+      ],
+      "selectedPropertyIds": [
+        "backup-c7cfff851509f78fb6",
+        "backup-51a716773e4f61361b",
+        "backup-599c57dafe9109fc88",
+        "backup-1bde0ed3930a54bf5b",
+        "backup-3cebe741d26430051c",
+        "backup-77ec995ea1d5cd0124",
+        "backup-45e04677673508f82e",
+        "backup-922241355c206f00cf",
+        "backup-173c492af70b5b8f25",
+        "backup-0aad7205092f87b06f"
+      ],
+      "completeCount": 0,
+      "partialCount": 10,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-flims-laax-ten-official-property-pages.jsonl",
+      "newPositions": [],
+      "note": "Official Flims Laax/Graubünden accommodation pages filled exact room counts, dwelling areas, addresses, floors and renovation year. Conflicting area figures for Casa Admisa (83/85 m²) and Mountain View Val Mulin 8 (68/70 m²) remain unfilled rather than guessed."
     }
   ]
 }
