@@ -22548,10 +22548,15 @@
       "title": "Sitemap",
       "url": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/toolbar/sitemap",
       "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Flims: /de/portrait/geschichtefs/ortsgeschichte/welcome.php",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=9077"
+      "discoveredFrom": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=9077",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-05T01:40:09.482Z",
+      "finalUrl": "https://web.archive.org/web/20191214151906id_/http://www.gemeindeflims.ch/de/toolbar/sitemap/",
+      "captureReason": null,
+      "capturedAt": "2026-12-05T01:40:09.482Z"
     },
     {
       "recordId": "src-4fc0fc4b5b2f697d",
@@ -22684,7 +22689,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-05T01:40:04.656Z",
+  "lastCollectionAt": "2026-12-05T01:40:09.482Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
