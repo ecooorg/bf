@@ -1243,6 +1243,10 @@ test('ImmoGR app groups locality links into one continuous wrapping index with l
  assert.ok(ui.includes('SORTED_LOCALITIES'));
  assert.ok(ui.includes('localityCounts.get(id)'));
  assert.ok(ui.includes('a,a:visited{color:#0000ee}'));
+ assert.ok(ui.includes('.immogr-card strong{color:#188038}'));
+ assert.ok(ui.includes('.immogr-card .immogr-missing{color:#d93025}'));
+ assert.ok(ui.includes('.immogr-card{color:#000}'));
+ assert.ok(ui.includes('className="immogr-missing"'));
  assert.ok(ui.includes('Фрагменты доказательств'));
 });
 
@@ -1268,5 +1272,10 @@ test('generated compact HTML file contains all canonical cards in the same six-f
  assert.ok(html.indexOf('<nav class="toc"')<html.indexOf('<section class="locality"'));
  assert.ok(html.includes('flex-wrap:wrap'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
+ assert.ok(html.includes('strong{color:#188038}'));
+ assert.ok(html.includes('.missing-value{color:#d93025}'));
+ assert.ok(html.includes('color:#000;font:14px/1.5'));
+ assert.ok(html.includes('<span class="missing-value">Не указан</span>'));
+ assert.ok(html.includes('<span class="missing-value">Описание не указано</span>'));
 });
 
