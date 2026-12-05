@@ -4235,52 +4235,60 @@
       "propertyId": "backup-8e11b64a29c53a6f0d",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official tourism page confirms Nr.05 Haus Sursilvana at Voa Davos Lai 8 and Bestzeit contact.",
+      "outcome": "The exact Graubünden Tourism page confirms Nr.05 Haus Sursilvana at Voa Davos Lai 8 is a 3.5-room apartment with two bedrooms, a double bed and two single beds. Existing Bestzeit/Bosshard public contact details match the official page.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-8e11b64a29c53a6f0d; evidence source manual-research-2026-12-05T18:00:00.000Z-position-301.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 302,
       "propertyId": "backup-d1ff6f0ae421f379ee",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official page confirms Nr.08 Haus Sursilvana at Voa Davos Lai 8 and Bestzeit contact; corrected Studio 406 address mix-up.",
+      "outcome": "The exact Graubünden Tourism page confirms Nr.08 Haus Sursilvana at Voa Davos Lai 8 is a modern 3.5-room apartment with two bedrooms, a double bed and two single beds. Existing Bestzeit/Bosshard contact details match the official page.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-d1ff6f0ae421f379ee; evidence source manual-research-2026-12-05T18:00:00.000Z-position-302.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 303,
       "propertyId": "backup-9d225daa08ee0b0917",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official tourism page confirms Nr.14 Haus Astoria at Voa Sporz 10 and Bestzeit contact.",
+      "outcome": "The exact property-manager page confirms Nr.14 Haus Astoria at Voa Sporz 10 is an 80 m², 3.5-room apartment with five to six beds. Published tariffs: summer CHF 190/day or CHF 1,330/week; winter CHF 290/day or CHF 2,030/week. Linen CHF 28/person/week, final cleaning CHF 160, tourist tax CHF 4.50/adult/night. One garage space is included.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-9d225daa08ee0b0917; evidence source manual-research-2026-12-05T18:00:00.000Z-position-303.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 304,
       "propertyId": "backup-a2478fb2161e279cf4",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official tourism page confirms Nr.43 Haus Sotmirana at Voa Davos Lai 6 and Bestzeit contact.",
+      "outcome": "The exact Graubünden Tourism page confirms Nr.43 Haus Sotmirana at Voa Davos Lai 6 is a well-kept 3.5-room apartment with two bedrooms (one double and one triple room), bathroom and separate WC. Existing Bestzeit/Bosshard contact details match the official page.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-a2478fb2161e279cf4; evidence source manual-research-2026-12-05T18:00:00.000Z-position-304.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 305,
@@ -4303,7 +4311,7 @@
       "propertyId": "backup-304768017034fa7094",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Seasonal published nightly rates include CHF 262 in Oct 2026 and CHF 365 for winter 2026/27.",
+      "outcome": "The exact Switzerland Tourism page confirms Nr.58 Haus Ladina at Voa Davos Lai 4 is a rustic, well-maintained 3.5-room apartment with two bedrooms (one double and one twin), kitchen, bathroom and separate WC. Existing Bestzeit/Bosshard contact details match the official listing.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -4311,7 +4319,7 @@
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable"
       ],
-      "researchCoverage": "Integrated into canonical card backup-304768017034fa7094; evidence source manual-research-2026-12-05-position-306.",
+      "researchCoverage": "Integrated into canonical card backup-304768017034fa7094; evidence source manual-research-2026-12-05T18:00:00.000Z-position-306.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4320,7 +4328,7 @@
       "propertyId": "backup-51758d11e16666abfd",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "3.5 rooms, first floor right, two bedrooms; building also contains Nr.58, Nr.68 and Nr.78.",
+      "outcome": "The exact Switzerland Tourism page confirms Nr.63 Haus Ladina at Voa Davos Lai 4 is a bright 3.5-room apartment with two bedrooms, open kitchen/living area, bathroom and separate WC. Existing Bestzeit/Bosshard contact details match the official page.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -4328,7 +4336,7 @@
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable"
       ],
-      "researchCoverage": "Integrated into canonical card backup-51758d11e16666abfd; evidence source manual-research-2026-12-05-position-307.",
+      "researchCoverage": "Integrated into canonical card backup-51758d11e16666abfd; evidence source manual-research-2026-12-05T18:00:00.000Z-position-307.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4337,7 +4345,7 @@
       "propertyId": "backup-16afe15ba036651bb5",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "3.5 rooms, fifth floor right, two bedrooms.",
+      "outcome": "The exact Switzerland Tourism page confirms Nr.78 Haus Ladina at Voa Davos Lai 4 is a modern 3.5-room apartment with two bedrooms, kitchen/living area, bathroom and separate WC. Existing Bestzeit/Bosshard contact details match the official page.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -4345,7 +4353,7 @@
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable"
       ],
-      "researchCoverage": "Integrated into canonical card backup-16afe15ba036651bb5; evidence source manual-research-2026-12-05-position-308.",
+      "researchCoverage": "Integrated into canonical card backup-16afe15ba036651bb5; evidence source manual-research-2026-12-05T18:00:00.000Z-position-308.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4370,7 +4378,7 @@
       "propertyId": "backup-518438d71e8c0df3d6",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address search performed: Schweizerhof 501 Mü, lenzerheide, Voa Principala 39, 7078 Lenzerheide. Checked relevant Swiss rental portals and official/regional tourism sources; no corroborated property-specific new facts or contact found in inspected results.",
+      "outcome": "The exact MeTour/Interhome listing confirms Schweizerhof 501 Mü is a 2.5-room holiday apartment for four guests with 68 m². The property was newly renovated in December 2022. It is in building section 5 of Hotel Schweizerhof and has direct underground parking access, lift and access to hotel facilities. The official Switzerland Tourism page independently confirms the address Voa Principala 39.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -4378,7 +4386,7 @@
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable"
       ],
-      "researchCoverage": "Integrated into canonical card backup-518438d71e8c0df3d6; evidence source manual-research-2026-12-05-position-310.",
+      "researchCoverage": "Integrated into canonical card backup-518438d71e8c0df3d6; evidence source manual-research-2026-12-05T18:00:00.000Z-position-310.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4387,7 +4395,7 @@
       "propertyId": "backup-ff346874dd05e624a5",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address search performed: Seegarten Grangia Forrer, lenzerheide, Voa Davos Lai 12, 7078 Lenzerheide. Checked relevant Swiss rental portals and official/regional tourism sources; no corroborated property-specific new facts or contact found in inspected results.",
+      "outcome": "The exact ServusFewo listing confirms Wohnung Grangia at Voa Davos Lai 12 is a 2-room apartment with 48 m², one bedroom and capacity for four guests. The property is directly by Heidsee and has a balcony and lift.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -4395,7 +4403,7 @@
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable"
       ],
-      "researchCoverage": "Integrated into canonical card backup-ff346874dd05e624a5; evidence source manual-research-2026-12-05-position-311.",
+      "researchCoverage": "Integrated into canonical card backup-ff346874dd05e624a5; evidence source manual-research-2026-12-05T18:00:00.000Z-position-311.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4404,7 +4412,7 @@
       "propertyId": "backup-a424d93407aad7e19b",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address search performed: Soleval Tavanera 174 Hongler, lenzerheide, Ferienzentrum Soleval, 7078 Lenzerheide. Checked relevant Swiss rental portals and official/regional tourism sources; no corroborated property-specific new facts or contact found in inspected results.",
+      "outcome": "The exact Graubünden Tourism page confirms Soleval Tavanera 174 Hongler is a comfortably furnished 3-room apartment with attic conversion in the Ferienzentrum Soleval complex. The card already contains the exact Soleval property identifier; the page provides no living area.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -4412,7 +4420,7 @@
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable"
       ],
-      "researchCoverage": "Integrated into canonical card backup-a424d93407aad7e19b; evidence source manual-research-2026-12-05-position-312.",
+      "researchCoverage": "Integrated into canonical card backup-a424d93407aad7e19b; evidence source manual-research-2026-12-05T18:00:00.000Z-position-312.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -7816,8 +7824,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Official Graubünden Tourism, Switzerland Tourism, Bestzeit, MeTour and ServusFewo pages add room counts, areas, seasonal tariffs and renovation year for ten Lenzerheide apartments.",
-  "lastUpdatedAt": "2026-12-05T18:00:00.000Z",
+  "note": "All 10 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 10 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:44:00.267Z",
   "lastRun": {
     "date": "2026-12-05T18:00:00.000Z",
     "requestedCount": 10,
@@ -7852,21 +7860,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-ten-more-official-pages.jsonl",
     "newPositions": [],
-    "note": "Official Graubünden Tourism, Switzerland Tourism, Bestzeit, MeTour and ServusFewo pages add room counts, areas, seasonal tariffs and renovation year for ten Lenzerheide apartments."
+    "note": "All 10 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 10 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 10,
+    "integratedAt": "2026-12-05T13:44:00.267Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-ten-more-official-pages.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 10,
     "completeCount": 0,
     "partialCount": 10,
     "blockedCount": 0,
+    "evidenceAdded": 10,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:44:00.267Z"
   },
   "runHistory": [
     {
