@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, preserveAllPropertyCards, isAggregateCatalogueRecord, isBuildingLevelCandidate, hasNoCriticalPropertyFields, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
+import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, canonicalizeResidentialPropertyCandidates, preserveAllPropertyCards, isAggregateCatalogueRecord, isBuildingLevelCandidate, hasNoCriticalPropertyFields, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
 import { PROPERTY_CARD_DISPLAY_LIMITS, compactPropertyCharacteristics, googleMapsUrlFromSwissGrid, renderPropertyCardMarkdown, swissGridToWgs84, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 
@@ -15,6 +15,16 @@ const property = (id, overrides = {}) => ({
   ...overrides
 });
 
+test('public canonicalizer never filters, suppresses or merges distinct saved cards',()=>{
+ const rows=canonicalizeResidentialProperties([
+  property('public-aggregate',{aliases:Array.from({length:15},(_,i)=>'alias '+i)}),
+  property('public-hotel',{buildingContext:{class:'Hotelgebäude'}}),
+  property('public-building',{reviewFlags:['multi_unit_building_level_candidate']}),
+  property('public-second',{displayName:'Same address but a different unit'})
+ ]);
+ assert.deepEqual(new Set(rows.map(row=>row.propertyId)),new Set(['public-aggregate','public-hotel','public-building','public-second']));
+ assert.equal(rows.length,4);
+});
 test('absolute card-preservation writer never filters or merges different saved property IDs',()=>{
  const aggregate=property('saved-aggregate',{aliases:Array.from({length:15},(_,i)=>'alias '+i)});
  const hotel=property('saved-hotel',{localityId:'laax',displayName:'Hotelzimmer 4',buildingContext:{class:'Hotelgebäude'}});
@@ -37,7 +47,7 @@ test('preservation writer unions evidence for the same ID but does not collapse 
  assert.equal(rows.find(row=>row.propertyId==='same-id').contacts.some(item=>item.value==='+41000000000'),true);
 });
 test('merges same residential unit and retains all distinct evidence and contacts',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('one',{displayName:'4.5 Zimmer Wohnung TOP A301 Stationsstrasse 12'}),
   property('two',{displayName:'Loft TOP A301 mieten Stationsstrasse 12',evidence:[{sourceId:'two',url:'https://another.test/flat',quote:'4.5 Zimmer 95 m²'}]})
  ]);
