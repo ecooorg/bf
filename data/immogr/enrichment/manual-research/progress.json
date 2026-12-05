@@ -94,12 +94,12 @@
       "propertyId": "rental-db45593dce95078fbb",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Lookmove's property-specific listing identifies Sculmserstrasse 14, 4.5 rooms, 95 m², first floor, building year 1995, available 05.11.2026, net CHF 2,000 plus CHF 290 charges (CHF 2,290 gross). The canonical card is titled for Sculmserstrasse 14 but its stored address is Dorfstrasse 34; this identity/address conflict prevents promotion of the listing facts to a confirmed match. No named advertiser or public direct contact was exposed. Preserve both address values for review.",
+      "outcome": "The property-specific listing confirms Sculmserstrasse 14 as a 4.5-room, 95 m² apartment, first floor, built 1995, advertised at CHF 2,000 net plus CHF 290 charges. The same Bonaduz rental index separately lists Dorfstrasse 34 as a 1.5-room, 31 m² apartment at CHF 1,140/month. This card currently combines the Sculmserstrasse 14 title with the Dorfstrasse 34 address and 1.5-room attribute; do not merge or transfer facts between the two properties. Keep PARTIAL pending canonical identity correction.",
       "sourcesChecked": [
         "Lookmove — Sculmserstrasse 14, Bonaduz",
         "https://www.lookmove.ch/de/angebot/mieten/zum-mieten-wohnung-in-bonaduz%2C14811983"
       ],
-      "researchCoverage": "Integrated into canonical card rental-db45593dce95078fbb; evidence source manual-research-2026-12-05T13:07:00.000Z-position-12.",
+      "researchCoverage": "Integrated into canonical card rental-db45593dce95078fbb; evidence source manual-research-2026-12-05T12:46:30.000Z-position-12.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -1743,12 +1743,12 @@
       "propertyId": "manual-web-domleschg-7415-quattro-45",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The exact Comparis result identifies a 4.5-room, 112 m² attic apartment in postcode 7415 Domleschg, CHF 3,030 gross/month, third floor, new-build Quattro (2025), reportedly immediately available. The detail page does not publish a street address or named advertiser/contact, and no independent property-specific source was found in the follow-up search. Keep as a no-street-address candidate; do not infer the building address.",
+      "outcome": "The exact Comparis result confirms a 4.5-room, 112 m² attic apartment in postcode 7415 Domleschg, third floor, CHF 3,030 gross/month, associated with the Quattro new-build (2025) and advertised as immediately available. The accessible result still gives no street number, unit identifier or direct advertiser contact, and no independent unit-level source was found. Keep PARTIAL; do not infer an address from the development name.",
       "sourcesChecked": [
         "Comparis — 4½ Zimmer Dachwohnung 7415 Domleschg",
         "https://www.comparis.ch/immobilien/marktplatz/details/show/37979712"
       ],
-      "researchCoverage": "Integrated into canonical card manual-web-domleschg-7415-quattro-45; evidence source manual-research-2026-12-05T13:07:00.000Z-position-143.",
+      "researchCoverage": "Integrated into canonical card manual-web-domleschg-7415-quattro-45; evidence source manual-research-2026-12-05T12:46:30.000Z-position-143.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -2704,12 +2704,12 @@
       "propertyId": "rental-c4230dde0c24ec16d5",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The Grüsch locality index lists a 2.5-room apartment at Grillplatz 10, approximately 49 m², CHF 1,280/month, with modern kitchen equipment and communal grill area; listing date shown as 19.11.2026. The index does not expose a property-specific detail page, floor, named advertiser or public contact. Exact-address searches did not locate an independently accessible detail page. Retain as an evidenced rental candidate with unresolved contact and unit detail.",
+      "outcome": "The Grüsch locality index continues to list a 2.5-room apartment at Grillplatz 10, approximately 49 m², CHF 1,280/month. Exact-address follow-up did not expose a property-specific detail page, floor, availability, advertiser or direct contact. The locality index is the only unit-level public evidence found; keep PARTIAL and do not infer missing details.",
       "sourcesChecked": [
         "RealAdvisor — Wohnungen mieten in Grüsch",
         "https://realadvisor.ch/de/mieten/gemeinde-grusch/wohnung"
       ],
-      "researchCoverage": "Integrated into canonical card rental-c4230dde0c24ec16d5; evidence source manual-research-2026-12-05T13:07:00.000Z-position-214.",
+      "researchCoverage": "Integrated into canonical card rental-c4230dde0c24ec16d5; evidence source manual-research-2026-12-05T12:46:30.000Z-position-214.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -2747,12 +2747,12 @@
       "propertyId": "manual-web-gruesch-flatfox-season-45",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The public listing describes a furnished 4.5-room, 100 m² apartment in 7214 Grüsch, CHF 1,500 gross/month (CHF 1,000 net + CHF 500 ancillary), ground floor, building year 1892, available 01.11.2026 for the 2026/27 winter season. It does not publish an exact street address or named public contact. The address/contact gap prevents reliable property-level linkage beyond the locality; no address was inferred.",
+      "outcome": "The matching public listing confirms a furnished 4.5-room, 100 m² apartment in 7214 Grüsch, CHF 1,500 gross/month (CHF 1,000 net plus CHF 500 ancillary), ground floor, built 1892. It is offered to one or at most two winter seasonal workers, with two bedrooms and wood/electric heating. No exact street address or named direct contact is exposed; retain locality-only address and PARTIAL.",
       "sourcesChecked": [
         "Wohnungsheld — furnished 4½-room seasonal apartment, Grüsch",
         "https://wohnungsheld.ch/de/listings/609514f3-5f13-48aa-aa43-b9f8da10f468"
       ],
-      "researchCoverage": "Integrated into canonical card manual-web-gruesch-flatfox-season-45; evidence source manual-research-2026-12-05T13:07:00.000Z-position-217.",
+      "researchCoverage": "Integrated into canonical card manual-web-gruesch-flatfox-season-45; evidence source manual-research-2026-12-05T12:46:30.000Z-position-217.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -2941,12 +2941,12 @@
       "propertyId": "backup-8aa5a4fab49084d993",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Follow-up checks found a Homegate listing at Mühleweg 4 for a separate 4.5-room, 130 m² apartment at CHF 2,280/month. That does not match this card's 3.5-room/80 m² candidate. The RealAdvisor locality index still provides only building-level context (174 m² building area and three floors), not dwelling area or a matching 3.5-room detail page. No details/contact transferred from the different unit; keep PARTIAL.",
+      "outcome": "The exact-address Homegate listing at Mühleweg 4 is a separate 4.5-room, 130 m² apartment at CHF 2,280/month. It does not match this card's 3.5-room/80 m² candidate. The separate 3.5-room/80 m² furnished candidate appears under Malanserstrasse, not Mühleweg 4. Keep the identities separate and retain PARTIAL pending exact unit match.",
       "sourcesChecked": [
         "Homegate — Mühleweg 4, Jenins (separate 4.5-room listing)",
         "https://www.homegate.ch/mieten/4003376560"
       ],
-      "researchCoverage": "Integrated into canonical card backup-8aa5a4fab49084d993; evidence source manual-research-2026-12-05T13:07:00.000Z-position-230.",
+      "researchCoverage": "Integrated into canonical card backup-8aa5a4fab49084d993; evidence source manual-research-2026-12-05T12:46:30.000Z-position-230.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -2955,12 +2955,12 @@
       "propertyId": "backup-181aa11c71b9077a9a",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The 3.5-room/80 m² Jenins candidate remains visible only in the locality listing index; the separate Flatfox result describes a furnished 3.5-room/80 m² apartment for a limited March–July 2027 term but does not expose a property-specific address in the accessible index. No evidence links that temporary offer to this no-address card or to Mühleweg 4. Exact unit identity and contact remain unresolved; no address transferred.",
+      "outcome": "The 3.5-room/80 m² furnished candidate is now reproduced as a Malanserstrasse, 7307 Jenins listing: CHF 1,950/month including charges, ground floor, available 1 March–31 July 2027, built 1976 and renovated 2020, with balcony, fireplace and two bedrooms. No house number or named direct contact is exposed. This is a plausible match for the locality-only card but does not establish a precise address; keep PARTIAL.",
       "sourcesChecked": [
         "RealAdvisor — Wohnungen mieten in Jenins",
         "https://realadvisor.ch/de/mieten/7307-jenins/wohnung"
       ],
-      "researchCoverage": "Integrated into canonical card backup-181aa11c71b9077a9a; evidence source manual-research-2026-12-05T13:07:00.000Z-position-231.",
+      "researchCoverage": "Integrated into canonical card backup-181aa11c71b9077a9a; evidence source manual-research-2026-12-05T12:46:30.000Z-position-231.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3119,12 +3119,12 @@
       "propertyId": "backup-0a5326893c09d8a935",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The official Switzerland Tourism Laax accommodation catalogue lists Armeria as an apartment, but the catalogue entry and exact-name searches did not expose a property-specific detail page, street address, unit characteristics, named host or public contact. No similarly named Laax property could be defensibly tied to this card. Retain as a historical accommodation candidate; details remain unknown.",
+      "outcome": "The exact-name Armeria listing describes an entire 78 m² apartment for four guests, with two bedrooms and two bathrooms, hosted through Interhome. It identifies the property as the Armeria apartment house on the outskirts of Laax, but gives no street number or independently verifiable unit identifier. The generic catalogue card therefore gains useful capacity/layout details but remains PARTIAL.",
       "sourcesChecked": [
         "Switzerland Tourism — Laax holiday-apartment catalogue",
         "https://chalet.myswitzerland.com/ferienwohnung/laax"
       ],
-      "researchCoverage": "Integrated into canonical card backup-0a5326893c09d8a935; evidence source manual-research-2026-12-05T13:07:00.000Z-position-242.",
+      "researchCoverage": "Integrated into canonical card backup-0a5326893c09d8a935; evidence source manual-research-2026-12-05T12:46:30.000Z-position-242.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3414,12 +3414,12 @@
       "propertyId": "backup-d2da40284748d741c5",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The official catalogue contains multiple Superior Alpine entries with differing weekly starting prices; the generic name does not uniquely identify a unit. Exact-name and locality searches did not establish a property-specific address, unit configuration or named contact for this propertyId. Preserve the card as an unresolved candidate and do not choose among similarly named listings.",
+      "outcome": "The public Superior Alpine results show multiple distinct unit variants under the same generic name: one listing numbered 60 is a 3-bedroom/2-bathroom apartment for six; another numbered 64 is a 2-bedroom/1-bathroom apartment for four. Both are described as Interhome-hosted units in rocksresort, Laax-Murschetg. Without a unit number or matching floorplan in the canonical card, neither variant can safely be assigned; keep PARTIAL.",
       "sourcesChecked": [
         "Switzerland Tourism — Laax holiday-apartment catalogue",
         "https://chalet.myswitzerland.com/ferienwohnung/laax"
       ],
-      "researchCoverage": "Integrated into canonical card backup-d2da40284748d741c5; evidence source manual-research-2026-12-05T13:07:00.000Z-position-263.",
+      "researchCoverage": "Integrated into canonical card backup-d2da40284748d741c5; evidence source manual-research-2026-12-05T12:46:30.000Z-position-263.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3476,12 +3476,12 @@
       "propertyId": "backup-84b7411bd2e5e0b832",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The generic Val Signina catalogue card is distinct from the separately indexed Val Signina 1-13a listing at Via Murschetg 65. The latter's Booking.com page identifies a numbered unit and cannot be used to populate this unnumbered card. No exact unit address, configuration or contact was corroborated; keep the generic card unresolved.",
+      "outcome": "The numbered Val Signina 1-13a listing is a specific apartment at Via Murschetg 65, 7031 Laax, with three bedrooms, four beds and one bathroom. It is distinct from the generic Val Signina catalogue card, which has no unit number. Do not transfer this street address or apartment details to the generic card; keep PARTIAL.",
       "sourcesChecked": [
         "Switzerland Tourism — Laax holiday-apartment catalogue",
         "https://chalet.myswitzerland.com/ferienwohnung/laax"
       ],
-      "researchCoverage": "Integrated into canonical card backup-84b7411bd2e5e0b832; evidence source manual-research-2026-12-05T13:07:00.000Z-position-267.",
+      "researchCoverage": "Integrated into canonical card backup-84b7411bd2e5e0b832; evidence source manual-research-2026-12-05T12:46:30.000Z-position-267.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3503,12 +3503,12 @@
       "propertyId": "backup-694a06ad2f27000f51",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The exact listing/mirror confirms a 1.5-room, 24 m² apartment at Bahnhofstrasse 3, 7302 Landquart, CHF 600/month, lift and view; the mirror reports the 14th floor and availability by arrangement. A second canonical propertyId has the same listing identity. The card title references Sonnenheimstrasse 3 while its stored address is Bahnhofstrasse 3; no named advertiser/contact was exposed. Preserve this propertyId separately and flag the title/address conflict.",
+      "outcome": "The exact listing mirror confirms a 1.5-room, 24 m² apartment at Bahnhofstrasse 3, 7302 Landquart, CHF 600/month including ancillary costs, with lift and view; the listing mirror reports the 14th floor. The card title instead says Sonnenheimstrasse 3, and a separate 1.5-room/37 m² listing exists at Sonnenheimstrasse 3. Building-level Geoda data reports 73 dwellings over 17 floors but does not resolve this unit. Preserve the address conflict and keep PARTIAL.",
       "sourcesChecked": [
         "Immomax — Bahnhofstrasse 3, Landquart, 1.5-room apartment",
         "https://immomax.ch/de/listing/1-12-rooms-apartment-7302-landquart-798f283bed"
       ],
-      "researchCoverage": "Integrated into canonical card backup-694a06ad2f27000f51; evidence source manual-research-2026-12-05T13:07:00.000Z-position-269.",
+      "researchCoverage": "Integrated into canonical card backup-694a06ad2f27000f51; evidence source manual-research-2026-12-05T12:46:30.000Z-position-269.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3530,12 +3530,12 @@
       "propertyId": "rental-137b64c4344ddc5fd0",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The same 1.5-room/24 m² Bahnhofstrasse 3 listing is reproduced by Immomax and RealAdvisor, CHF 600/month, lift and view; the listing mirror reports 14th floor. The card shares the exact same public listing identity as another propertyId in the canonical registry. Distinct IDs remain separate; the inherited Sonnenheimstrasse 3 title vs Bahnhofstrasse 3 address conflict is unresolved. No named advertiser or contact was exposed.",
+      "outcome": "The same Immomax/RealAdvisor source cluster confirms a 1.5-room, 24 m² apartment at Bahnhofstrasse 3 for CHF 600/month, while the card title names Sonnenheimstrasse 3. A separate Flatfox offer at Sonnenheimstrasse 3 is 1.5 rooms but 37 m² and CHF 1,325 gross/month. This suggests two distinct listings have been cross-linked; do not merge propertyIds or transfer the other listing's details. Keep PARTIAL.",
       "sourcesChecked": [
         "Immomax — Bahnhofstrasse 3, Landquart, 1.5-room apartment (identity cross-check)",
         "https://immomax.ch/de/listing/1-12-rooms-apartment-7302-landquart-798f283bed"
       ],
-      "researchCoverage": "Integrated into canonical card rental-137b64c4344ddc5fd0; evidence source manual-research-2026-12-05T13:07:00.000Z-position-271.",
+      "researchCoverage": "Integrated into canonical card rental-137b64c4344ddc5fd0; evidence source manual-research-2026-12-05T12:46:30.000Z-position-271.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3602,12 +3602,12 @@
       "propertyId": "supplied-20261203-b2-036",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The portal search result identifies a 4.5-room/89 m² candidate at Montalinstrasse 1 and an apparent CHF 1,740/month offer with Rhätische Bahn AG shown as provider, but the property-specific detail page remained inaccessible. local.ch publishes a person at the same street address, but no property-management/letting relationship is established. Do not attach the address-associated phone or attribute ownership/mandate; retain as PARTIAL.",
+      "outcome": "The exact Montalinstrasse 1 listing confirms a 4.5-room, 89 m² apartment on the first floor, CHF 1,740 gross/month (CHF 1,500 net plus CHF 240 charges), advertised from 1 October 2026. The public listing confirms the apartment attributes but does not substantiate the inherited phone contact's role or legal ownership. Retain the listing facts, do not treat the nearby directory contact as owner/manager, and keep PARTIAL pending contact-role verification.",
       "sourcesChecked": [
         "Immomax — 4.5-room apartment, Montalinstrasse 1, Landquart",
         "https://immomax.ch/en/listing/4-5-zimmerwohnung-an-zentraler-lage-in-landquart-e12c578488"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-036; evidence source manual-research-2026-12-05T13:07:00.000Z-position-276.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-036; evidence source manual-research-2026-12-05T12:46:30.000Z-position-276.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3616,12 +3616,12 @@
       "propertyId": "supplied-20261203-b2-035",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Newhome and Comparis currently show a 4.5-room/110 m² offer at Vilanstrasse 13, not Vilanstrasse 5. The exact-address search did not corroborate a matching unit at Vilanstrasse 5; no rent, floor, agency or contact was transferred from the Vilanstrasse 13 property. The Vilanstrasse 5 card remains an unresolved candidate.",
+      "outcome": "The current 4.5-room, 110 m² offer is at Vilanstrasse 13, 7302 Landquart, first floor left, CHF 1,945 gross/month, available 1 March 2027, building year 1994. It is not at the card's Vilanstrasse 5 address. No evidence links the two addresses or units; do not transfer the offer details and keep PARTIAL.",
       "sourcesChecked": [
         "Newhome — Vilanstrasse 13, Landquart (address mismatch check)",
         "https://www.newhome.ch/en/renting/properties/apartment/apartment/city-landquart/4.5-room/detail/6233850"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-035; evidence source manual-research-2026-12-05T13:07:00.000Z-position-277.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-035; evidence source manual-research-2026-12-05T12:46:30.000Z-position-277.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3708,12 +3708,12 @@
       "propertyId": "other-077",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Comparis retains a 5.5-room, 192 m² rental candidate at Penasch Sot 15, 7078 Lenzerheide with 2026 rental history. The exact Homegate listing URL now redirects to the general Lenzerheide results; follow-up exact-address searches did not recover an accessible unit-level detail page, named advertiser, floor, price or direct contact. Keep the candidate and its historical evidence; do not infer from neighbouring properties.",
+      "outcome": "The property-specific Homegate record identifies a 5.5-room, 192 m² attic apartment in historic Villa Viola at Penasch sot 15, 7078 Lenzerheide, CHF 4,500/month, first floor, built 1905 and renovated 2000; the captured listing showed availability from 1 October 2026. The current page is stale/redirect-prone and no direct advertiser contact was recovered. The property attributes are now corroborated, but current availability/contact remain unresolved; keep PARTIAL.",
       "sourcesChecked": [
         "Comparis — apartments for rent in Lenzerheide/Lai",
         "https://www.comparis.ch/immobilien/marktplatz/vaz-obervaz/lenzerheide-lai/wohnung/mieten"
       ],
-      "researchCoverage": "Integrated into canonical card other-077; evidence source manual-research-2026-12-05T13:07:00.000Z-position-284.",
+      "researchCoverage": "Integrated into canonical card other-077; evidence source manual-research-2026-12-05T12:46:30.000Z-position-284.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -7523,8 +7523,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Follow-up research for the 14 PARTIAL outcomes that originated as NEW cards in the earlier 20-card selection and had not yet received a separate recheck. Conflicting addresses, generic catalogue names and unverified contact roles remain PARTIAL; no identities merged.",
-  "lastUpdatedAt": "2026-12-05T12:46:30.000Z",
+  "note": "All 14 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 14 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T12:47:14.847Z",
   "lastRun": {
     "date": "2026-12-05T12:46:30.000Z",
     "requestedCount": 14,
@@ -7567,21 +7567,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-12-284-followup.jsonl",
     "newPositions": [],
-    "note": "Follow-up research for the 14 PARTIAL outcomes that originated as NEW cards in the earlier 20-card selection and had not yet received a separate recheck. Conflicting addresses, generic catalogue names and unverified contact roles remain PARTIAL; no identities merged."
+    "note": "All 14 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 14 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 14,
+    "integratedAt": "2026-12-05T12:47:14.847Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-12-284-followup.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 14,
     "completeCount": 0,
     "partialCount": 14,
     "blockedCount": 0,
+    "evidenceAdded": 14,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T12:47:14.847Z"
   },
   "runHistory": [
     {
