@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:13:17.403Z",
+  "generatedAt": "2026-12-05T02:17:30.294Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4542,8 +4542,8 @@
     },
     "flims": {
       "queue": {
-        "total": 54,
-        "pending": 0,
+        "total": 57,
+        "pending": 3,
         "captured": 33,
         "metadata_only": 1,
         "manual_review": 20,
@@ -4588,13 +4588,13 @@
           "total": 14
         },
         "internet_archive_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 1
+          "total": 4
         },
         "wayback_discovery": {
           "pending": 0,
@@ -4719,8 +4719,8 @@
     },
     "grusch": {
       "queue": {
-        "total": 7,
-        "pending": 0,
+        "total": 10,
+        "pending": 3,
         "captured": 5,
         "metadata_only": 1,
         "manual_review": 1,
@@ -4756,13 +4756,13 @@
           "total": 2
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 3,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 6
         }
       },
       "documents": 5,
@@ -4870,7 +4870,7 @@
           "propertyCandidates": 0
         },
         "2026": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 4,
           "publishedDocuments": 0,
           "propertyCandidates": 1
         }

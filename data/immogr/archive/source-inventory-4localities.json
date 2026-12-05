@@ -22809,6 +22809,84 @@
       "lastError": "fetch failed",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "failureClass": "transient"
+    },
+    {
+      "recordId": "src-a567b6962f80f650",
+      "locality": "flims",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Flims: Hecate (1982) Cinema Suisse 360p Trailer",
+      "url": "https://archive.org/details/hecate-cinema-suisse-360p-trailer",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-741341d7311445ae",
+      "locality": "flims",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Flims: The Written Face - Das geschriebene Gesicht (1995) Schweizer Film Trailer Filmo.ch",
+      "url": "https://archive.org/details/the-written-face-1995-schweizer-film-trailer-filmo.ch",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-d5241b81c72347f7",
+      "locality": "flims",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Flims: Stove",
+      "url": "https://archive.org/details/mma_stove_191259",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-cdd09d2bd47716bd",
+      "locality": "grusch",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Grüsch: /gemeinde/newspublikationen/aktuelles.html/113/gemeinde/newspublikationen/aktuelles.html/113/newsarchive/1",
+      "url": "https://web.archive.org/web/20260611010321id_/https://www.gruesch.ch/gemeinde/newspublikationen/aktuelles.html/113/gemeinde/newspublikationen/aktuelles.html/113/newsarchive/1",
+      "period": "Wayback CDX capture 2026",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.gruesch.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-05262300c526809a",
+      "locality": "grusch",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Grüsch: /gemeinde/newspublikationen/aktuelles.html/113/newsarchive/1",
+      "url": "https://web.archive.org/web/20260611010844id_/https://www.gruesch.ch/gemeinde/newspublikationen/aktuelles.html/113/newsarchive/1",
+      "period": "Wayback CDX capture 2026",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.gruesch.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-125a0972e6215009",
+      "locality": "grusch",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Grüsch: /gemeinde/newspublikationen/aktuelles/detailseite-aktuelles.html/115",
+      "url": "https://web.archive.org/web/20260422091256id_/https://www.gruesch.ch/gemeinde/newspublikationen/aktuelles/detailseite-aktuelles.html/115",
+      "period": "Wayback CDX capture 2026",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.gruesch.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -23916,20 +23994,24 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:39:34.274Z",
+      "lastProbedAt": "2026-12-05T02:17:30.294Z",
       "leadsAdded": 41,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "leads_added",
+        "swisscollections": "error:The operation was aborted due to timeout",
+        "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
           "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swisscollections",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -23937,12 +24019,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:39:34.274Z"
+      "lastWaybackProbedAt": "2026-12-05T02:17:30.294Z"
     },
     {
       "locality": "flims",
@@ -23956,29 +24038,37 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:39:34.274Z",
-      "leadsAdded": 67,
+      "lastProbedAt": "2026-12-05T02:17:30.294Z",
+      "leadsAdded": 70,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "leads_added",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
+        "swisscollections": "error:The operation was aborted due to timeout",
+        "internet_archive": "leads_added",
         "swiss_newspapers": "archive_home_http_403"
       },
       "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:39:34.274Z"
+      "lastWaybackProbedAt": "2026-12-05T02:17:30.294Z"
     },
     {
       "locality": "grusch",
@@ -23992,20 +24082,20 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:39:34.274Z",
-      "leadsAdded": 22,
+      "lastProbedAt": "2026-12-05T02:17:30.294Z",
+      "leadsAdded": 25,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
-          "wayback",
+          "swisscollections",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -24013,12 +24103,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:39:34.274Z"
+      "lastWaybackProbedAt": "2026-12-05T02:17:30.294Z"
     },
     {
       "locality": "jenins",
@@ -24032,13 +24122,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:39:34.274Z",
+      "lastProbedAt": "2026-12-05T02:17:30.294Z",
       "leadsAdded": 30,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -24049,16 +24139,20 @@
           "error:The operation was aborted due to timeout"
         ],
         [
+          "swisscollections",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:39:34.274Z"
+      "lastWaybackProbedAt": "2026-12-05T02:17:30.294Z"
     },
     {
       "locality": "laax",
@@ -24072,13 +24166,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:39:34.274Z",
+      "lastProbedAt": "2026-12-05T02:17:30.294Z",
       "leadsAdded": 30,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "error:fetch failed",
         "e_periodica": "no_results",
-        "swisscollections": "no_results",
+        "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
@@ -24086,6 +24180,10 @@
       "lastErrorProviders": [
         [
           "wayback",
+          "error:fetch failed"
+        ],
+        [
+          "swisscollections",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -24093,12 +24191,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:39:34.274Z"
+      "lastWaybackProbedAt": "2026-12-05T02:17:30.294Z"
     },
     {
       "locality": "lenzerheide",
@@ -24701,8 +24799,8 @@
       "lastWaybackProbedAt": "2026-12-05T01:54:19.486Z"
     }
   ],
-  "discoveryCursorLocality": "domleschg",
-  "lastDiscoveryAt": "2026-12-05T02:13:17.403Z",
+  "discoveryCursorLocality": "laax",
+  "lastDiscoveryAt": "2026-12-05T02:17:30.294Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
