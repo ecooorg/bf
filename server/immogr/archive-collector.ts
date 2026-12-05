@@ -797,8 +797,9 @@ async function discoverNextArchiveSources(requestedLocalityId?:string):Promise<R
     for(const lead of outcome.leads){if(!inventory.records.some((row:any)=>row.url===lead.url&&row.locality===lead.locality))added.push(lead);}
   }
   if(added.length)inventory.records=[...(inventory.records||[]),...added];
+  const leadYieldByFamily:Record<string,number>={},newLeadsByFamily:Record<string,number>={};for(const row of outcomes.flatMap(x=>x.leads)){const family=String(row.family||'unknown');leadYieldByFamily[family]=(leadYieldByFamily[family]||0)+1;}for(const row of added){const family=String(row.family||'unknown');newLeadsByFamily[family]=(newLeadsByFamily[family]||0)+1;}
   const saved=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now,leadUrl:'archive-discovery:'+batch.map(item=>item.id).join(',')});
-  return {status:added.length?'leads_added':'probed_no_candidates',localitiesProbed:outcomes.map(x=>x.locality),leadsAdded:added.length,perLocality:outcomes.map(x=>({locality:x.locality,leads:x.leads.length,providers:x.providers})),commitSha:saved.commitSha};
+  return {status:added.length?'leads_added':'probed_no_candidates',localitiesProbed:outcomes.map(x=>x.locality),leadsAdded:added.length,leadYieldByFamily,newLeadsByFamily,perLocality:outcomes.map(x=>({locality:x.locality,leads:x.leads.length,providers:x.providers})),commitSha:saved.commitSha};
 }
 
 export async function dispatchArchiveScheduledWorkflow():Promise<Record<string,unknown>>{
