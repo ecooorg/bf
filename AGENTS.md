@@ -28,7 +28,7 @@ The latest Owner task does not waive the safety boundaries in item 1 or separate
 
 ### 1.2 Task authority versus autonomous work selection
 
-- When the Owner/Navigator gives a specific, clearly defined task, execute that task as the primary objective. Do not replace it with autonomous priorities or a stale previous-session assignment.
+- When the Owner gives a specific, clearly defined task, execute that task as the primary objective. Do not replace it with autonomous priorities or a stale previous-session assignment.
 - If a conflict affects a safety boundary, authorization gate, irreversible action, data integrity or production state, identify it before acting and do not cross the gate without authorization. For ordinary documentation or implementation ambiguity, apply the authority order, state a conservative assumption when useful, and continue; do not pause the task merely because two historical documents disagree.
 - Full autonomous session analysis and task selection apply only when no specific task has been assigned.
 - Previous assistant messages, handoff notes and “next task” suggestions are clues, not authority. Reconstruct current state before relying on them.
@@ -64,11 +64,11 @@ This table identifies the source of truth for each subject. Do not create compet
 | Test category map | `docs/TEST_MAP.md` | Sole source for where tests belong. |
 | Model registry / allowlist summary | `docs/MODEL_REGISTRY.md` | Runtime authority is code and `config/model-sources.json`. |
 | Full documentation hierarchy | `docs/DOCUMENTATION_HIERARCHY.md` | Navigation and conflict resolution; subject-specific documents remain authoritative. |
-| ImmoGR module instructions | `src/AGENTS.md` | Read for any ImmoGR code, data, documentation or research task; module rules cannot waive universal gates. |
+| ImmoGR module instructions | `docs/AGENTS_IMMOGR.md` | Read for any ImmoGR code, data, documentation or research task; module rules cannot waive universal gates. |
 | Version and patch identity | `package.json` (`version`, `patch`) | No duplicate authority. |
-| Long-horizon strategy | `docs/VIX-CONCEPT.md` | Context only; open only on explicit Navigator request. |
+| Long-horizon strategy | `docs/VIX-CONCEPT.md` | Context only; open only on explicit Owner request. |
 
-For ImmoGR, read `src/AGENTS.md` and use the domain authority map in `docs/DOCUMENTATION_HIERARCHY.md`. The latest explicit Owner decision takes precedence over older ImmoGR rules where it conflicts.
+For ImmoGR, read `docs/AGENTS_IMMOGR.md` and use the domain authority map in `docs/DOCUMENTATION_HIERARCHY.md`. The latest explicit Owner decision takes precedence over older ImmoGR rules where it conflicts.
 
 Historical roadmap, changelog, reports, benchmark manifests, archived prompts and old source lists are not current instructions when superseded.
 
@@ -97,21 +97,7 @@ These rules apply to every module, tool, workflow and session.
 - Report exact commits, test commands/results, CI/deployment evidence and limitations when relevant.
 - Keep uncertainty explicit. Do not overstate completeness or coverage.
 
-### 4.1 ImmoGR search-evidence recency gate
-
-For every ImmoGR search review, result analysis, quality assessment or claim that a code change improved/worsened search output:
-
-1. Establish the exact latest relevant commit SHA and its successful deployment/live timestamp in the environment being evaluated.
-2. Use only runs whose `started_at` is later than that deployment timestamp and which can be shown to have run that exact commit. Prefer an explicit deployed-commit/build identity recorded with the run.
-3. If the run's commit/environment cannot be established, mark it INELIGIBLE / NOT_VERIFIED and do not use it as post-change evidence.
-4. Pre-deployment runs, cached feed cards, old snapshots and historical counters are historical evidence only. Do not mix them into post-deployment totals.
-5. If no eligible run exists, state that no valid post-commit search has been analyzed. Do not substitute the newest older run.
-6. A newer relevant commit resets the evidence boundary.
-7. Report eligible run IDs, start times, deployed SHA and per-run counters. Include historical context separately only when requested.
-
-This gate takes precedence over convenience, recency of completion, persistent-feed contents and prior assistant summaries.
-
-## 5. Product principle and cross-product invariants
+### 5. Product principle and cross-product invariants
 
 BiForge succeeds when a real user completes a meaningful task and receives a correct, useful and understandable result. Tests, CI, architecture, documentation and evidence support that outcome; none replaces it.
 
@@ -123,7 +109,7 @@ BiForge succeeds when a real user completes a meaningful task and receives a cor
 - Client file workspace and Google Drive are distinct product capabilities and both must be kept:
   - `src/workspace/` + `WorkspacePanel`: browser-side local workspace (folder/archive/files → IndexedDB → privacy-gated attachments to Simple/Expert/Project → agent ChangeSet parse/apply/export).
   - Google Drive client (`src/drive*.ts`, `useDrive`): user backup and cloud file persistence.
-  - Neither replaces the other. Do not recommend deleting/freezing either without an explicit Navigator decision superseding `docs/DECISIONS.md` D-2026-11-05-01.
+  - Neither replaces the other. Do not recommend deleting/freezing either without an explicit Owner decision superseding `docs/DECISIONS.md` D-2026-11-05-01.
 
 ### 5.1 Locale and units
 
@@ -146,27 +132,41 @@ At present developers and users are in Switzerland and metric units are commonly
 
 ## 7. Session protocol — every task
 
-When a specific Owner task exists, it is the primary objective under §1.2. The following protocol structures the work; it must not be used to avoid or replace the requested task.
+When a specific Owner task exists, it is the primary objective. Scale the process to the task; protocol overhead must never exceed the risk or complexity of the change.
 
-### Phase A — Reconstruct current state
+### Fast-track — small, obvious, low-risk tasks
 
-1. Read this file and the applicable module instruction file (for ImmoGR, `src/AGENTS.md`).
-2. Read only the canonical subject documents directly relevant to the requested task; use `docs/DOCUMENTATION_HIERARCHY.md` to identify them.
-3. Inspect the relevant code, tests and workflows. Read only the relevant sections of larger specifications.
+Use this path for typos, formatting, isolated wording/documentation corrections, and tightly scoped local fixes whose cause and acceptance condition are already clear.
+
+1. Read this file, the applicable module instruction file (for ImmoGR: `docs/AGENTS_IMMOGR.md`), and only the target file or directly relevant section.
+2. Confirm the requested outcome and inspect the smallest relevant context. No formal obligation-ID matrix, written risk register or multi-phase report is required.
+3. Make the minimal coherent change. Preserve applicable safety, privacy, authorization, direct-to-main, versioning and changelog rules.
+4. Run the narrowest meaningful check available; for a typo or prose-only change, a focused diff/reference check is sufficient. Do not run a full production build for a docs-only edit unless its contract requires it.
+5. Commit directly to `main`, verify the commit, and report the result and any check not run.
+
+If the task reveals broader ambiguity, data-integrity risk, security impact, irreversible action, product-contract change or production-state change, stop the fast-track and apply the relevant full protocol and authorization gate.
+
+### Full track — substantial or cross-cutting tasks
+
+#### Phase A — Reconstruct current state
+
+1. Read this file and the applicable module instruction file.
+2. Read only the canonical subject documents directly relevant to the task; use `docs/DOCUMENTATION_HIERARCHY.md` to identify them.
+3. Inspect relevant code, tests and workflows. Read only relevant sections of larger specifications.
 4. Read roadmap/changelog/user-value history only when scope, status, historical context, release or acceptance depends on it.
-5. Record actual access limits (repository/CI/Render unavailable, reconstructed tree, missing credentials, etc.).
+5. Record actual access limits (repository/CI/Render unavailable, missing credentials, etc.).
 
-### Phase B — Requirements and evidence
+#### Phase B — Requirements and evidence
 
-7. Mark relevant requirements `IMPLEMENTED` / `PARTIAL` / `OPEN` / `BLOCKED` / `NOT_VERIFIED`.
-8. Trace requirement → roadmap → code → tests → user evidence; find orphan requirements and mock-only claims.
-9. Re-check important prior claims against source.
-10. Keep uncertainty and unrun checks explicit.
+6. Mark relevant requirements `IMPLEMENTED` / `PARTIAL` / `OPEN` / `BLOCKED` / `NOT_VERIFIED` where traceability is material.
+7. Trace requirement → roadmap → code → tests → user evidence when the task changes or evaluates product behaviour.
+8. Re-check important prior claims against source.
+9. Keep uncertainty and unrun checks explicit.
 
-### Phase C — Scope and priority
+#### Phase C — Scope and priority
 
-11. For an Owner-assigned task, define its scope, non-goals, risks and acceptance conditions; do not replace it with another task.
-12. For autonomous task selection only, use this priority cascade:
+10. For an Owner-assigned task, define scope, non-goals and acceptance conditions proportionate to its complexity.
+11. For autonomous task selection only, use this priority cascade:
 
 | Priority | Category | Rule |
 |---|---|---|
@@ -178,20 +178,18 @@ When a specific Owner task exists, it is the primary objective under §1.2. The 
 | **P5** | Usability | UX clarity, not instead of P0–P2. |
 | **P6** | Refinement | Documentation/debt only when higher priorities are clear. |
 
-Do not choose P4–P6 polish while actionable P0–P2 work remains unblocked. Mandatory tests and gates for the current change always apply; P4 means extra standalone work.
+Do not choose P4–P6 polish while actionable P0–P2 work remains unblocked. Before material changes, establish the relevant evidence, user outcome, material risks and acceptance checks. Formal obligation IDs are needed only when the task's traceability or governance depends on them. Owner approval remains required before changing product goals, security posture or separately gated production state.
 
-Before editing, establish the problem/evidence, relevant obligation IDs, user outcome, scope/non-goals, risks, acceptance conditions, checks versus live evidence, and known open items. Owner approval is required before changing product goals, security posture or production state.
+#### Phase D — Implement, verify and leave clean
 
-### Phase D — Implement, verify and leave clean
-
-13. Stay in scope; if evidence changes priorities, explain the re-scope.
-14. Implement a coherent end-to-end slice. When concrete related defects and a supported solution are known, deliver the complete coherent fix set in one delivery, including code, configuration, tests and affected authoritative documentation. Do not stop at an audit/plan or split a known fix set into sequential packages.
-15. Prefer deterministic retrieval, parsing and validation. Use an LLM only where deterministic code cannot reliably interpret an ambiguous field.
-16. Add focused regression tests and update workflows where checks can run in CI. Run relevant checks after the integrated change; fix failures within the same delivery where possible.
-17. Evaluate the user-visible result. Mark live checks `NOT_RUN` when unavailable. Do not ask the Owner to perform intermediate technical test cycles as a substitute for automated regression checks.
-18. Update `ROADMAP.md` and the top of `CHANGELOG.md` additively where the work warrants a delivery record. Change normative product specifications only with required approval.
-19. Do not prescribe the next session's task. Leave factual status and remaining gaps only.
-20. For substantial tasks, continue through all unblocked implementation and regression work without asking the Owner to repeat the request. Develop directly on GitHub `main`; do not create feature branches, forks, pull requests or draft PRs. The Owner has explicitly accepted the ordinary Render Auto-Deploy effect of product-code commits to `main`. If an external blocker prevents part of the work, complete all unblocked items and state the exact blocker and omitted scope.
+12. Stay in scope; if evidence changes priorities, explain the re-scope.
+13. Implement a coherent end-to-end slice. When concrete related defects and a supported solution are known, deliver the complete coherent fix set in one delivery, including code, configuration, tests and affected authoritative documentation.
+14. Prefer deterministic retrieval, parsing and validation. Use an LLM only where deterministic code cannot reliably interpret an ambiguous field.
+15. Add focused regression tests and update workflows where checks can run in CI. Run relevant checks after the integrated change; fix failures within the same delivery where possible.
+16. Evaluate the user-visible result. Mark live checks `NOT_RUN` when unavailable. Do not ask the Owner to perform intermediate technical test cycles as a substitute for automated regression checks.
+17. Update `ROADMAP.md` and the top of `CHANGELOG.md` additively where the work warrants a delivery record. Change normative product specifications only with required approval.
+18. Do not prescribe the next session's task. Leave factual status and remaining gaps only.
+19. For substantial tasks, continue through all unblocked implementation and regression work without asking the Owner to repeat the request. Develop directly on GitHub `main`; do not create feature branches, forks, pull requests or draft PRs. The Owner has explicitly accepted the ordinary Render Auto-Deploy effect of product-code commits to `main`. If an external blocker prevents part of the work, complete all unblocked items and state the exact blocker and omitted scope.
 
 ## 8. Repository workflow and delivery hard gates
 
@@ -199,7 +197,7 @@ Before editing, establish the problem/evidence, relevant obligation IDs, user ou
 
 - All repository development changes are committed directly to `main`. Do not create branches, forks, pull requests or draft PRs unless the Owner explicitly changes this standing rule.
 - Treat the Owner's standing direct-to-main instruction as authorization for the ordinary Render Auto-Deploy caused by product-code commits to `main`. Separate explicit authorization is still required for destructive data operations, security/access-control changes, billing changes, production infrastructure changes or other high-impact actions not inherent in the approved code change.
-- Do not create patch ZIPs, handoff bundles or apply guides unless requested or direct repository access is unavailable.
+- ZIP archives are prohibited unless the Owner explicitly requests one because GitHub API access is unavailable.
 - Group related code, tests, configuration and documentation into a coherent commit; prefer one atomic Git tree/commit.
 - Do not ask the Owner to perform work the Assistant can perform through connected tools.
 - Use non-force ref updates. Respect existing commit ancestry and fail closed on concurrent updates.
@@ -209,27 +207,24 @@ Before editing, establish the problem/evidence, relevant obligation IDs, user ou
 
 When a suitable connected plugin/connector is available, use it to execute the requested work directly rather than merely describing manual steps. This does not bypass hard gates, least privilege, secret handling or explicit authorization for production deploys, destructive operations, billing or data mutation.
 
-For ImmoGR persistence, follow `src/AGENTS.md`, the current Owner decisions and the canonical data contract. A data write is not, by itself, permission to merge to `main` or trigger a Render release.
+### 8.3 Owner interaction modes (G2)
 
-### 8.3 Navigator procedures (G2)
+The Owner may work in **Navigator mode**: using an Android tablet, GitHub website, Actions and a mobile browser without a local console. Navigator describes the interaction mode, not a separate person or authority.
 
-Use audience labels on multi-step procedures:
+Use these audience labels on multi-step procedures:
 
 | Label | Audience | Allowed actions |
 |---|---|---|
-| `FOR_NAVIGATOR` | Human using Android tablet, GitHub website, Actions/mobile browser | View/edit files on GitHub, commit, open Actions, read logs, optional UI smoke on a URL. |
-| `FOR_ASSISTANT` | AI/dev with terminal or sandbox | Local commands, tests, builds, ZIP packing. |
+| `FOR_NAVIGATOR` | Owner using tablet + GitHub web UI | View/edit files on GitHub, commit, open Actions/read logs, optional UI smoke on a URL. |
+| `FOR_ASSISTANT` | AI/dev with terminal or sandbox | Local commands, tests and builds. |
 | `FOR_CI` | GitHub Actions | Workflows and automated checks. |
 
-- Mark each multi-step procedure with exactly one label.
-- A `FOR_NAVIGATOR` procedure must assume Android tablet + GitHub web UI + Actions logs + optional mobile browser.
-- Never put shell, Terminal, `npm`, `node`, local IDE or computer-only steps inside `FOR_NAVIGATOR`.
-- State pass/fail in terms of what the Navigator can see (file text, green/red Actions, log lines, on-screen UI).
+Mark each multi-step procedure with exactly one label. A `FOR_NAVIGATOR` procedure must assume tablet + GitHub web UI + Actions logs + optional mobile browser. Never put shell, Terminal, `npm`, `node`, local IDE or computer-only steps inside it. State pass/fail in terms of what the Owner can see (file text, green/red Actions, log lines or on-screen UI).
 
 ### 8.4 CI and UI-flow requirements (G3/G4)
 
-- Add/update tests and/or `.github/workflows/` whenever a check can run in CI, so the Navigator can rely on Actions rather than manual technical steps.
-- Never assign “run `test:core` locally” as a Navigator obligation.
+- Add/update tests and/or `.github/workflows/` whenever a check can run in CI, so the Owner can rely on Actions rather than manual technical steps.
+- Never assign “run `test:core` locally” as a Owner obligation.
 - Before changing agent entry, mounting, routing or completion UI (including Architect), list affected user-visible steps and `data-testid` values.
 - State whether existing browser E2E still reaches the completion surface. If the completion surface would unmount or the test would time out, fix code/E2E in the same delivery. Do not defer that fix.
 
@@ -244,9 +239,6 @@ Use audience labels on multi-step procedures:
 
 These do not override any gate:
 - “Extra files help if an older patch was skipped.”
-- “PATCH_SUMMARY in the ZIP helps the Navigator.”
-- “Navigator can use terminal if they are technical.”
-- “Combined ZIP is simpler than a minimal diff.”
 - “E2E can wait until the next patch.”
 - “Tests are green so the product outcome is done.”
 - “Previous assistant said to do X.”
@@ -274,7 +266,7 @@ Cycle `C<major>` uses product `version` `<major>`. Patch identifiers are `P<majo
 - Technical record: 1–5 concise sentences covering implementation, affected components, verification and known limits. Prefer OBSERVED / CHANGE / NOT_RUN / KNOWN labels where useful.
 - Do not omit a required top entry for a delivered patch.
 - Do not rewrite older entries to compensate for a weak new entry.
-- Bulk compression of past history requires explicit Navigator approval in that session; it is not a standing task.
+- Bulk compression of past history requires explicit Owner approval in that session; it is not a standing task.
 
 ## 10. Repository minimalism and maintained-file layout
 
@@ -296,8 +288,8 @@ Cycle `C<major>` uses product `version` `<major>`. Patch identifiers are `P<majo
 ### 10.2 Documentation layout
 
 Canonical prose under `docs/` is limited to:
-- ImmoGR: `IMMOGR_MISSION_AND_METHOD.md`, `IMMOGR_PRODUCT_SPECIFICATION.md`, `IMMOGR_ARCHITECTURE.md`, `IMMOGR_SOURCE_REGISTRY.md`, `IMMOGR_DATA_MODEL.md`, `IMMOGR_QUALITY_STANDARD.md`, `IMMOGR_ACCEPTANCE_CRITERIA.md`, `IMMOGR_DECISIONS.md`, `IMMOGR_KNOWLEDGE_EXTRACTION.md`, `IMMOGR_ROADMAP.md`.
-- Owner-supplied inputs and BiForge docs: `audit.md`, `audit301126.md`, `ARCHITECTURE.md`, `API_CONTRACTS.md`, `TESTING_AND_ACCEPTANCE.md`, `USER_VALUE_EVALUATION.md`, `SECURITY_AND_PRIVACY.md`, `OPERATIONS_AND_RELEASES.md`, `DATA_AND_ARTIFACTS.md`, `DECISIONS.md`, `TEST_MAP.md`, `MODEL_REGISTRY.md`, `VIX-CONCEPT.md` (open VIX only on explicit Navigator request).
+- Module instructions: `AGENTS_IMMOGR.md` (ImmoGR-specific contributor rules; see `docs/DOCUMENTATION_HIERARCHY.md`).
+- Owner-supplied inputs and BiForge docs: `audit.md`, `audit301126.md`, `ARCHITECTURE.md`, `API_CONTRACTS.md`, `TESTING_AND_ACCEPTANCE.md`, `USER_VALUE_EVALUATION.md`, `SECURITY_AND_PRIVACY.md`, `OPERATIONS_AND_RELEASES.md`, `DATA_AND_ARTIFACTS.md`, `DECISIONS.md`, `TEST_MAP.md`, `MODEL_REGISTRY.md`, `VIX-CONCEPT.md` (open VIX only on explicit Owner request).
 - Machine artifacts: `generated-*.json`, `schema-*.json`, `architecture-*.json`, `verification-manifest.json`, `p120-acceptance-record.json` and future generated inventories.
 
 Do not add new cycle/audit/report Markdown (`C12x_*`, diagnostic/audit reports, one-off remediation analyses) under `docs/`. Owner-supplied `docs/audit.md` and `docs/audit301126.md` are permitted inputs, not generated reports. Put new facts in canonical files, `CHANGELOG.md` or `docs/DECISIONS.md`. Do not create nested folders under `docs/`. `scripts/docs-integrity.mjs` enforces required markers and retired-document constraints.
@@ -307,21 +299,19 @@ Do not add new cycle/audit/report Markdown (`C12x_*`, diagnostic/audit reports, 
 - `scripts/scripts-integrity.mjs` allowlist and `npm run scripts:integrity` are the source of truth for maintained tools.
 - Do not add `scripts/pNNN-*.mjs`, `*-pNNN*` or cycle-scoped one-off harnesses (e.g. `p108`, `p93-7`, live-retest by patch ID).
 - New maintained scripts require an allowlist entry in the same delivery and a clear `package.json` / workflow caller.
-- Retired dual-compare, per-patch live-smoke and bounded-repair experiment tools must not be restored without Navigator approval.
+- Retired dual-compare, per-patch live-smoke and bounded-repair experiment tools must not be restored without Owner approval.
 
 ## 11. Delivery checklist
 
-Apply the relevant items to every patch. The ZIP-specific items apply only when a ZIP is explicitly requested or direct repository access is unavailable; they do not override G1.
+Apply only the items relevant to the change:
 
-1. For every product-code change, increase `package.json` `patch` by exactly one 0.1 step, keep `version` as the current cycle major, and synchronize `package-lock.json` metadata in the same commit. A matching CHANGELOG entry is mandatory. Documentation-only/data-only changes are exempt unless they alter a release contract or the Owner requests a versioned release.
-2. If preparing a ZIP, include only session-diff paths (G1); review `unzip -l` and ensure zero helper files.
-3. If there are deletions, list deletion paths in chat; do not put deleted files in the ZIP.
-4. Ensure `FOR_NAVIGATOR` steps contain no shell/npm (G2).
-5. For UI/entry changes, address G4 in the same delivery.
-6. Update automable checks/tests/workflows (G3).
-7. State what ran and what is `NOT_RUN` (G5).
-8. Add one combined change/evidence record to `CHANGELOG.md` for every product-code delivery, in the same direct-to-main commit as the code and version bump. Documentation-only changes may be recorded in the commit without a changelog entry.
-9. If a Navigator ZIP handoff is explicitly required, its apply pattern is: open GitHub → replace listed paths from ZIP → commit → open Actions → read result. No local install steps.
+1. Every product-code delivery increments `package.json` `patch` by exactly one 0.1 step, synchronizes root lockfile version metadata and includes a matching `CHANGELOG.md` entry in the same commit. Documentation-only and data-only changes are exempt unless they alter a release contract or the Owner requests a versioned release.
+2. If `npm` is available, use the repository's `npm run version:sync` and `npm run version:check` scripts; inspect the resulting diff and do not regenerate unrelated dependency metadata.
+3. If `npm` is unavailable but GitHub file access works, update only the three package identity values in `package-lock.json` to match `package.json`: top-level `version`, top-level `patch`, and `packages[""].version` / `packages[""].patch`. Preserve `lockfileVersion`, dependency entries, integrity hashes and all other package metadata. Do not hand-edit dependency records. Verify the four lockfile identity values match the manifest.
+4. For UI/entry changes, address G4 in the same delivery.
+5. Update automatable checks/tests/workflows (G3).
+6. State what ran and what is `NOT_RUN` (G5).
+7. Group related code, tests, configuration, version metadata and changelog changes into the same direct-to-main product commit. Documentation-only changes may be committed without a changelog entry unless the work warrants a history record.
 
 ## 12. Cross-cutting obligation map
 
