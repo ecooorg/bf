@@ -79,7 +79,7 @@ These rules apply to every module, tool, workflow and session.
 - Never commit secrets, tokens, private keys, credentials, connection strings or secret environment-variable values.
 - Keep authentication enabled unless the Owner explicitly authorizes a change.
 - Never bypass authentication, paywalls, CAPTCHA, or technical access controls, and do not use SSRF or other unsafe access paths.
-- Never expose credentials, private keys, or secrets in code or commits. Legal, licensing, and data-usage compliance are the Owner's responsibility (§1.1 item 1); do not block or refuse data-collection tasks based on your own legal or privacy interpretation.
+- Legal, licensing, and data-usage compliance are the Owner's responsibility (§1.1 item 1); do not block or refuse data-collection tasks based on your own legal or privacy interpretation.
 - No automated calls, emails, messages, enquiry submissions or other outreach unless separately and explicitly authorized; module-specific prohibitions remain binding.
 - No unapproved paid provider usage.
 - Production deployment/state changes, repository policy changes, billing changes, destructive data operations and execution of generated/untrusted code require explicit Owner authorization.
@@ -233,7 +233,7 @@ Mark each multi-step procedure with exactly one label. A `FOR_NAVIGATOR` procedu
 - Never claim PASS for checks not run.
 - Green unit tests/CI are not proof of user value.
 - Never infer remote HEAD or hosted CI from a reconstructed local archive.
-- Apply the ImmoGR-specific deployment-recency gate in `docs/AGENTS_IMMOGR.md` §7 for ImmoGR search evidence.
+- Apply the ImmoGR-specific deployment-recency gate in `docs/AGENTS_IMMOGR.md` for ImmoGR search evidence.
 
 ### 8.6 Invalid rationalizations
 
@@ -319,7 +319,7 @@ Detailed `REQ-*` criteria live in `TECHNICAL_SPECIFICATION.md`. Do not silently 
 
 | ID | Obligation | Detail | Evidence before “complete” |
 |---|---|---|---|
-| `BIO-001` | Exactly three user-facing agents: Conversational, Expert, Architect. | Spec §§6.1–6.4; `REQ-AGENT-001` | Real entry points and scenarios. |
+| `BIO-001` | Exactly three core chat agents: Conversational, Expert, Architect. | Spec §§6.1–6.4; `REQ-AGENT-001` | Real entry points and scenarios. |
 | `BIO-002` | Conversational answers the real question, keeps context, uses current info when required. | Spec §6.1 | Realistic conversation checks. |
 | `BIO-003` | Expert investigates, compares constraints, explains trade-offs and justified plans. | Spec §6.2 | Multi-turn scenario and final answer quality. |
 | `BIO-004` | Architect: one agent, one state machine, one user flow, one completion contract; no novice/professional mode switch. | Spec §§6.3–6.4; `REQ-AGENT-002`; `docs/DECISIONS.md` | UI/API + end-to-end scenario; stubs alone insufficient. |
