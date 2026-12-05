@@ -7776,50 +7776,39 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:31:22.911Z",
+  "note": "Original Zindel/Domenig developer brochure for Haus F at Masanserstrasse 183 lists all three 2.5-room units at 58 m²; the same area is attributed to the exact-address 2.5-room card. Unit floor and current rental status remain unresolved.",
+  "lastUpdatedAt": "2026-12-05T15:45:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T15:30:00.000Z",
-    "requestedCount": 4,
+    "date": "2026-12-05T15:45:00.000Z",
+    "requestedCount": 1,
     "newResearchCount": 0,
-    "recheckedCount": 4,
+    "recheckedCount": 1,
     "selectedPositions": [
-      28,
-      31,
-      53,
-      235
+      38
     ],
     "selectedPropertyIds": [
-      "supplied-20261203-b1-002",
-      "other-097",
-      "supplied-20261203-b2-030",
-      "rental-16438751b1cc8b5d69"
+      "other-102"
     ],
     "completeCount": 0,
-    "partialCount": 4,
+    "partialCount": 1,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-additional-four-card-crosschecks.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-heiligkreuz-developer-brochure.jsonl",
     "newPositions": [],
-    "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 4,
-    "integratedAt": "2026-12-05T13:31:22.911Z"
+    "note": "Original Zindel/Domenig developer brochure for Haus F at Masanserstrasse 183 lists all three 2.5-room units at 58 m²; the same area is attributed to the exact-address 2.5-room card. Unit floor and current rental status remain unresolved."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-additional-four-card-crosschecks.jsonl",
-    "integratedCount": 4,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-heiligkreuz-developer-brochure.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 4,
+    "partialCount": 1,
     "blockedCount": 0,
-    "evidenceAdded": 4,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:31:22.911Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8919,6 +8908,27 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-additional-four-card-crosschecks.jsonl",
       "newPositions": [],
       "note": "Cross-checks use exact ImmoScout24 and official Heidiland/Federico reference pages. The separate Kreuzgasse 63b listing is explicitly not transferred to 63; the duplicate Heidi card receives the same exact property facts without merging IDs."
+    },
+    {
+      "date": "2026-12-05T15:45:00.000Z",
+      "requestedCount": 1,
+      "newResearchCount": 0,
+      "recheckedCount": 1,
+      "selectedPositions": [
+        38
+      ],
+      "selectedPropertyIds": [
+        "other-102"
+      ],
+      "completeCount": 0,
+      "partialCount": 1,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-heiligkreuz-developer-brochure.jsonl",
+      "newPositions": [],
+      "note": "Original Zindel/Domenig developer brochure for Haus F at Masanserstrasse 183 lists all three 2.5-room units at 58 m²; the same area is attributed to the exact-address 2.5-room card. Unit floor and current rental status remain unresolved."
     }
   ]
 }
