@@ -149,7 +149,8 @@ test('Provider-free CI, independently scheduled ImmoGR writers and liveness-only
       assert.ok(source.includes("'tests/immogr-archive-collector.test.mjs'"));
     } else if (name === 'immogr-archive-collector.yml') {
       // GitHub Actions owns source collection; Render KeepAlive only pings /health.
-      assert.deepEqual(events, ['workflow_dispatch', 'schedule']);
+      assert.deepEqual(events, ['push', 'workflow_dispatch', 'schedule']);
+      assert.ok(source.includes("'.github/workflows/immogr-archive-collector.yml'"));
       assert.match(source, /cron: '1-56\/5 \* \* \* \*'/);
       assert.match(source, /queue: max/);
       assert.match(source, /contents: write/);
@@ -170,7 +171,9 @@ test('Provider-free CI, independently scheduled ImmoGR writers and liveness-only
       assert.match(keepAlive, /liveness only/);
     } else if (name === 'immogr-archive-processing.yml') {
       // Property extraction has its own ten-minute schedule and retains manual reprocessing.
-      assert.deepEqual(events, ['workflow_dispatch', 'schedule']);
+      assert.deepEqual(events, ['push', 'workflow_dispatch', 'schedule']);
+      assert.ok(source.includes("'data/immogr/registry/properties.jsonl'"));
+      assert.match(source, /github\.actor != 'github-actions\[bot\]'/);
       assert.match(source, /cron: '4-54\/10 \* \* \* \*'/);
       assert.ok(source.includes('node --import tsx scripts/immogr-archive-process.mjs'));
       assert.match(source, /\[skip render\] \[skip ci\] ImmoGR: persist enriched canonical residential registry/);
