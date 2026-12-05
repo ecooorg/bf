@@ -22963,11 +22963,16 @@
       "title": "Wayback snapshot candidate for Domat/Ems: /archiv/2223370",
       "url": "https://web.archive.org/web/20241122155832id_/https://www.domat-ems.ch/archiv/2223370",
       "period": "Wayback CDX capture 2024",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domat-ems.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T02:42:53.019Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -22996,7 +23001,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-05T02:42:48.327Z",
+  "lastCollectionAt": "2026-12-05T02:42:53.019Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
