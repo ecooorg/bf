@@ -1,3 +1,9 @@
+## 2026-12-05 — P133.26 — ImmoGR semantic property-card colors
+
+- Set property field labels to green, clickable links to blue, missing-value messages to red, and ordinary card text to black in both the live application and generated compact HTML catalogue.
+- Added regression assertions for both renderers and their semantic color classes.
+- Package patch advanced to 133.26; package-lock root metadata synchronized.
+
 ## 2026-12-05 — P133.25 — Placeholder matcher syntax fix
 
 - Simplified the placeholder-value matcher to a valid JavaScript regular expression while retaining support for `Not recorded`, `Not specified`, `unknown`, `na`, and dash placeholders.
