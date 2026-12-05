@@ -6,7 +6,7 @@ This document is the repository's navigation map. It resolves document overlap; 
 
 1. **Repository conduct:** root `AGENTS.md` controls assistant/contributor behaviour, safety, authorization and proportional workflow.
 2. **Cross-product requirements:** `TECHNICAL_SPECIFICATION.md` controls BiForge product outcomes and the three user-facing agents, except where a dedicated module authority owns a module-specific contract.
-3. **Module contract:** `src/AGENTS.md` controls ImmoGR task modes and module invariants; `docs/IMMOGR_*.md` controls the domain subjects in §3.
+3. **Module contract:** `docs/AGENTS_IMMOGR.md` controls ImmoGR task modes and module invariants; `docs/IMMOGR_*.md` controls the domain subjects in §3.
 4. **Specialist cross-cutting contracts:** architecture, API, testing, security, operations, data, decisions and user-value docs govern their named subjects.
 5. **Implementation and evidence:** source, configuration, tests, CI, workflow runs and observed deployment establish what is implemented; they do not silently rewrite the product contract.
 6. **History:** changelog, withdrawn decisions, historical roadmaps, old specifications and audit reports explain provenance only where not explicitly current.
@@ -24,7 +24,7 @@ This document is the repository's navigation map. It resolves document overlap; 
 | Subject | Canonical document | What it owns |
 |---|---|---|
 | Contributor instructions | `AGENTS.md` | Conduct, authorization, task protocol, repository workflow |
-| ImmoGR module instructions | `src/AGENTS.md` | Mode separation, no-delete invariant, evidence and network boundaries |
+| ImmoGR module instructions | `docs/AGENTS_IMMOGR.md` | ImmoGR-specific modes, invariants, evidence, research and delivery rules |
 | BiForge product/agent requirements | `TECHNICAL_SPECIFICATION.md` | Product contract for Conversational, Expert and Architect |
 | Global programme / BiForge roadmap history | `ROADMAP.md` | Cross-product programme; ImmoGR detailed plan is elsewhere |
 | Repository history | `CHANGELOG.md` | Chronological changes and verification facts |
@@ -63,11 +63,14 @@ This document is the repository's navigation map. It resolves document overlap; 
 ## 5. External audit adoption
 
 The recommendations in `data/other/agentsmd_audit.md` have been reviewed and adopted as follows:
-- Root and module instructions are separated; ImmoGR module rules are in `src/AGENTS.md`.
+- Root and module instructions are separated; ImmoGR module rules are in `docs/AGENTS_IMMOGR.md`.
 - Task startup is proportional: read task-relevant authorities, not a fixed bundle of large documents.
 - ImmoGR network permissions are separated into application/button, scheduled collector and manual public-web enrichment modes.
 - Conflict handling distinguishes ordinary documentation ambiguity from safety, irreversible, production and data-loss gates.
 - Documentation/data-only changes do not trigger package-version, lockfile, full-build or deploy obligations by default.
-- Branch/PR workflow is preferred when main commits would trigger Render Auto-Deploy; repository write and production release are separate authorizations.
+- The session protocol includes a proportional fast-track for small, low-risk edits; obligation IDs and formal risk registers are reserved for work that needs traceability.
+- ZIP archives are prohibited except when the Owner explicitly requests one because GitHub API access is unavailable.
+- When npm is unavailable, lockfile synchronization is limited to the root package identity metadata; dependency records are never hand-edited.
+- Direct-to-main workflow is the repository default; ordinary Render Auto-Deploy from approved product-code commits is accepted. Separately gated production, destructive, security and billing operations still require authorization.
 - No mandatory Next actions block is required at every response.
 - Historical material is retained and labelled, not silently erased.
