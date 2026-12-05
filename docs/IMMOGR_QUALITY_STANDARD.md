@@ -1,4 +1,4 @@
-> **Authority correction (2026-12-05):** This quality standard is subordinate to the non-destructive `propertyId` invariant in `src/AGENTS.md` §4. Similarity may annotate; it never merges distinct IDs or suppresses a saved/plausible card. The exclusion ledger is audit-only.
+> **Authority correction (2026-12-05):** This quality standard is subordinate to the non-destructive `propertyId` invariant in `docs/AGENTS_IMMOGR.md` §4. Similarity may annotate; it never merges distinct IDs or suppresses a saved/plausible card. The exclusion ledger is audit-only.
 
 # ImmoGR — Quality and Evidence Standard
 
