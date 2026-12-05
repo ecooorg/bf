@@ -2,7 +2,7 @@ import { createHash, randomUUID } from 'node:crypto';
 import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
-import { extractPrintedDocument, discoverLocalWebGraph, discoverCommonCrawlCaptures, fetchCommonCrawlWarcRecord, discoverSwissArchiveRecords } from './source-intelligence.ts';
+import { extractPrintedDocument, discoverLocalWebGraph, discoverCommonCrawlCaptures, fetchCommonCrawlWarcRecord, discoverSwissArchiveRecords, runSixStageSourcePipeline } from './source-intelligence.ts';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { preserveAllPropertyCards, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, isBuildingLevelCandidate, normalizeReviewStrings, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
@@ -821,32 +821,35 @@ export async function dispatchArchiveScheduledWorkflow():Promise<Record<string,u
 }
 
 export async function runArchiveScheduledCycle():Promise<Record<string,unknown>>{
-  // Required order: discover five low-card localities, download/capture their sources
-  // into GitHub, then immediately extract the captured archive into property cards.
-  const collection=await runArchiveCollectionCycle();
-  const discovery=(collection.discovery||{}) as Record<string,any>;
-  if(['blocked','rate_limited','skipped','error'].includes(String(collection.status))||
-     ['blocked','rate_limited','error'].includes(String(discovery.status))){
-    return {status:String(discovery.status||collection.status),collection,propertyProcessing:[]};
-  }
-  const localityIds=Array.isArray(collection.localitiesProcessed)?collection.localitiesProcessed.map(String):[];
-  const propertyProcessing:Record<string,unknown>[]=[];
-  for(const localityId of localityIds){
-    const result=await runArchivePropertyProcessingCycle(localityId);
-    propertyProcessing.push({localityId,...result});
-  }
-  return {status:'scheduled_cycle_completed',localitiesProcessed:localityIds,collection,propertyProcessing};
+  const pipeline=await runSixStageSourcePipeline({},{
+    discover:async()=>discoverNextArchiveSources(),
+    capture:async(discovery:any)=>discovery?runArchiveCollectionCycle(undefined,discovery):({status:'blocked',discovery:{status:'discovery_failed'},localitiesProcessed:[],results:[]}),
+    extract:async(collection:any)=>(Array.isArray(collection?.results)?collection.results:[]).filter((row:any)=>row.status==='captured').map((row:any)=>({locality:row.locality,sourceId:row.sourceId,textExtractionMethod:row.textExtractionMethod,ocrPages:row.ocrPages||0,ocrNeedsReview:Boolean(row.ocrNeedsReview)})),
+    resolveCandidates:async(captured:any[])=>{
+      const localityIds=[...new Set(captured.map(row=>String(row.locality||'')).filter(Boolean))];
+      const results:Record<string,unknown>[]=[];
+      for(const localityId of localityIds)results.push({localityId,...await runArchivePropertyProcessingCycle(localityId)});
+      return results;
+    },
+    qualify:async(processed:any[])=>(processed||[]).map((row:any)=>({...row,qualityStatus:String(row.status||'unknown'),requiresReview:/review|partial|error/i.test(String(row.status||''))})),
+    persist:async(qualified:any[],trace:any[])=>({propertyProcessing:qualified,stageTrace:trace,commitReceipts:qualified.map((row:any)=>row.commitSha).filter(Boolean)})
+  });
+  const collectionStage=pipeline.trace.find((row:any)=>row.stage==='2_document_capture');
+  const collection=(collectionStage?.status==='complete'&&pipeline.persisted)?undefined:undefined;
+  const propertyProcessing=Array.isArray(pipeline.persisted?.propertyProcessing)?pipeline.persisted.propertyProcessing:[];
+  const localitiesProcessed=[...new Set(propertyProcessing.map((row:any)=>String(row.localityId||'')))];
+  return {status:pipeline.status==='complete'?'scheduled_cycle_completed':'scheduled_cycle_partial',localitiesProcessed,collectionStatus:collectionStage?.status||'not_run',propertyProcessing,pipeline:{status:pipeline.status,trace:pipeline.trace,persisted:pipeline.persisted}};
 }
 
-export async function runArchiveCollectionCycle(requestedLocalityId?:string):Promise<Record<string,unknown>>{
+export async function runArchiveCollectionCycle(requestedLocalityId?:string,precomputedDiscovery?:Record<string,unknown>):Promise<Record<string,unknown>>{
   if(Date.now()<githubRateLimitUntil)return {status:'rate_limited',retryAt:new Date(githubRateLimitUntil).toISOString()};
   if(batchInFlight||propertyProcessingInFlight)return {status:'skipped',reason:batchInFlight?'batch_already_in_flight':'property_processing_in_flight'};
   batchInFlight=true;const started=Date.now();const runId=randomUUID();const results:Record<string,unknown>[]=[];const skipUrls:string[]=[];
   const memory=()=>{const m=process.memoryUsage();return {rssMb:Math.round(m.rss/1048576),heapUsedMb:Math.round(m.heapUsed/1048576),externalMb:Math.round(m.external/1048576)};};
   console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'archive-collector',event:'collection_cycle_started',runId,at:new Date(started).toISOString(),localityCount:LOCALITIES.length,batchSize:ARCHIVE_BATCH_SIZE,budgetMs:ARCHIVE_BATCH_BUDGET_MS,memory:memory()}));
   try{
-    let discovery:Record<string,unknown>={status:'not_run'};
-    try{discovery=await discoverNextArchiveSources(requestedLocalityId);}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}
+    let discovery:Record<string,unknown>=precomputedDiscovery||{status:'not_run'};
+    if(!precomputedDiscovery){try{discovery=await discoverNextArchiveSources(requestedLocalityId);}catch(error){discovery={status:'error',reason:String((error as Error)?.message||error).slice(0,180)};console.warn('[ImmoGRArchive] archive source discovery failed',discovery.reason);}}
     const localityBatch=requestedLocalityId?[requestedLocalityId]:Array.isArray(discovery.localitiesProbed)?discovery.localitiesProbed.slice(0,ARCHIVE_BATCH_SIZE).map(String):[];
     for(const localityId of localityBatch){
       if(Date.now()-started>=ARCHIVE_BATCH_BUDGET_MS)break;
