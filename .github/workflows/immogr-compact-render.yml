@@ -40,10 +40,6 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
-      - name: Test card presentation and type safety
-        run: |
-          npm run test:immogr:archive
-          npm run typecheck
       - name: Render HTML exclusively from the canonical registry and verify the derived view
         run: |
           npm run immogr:export-cards
@@ -59,6 +55,10 @@ jobs:
             }
           }
           NODE
+      - name: Test card presentation and type safety against the freshly rendered HTML
+        run: |
+          npm run test:immogr:archive
+          npm run typecheck
       - name: Rebase on latest main and render the latest registry snapshot
         run: |
           git fetch origin main
