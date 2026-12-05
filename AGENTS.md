@@ -307,7 +307,7 @@ Apply only the items relevant to the change:
 
 1. Every product-code delivery increments `package.json` `patch` by exactly one 0.1 step, synchronizes root lockfile version metadata and includes a matching `CHANGELOG.md` entry in the same commit. Documentation-only and data-only changes are exempt unless they alter a release contract or the Owner requests a versioned release.
 2. If `npm` is available, use the repository's `npm run version:sync` and `npm run version:check` scripts; inspect the resulting diff and do not regenerate unrelated dependency metadata.
-3. If `npm` is unavailable but GitHub file access works, update only the three package identity values in `package-lock.json` to match `package.json`: top-level `version`, top-level `patch`, and `packages[""].version` / `packages[""].patch`. Preserve `lockfileVersion`, dependency entries, integrity hashes and all other package metadata. Do not hand-edit dependency records. Verify the four lockfile identity values match the manifest.
+3. If `npm` is unavailable but GitHub file access works, update only the four package identity values in `package-lock.json` to match `package.json`: top-level `version`, top-level `patch`, and `packages[""].version` / `packages[""].patch`. Preserve `lockfileVersion`, dependency entries, integrity hashes and all other package metadata. Do not hand-edit dependency records. Verify the four lockfile identity values match the manifest.
 4. For UI/entry changes, address G4 in the same delivery.
 5. Update automatable checks/tests/workflows (G3).
 6. State what ran and what is `NOT_RUN` (G5).
