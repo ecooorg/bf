@@ -4,7 +4,7 @@ import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
 import { IMMOGR_LOCALITIES } from './localities.ts';
-import { preserveAllPropertyCards, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, isBuildingLevelCandidate, normalizeReviewStrings, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
+import { canonicalizeResidentialProperties, preserveAllPropertyCards, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, isBuildingLevelCandidate, normalizeReviewStrings, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
 import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
 
@@ -1082,7 +1082,7 @@ export function dedupeRentalPortalPropertyRecords(records:any[]):any[] {
   else if(/(?:CHF|EUR|USD|GBP)\s*\d[\d'’.,]*\s*m²\s*\/\s*(?:jahr|year)/i.test(quotes.join(' ')))property.areaSqm=null;
   return property;
  });
- return preserveAllPropertyCards(normalized);
+ return canonicalizeResidentialProperties(normalized);
 }
 
 export function isValidCurrentTourismPropertyRecord(property:any,localityId:string):boolean {
