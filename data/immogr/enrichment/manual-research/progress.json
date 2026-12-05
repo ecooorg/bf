@@ -3,8 +3,8 @@
   "campaign": "immogr-manual-external-enrichment",
   "inventory": "data/immogr/registry/properties.jsonl",
   "selectionOrder": "canonical JSONL order",
-  "lastConsecutiveCompletedPosition": 203,
-  "nextPosition": 204,
+  "lastConsecutiveCompletedPosition": 211,
+  "nextPosition": 212,
   "completed": [
     {
       "position": 1,
@@ -2558,15 +2558,15 @@
       "position": 204,
       "propertyId": "backup-cea031e374d5c2b4c0",
       "address": "Miro Nr. 7, Flims",
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "No exact property page for Piz Fess. Miro Nr. 7 is a different named unit; its facts were not copied.",
+      "outcome": "Exact Piz Fess pages confirm 1-room/35 m² second-floor unit and Interhome host; cleared erroneous Miro Nr. 7 address association.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
     },
     {
       "position": 205,
@@ -2670,13 +2670,14 @@
       "address": "Grillplatz 10, Grüsch",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Exact searches for Grillplatz 10, Grüsch found no property-specific page or corroborated contact.",
+      "outcome": "Exact-address and portal-index checks did not expose a property-specific detail page or named contact; existing candidate retained.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
     },
     {
       "position": 213,
@@ -2787,26 +2788,28 @@
       "address": "Mühleweg 4, 7307 Jenins",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Same-address Homegate listing is 4.5 rooms/130 m², not this 3.5-room/80 m² unit; no facts or contact transferred.",
+      "outcome": "Homegate exact-address offer is a different 4.5-room/130 m² unit; no data transferred to 3.5-room/80 m² card.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
     },
     {
       "position": 221,
       "propertyId": "backup-181aa11c71b9077a9a",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Jenins 3.5-room/80 m² candidates lack an exact matching address; no unit-level facts transferred.",
+      "outcome": "Jenins index and exact-title checks did not establish a street address or property-specific detail page.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
     },
     {
       "position": 222,
@@ -2871,15 +2874,15 @@
       "position": 226,
       "propertyId": "supplied-20261203-b2-059",
       "address": "Via Cristallina 3, 7031 Laax",
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "No exact detail page for the 1-room/14 m² Via Cristallina 3 candidate.",
+      "outcome": "Thoma Immo AG rental sheet identifies CASA BIALA 917 as a 1-room unit at Via Cristallina 3, CHF 700 in Feb 2025; agency phone added.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
     },
     {
       "position": 227,
@@ -2958,13 +2961,14 @@
       "propertyId": "backup-0a5326893c09d8a935",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Official Laax catalogue lists Armeria but no inspectable unit detail or exact address was confirmed.",
+      "outcome": "Switzerland Tourism catalogue lists Armeria, but no unit-specific address, dimensions or contact confirmed.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
     },
     {
       "position": 233,
@@ -3230,13 +3234,14 @@
       "position": 253,
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Multiple Superior Alpine offers exist; no unique flat identifier to map one detail page.",
+      "outcome": "Multiple Superior Alpine catalogue entries remain ambiguous; no unit-specific facts or contact transferred.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
     },
     {
       "propertyId": "backup-cbf107117c131078e6",
@@ -3269,26 +3274,28 @@
       "position": 256,
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Official catalogue lists Val Mulin 9.1B, but no exact unit detail or dimensions confirmed.",
+      "outcome": "Exact-name secondary pages conflict on dimensions (2 rooms/50 m² vs 2.5 rooms/42.5 m²); unresolved.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
     },
     {
       "propertyId": "backup-84b7411bd2e5e0b832",
       "position": 257,
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Generic Val Signina catalogue entry is separate from Val Signina 1-13a; no unit-level facts transferred.",
+      "outcome": "Generic Val Signina entry is distinct from numbered Val Signina 1-13a; no facts transferred.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
     },
     {
       "propertyId": "backup-2a382d0afd03c26317",
@@ -3308,13 +3315,14 @@
       "position": 259,
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Bahnhofstrasse 3 24 m² listing conflicts with canonical display label Sonnenheimstrasse 3; a separate 37 m² Sonnenheimstrasse 3 listing exists. Identity needs review.",
+      "outcome": "Flatfox shows a separate 37 m² Sonnenheimstrasse 3 listing; canonical Bahnhofstrasse 3/24 m² card remains separate.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
     },
     {
       "propertyId": "backup-8af6f685bcbedf5474",
@@ -3332,15 +3340,15 @@
     {
       "propertyId": "supplied-20261203-b2-038",
       "position": 261,
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Aggregator confirms 2 rooms/50 m² at Kantonsstrasse 23, but original portal detail and listing-specific contact were not corroborated.",
+      "outcome": "Exact ImmoScout24 listing confirms 50 m² and CHF 1,400/month; structured room count 2 conflicts with description 2.5; named contact Luis Krättli captured.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
     },
     {
       "propertyId": "supplied-20261203-b2-037",
@@ -3384,28 +3392,29 @@
     {
       "propertyId": "supplied-20261203-b2-036",
       "position": 265,
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "No matching rental detail page for Montalinstrasse 1; local.ch contact remains an unverified public directory contact.",
+      "outcome": "Exact Immomax listing confirms 4.5 rooms/89 m², 1st floor and CHF 1,740 gross/month; directory contact remains unverified.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
     },
     {
       "propertyId": "supplied-20261203-b2-035",
       "position": 266,
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Search result for Vilanstrasse 13 is a different address; not transferred to Vilanstrasse 5.",
+      "outcome": "Newhome result is Vilanstrasse 13, not Vilanstrasse 5; no facts transferred.",
       "sourcesChecked": [
-        "Exact-name/address search (German and English)",
-        "Swiss accommodation catalogue and rental portal discovery",
-        "Public business-directory discovery; exact unit match not established"
+        "Exact-name/address search (German/English)",
+        "Property-specific listing/detail page or catalogue cross-check",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
       ],
-      "researchCoverage": "Research/discovery completed, but identity or exact-page evidence remains insufficient; no unsupported owner or neighbouring-unit facts assigned."
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
     },
     {
       "propertyId": "backup-69e01f38ecb7e1c55c",
@@ -3419,120 +3428,605 @@
         "Public contact and intermediary-role review"
       ],
       "researchCoverage": "Exact unit page inspected; source-backed facts added to registry."
+    },
+    {
+      "position": 268,
+      "propertyId": "backup-de457a71896466c706",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact Newhome listing confirms 4.5 rooms/110 m², 1st floor, CHF 1,945 gross/month, availability 01.03.2027; provider and Mayer Alfred contact captured.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 269,
+      "propertyId": "supplied-20261203-b1-016",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Homegate confirms furnished 1-room/17 m² studio, CHF 1,400 gross/month at Voa Baselgia 1.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 270,
+      "propertyId": "other-076",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Arosa Lenzerheide notice confirms Im Clois 6, CHF 1,950/month, 2.5 rooms and names Meier Carmen as Vermieter; landlord contact captured.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 271,
+      "propertyId": "other-078",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Homegate confirms Voa Garner 9: 3.5 rooms/95 m², 2nd floor, CHF 2,600 gross/month, immediate availability.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 272,
+      "propertyId": "supplied-20261203-b1-017",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Immomax confirms Voa Tgantieni 7: 4.5 rooms/140 m², CHF 1,700/month, seasonal letting; unrelated Sunna-Bar contact de-linked.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 273,
+      "propertyId": "other-077",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Homegate detail URL redirects to expired results; exact unit page could not be inspected; snippet-only facts not promoted.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
+      ],
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
+    },
+    {
+      "position": 274,
+      "propertyId": "backup-b4334ca1de09c185cf",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official A301 page confirms Voa Davos Lai 1 and Bestzeit contacts; corrected address.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 275,
+      "propertyId": "backup-378d487d485fd768eb",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Bestzeit A302 page confirms 2.5 rooms/53 m², 3rd floor, four beds and seasonal rates at Seestrasse 1.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 276,
+      "propertyId": "backup-f3f632a39602803ff2",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Chalet Appartement Luchs address and property details.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 277,
+      "propertyId": "backup-140683e298ac3d1192",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Chalet Crestas address and Bergcafé Aurora key-collection contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 278,
+      "propertyId": "backup-4f16c2b67164b658e4",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Chesa Clois 24/Gerber 003 at Clois 24 and shared guest contacts.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 279,
+      "propertyId": "backup-2469eed5d9343ee180",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Chesa Clois 24/Gerber 214 at Clois 24 and shared guest contacts.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 280,
+      "propertyId": "backup-83881e156dccf7f96a",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Astoria Conrad: 3.5 rooms/90 m², second floor, capacity five and key-handover contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 281,
+      "propertyId": "backup-8c1cf27d1075ed553a",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Fanos address and property-specific email/phone.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 282,
+      "propertyId": "backup-a9b3144efe23aa523d",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Haus Leveloh address and public contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 283,
+      "propertyId": "backup-18e26c90e43012ce3b",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official unit page confirms Haus Montana 1/1: 3.5 rooms, Fadail 1, shared building manager.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 284,
+      "propertyId": "backup-ac27f19cc7e2f45199",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official unit page confirms Haus Montana 1/6: 3.5 rooms, Fadail 1, shared building manager.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 285,
+      "propertyId": "backup-015052688658efc066",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official unit page confirms Haus Montana 1/9: 3.5 rooms, Fadail 3, shared building manager.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 286,
+      "propertyId": "backup-660d0e30ee339da7bc",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official unit page confirms Haus Montana 2/4: 3.5 rooms, Fadail 3, shared building manager.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 287,
+      "propertyId": "backup-597c56d9938187ab28",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official unit page confirms Haus Montana 3/3: 2.5 rooms, Fadail 3; corrected Studio 406 address mix-up.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 288,
+      "propertyId": "backup-7ab26001d5e74c0e94",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official unit page confirms Haus Montana 3/5: 2 rooms, Fadail 3, shared building manager.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 289,
+      "propertyId": "backup-9d9a15caa21949cda8",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name Switzerland Tourism page inspected for Haus Montana 3/7; existing Fadail 3 address and building contact retained.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 290,
+      "propertyId": "backup-8e11b64a29c53a6f0d",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Nr.05 Haus Sursilvana at Voa Davos Lai 8 and Bestzeit contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 291,
+      "propertyId": "backup-d1ff6f0ae421f379ee",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Nr.08 Haus Sursilvana at Voa Davos Lai 8 and Bestzeit contact; corrected Studio 406 address mix-up.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 292,
+      "propertyId": "backup-9d225daa08ee0b0917",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Nr.14 Haus Astoria at Voa Sporz 10 and Bestzeit contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 293,
+      "propertyId": "backup-a2478fb2161e279cf4",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Nr.43 Haus Sotmirana at Voa Davos Lai 6 and Bestzeit contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 294,
+      "propertyId": "backup-fb21184411b32ed6b4",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Bestzeit exact page confirms 2.5 rooms/64 m² and seasonal rates; address conflicts with Graubünden page, so address remains unset.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
+      ],
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
+    },
+    {
+      "position": 295,
+      "propertyId": "backup-304768017034fa7094",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Nr.58 Haus Ladina at Voa Davos Lai 4, 3.5 rooms and Bestzeit contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 296,
+      "propertyId": "backup-51758d11e16666abfd",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Nr.63 Haus Ladina at Voa Davos Lai 4, 3.5 rooms and Bestzeit contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 297,
+      "propertyId": "backup-16afe15ba036651bb5",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Nr.78 Haus Ladina at Voa Davos Lai 4, 3.5 rooms and Bestzeit contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 298,
+      "propertyId": "backup-7673ae81374e1ee200",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Lenzerheide catalogue lists Rustica at Tgesa La Roiva 27, but no property-specific detail page or contact confirmed.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review",
+        "Identity/address conflict or inaccessible detail-page review"
+      ],
+      "researchCoverage": "Research pass completed but exact unit identity, accessible detail page or conflicting address/attributes remain unresolved; no unsupported facts transferred."
+    },
+    {
+      "position": 299,
+      "propertyId": "backup-518438d71e8c0df3d6",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact Switzerland Tourism page confirms Schweizerhof 501 Mü address and property-specific public phone/email.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 300,
+      "propertyId": "backup-ff346874dd05e624a5",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact Switzerland Tourism page confirms Seegarten Grangia Forrer address and property-specific public phone/email.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 301,
+      "propertyId": "backup-a424d93407aad7e19b",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Soleval Tavanera 174 Hongler email/phone; only building-level address published.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 302,
+      "propertyId": "backup-66502f9dccbcd278f8",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Steil Alva Studios Smit address and booking contacts.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 303,
+      "propertyId": "backup-f31c2ae3ea46a27ed4",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official tourism page confirms Studio 406 address Voa Davos Lai 2 and property-specific email; corrected generic address.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+    },
+    {
+      "position": 304,
+      "propertyId": "backup-6b6f2480fce71a6c11",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official site confirms Studio Bossihang at Sot God 10, ground-floor accessible studio for two; email protected and no phone published.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Property-specific accommodation or rental detail page",
+        "Public contact and intermediary-role review"
+      ],
+      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
     }
   ],
-  "note": "Manual external research batches 1-10, 11-30, 31-80, 81-130, and 131-180 completed and documented. Exact listing facts are promoted only where property-specific pages corroborate identity; category-index-only and ambiguous candidates remain explicitly unresolved.",
-  "lastUpdatedAt": "2026-12-04T22:42:00+01:00",
+  "note": "Manual external research batches 1-10, 11-30, 31-80, 81-130, and 131-180 completed and documented. Exact listing facts are promoted only where property-specific pages corroborate identity; category-index-only and ambiguous candidates remain explicitly unresolved. Batch 2026-12-05: 50 additional canonical cards researched and recorded; first unresolved canonical position is 212.",
+  "lastUpdatedAt": "2026-12-05T03:00:00+01:00",
   "lastRun": {
     "date": "2026-12-05",
     "requestedCount": 50,
     "selectedPositions": [
-      185,
-      187,
-      189,
-      193,
-      197,
-      199,
-      201,
-      202,
       204,
-      205,
-      207,
-      208,
-      209,
       212,
       220,
       221,
       226,
       232,
-      233,
-      234,
-      237,
-      239,
-      240,
-      241,
-      242,
-      243,
-      244,
-      245,
-      246,
-      247,
-      248,
-      249,
-      250,
-      251,
-      252,
       253,
-      254,
-      255,
       256,
       257,
-      258,
       259,
-      260,
       261,
-      262,
-      263,
-      264,
       265,
       266,
-      267
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304
     ],
     "selectedPropertyIds": [
-      "backup-36f37c1444c12db3ff",
-      "backup-9eba565739eeefbb5e",
-      "backup-ae9cdcd5b4e6f395bc",
-      "backup-fabec404883b3247ac",
-      "backup-d2f7eab3ee81bfd5d9",
-      "backup-7efa78e7ae275756c7",
-      "backup-98c1868fc30d0a8972",
-      "backup-8d229e65baca029e43",
       "backup-cea031e374d5c2b4c0",
-      "backup-738e409fc0aaeddefb",
-      "backup-5476bbf14ce388ace3",
-      "backup-3b2c864ed82ee6f208",
-      "backup-1d5bb7fcdb9107148d",
       "rental-c4230dde0c24ec16d5",
       "backup-8aa5a4fab49084d993",
       "backup-181aa11c71b9077a9a",
       "supplied-20261203-b2-059",
       "backup-0a5326893c09d8a935",
-      "backup-922241355c206f00cf",
-      "backup-d550fddd83acb214e2",
-      "backup-5d263f645c83a5d811",
-      "backup-d174ecb87c833a5d22",
-      "backup-d74cbb4cd79dac2e76",
-      "backup-628f48ec382ad8ccab",
-      "backup-8557485db5db2f0dc9",
-      "backup-173c492af70b5b8f25",
-      "backup-435754c8265bea5738",
-      "backup-183b53d30c87619883",
-      "supplied-20261203-b1-015",
-      "backup-41cbdda2067b868836",
-      "backup-eeb92d6de57bedf678",
-      "backup-1f256afa9e071b82b0",
-      "backup-0aad7205092f87b06f",
-      "backup-82a7953fe17d96083f",
-      "backup-c95e6ead8e9b897556",
       "backup-d2da40284748d741c5",
-      "backup-cbf107117c131078e6",
-      "backup-a7479452c386d6ac3b",
       "backup-5caf1f89cacc74c34c",
       "backup-84b7411bd2e5e0b832",
-      "backup-2a382d0afd03c26317",
       "backup-694a06ad2f27000f51",
-      "backup-8af6f685bcbedf5474",
       "supplied-20261203-b2-038",
-      "supplied-20261203-b2-037",
-      "backup-60c285577ffcbfc30d",
-      "supplied-20261203-b2-034",
       "supplied-20261203-b2-036",
       "supplied-20261203-b2-035",
-      "backup-69e01f38ecb7e1c55c"
+      "backup-de457a71896466c706",
+      "supplied-20261203-b1-016",
+      "other-076",
+      "other-078",
+      "supplied-20261203-b1-017",
+      "other-077",
+      "backup-b4334ca1de09c185cf",
+      "backup-378d487d485fd768eb",
+      "backup-f3f632a39602803ff2",
+      "backup-140683e298ac3d1192",
+      "backup-4f16c2b67164b658e4",
+      "backup-2469eed5d9343ee180",
+      "backup-83881e156dccf7f96a",
+      "backup-8c1cf27d1075ed553a",
+      "backup-a9b3144efe23aa523d",
+      "backup-18e26c90e43012ce3b",
+      "backup-ac27f19cc7e2f45199",
+      "backup-015052688658efc066",
+      "backup-660d0e30ee339da7bc",
+      "backup-597c56d9938187ab28",
+      "backup-7ab26001d5e74c0e94",
+      "backup-9d9a15caa21949cda8",
+      "backup-8e11b64a29c53a6f0d",
+      "backup-d1ff6f0ae421f379ee",
+      "backup-9d225daa08ee0b0917",
+      "backup-a2478fb2161e279cf4",
+      "backup-fb21184411b32ed6b4",
+      "backup-304768017034fa7094",
+      "backup-51758d11e16666abfd",
+      "backup-16afe15ba036651bb5",
+      "backup-7673ae81374e1ee200",
+      "backup-518438d71e8c0df3d6",
+      "backup-ff346874dd05e624a5",
+      "backup-a424d93407aad7e19b",
+      "backup-66502f9dccbcd278f8",
+      "backup-f31c2ae3ea46a27ed4",
+      "backup-6b6f2480fce71a6c11"
     ],
-    "completeCount": 37,
-    "partialCount": 13,
-    "firstUncompletedPosition": 204,
-    "note": "Selected exactly the next 50 not-yet-COMPLETE canonical records after cursor 184, skipping only IDs already COMPLETE. All 50 received a search outcome; ambiguous address/unit matches remain PARTIAL. No records merged, deleted or suppressed."
+    "completeCount": 38,
+    "partialCount": 12,
+    "blockedCount": 0,
+    "firstUncompletedPosition": 212,
+    "note": "Selected exactly the next 50 not-yet-COMPLETE canonical cards after the durable cursor, skipping only previously COMPLETE IDs. All 50 received an independent search outcome; unresolved identity, expired pages and conflicting details remain PARTIAL. No cards merged, deleted or suppressed."
   }
 }
