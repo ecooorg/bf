@@ -22692,10 +22692,15 @@
       "title": "n&auml;chstes Ereignis",
       "url": "https://web.archive.org/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=9083",
       "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Flims: /de/portrait/geschichtefs/ortsgeschichte/welcome.php",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
-      "discoveredFrom": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=9077"
+      "discoveredFrom": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=9077",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T01:40:42.548Z",
+      "lastError": "SOURCE_HTTP_404",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "failureClass": "access_restricted_or_not_found"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -22724,7 +22729,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-05T01:40:39.502Z",
+  "lastCollectionAt": "2026-12-05T01:40:42.548Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
