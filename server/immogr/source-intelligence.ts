@@ -82,13 +82,13 @@ export async function extractPrintedDocument(input: Uint8Array,{mimeType='applic
     if(isRaster){
       const primary=await execFile('tesseract',[p,'stdout','-l',language,'--psm','3','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const parsed=parseTesseractTsv(primary.stdout);let page=clean(parsed.text),layout=parsed.layout;
       if(page.length<80){try{const alternate=await execFile('tesseract',[p,'stdout','-l',language,'--psm','6','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const candidate=parseTesseractTsv(alternate.stdout);if(candidate.text.length>page.length){page=clean(candidate.text);layout=candidate.layout;ocrLayoutFallbackPages.push(1);}}catch{}}
-      pages.push(page);ocrLayout.push(...layout.map((row:any)=>({...row,page:1})));
+      pages.push(page);ocrLayout.push(...layout);
     }else{
       const prefix=join(dir,'page');await execFile('pdftoppm',['-f','1','-l',String(Math.min(pdf.numPages,maxPages)),'-r','250','-png',p,prefix],{timeout:120000,maxBuffer:1024*1024});
       const imgs=(await readdir(dir)).filter(x=>/^page-\d+\.png$/.test(x)).sort((a,b)=>Number(a.match(/\d+/)?.[0])-Number(b.match(/\d+/)?.[0]));
       for(const img of imgs){const pageNumber=pages.length+1;const primary=await execFile('tesseract',[join(dir,img),'stdout','-l',language,'--psm','3','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const parsed=parseTesseractTsv(primary.stdout);let page=clean(parsed.text),layout=parsed.layout;if(page.length<80){try{const alternate=await execFile('tesseract',[join(dir,img),'stdout','-l',language,'--psm','6','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const candidate=parseTesseractTsv(alternate.stdout);if(candidate.text.length>page.length){page=clean(candidate.text);layout=candidate.layout;ocrLayoutFallbackPages.push(pageNumber);}}catch{}}pages.push(page);ocrLayout.push(...layout.map((row:any)=>({...row,page:pageNumber})));}
     }
-    const ocr=pages.join('\n\n');return{text:ocr,method:'tesseract_ocr',checksum,pageCount:isRaster?1:pdf.numPages,ocrPages:pages.length,ocrLayoutFallbackPages,ocrLayout:ocrLayout.slice(0,500),language,needsReview:ocr.length<80||pages.some(page=>page.length<20)};
+    const ocr=pages.join('\n\n');return{text:ocr,method:'tesseract_ocr',checksum,pageCount:isRaster?Math.max(1,...ocrLayout.map((row:any)=>Number(row.page)||1)):pdf.numPages,ocrPages:isRaster?Math.max(1,...ocrLayout.map((row:any)=>Number(row.page)||1)):pages.length,ocrLayoutFallbackPages,ocrLayout:ocrLayout.slice(0,500),language,needsReview:ocr.length<80||pages.some(page=>page.length<20)};
   }catch(e){return{text,method:isPdf?'pdf_text_insufficient':'image_ocr_failed',checksum,pageCount:isRaster?1:pdf?.numPages||0,language,needsReview:true,ocrError:String(e?.message||e).slice(0,120)};}
   finally{await rm(dir,{recursive:true,force:true});}
 }
