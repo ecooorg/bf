@@ -224,7 +224,7 @@ Mark each multi-step procedure with exactly one label. A `FOR_NAVIGATOR` procedu
 ### 8.4 CI and UI-flow requirements (G3/G4)
 
 - Add/update tests and/or `.github/workflows/` whenever a check can run in CI, so the Owner can rely on Actions rather than manual technical steps.
-- Never assign “run `test:core` locally” as a Owner obligation.
+- Never assign “run `test:core` locally” as an Owner obligation.
 - Before changing agent entry, mounting, routing or completion UI (including Architect), list affected user-visible steps and `data-testid` values.
 - State whether existing browser E2E still reaches the completion surface. If the completion surface would unmount or the test would time out, fix code/E2E in the same delivery. Do not defer that fix.
 
