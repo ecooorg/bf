@@ -107,7 +107,7 @@ export function queueScannedPdfOcrBackfill(records:Lead[],now:string):number {
   let queued=0;
   for(const lead of records){
     const reason=String(lead.captureReason||lead.manualReviewReason||'');
-    if(lead.fullCaptureStatus!=='manual_review'||lead.ocrBackfillQueuedAt||!/PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED/i.test(reason)||!/\\.pdf(?:$|[?#])/i.test(String(lead.url||'')))continue;
+    if(lead.fullCaptureStatus!=='manual_review'||lead.ocrBackfillQueuedAt||!/PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED/i.test(reason)||!/\.pdf(?:$|[?#])/i.test(String(lead.url||'')))continue;
     lead.fullCaptureStatus='pending';lead.discoveryStatus='metadata_lead';lead.ocrBackfillQueuedAt=now;lead.ocrBackfillReason='one_time_scanned_pdf_ocr_backfill';queued++;
   }
   return queued;
