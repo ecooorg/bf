@@ -22436,11 +22436,17 @@
       "title": "Wayback snapshot candidate for Flims: /de/portrait/geschichtefs/ortsgeschichte/welcome.php",
       "url": "https://web.archive.org/web/20200920133522id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=8704",
       "period": "Wayback CDX capture 2020",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.gemeindeflims.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-c173553b34f2b88e",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-05T01:39:44.167Z",
+      "finalUrl": "https://web.archive.org/web/20200920133522id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=8704",
+      "captureReason": null,
+      "capturedAt": "2026-12-05T01:39:44.167Z"
     },
     {
       "recordId": "src-b00eebd9555d78f6",
@@ -22494,8 +22500,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-05T01:36:33.495Z",
+  "collectionCursorLocality": "flims",
+  "lastCollectionAt": "2026-12-05T01:39:44.167Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

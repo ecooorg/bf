@@ -287,6 +287,18 @@
       "lastCheckedAt": "2026-12-04T20:05:16.137Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c173553b34f2b88e",
+      "localityId": "flims",
+      "name": "Wayback snapshot candidate for Flims: /de/portrait/geschichtefs/ortsgeschichte/welcome.php",
+      "canonicalUrl": "https://web.archive.org/web/20200920133522id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=8704",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-05T01:39:44.167Z",
+      "lastCheckedAt": "2026-12-05T01:39:44.167Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
