@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:42:33.538Z",
+  "generatedAt": "2026-12-05T02:42:48.327Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1468,8 +1468,8 @@
     "domat-ems": {
       "queue": {
         "total": 33,
-        "pending": 2,
-        "captured": 19,
+        "pending": 1,
+        "captured": 20,
         "metadata_only": 1,
         "manual_review": 11,
         "error": 0,
@@ -1495,8 +1495,8 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 2,
-          "captured": 5,
+          "pending": 1,
+          "captured": 6,
           "metadata_only": 0,
           "manual_review": 5,
           "error": 0,
@@ -1522,7 +1522,7 @@
           "total": 14
         }
       },
-      "documents": 19,
+      "documents": 20,
       "manualDocuments": 0,
       "propertyCandidates": 30,
       "yearCoverage": {
