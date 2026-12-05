@@ -405,7 +405,7 @@ function mergeProperty(a: CanonicalProperty, b: CanonicalProperty): CanonicalPro
     updatedAt: [a.updatedAt,b.updatedAt].filter(Boolean).sort().at(-1) || a.updatedAt
   };
 }
-export function canonicalizeResidentialProperties(input: CanonicalProperty[]): CanonicalProperty[] {
+export function canonicalizeResidentialPropertyCandidates(input: CanonicalProperty[]): CanonicalProperty[] {
   const rows = (Array.isArray(input) ? input : []).filter(p => p && typeof p.propertyId === 'string' && p.localityId && p.displayName && Array.isArray(p.evidence) && !isAggregateCatalogueRecord(p) && !isBuildingLevelCandidate(p))
     .map(p => normalizeCanonicalProperty({ ...p, unitType: normalizedUnitType(p) }))
     .filter(p => isResidentialUnit(p));
@@ -426,6 +426,15 @@ export function canonicalizeResidentialProperties(input: CanonicalProperty[]): C
   }
   return result.sort((a,b) => String(a.localityId || '').localeCompare(String(b.localityId || '')) || String(a.displayName || '').localeCompare(String(b.displayName || ''), 'de-CH'));
 }
+/**
+ * Public canonical registry canonicalizer is preservation-only. Quality checks
+ * and identity heuristics live in canonicalizeResidentialPropertyCandidates and
+ * must never be used to filter a canonical registry write.
+ */
+export function canonicalizeResidentialProperties(input: CanonicalProperty[]): CanonicalProperty[] {
+  return preserveAllPropertyCards(input);
+}
+
 /**
  * Non-destructive registry writer. Existing property IDs are immutable inventory
  * members: this function never applies admission filters or cross-ID deduplication.
