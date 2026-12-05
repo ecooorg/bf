@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import { readFileSync, writeFileSync, renameSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { applyManualFieldUpdates } from './immogr-manual-research-fields.mjs';
 
 const root = process.cwd();
 const registryPath = join(root, 'data/immogr/registry/properties.jsonl');
@@ -107,6 +108,7 @@ for (const row of rows) {
     });
     evidenceAdded++;
   }
+  applyManualFieldUpdates(property, row);
   property.contacts = Array.isArray(property.contacts) ? property.contacts : [];
   for (const raw of row.contactsAdded || []) {
     const email = raw.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i)?.[0];

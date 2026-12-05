@@ -1,3 +1,10 @@
+## 2026-12-05 — P133.19 — Official GWR field enrichment
+
+- Extended the manual-research integration contract to apply provenance-backed field updates only when canonical fields are empty; conflicting populated values are retained and recorded for review.
+- Added regression coverage for additive field updates, provenance, conflict preservation and unsupported fields.
+- Enables systematic integration of exact-address public BFS/GWR level-A matches without confusing building area with dwelling area or inferring ownership.
+- Package patch advanced to 133.19; package-lock root metadata synchronized.
+
 ## 2026-12-05 — ImmoGR manual research — remaining NEW cards (positions 529–558)
 
 - Researched all 30 cards whose status was NEW at run start; existing PARTIAL cards were excluded and not rechecked or modified.

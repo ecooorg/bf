@@ -3,7 +3,7 @@
   "description": "BiForge",
   "private": true,
   "version": "133",
-  "patch": "133.18",
+  "patch": "133.19",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",
@@ -59,7 +59,7 @@
     "test:immogr-source-first": "node --import tsx --test --test-timeout=60000 tests/immogr-page-fetcher.test.mjs tests/immogr-source-first.test.mjs tests/immogr-source-first-isolation.test.mjs",
     "immogr:independent-benchmark": "node --import tsx scripts/immogr-independent-benchmark.mjs",
     "immogr:archive-budget": "node scripts/immogr-archive-budget.mjs",
-    "test:immogr:archive": "node --import tsx --test --test-timeout=60000 tests/immogr-archive-collector.test.mjs tests/immogr-batch-processing.test.mjs tests/immogr-canonical-registry.test.mjs",
+    "test:immogr:archive": "node --import tsx --test --test-timeout=60000 tests/immogr-archive-collector.test.mjs tests/immogr-batch-processing.test.mjs tests/immogr-canonical-registry.test.mjs tests/immogr-manual-research-fields.test.mjs",
     "immogr:export-cards": "node --import tsx scripts/immogr-property-card-export.mjs"
   },
   "dependencies": {
