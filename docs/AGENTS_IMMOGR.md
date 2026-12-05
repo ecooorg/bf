@@ -4,7 +4,20 @@
 
 ## 1. Mission and authority
 
-The mission is a Potential Landlord Register: independently identify residential units with rental history in a selected locality, preserve evidence and rental episodes, and research evidenced owner/landlord/host/manager roles and public contact routes. The canonical mission and method are `docs/IMMOGR_MISSION_AND_METHOD.md`; read it for product/research tasks. The remaining domain authorities are mapped in `docs/DOCUMENTATION_HIERARCHY.md`.
+The mission is a Potential Landlord Register: independently identify residential units with rental history in a selected locality, preserve evidence and rental episodes, and research evidenced owner/landlord/host/manager roles and public contact routes. The canonical mission and method are `docs/IMMOGR_MISSION_AND_METHOD.md`; read it for product/research tasks. The module's ten canonical domain documents are:
+
+- `docs/IMMOGR_MISSION_AND_METHOD.md` — mission, research method and source-independent workflow.
+- `docs/IMMOGR_PRODUCT_SPECIFICATION.md` — user outcome, capabilities and non-goals.
+- `docs/IMMOGR_ARCHITECTURE.md` — components, data flow and implementation status.
+- `docs/IMMOGR_SOURCE_REGISTRY.md` — source families, collection and coverage states.
+- `docs/IMMOGR_DATA_MODEL.md` — entity definitions and relationships.
+- `docs/IMMOGR_QUALITY_STANDARD.md` — evidence, confidence, quality and identity preservation.
+- `docs/IMMOGR_ACCEPTANCE_CRITERIA.md` — verifiable module acceptance criteria.
+- `docs/IMMOGR_DECISIONS.md` — current and historical Owner decisions.
+- `docs/IMMOGR_KNOWLEDGE_EXTRACTION.md` — lessons and anti-regression guidance.
+- `docs/IMMOGR_ROADMAP.md` — ordered module work and evidence-backed status.
+
+Use `docs/DOCUMENTATION_HIERARCHY.md` for the broader subject map and conflict resolution.
 
 ## 2. Explicit task-mode matrix
 
