@@ -1345,17 +1345,17 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
   for(const propertyPath of propertyPathsAtWrite){
     const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
     const proposedProperties=parseJsonl(String(updates[propertyPath]||''));
-    const mergedProperties=preserveAllPropertyCards(mergeArchiveRecords(latestProperties,proposedProperties,['propertyId']));
+    const mergedProperties=preserveAllPropertyCards([...latestProperties,...proposedProperties]);
     const mergedIds=new Set(mergedProperties.map((row:any)=>String(row.propertyId)));
     const missingLatestIds=latestProperties.filter((row:any)=>!mergedIds.has(String(row.propertyId))).map((row:any)=>String(row.propertyId));
     if(missingLatestIds.length)throw new Error('IMMOGR_CARD_PRESERVATION_INVARIANT_VIOLATION: '+missingLatestIds.join(','));
     updates[propertyPath]=jsonl(mergedProperties);
-    const propertyManifestPath=propertyPath.replace(/properties\\.jsonl$/,'manifest.json');
+    const propertyManifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
     if(updates[propertyManifestPath]){
       const raw=String(updates[propertyManifestPath]||'');let manifest:any;
       try{manifest=JSON.parse(raw);}catch{manifest=JSON.parse(await readExistingBlobFromTree(entries,propertyManifestPath)||'{}');}
       manifest.totals={...(manifest.totals||{}),propertyRecords:mergedProperties.length};
-      updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\\n';
+      updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\n';
     }
   }
   if(propertyPathsAtWrite.length)await refreshCanonicalRegistry(entries,updates);
@@ -1394,7 +1394,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
       if(manifestPath&&docsPath&&registryPath)updates[manifestPath]=mergeManifestAfterConflict(await readExistingBlobFromTree(entries,manifestPath),String(updates[manifestPath]||''),String(updates[docsPath]||''),String(updates[registryPath]||''),now);
       for(const propertyPath of Object.keys(updates).filter(path=>path.endsWith('/properties.jsonl'))){
         const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
-        updates[propertyPath]=jsonl(mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId']));
+        updates[propertyPath]=jsonl(preserveAllPropertyCards([...latestProperties,...mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId'])]));
         const propertyManifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
         if(updates[propertyManifestPath]){const raw=String(updates[propertyManifestPath]||'');let manifest:any;try{manifest=JSON.parse(raw);}catch{try{manifest=JSON.parse(await readExistingBlobFromTree(entries,propertyManifestPath)||'{}');}catch{manifest={};}}manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\n';}
       }
@@ -1424,7 +1424,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
       const propertyPaths=Object.keys(updates).filter(path=>path.endsWith('/properties.jsonl'));
       for(const propertyPath of propertyPaths){
         const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
-        updates[propertyPath]=jsonl(mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId']));
+        updates[propertyPath]=jsonl(preserveAllPropertyCards([...latestProperties,...mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId'])]));
         const manifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
         if(updates[manifestPath]){
           const raw=String(updates[manifestPath]||'');let manifest:any;
