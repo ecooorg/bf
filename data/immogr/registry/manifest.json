@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-05T03:35:01.837Z",
+  "generatedAt": "2026-12-05T03:36:31.865Z",
   "localities": 45,
   "stagedPropertyRecords": 248,
   "legacyCardsRead": 0,
@@ -12,7 +12,7 @@
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": null,
   "backupArchiveUsage": "audit-only; never read during canonical registry rebuild or runtime rendering",
-  "canonicalResidentialUnits": 521,
+  "canonicalResidentialUnits": 525,
   "excludedAggregateCatalogueRecords": 0,
   "excludedKnownContaminatedOrOutOfScopeRecords": 0,
   "excludedKnownNonResidentialBuildingRecords": 0,
