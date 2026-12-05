@@ -371,6 +371,18 @@
       "lastCheckedAt": "2026-12-05T01:40:25.816Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-f4f53542ad05c530",
+      "localityId": "flims",
+      "name": "Sehensw&uuml;rdigkeiten",
+      "canonicalUrl": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/sehenswuerdigkeiten",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-05T01:40:30.394Z",
+      "lastCheckedAt": "2026-12-05T01:40:30.394Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

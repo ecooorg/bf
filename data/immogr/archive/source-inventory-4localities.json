@@ -22638,10 +22638,15 @@
       "title": "Sehensw&uuml;rdigkeiten",
       "url": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/sehenswuerdigkeiten",
       "period": "Discovered as a linked public archive/document from Wayback snapshot candidate for Flims: /de/portrait/geschichtefs/ortsgeschichte/welcome.php",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
-      "discoveredFrom": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=9077"
+      "discoveredFrom": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=9077",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-05T01:40:30.394Z",
+      "finalUrl": "https://web.archive.org/web/20191121130500id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/sehenswuerdigkeiten/",
+      "captureReason": null,
+      "capturedAt": "2026-12-05T01:40:30.394Z"
     },
     {
       "recordId": "src-621087432ef8b5c3",
@@ -22709,7 +22714,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-05T01:40:25.816Z",
+  "lastCollectionAt": "2026-12-05T01:40:30.394Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
