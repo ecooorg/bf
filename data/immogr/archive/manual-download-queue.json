@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:49:45.105Z",
-  "totalManualReview": 307,
-  "manualDownloadCandidates": 1,
+  "generatedAt": "2026-12-05T16:49:55.304Z",
+  "totalManualReview": 306,
+  "manualDownloadCandidates": 0,
   "manualAccessCheckCandidates": 57,
   "manualActionRequiredCandidates": 214,
   "manualReviewItems": [
@@ -3655,19 +3655,6 @@
       "attempts": 1,
       "lastAttemptAt": "2026-12-01T22:24:43.183Z",
       "manualDownloadRequired": false,
-      "manualAccessCheckRequired": false,
-      "manualActionRequired": false,
-      "originalAlreadyArchived": false
-    },
-    {
-      "locality": "tschiertschen",
-      "title": "Protokoll GV 2026",
-      "url": "https://www.tschiertschen.ch/sites/tschiertschen/files/2026-05/Protokoll%20GV%202026%20unterschrieben.pdf",
-      "sourceFamily": "municipal_and_tourism_archives",
-      "reason": "PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED",
-      "attempts": 0,
-      "lastAttemptAt": "2026-12-01T22:21:18.481Z",
-      "manualDownloadRequired": true,
       "manualAccessCheckRequired": false,
       "manualActionRequired": false,
       "originalAlreadyArchived": false

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:49:45.105Z",
+  "generatedAt": "2026-12-05T16:49:55.304Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -13,19 +13,19 @@
     "tschiertschen": {
       "queue": {
         "total": 127,
-        "pending": 0,
+        "pending": 1,
         "captured": 110,
         "metadata_only": 8,
-        "manual_review": 9,
+        "manual_review": 8,
         "error": 0,
         "other": 0
       },
       "byFamily": {
         "municipal_and_tourism_archives": {
-          "pending": 0,
+          "pending": 1,
           "captured": 14,
           "metadata_only": 1,
-          "manual_review": 3,
+          "manual_review": 2,
           "error": 0,
           "other": 0,
           "total": 18
@@ -3067,8 +3067,8 @@
     "trimmis": {
       "queue": {
         "total": 25,
-        "pending": 3,
-        "captured": 6,
+        "pending": 2,
+        "captured": 7,
         "metadata_only": 1,
         "manual_review": 15,
         "error": 0,
@@ -3103,8 +3103,8 @@
           "total": 8
         },
         "wayback_discovery": {
-          "pending": 3,
-          "captured": 3,
+          "pending": 2,
+          "captured": 4,
           "metadata_only": 0,
           "manual_review": 9,
           "error": 0,
@@ -3112,7 +3112,7 @@
           "total": 15
         }
       },
-      "documents": 6,
+      "documents": 7,
       "manualDocuments": 0,
       "propertyCandidates": 5,
       "yearCoverage": {

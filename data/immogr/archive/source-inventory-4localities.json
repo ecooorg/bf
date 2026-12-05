@@ -4937,15 +4937,17 @@
       "title": "Protokoll GV 2026",
       "url": "https://www.tschiertschen.ch/sites/tschiertschen/files/2026-05/Protokoll%20GV%202026%20unterschrieben.pdf",
       "period": "Discovered as a linked public archive/document from Tourismusverein",
-      "discoveryStatus": "captured",
-      "fullCaptureStatus": "manual_review",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://www.tschiertschen.ch/de/service/ueber-uns/tourismusverein-tschiertschen-praden",
       "attempts": 0,
       "lastAttemptAt": "2026-12-01T22:21:18.481Z",
       "finalUrl": "https://www.tschiertschen.ch/sites/tschiertschen/files/2026-05/Protokoll%20GV%202026%20unterschrieben.pdf",
       "captureReason": "PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED",
-      "capturedAt": "2026-12-01T22:21:18.481Z"
+      "capturedAt": "2026-12-01T22:21:18.481Z",
+      "ocrBackfillQueuedAt": "2026-12-05T16:49:55.283Z",
+      "ocrBackfillReason": "one_time_scanned_pdf_ocr_backfill"
     },
     {
       "recordId": "src-690b21fb8e7098f4",
@@ -22981,11 +22983,17 @@
       "title": "Wayback snapshot candidate for Trimmis: /de/gesellschaftundfreizeitundwirtschaft/tourismus/restaurants/welcome.php",
       "url": "https://web.archive.org/web/20190927033445id_/http://www.trimmis.ch:80/de/gesellschaftundfreizeitundwirtschaft/tourismus/restaurants/welcome.php?action=showunternehmen&unternehmen_id=31881",
       "period": "Wayback CDX capture 2019",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.trimmis.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-217e05d257533e48",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-05T16:49:55.304Z",
+      "finalUrl": "https://web.archive.org/web/20190927033445id_/http://www.trimmis.ch:80/de/gesellschaftundfreizeitundwirtschaft/tourismus/restaurants/welcome.php?action=showunternehmen&unternehmen_id=31881",
+      "captureReason": null,
+      "capturedAt": "2026-12-05T16:49:55.304Z"
     },
     {
       "recordId": "src-c657de0234a9753b",
@@ -23039,8 +23047,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "domat-ems",
-  "lastCollectionAt": "2026-12-05T02:42:53.019Z",
+  "collectionCursorLocality": "trimmis",
+  "lastCollectionAt": "2026-12-05T16:49:55.304Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
