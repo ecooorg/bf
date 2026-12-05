@@ -1,3 +1,8 @@
+## 2026-12-05 — P133.23 — Manual field-update regression assertion
+
+- Aligned the new helper regression test with the stable English review flag used by the source-language gate.
+- Package patch advanced to 133.23; package-lock root metadata synchronized.
+
 ## 2026-12-05 — P133.22 — Complete source-language gate repair
 
 - Replaced the remaining Cyrillic review-flag literal in the field-update helper with its English machine flag; Unicode remains supported in stored runtime records.

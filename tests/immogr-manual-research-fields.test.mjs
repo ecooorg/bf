@@ -23,7 +23,7 @@ test('manual field updates fill empty values and retain per-field provenance', (
   assert.deepEqual(result, { applied: 1, conflicts: 0 });
   assert.equal(property.areaSqm, 82);
   assert.equal(property.fieldEvidence.areaSqm.confidence, 'high');
-  assert.ok(property.reviewFlags.includes('требует подтверждения'));
+  assert.ok(property.reviewFlags.includes('manual_field_update_requires_confirmation'));
 });
 
 test('manual field updates never overwrite populated values and preserve conflicts', () => {
