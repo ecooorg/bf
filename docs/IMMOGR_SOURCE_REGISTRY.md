@@ -1,4 +1,4 @@
-> **Authority clarification (2026-12-05):** This document governs source families and coverage, not property identity. The app button is local-archive-only; scheduled collection uses registered permitted adapters; manual public-web enrichment is a separate mode requiring an explicit Owner request. See `src/AGENTS.md` §2.
+> **Authority clarification (2026-12-05):** This document governs source families and coverage, not property identity. The app button is local-archive-only; scheduled collection uses registered permitted adapters; manual public-web enrichment is a separate mode requiring an explicit Owner request. See `docs/AGENTS_IMMOGR.md` §2.
 
 # ImmoGR — Source Strategy and Coverage Registry
 
