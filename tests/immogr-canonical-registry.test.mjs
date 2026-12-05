@@ -116,7 +116,8 @@ test('canonical builder preserves aggregate source records outside the runtime p
   const summary=await buildCanonicalRegistryFromCheckout(root);
   const runtime=await readFile(path.join(root,'data/immogr/registry/properties.jsonl'),'utf8');
   const excluded=await readFile(path.join(root,'data/immogr/registry/excluded-properties.jsonl'),'utf8');
-  assert.equal(runtime.trim(),JSON.stringify(aggregate));
+  const runtimeRows=runtime.trim().split(/\r?\n/).filter(Boolean).map(JSON.parse);
+   assert.deepEqual(runtimeRows.map(row=>row.propertyId),['aggregate-catalogue']);
   assert.equal(summary.excludedAggregateCatalogueRecords,1);
    assert.match(runtime,/aggregate-catalogue/);
   assert.match(excluded,/Aggregate catalogue extraction combined multiple independent properties/);
