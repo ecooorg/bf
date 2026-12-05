@@ -2,7 +2,7 @@ import { createHash, randomUUID } from 'node:crypto';
 import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
-import { extractPrintedDocument } from './source-intelligence.ts';
+import { extractPrintedDocument, discoverLocalWebGraph } from './source-intelligence.ts';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { preserveAllPropertyCards, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, isBuildingLevelCandidate, normalizeReviewStrings, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
@@ -376,8 +376,11 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
   const html=new TextDecoder().decode(bytes);
   if(/captcha|access denied|robot check|verify you are human/i.test(html.slice(0,50000)))throw new Error('ACCESS_CHALLENGE');
   const parsed=extractArchiveHtml(html);
-  if(lead.family==='e_periodica_discovery'&&isEPeriodicaBoilerplateText(parsed.text))return {status:'manual_review',title:parsed.title||lead.title,text:'',contentType:type||'text/html',finalUrl:final.toString(),reason:'EPERIODICA_FULLTEXT_OR_OCR_REQUIRED',discoveredLinks:normalizeArchiveDiscoveredLinks(parsed.links,final.toString()).slice(0,100)};
-  return {status:parsed.text.length>60?'captured_text':'metadata_only',title:parsed.title||lead.title,text:parsed.text.slice(0,mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS),contentType:type||'text/html',finalUrl:final.toString(),reason:parsed.text.length>60?undefined:'NO_SUBSTANTIVE_TEXT',discoveredLinks:normalizeArchiveDiscoveredLinks(parsed.links,final.toString()).slice(0,100)};
+  const localityProfile=ARCHIVE_LOCALITIES.find(item=>item.id===lead.locality);
+  const graphLinks=localityProfile?discoverLocalWebGraph(html,final.toString(),{id:localityProfile.id,name:localityProfile.canonicalName,aliases:localityProfile.aliases}).map(item=>({url:item.url,label:item.text})):[];
+  const discoveredLinks=normalizeArchiveDiscoveredLinks([...parsed.links,...graphLinks],final.toString()).slice(0,100);
+  if(lead.family==='e_periodica_discovery'&&isEPeriodicaBoilerplateText(parsed.text))return {status:'manual_review',title:parsed.title||lead.title,text:'',contentType:type||'text/html',finalUrl:final.toString(),reason:'EPERIODICA_FULLTEXT_OR_OCR_REQUIRED',discoveredLinks};
+  return {status:parsed.text.length>60?'captured_text':'metadata_only',title:parsed.title||lead.title,text:parsed.text.slice(0,mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS),contentType:type||'text/html',finalUrl:final.toString(),reason:parsed.text.length>60?undefined:'NO_SUBSTANTIVE_TEXT',discoveredLinks};
 }
 function jsonl(rows:any[]):string{return rows.length?rows.map(x=>JSON.stringify(x)).join('\n')+'\n':'';}
 function parseJsonl(value:string):any[]{return value.split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));}
@@ -425,7 +428,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     const locality=String(lead.locality);
     const now=new Date().toISOString();
     const sourceId=stableArchiveId(lead.url);
-    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string};
+    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;textExtractionMethod?:string;ocrLanguage?:string;ocrPages?:number;ocrNeedsReview?:boolean;ocrError?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string};
     try{capture=await fetchPublicLead(lead);}
     catch(error){
       const attempts=Number(lead.attempts||0)+1;
@@ -464,7 +467,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     const document={
       documentId:'doc-'+sourceId.slice(4),localityId:locality,sourceId,title:capture.title||lead.title,url:capture.finalUrl,
       publisher:new URL(lead.url).hostname,publisherTitle:lead.title,sourceFamily:lead.family,publishedAt:null,retrievedAt:now,
-      contentType:capture.contentType,pageCount:capture.pageCount||undefined,extractedText:capture.text||undefined,textPath:textPath||undefined,
+      contentType:capture.contentType,pageCount:capture.pageCount||undefined,textExtractionMethod:capture.textExtractionMethod||undefined,ocrLanguage:capture.ocrLanguage||undefined,ocrPages:capture.ocrPages||undefined,ocrNeedsReview:capture.ocrNeedsReview||undefined,ocrError:capture.ocrError||undefined,extractedText:capture.text||undefined,textPath:textPath||undefined,
       accessStatus:capture.status,rightsStatus:lead.rightsReview||'pending',textSha256:capture.text?createHash('sha256').update(capture.text).digest('hex'):undefined,originalPath:originalPath||undefined,originalBytes:capture.originalSizeBytes,originalSha256:capture.originalSha256,
       captureReason:capture.reason||undefined,sourcePeriod:lead.period||undefined
     };
