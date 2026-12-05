@@ -1,3 +1,18 @@
+## 2026-12-05 — P133.14e — ImmoGR manual research (next 50 unresolved cards)
+
+### Change record
+
+Researched exactly 50 next not-yet-COMPLETE canonical records after cursor 184. Added unit-level details, floor, dimensions, amenities, address and rental-listing evidence where exact property pages corroborated the unit. Updated public booking/listing contact roles without inferring legal ownership. Preserved all cards; flagged address/unit conflicts rather than merging or copying neighbouring-unit data.
+
+### Technical record
+
+- **DATA:** 37 COMPLETE, 13 PARTIAL. 525 canonical property cards and IDs preserved. Progress ledger updated in place with 50 outcomes; first unresolved canonical position is 204. The Bahnhofstrasse 3/Sonnenheimstrasse 3 card-label conflict and the separate Mühleweg 4 listing were retained as PARTIAL; no split/merge performed.
+- **CONTACTS:** Added/verified booking or listing contacts for Stenna, Via Uletsch 8, Schulstrasse 53 and Bahnhofstrasse 7; tourism-office contacts remain regional routing only. No new legal-owner attribution.
+- **SOURCES:** Switzerland Tourism / Flims Laax accommodation detail pages, Guidle, Homegate, ImmoScout24, newhome and Alpine Market; German/English exact-name and address searches plus local directory checks.
+- **VERSION:** Non-product patch advanced to 133.14e; package-lock root patch synchronized.
+- **RENDER:** No Render settings changed. Automatic main-branch deployment is expected; compact HTML export was NOT_RUN because this session has no repository shell to execute the required npm script. Derived HTML is not claimed synchronized.
+- **VERIFY:** Registry/progress/package/changelog will be re-fetched from main. npm tests and compact export NOT_RUN.
+
 ### Reconciliation follow-up
 
 Re-applied the 13 property-specific enrichment records that were among the restored canonical rows, including their source provenance and direct/intermediary contact roles. Final verification confirms all 25 COMPLETE cards in this batch have new evidence, all 525 canonical cards are present with unique IDs, and the progress ledger has 242 unique property IDs.
