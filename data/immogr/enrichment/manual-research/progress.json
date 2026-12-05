@@ -4534,7 +4534,7 @@
     }
   ],
   "note": "All 50 research outcomes were applied additively to canonical cards. 37 research outcomes are COMPLETE, 13 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T10:11:54.923Z",
+  "lastUpdatedAt": "2026-12-05T10:14:49.059Z",
   "lastRun": {
     "date": "2026-12-05",
     "requestedCount": 50,
@@ -4661,10 +4661,11 @@
     "partialCount": 13,
     "blockedCount": 0,
     "evidenceAdded": 50,
-    "contactsAdded": 6,
+    "contactsAdded": 2,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
     "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T10:11:54.923Z"
+    "integratedAt": "2026-12-05T10:14:49.059Z",
+    "correctedMalformedContacts": 4
   }
 }
