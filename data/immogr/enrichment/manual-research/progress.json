@@ -7806,62 +7806,53 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 10 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 10 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:39:24.497Z",
+  "note": "Alternative provider sources (ServusFewo, EasyReserve, Graubünden Tourism, Guidle and MeTour) add exact room counts, areas, floor type and seasonal nightly tariffs. Conflicting unit floor/area data for Casa Migiur and Val Mulin 9.1B are explicitly not overwritten.",
+  "lastUpdatedAt": "2026-12-05T17:30:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T17:00:00.000Z",
-    "requestedCount": 10,
+    "date": "2026-12-05T17:30:00.000Z",
+    "requestedCount": 8,
     "newResearchCount": 0,
-    "recheckedCount": 10,
+    "recheckedCount": 8,
     "selectedPositions": [
-      180,
-      185,
-      190,
-      200,
-      202,
-      205,
-      241,
-      243,
-      253,
-      260
+      246,
+      266,
+      285,
+      288,
+      294,
+      296,
+      298,
+      300
     ],
     "selectedPropertyIds": [
-      "backup-c7cfff851509f78fb6",
-      "backup-51a716773e4f61361b",
-      "backup-599c57dafe9109fc88",
-      "backup-1bde0ed3930a54bf5b",
-      "backup-3cebe741d26430051c",
-      "backup-77ec995ea1d5cd0124",
-      "backup-45e04677673508f82e",
-      "backup-922241355c206f00cf",
-      "backup-173c492af70b5b8f25",
-      "backup-0aad7205092f87b06f"
+      "backup-b64e860bcee6ac907d",
+      "backup-5caf1f89cacc74c34c",
+      "backup-b4334ca1de09c185cf",
+      "backup-140683e298ac3d1192",
+      "backup-18e26c90e43012ce3b",
+      "backup-015052688658efc066",
+      "backup-597c56d9938187ab28",
+      "backup-9d9a15caa21949cda8"
     ],
     "completeCount": 0,
-    "partialCount": 10,
+    "partialCount": 8,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-flims-laax-ten-official-property-pages.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-laax-eight-cards.jsonl",
     "newPositions": [],
-    "note": "All 10 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 10 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 10,
-    "integratedAt": "2026-12-05T13:39:24.497Z"
+    "note": "Alternative provider sources (ServusFewo, EasyReserve, Graubünden Tourism, Guidle and MeTour) add exact room counts, areas, floor type and seasonal nightly tariffs. Conflicting unit floor/area data for Casa Migiur and Val Mulin 9.1B are explicitly not overwritten."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-flims-laax-ten-official-property-pages.jsonl",
-    "integratedCount": 10,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-laax-eight-cards.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 10,
+    "partialCount": 8,
     "blockedCount": 0,
-    "evidenceAdded": 10,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:39:24.497Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9081,6 +9072,41 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-flims-laax-ten-official-property-pages.jsonl",
       "newPositions": [],
       "note": "Official Flims Laax/Graubünden accommodation pages filled exact room counts, dwelling areas, addresses, floors and renovation year. Conflicting area figures for Casa Admisa (83/85 m²) and Mountain View Val Mulin 8 (68/70 m²) remain unfilled rather than guessed."
+    },
+    {
+      "date": "2026-12-05T17:30:00.000Z",
+      "requestedCount": 8,
+      "newResearchCount": 0,
+      "recheckedCount": 8,
+      "selectedPositions": [
+        246,
+        266,
+        285,
+        288,
+        294,
+        296,
+        298,
+        300
+      ],
+      "selectedPropertyIds": [
+        "backup-b64e860bcee6ac907d",
+        "backup-5caf1f89cacc74c34c",
+        "backup-b4334ca1de09c185cf",
+        "backup-140683e298ac3d1192",
+        "backup-18e26c90e43012ce3b",
+        "backup-015052688658efc066",
+        "backup-597c56d9938187ab28",
+        "backup-9d9a15caa21949cda8"
+      ],
+      "completeCount": 0,
+      "partialCount": 8,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-laax-eight-cards.jsonl",
+      "newPositions": [],
+      "note": "Alternative provider sources (ServusFewo, EasyReserve, Graubünden Tourism, Guidle and MeTour) add exact room counts, areas, floor type and seasonal nightly tariffs. Conflicting unit floor/area data for Casa Migiur and Val Mulin 9.1B are explicitly not overwritten."
     }
   ]
 }
