@@ -1,4 +1,4 @@
-> **Authority correction (2026-12-05):** This architecture describes components and implementation status, not permission for destructive identity resolution. The canonical card key is `propertyId`; preserve every ID, never merge distinct IDs, and keep uncertain or aggregate-looking saved cards visible with review status. See `src/AGENTS.md` §4.
+> **Authority correction (2026-12-05):** This architecture describes components and implementation status, not permission for destructive identity resolution. The canonical card key is `propertyId`; preserve every ID, never merge distinct IDs, and keep uncertain or aggregate-looking saved cards visible with review status. See `docs/AGENTS_IMMOGR.md` §4.
 
 ## Canonical residential property registry (Owner directive 2026-12-04)
 
