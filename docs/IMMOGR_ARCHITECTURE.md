@@ -108,3 +108,8 @@ Diagnostic counts distinguish source documents, extracted candidates, saved prop
 
 
 The canonical `properties.jsonl` file is strict JSONL (one complete JSON object per physical line). `manifest.json` records the source-row count, exclusion counts and final canonical residential-unit count. A successful build commits the canonical registry, exclusion ledger and single compact HTML derivative to `main`.
+
+
+## Print-source intelligence extension
+
+The six-stage target flow is source discovery, bounded document capture, document intelligence (PDF extraction/OCR), individual property extraction, evidence and non-destructive identity review, and archive persistence plus source-yield feedback. Reusable primitives are in `server/immogr/source-intelligence.ts`; scheduled collector integration is not yet verified. Production OCR requires Poppler/Tesseract installation, scanned-PDF fixtures and archive-schema integration.
