@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** These are ImmoGR acceptance checks. All persistence and rendering checks must enforce the non-destructive `propertyId` invariant in `src/AGENTS.md` §4.
+
 # ImmoGR — Acceptance Criteria
 
 **Governing contract:** `docs/IMMOGR_MISSION_AND_METHOD.md`. These criteria assess the direct-to-owner prospect register, not a current-listing search engine.
@@ -45,9 +47,12 @@
 ## G. Deduplication and reporting
 - [ ] Property identity and offer identity are modelled separately.
 - [ ] One property can have multiple historical/current offers.
-- [ ] Every source entry maps to a property, duplicate, exclusion, or unresolved lead.
+- [ ] Every source entry maps to a propertyId-linked record, a non-destructive possible-identity annotation, a genuinely non-residential pre-admission classification, or an unresolved lead.
 - [ ] Property cards appear before methodology commentary.
-- [ ] Metrics separately count properties, source records, offers, owner attributions, direct contacts, intermediary-only contacts, no-contact cases, unresolved leads, exclusions, duplicates, and pending work.
+- [ ] Metrics separately count saved propertyIds, source records, offers, owner attributions, direct contacts, intermediary-only contacts, no-contact cases, unresolved leads, pre-admission non-residential classifications, possible-duplicate annotations and pending work.
+- [ ] Every write, migration, export and UI projection preserves the complete pre-existing propertyId set.
+- [ ] Distinct propertyIds with matching addresses, URLs, rooms, areas or building identifiers remain separate visible cards.
+- [ ] Existing ambiguous, incomplete, aggregate-looking and building-level records remain visible with review status; the exclusion ledger never suppresses them.
 - [ ] URL counts are never presented as property counts.
 - [ ] Completeness claims match actual source/page coverage.
 

@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** Cross-product architecture; subordinate to the cross-product specification and current source/tests. See [the documentation hierarchy](DOCUMENTATION_HIERARCHY.md) for authority and conflict resolution.
+
 > **ImmoGR product authority — D-IMMOGR-049:** ImmoGR is a direct-to-owner rental prospecting register. Its mission and method are defined in `docs/IMMOGR_MISSION_AND_METHOD.md`. This general BiForge architecture document does not override that product contract; any older ImmoGR-specific architecture notes are historical where conflicting.
 
 > **Archived property-search architecture:** ImmoFinder architecture notes have been retired and are not executable guidance. ImmoGR is a clean implementation under `src/immogr/` and `server/immogr/`; its normative design is `IMMOGR_ARCHITECTURE.md`.

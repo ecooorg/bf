@@ -1,3 +1,5 @@
+> **Authority clarification (2026-12-05):** This document defines the ImmoGR user outcome and capability contract. It must be read with the non-destructive `propertyId` invariant in `src/AGENTS.md` §4: “deduplicated register” means candidate identity analysis and additive enrichment, never merging or hiding distinct saved IDs. Mode/network boundaries are defined in `src/AGENTS.md` §2.
+
 # ImmoGR — Product Specification
 
 **Current owner-directed contract.** Full binding method: `docs/IMMOGR_MISSION_AND_METHOD.md`.

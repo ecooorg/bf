@@ -8,7 +8,9 @@ let failed = false;
 const fail = (s) => { console.error(`FAIL: ${s}`); failed = true; };
 const ok = (s) => console.log(`PASS: ${s}`);
 const required = [
-  ['AGENTS.md', ['Single-source-of-truth map', 'Obligation map', 'Mandatory protocol for the beginning of every session', 'BIO-004', 'prescribe the next session’s task', 'Documentation layout (binding)']],
+  ['AGENTS.md', ['Authority and conflict resolution', 'Canonical documentation map', 'Universal safety and authorization', 'Task protocol', 'Cross-product invariants']],
+  ['src/AGENTS.md', ['Explicit task-mode matrix', 'Non-destructive identity and preservation invariant', 'Manual public-web enrichment']],
+  ['docs/DOCUMENTATION_HIERARCHY.md', ['Canonical subject map', 'Conflict resolution', 'External audit adoption']],
   ['TECHNICAL_SPECIFICATION.md', ['CURRENT NORMATIVE CONTRACT', 'Product success is user value, not test completion', 'Architect has one mode and one completion contract']],
   ['ROADMAP.md', ['CURRENT ROADMAP CONTROL', 'There is no persistent `NEXT_PATCH.md`', 'Current known high-priority product gap (revalidate every session)', 'Roadmap and history rules']],
   ['CHANGELOG.md', ['CURRENT EVIDENCE NOTE', 'Evidence boundary', 'single canonical project history', 'Session governance and documentation consolidation']],
@@ -47,9 +49,9 @@ for (const phrase of ['exactly three user-facing agents', 'one user-facing agent
   if (!spec.toLowerCase().includes(phrase.toLowerCase())) fail(`TECHNICAL_SPECIFICATION.md missing Architect/product invariant: ${phrase}`);
 }
 const agents = readFileSync(join(root, 'AGENTS.md'), 'utf8');
-for (const obligation of ['BIO-001','BIO-002','BIO-003','BIO-004','BIO-005','BIO-006','BIO-007','BIO-008','BIO-009']) {
-  if (!agents.includes(obligation)) fail(`AGENTS.md obligation map missing ${obligation}`);
-}
+const moduleAgents = readFileSync(join(root, 'src/AGENTS.md'), 'utf8');
+if (!agents.includes('ImmoGR is a product module')) fail('AGENTS.md must define ImmoGR as a module, not a fourth agent');
+if (!moduleAgents.includes('Distinct `propertyId` values are distinct cards')) fail('src/AGENTS.md must bind non-destructive propertyId preservation');
 if (existsSync(join(root, 'TECHNICAL_REPORT.md'))) fail('root TECHNICAL_REPORT.md is retired; all records belong in CHANGELOG.md');
 if (existsSync(join(root, 'NEXT_PATCH.md'))) fail('root NEXT_PATCH.md is retired and must be deleted');
 else ok('No persistent NEXT_PATCH.md assignment file');
@@ -80,7 +82,7 @@ if (existsSync(docsDir)) {
   const allowProse = new Set([
     'ARCHITECTURE.md', 'API_CONTRACTS.md', 'TESTING_AND_ACCEPTANCE.md',
     'USER_VALUE_EVALUATION.md', 'SECURITY_AND_PRIVACY.md', 'OPERATIONS_AND_RELEASES.md',
-    'DATA_AND_ARTIFACTS.md', 'DECISIONS.md', 'TEST_MAP.md', 'MODEL_REGISTRY.md', 'VIX-CONCEPT.md', 'EXPERIMENTS.md', 'BIFORGE Perestroika.md', 'IMMOGR_MISSION_AND_METHOD.md', 'IMMOGR_PRODUCT_SPECIFICATION.md', 'IMMOGR_ARCHITECTURE.md', 'IMMOGR_SOURCE_REGISTRY.md', 'IMMOGR_DATA_MODEL.md', 'IMMOGR_QUALITY_STANDARD.md', 'IMMOGR_ACCEPTANCE_CRITERIA.md', 'IMMOGR_DECISIONS.md', 'IMMOGR_KNOWLEDGE_EXTRACTION.md', 'IMMOGR_ROADMAP.md', 'IMMOGR_LOCAL_PAGE_FETCHER.md', 'IMMOGR_PROBE_READINESS.md', 'audit.md', 'audit301126.md'
+    'DATA_AND_ARTIFACTS.md', 'DECISIONS.md', 'TEST_MAP.md', 'MODEL_REGISTRY.md', 'DOCUMENTATION_HIERARCHY.md', 'VIX-CONCEPT.md', 'EXPERIMENTS.md', 'BIFORGE Perestroika.md', 'IMMOGR_MISSION_AND_METHOD.md', 'IMMOGR_PRODUCT_SPECIFICATION.md', 'IMMOGR_ARCHITECTURE.md', 'IMMOGR_SOURCE_REGISTRY.md', 'IMMOGR_DATA_MODEL.md', 'IMMOGR_QUALITY_STANDARD.md', 'IMMOGR_ACCEPTANCE_CRITERIA.md', 'IMMOGR_DECISIONS.md', 'IMMOGR_KNOWLEDGE_EXTRACTION.md', 'IMMOGR_ROADMAP.md', 'IMMOGR_LOCAL_PAGE_FETCHER.md', 'IMMOGR_PROBE_READINESS.md', 'audit.md', 'audit301126.md'
   ]);
   const allowJsonPrefixes = ['generated-', 'schema-', 'architecture-', 'verification-manifest', 'p120-acceptance-record'];
   for (const name of readdirSync(docsDir)) {

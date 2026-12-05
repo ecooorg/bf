@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** Data ownership, schema and artifact lifecycle; ImmoGR card identity is additionally governed by src/AGENTS.md. See [the documentation hierarchy](DOCUMENTATION_HIERARCHY.md) for authority and conflict resolution.
+
 ## Property-search data boundary (2026-11-27)
 Legacy immofinder_* database tables and historical diagnostic reports/logs are preserved read-only; ImmoGR MUST NOT read or write them. The retired encrypted listings snapshot and its publisher are removed from the active branch. New records and evidence belong only to the immogr_* schema and data/immogr/ namespace.
 

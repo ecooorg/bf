@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** This file records active ImmoGR Owner decisions. D-IMMOGR-052 is the current non-destructive identity directive and supersedes older conflicting merge/exclusion decisions. See `src/AGENTS.md` §4.
+
 > ImmoFinder was permanently retired on 2026-11-27. ImmoGR is the sole active property-search product. This document is part of the current ImmoGR authority set.
 
 # ImmoGR — Owner Decisions
@@ -83,3 +85,17 @@ This is a product and methodology decision, not proof of implementation. Existin
 **Latest Owner directive; supersedes conflicting external-search and foreground-crawler behavior.**
 
 The ImmoGR button must search only the selected locality's checked-in archive under `data/immogr/archive/<locality-id>/`. Disable all external search-engine/provider calls from the ImmoGR button, including the shared Serper/Gemini carousel and DuckDuckGo. No external-search fallback is permitted when the archive is empty. Source discovery/collection is separate and maintains durable source/document/page/entry coverage plus property/evidence records. GitHub `main` is the repository source of truth; large originals may be represented by URLs and SHA-256 checksums. Do not automatically import legacy saved cards, failed runs, benchmark targets or source seeds. Simple Direct, Expert and Project Mode remain unchanged. This decision does not waive access-control, copyright, privacy, retention or security requirements.
+
+
+## D-IMMOGR-052 — Non-destructive canonical property identity (2026-12-05)
+
+**Latest Owner instruction.** This decision supersedes every earlier ImmoGR merge, deduplication, aggregate exclusion, building-level exclusion, validation-filter and canonicalization rule wherever it would merge, delete, suppress, hide or omit a saved card or plausible residential lead.
+
+1. The canonical card identity is `propertyId`. Every pre-existing ID must remain represented after every successful registry write, migration, canonicalization, export and UI projection.
+2. Distinct IDs remain distinct cards even when address, URL, EWID, room count, area, title, building or other attributes are similar. Similarity may be recorded as a possible-duplicate annotation or review task only.
+3. Additive evidence/field/contact enrichment is allowed only for the exact same `propertyId`; preserve old values, conflicts and provenance.
+4. Existing incomplete, ambiguous, aggregate-looking, building-level or validation-flagged records remain in the canonical registry and rendered inventory with review status. The exclusion ledger is audit-only and cannot suppress a card.
+5. A newly extracted item may be classified as non-residential before it is admitted as a plausible residential lead. No such classification may remove an existing saved ID.
+6. Every write must fail closed if any pre-write ID is missing from the post-write set. Regression tests cover ambiguous, incomplete, aggregate-looking, building-level, flagged and same-address/different-ID records.
+
+The former exact-address/rooms/area merge rule, listing-URL/EWID deduplication, and aggregate-to-exclusion behavior remain historical research heuristics only; they are not canonical identity rules.

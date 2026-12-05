@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** Dated probe-readiness snapshot; evidence/status only, not a product contract. See [the documentation hierarchy](DOCUMENTATION_HIERARCHY.md) for authority and conflict resolution.
+
 # ImmoGR — Source Test Harness
 
 This harness is a technical diagnostic only. A source responding successfully does not mean it is commercially relevant, contains independent properties, identifies owners, or satisfies the ImmoGR research objective.

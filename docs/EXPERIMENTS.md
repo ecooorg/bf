@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** Experimental evidence only; not a normative product contract unless explicitly adopted in a canonical authority. See [the documentation hierarchy](DOCUMENTATION_HIERARCHY.md) for authority and conflict resolution.
+
 ## Current experiment authority — D-IMMOGR-049
 
 Earlier ImmoGR experiments described portal discovery, agency/aggregator yield, current listing qualification, or benchmark recall. They are retained as historical experiments only. They do not define the current ImmoGR mission or source priority and must not be repeated as the default research strategy. Current product outcome and method: `IMMOGR_MISSION_AND_METHOD.md`. New experiments must evaluate historical source coverage, property resolution, owner/landlord attribution, and direct public-contact yield.

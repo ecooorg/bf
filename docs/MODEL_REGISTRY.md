@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** Model registry summary; runtime source of truth remains the code and config/model-sources.json. See [the documentation hierarchy](DOCUMENTATION_HIERARCHY.md) for authority and conflict resolution.
+
 ## ImmoGR model usage boundary (2026-11-27)
 No ImmoFinder model role or prompt is active. ImmoGR may use approved provider transport only after deterministic page acquisition and structured evidence extraction; models may resolve ambiguity but cannot invent facts or replace evidence. Provider limits and budgets are specified in IMMOGR_ARCHITECTURE.md and IMMOGR_QUALITY_STANDARD.md.
 

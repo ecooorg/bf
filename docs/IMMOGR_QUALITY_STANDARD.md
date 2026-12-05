@@ -1,3 +1,5 @@
+> **Authority correction (2026-12-05):** This quality standard is subordinate to the non-destructive `propertyId` invariant in `src/AGENTS.md` §4. Similarity may annotate; it never merges distinct IDs or suppresses a saved/plausible card. The exclusion ledger is audit-only.
+
 # ImmoGR — Quality and Evidence Standard
 
 The quality target is a trustworthy **owner-prospect register**, not maximum current listing count.
@@ -49,8 +51,19 @@ For every source, record what was processed: issue/version, pages, sections, ent
 
 Historical catalogues and direct owner sources outrank generic portal/agency inventory. Portals are supporting sources; their page volume must not crowd out historical processing.
 
-## 6. Deduplication
-Deduplicate properties separately from rental offers and source records. Merge user-facing cards when locality, normalized full address, room count and dwelling area match exactly, regardless of title, price or portal URL. If room count or dwelling area is missing, address-based merging requires an explicit unit reference. Preserve aliases, historical addresses, conflicts, and all evidence. Never merge by name similarity alone.
+## 6. Identity resolution and non-destructive preservation
+
+Keep Property identity separate from RentalOffer, SourceRecord, Person/Organisation, ContactPoint and Evidence identity. The canonical registry key is `propertyId`.
+
+- Preserve every saved `propertyId`; distinct IDs remain distinct user-facing cards.
+- Never merge, collapse, overwrite, suppress, hide or omit distinct IDs because their addresses, URLs, titles, room counts, areas, buildings or other attributes appear similar.
+- Similarity signals may create a possible-duplicate relationship, review flag or investigation task only. They do not authorize a merge.
+- Enrich the exact same `propertyId` additively, preserving previous values, conflicts, aliases, offers, roles, contacts and provenance.
+- Existing incomplete, ambiguous, aggregate-looking or building-level records remain in the canonical registry and rendered inventory with review status.
+- The exclusion ledger is audit metadata only and cannot suppress a saved card.
+- Any registry write must prove that the pre-write `propertyId` set is a subset of the post-write set; otherwise fail closed.
+
+This rule supersedes earlier address/room/area merge language and any aggregate-to-exclusion workflow in this document.
 
 ## 7. Reporting
 Report separate counts for unique properties, source entries, rental episodes, owners/landlords attributed, direct contacts, intermediary-only contacts, no contacts, unresolved candidates, commercial exclusions, duplicates, and pending source/page work. URL counts are never property counts.
@@ -77,6 +90,6 @@ An owner or landlord may be shown in that field only when the role is explicitly
 - Overflow is collapsed behind native “show more” disclosures. The Markdown export uses the same preview limits and reports how many additional items remain in the source record.
 - These are presentation limits only. Never truncate, delete, overwrite or reject canonical data, source quotes, contacts, provenance or user input. The full record remains in the registry and original sources.
 - Deduplicate repeated display values by stable field identity before counting. A shared brochure, catalogue or PDF URL is provenance and MUST NOT be treated as a unique dwelling/listing identity.
-- A source aggregate containing many unrelated names, contacts or aliases is not one property card. Keep it in the audit/excluded register until it is segmented into independent dwelling records.
+- A source aggregate containing many unrelated names, contacts or aliases is not automatically one property. Preserve each already-saved card and every plausible residential lead in the canonical registry and rendered inventory. Add an aggregate/review annotation and keep the source in the audit ledger; segmentation is a research task, not a reason to suppress records.
 
 Only user-facing facts and source links belong in the card export. Keep property IDs, aliases, raw role objects, raw map references, source/document IDs, parser versions, extraction metadata, confidence internals, checksums and deduplication keys in the underlying archive. Where a valid Swiss LV95/LV03 reference exists, derive a WGS84 Google Maps link for the card without overwriting the original coordinates; do not expose raw grid values as if they were latitude/longitude. Do not delete those fields from canonical records. Missing or invalid coordinates produce no map link and are never inferred.

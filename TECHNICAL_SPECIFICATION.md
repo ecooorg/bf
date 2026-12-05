@@ -1,4 +1,4 @@
-# CURRENT NORMATIVE PROPERTY-SEARCH CONTRACT — ImmoGR (2026-12-01)
+# HISTORICAL PROPERTY-SEARCH CONTRACT — ImmoGR (2026-12-01; superseded by docs/IMMOGR_* authorities)
 
 **ImmoGR's sole purpose is a direct-to-owner rental prospecting register.** It discovers independent residential units with rental history in a selected locality and identifies owners/landlords and public direct contact routes so the user can propose long-term rental.
 
@@ -12,7 +12,7 @@ The binding mission and complete research method are in `docs/IMMOGR_MISSION_AND
 
 > **Property-search status — owner decision 2026-11-27:** ImmoFinder is permanently retired and must not be run, developed, or used. Any ImmoFinder material below is historical archive only: it is not a current requirement, roadmap, technical instruction, or source of decisions. ImmoGR is the sole active property-search project; its current authority is the docs/IMMOGR_*.md document set.
 
-# CURRENT NORMATIVE CONTRACT — 2026-11-01 (C124)
+# CROSS-PRODUCT CURRENT NORMATIVE CONTRACT — 2026-11-01 (C124; current only where consistent with later canonical decisions)
 
 > This block is the current binding product contract. It takes precedence over any older statement below that conflicts with it. The remainder of this file is retained as the technical and historical record; do not silently rewrite past entries to make them look current.
 
