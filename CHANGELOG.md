@@ -1,7 +1,7 @@
 ## 2026-12-05 — P133.30 — Fix scanned-PDF OCR input type
 
 - Fixed PDF.js input normalization: the OCR pipeline now passes a plain `Uint8Array` rather than Node `Buffer`, as required by `unpdf`. This restores processing of image-only scanned PDFs instead of failing before Poppler/Tesseract fallback.
-- Added the failure found by the real Tesseract/Poppler CI fixture to the regression evidence; Core CI is rerun with the scanned-PDF test enabled.
+- Added the failure found by the real Tesseract/Poppler CI fixture to the regression evidence; the corrected run passed TypeScript, all core tests (including scanned-PDF OCR), source-first smoke and production build. Core CI now also executes `docs:integrity` so the documentation allowlist is continuously enforced.
 
 ## 2026-12-05 — P133.29a — Core CI docs-integrity allowlist repair
 
