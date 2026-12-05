@@ -30,6 +30,8 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-eng poppler-utils
       - name: Repository copy and language policy
         run: npm run lint:copy
+      - name: Documentation and scripts integrity
+        run: npm run docs:integrity
       - name: TypeScript typecheck
         run: npm run typecheck
       - name: Core tests
