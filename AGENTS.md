@@ -551,5 +551,6 @@ This is a hard runtime invariant, not a review guideline:
 - Admission filters such as `isValidCurrentTourismPropertyRecord`, `isResidentialUnit`, `isAggregateCatalogueRecord`, `isBuildingLevelCandidate`, source-quality checks and identity heuristics may add review flags or status only. They must never remove an existing card or a newly extracted plausible lead from the canonical registry or rendered inventory.
 - Source-document cleanup may remove a source document from the processing queue only if that action cannot remove or mutate any property card or its provenance. A source-level exclusion is not authority to delete cards.
 - Every registry write must compare the pre-write and post-write propertyId sets and fail closed if any pre-existing ID is absent. CI must test preservation for incomplete, ambiguous, aggregate-looking, building-level, non-residential-flagged and same-address/different-ID records.
+- Every archive `properties.jsonl` write must union the worker proposal with the latest remote file snapshot before commit, even when Git reports no ref conflict. A stale worker must never overwrite a newer locality archive; retry/conflict handling alone is insufficient.
 - `data/immogr/registry/excluded-properties.jsonl` is audit metadata only; presence there must never prevent the same card from appearing in `properties.jsonl` and the compact HTML.
 
