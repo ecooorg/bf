@@ -1337,6 +1337,19 @@ function mergeManifestAfterConflict(latestText:string,proposedText:string,docsTe
   manifest.completeness={...(latest.completeness||{}),...(proposed.completeness||{}),complete:false,notes:[...new Set(notes)]};
   manifest.updatedAt=now;return JSON.stringify(manifest,null,2)+'\n';
 }
+/**
+ * Merge a worker's proposed locality snapshot with the latest remote cards.
+ * The latest remote propertyId set is a hard lower bound: stale workers cannot
+ * overwrite or delete cards created after their initial snapshot.
+ */
+export function mergePropertyCardsForArchiveWrite(latest:any[],proposed:any[]):any[] {
+  const merged=preserveAllPropertyCards([...(latest||[]),...(proposed||[])]);
+  const ids=new Set(merged.map((row:any)=>String(row.propertyId)));
+  const missing=(latest||[]).filter((row:any)=>!ids.has(String(row.propertyId))).map((row:any)=>String(row.propertyId));
+  if(missing.length)throw new Error('IMMOGR_CARD_PRESERVATION_INVARIANT_VIOLATION: '+missing.join(','));
+  return merged;
+}
+
 async function persistArchiveChanges(input:{parentSha:string;entries:any[];inventory:any;updates:Record<string,any>;now:string;leadUrl:string}):Promise<{commitSha:string;archiveBytes:number}>{
   let parentSha=input.parentSha;let entries=input.entries;let inventory=input.inventory;let updates:Record<string,any>={...input.updates};const {now,leadUrl}=input;
   // Every archive write is merged with the latest tree snapshot, even when there is no Git ref conflict.
@@ -1345,7 +1358,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
   for(const propertyPath of propertyPathsAtWrite){
     const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
     const proposedProperties=parseJsonl(String(updates[propertyPath]||''));
-    const mergedProperties=preserveAllPropertyCards([...latestProperties,...proposedProperties]);
+    const mergedProperties=mergePropertyCardsForArchiveWrite(latestProperties,proposedProperties);
     const mergedIds=new Set(mergedProperties.map((row:any)=>String(row.propertyId)));
     const missingLatestIds=latestProperties.filter((row:any)=>!mergedIds.has(String(row.propertyId))).map((row:any)=>String(row.propertyId));
     if(missingLatestIds.length)throw new Error('IMMOGR_CARD_PRESERVATION_INVARIANT_VIOLATION: '+missingLatestIds.join(','));
@@ -1394,7 +1407,7 @@ async function persistArchiveChanges(input:{parentSha:string;entries:any[];inven
       if(manifestPath&&docsPath&&registryPath)updates[manifestPath]=mergeManifestAfterConflict(await readExistingBlobFromTree(entries,manifestPath),String(updates[manifestPath]||''),String(updates[docsPath]||''),String(updates[registryPath]||''),now);
       for(const propertyPath of Object.keys(updates).filter(path=>path.endsWith('/properties.jsonl'))){
         const latestProperties=parseJsonl(await readExistingBlobFromTree(entries,propertyPath)||'');
-        updates[propertyPath]=jsonl(preserveAllPropertyCards([...latestProperties,...mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId'])]));
+        updates[propertyPath]=jsonl(mergePropertyCardsForArchiveWrite(latestProperties,mergeArchiveRecords(latestProperties,parseJsonl(String(updates[propertyPath]||'')),['propertyId'])));
         const propertyManifestPath=propertyPath.replace(/properties\.jsonl$/,'manifest.json');
         if(updates[propertyManifestPath]){const raw=String(updates[propertyManifestPath]||'');let manifest:any;try{manifest=JSON.parse(raw);}catch{try{manifest=JSON.parse(await readExistingBlobFromTree(entries,propertyManifestPath)||'{}');}catch{manifest={};}}manifest.totals={...(manifest.totals||{}),propertyRecords:parseJsonl(String(updates[propertyPath]||'')).length};updates[propertyManifestPath]=JSON.stringify(manifest,null,2)+'\n';}
       }
