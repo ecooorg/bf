@@ -3446,11 +3446,13 @@
       "address": "Via Radiras 6, 7031 Laax Dorf",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Via Radiras 6; ski room, shared sauna, five-minute walk to centre/bus; dogs on request CHF 10/night.",
+      "outcome": "The exact ServusFewo page confirms Casa Migiur at Via Radiras 6 as a 3.5-room apartment with 73 m², two bedrooms, two bathrooms and capacity for six guests. The page calls it a ground-floor apartment, while EasyReserve's exact same listing says first floor; therefore floor is left unresolved. Area and room count are consistent across the provider listing and independent mirrors.",
       "sourcesChecked": [
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card backup-b64e860bcee6ac907d; evidence source manual-research-2026-12-05T17:30:00.000Z-position-246.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 247,
@@ -3735,14 +3737,14 @@
       "position": 266,
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Repeat exact-name searches for Val Mulin 9.1B with Laax/Murschetg and Interhome terms, plus the official Laax accommodation catalogue, did not surface a corroborated property-specific page or attributable contact. No details from Val Mulin 14.1 or other neighbouring units were transferred.",
+      "outcome": "The exact ServusFewo listing confirms Val Mulin 9.1B is a 2.5-room apartment for four guests with one bedroom. The same page gives two different area figures: 50 m² in the headline field and 42.5 m² in the descriptive text. Add the room count but leave areaSqm empty pending reconciliation; no street address is published.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-5caf1f89cacc74c34c; evidence source manual-research-2026-12-05T11:42:00Z-position-266.",
+      "researchCoverage": "Integrated into canonical card backup-5caf1f89cacc74c34c; evidence source manual-research-2026-12-05T17:30:00.000Z-position-266.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3999,13 +4001,15 @@
       "propertyId": "backup-b4334ca1de09c185cf",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official A301 page confirms Voa Davos Lai 1 and Bestzeit contacts; corrected address.",
+      "outcome": "The exact Graubünden Tourism page confirms A301 at Voa Davos Lai 1 as a spacious 3.5-room attic apartment with two bedrooms, a bathroom and separate WC. Existing Bosshard/Bestzeit public contact details match the official listing.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-b4334ca1de09c185cf; evidence source manual-research-2026-12-05T17:30:00.000Z-position-285.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 286,
@@ -4038,13 +4042,15 @@
       "propertyId": "backup-140683e298ac3d1192",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official tourism page confirms Chalet Crestas address and Bergcafé Aurora key-collection contact.",
+      "outcome": "The exact ServusFewo page confirms Chalet Crestas at Voa Sporz 47 has 240 m² living area, capacity for 12 guests, six bedrooms and four bathrooms. The total room count is not stated and is not inferred from the bedroom count.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-140683e298ac3d1192; evidence source manual-research-2026-12-05T17:30:00.000Z-position-288.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 289,
@@ -4116,7 +4122,7 @@
       "propertyId": "backup-18e26c90e43012ce3b",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Graubünden Tourism page reconfirms Haus Montana 1/1 as a 3.5-room apartment at Fadail 1, 7078 Lenzerheide and publishes haus-montana@bluewin.ch / +41 77 466 93 60 as the accommodation contact. This is a host/management route; legal ownership and current mandate are not established.",
+      "outcome": "The exact Graubünden Tourism page confirms Haus Montana 1/1 at Fadail 1, Lenzerheide, is a 3.5-room apartment in an apartment building. It independently confirms the existing shared Haus Montana contact details; no living area is published.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -4126,7 +4132,7 @@
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-18e26c90e43012ce3b; evidence source manual-research-2026-12-05T11:42:00Z-position-294.",
+      "researchCoverage": "Integrated into canonical card backup-18e26c90e43012ce3b; evidence source manual-research-2026-12-05T17:30:00.000Z-position-294.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4150,13 +4156,15 @@
       "propertyId": "backup-015052688658efc066",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official unit page confirms Haus Montana 1/9: 3.5 rooms, Fadail 3, shared building manager.",
+      "outcome": "The exact ServusFewo listing confirms Haus Montana 1/9 at Fadail 3 as a 3.5-room apartment with 78 m² living area, two bedrooms and capacity for five guests. The exact name, address and existing card identity match.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-015052688658efc066; evidence source manual-research-2026-12-05T17:30:00.000Z-position-296.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 297,
@@ -4178,7 +4186,7 @@
       "propertyId": "backup-597c56d9938187ab28",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Graubünden Tourism page identifies Haus Montana 3/3 as a 2.5-room apartment at Fadail 3, 7078 Lenzerheide and publishes haus-montana@bluewin.ch / +41 77 466 93 60. This is an accommodation contact, not proof of legal ownership; the existing Studio 406 address conflict remains unresolved.",
+      "outcome": "The exact Guidle page confirms Haus Montana 3/3 is a 2.5-room apartment with one bedroom and a double wardrobe bed in the living room. Published nightly rates include CHF 195 (1 Nov–2 Dec 2026), CHF 218 (3 Dec), CHF 241 (4 Dec), CHF 263 (5–16 Dec), CHF 288 (17 Dec), CHF 270 (18 Dec, minimum 8 nights), CHF 284 (19 Dec, minimum 7 nights), and CHF 263 (13 Mar–9 Apr 2027). Local tax CHF 5/person/night is extra. No living area is published.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -4188,7 +4196,7 @@
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-597c56d9938187ab28; evidence source manual-research-2026-12-05T11:42:00Z-position-298.",
+      "researchCoverage": "Integrated into canonical card backup-597c56d9938187ab28; evidence source manual-research-2026-12-05T17:30:00.000Z-position-298.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4212,13 +4220,15 @@
       "propertyId": "backup-9d9a15caa21949cda8",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name Switzerland Tourism page inspected for Haus Montana 3/7; existing Fadail 3 address and building contact retained.",
+      "outcome": "The exact MeTour/Interhome listing confirms Haus Montana 3/7 is a 3.5-room apartment for up to five guests, with two bedrooms, a sofa bed, separate kitchen, bathroom/WC, separate WC and two balconies. The displayed starting price is EUR 172/night (date-dependent, not a fixed CHF rent). Room count is added; no living area is published.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-9d9a15caa21949cda8; evidence source manual-research-2026-12-05T17:30:00.000Z-position-300.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 301,
@@ -7806,8 +7816,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Alternative provider sources (ServusFewo, EasyReserve, Graubünden Tourism, Guidle and MeTour) add exact room counts, areas, floor type and seasonal nightly tariffs. Conflicting unit floor/area data for Casa Migiur and Val Mulin 9.1B are explicitly not overwritten.",
-  "lastUpdatedAt": "2026-12-05T17:30:00.000Z",
+  "note": "All 8 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 8 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:42:19.078Z",
   "lastRun": {
     "date": "2026-12-05T17:30:00.000Z",
     "requestedCount": 8,
@@ -7838,21 +7848,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-laax-eight-cards.jsonl",
     "newPositions": [],
-    "note": "Alternative provider sources (ServusFewo, EasyReserve, Graubünden Tourism, Guidle and MeTour) add exact room counts, areas, floor type and seasonal nightly tariffs. Conflicting unit floor/area data for Casa Migiur and Val Mulin 9.1B are explicitly not overwritten."
+    "note": "All 8 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 8 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 8,
+    "integratedAt": "2026-12-05T13:42:19.078Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-laax-eight-cards.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 8,
     "completeCount": 0,
     "partialCount": 8,
     "blockedCount": 0,
+    "evidenceAdded": 8,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:42:19.078Z"
   },
   "runHistory": [
     {
