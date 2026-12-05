@@ -438,7 +438,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     const locality=String(lead.locality);
     const now=new Date().toISOString();
     const sourceId=stableArchiveId(lead.url);
-    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;textExtractionMethod?:string;ocrLanguage?:string;ocrPages?:number;ocrNeedsReview?:boolean;ocrError?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string};
+    let capture:{status:string;title:string;text:string;contentType:string;pageCount?:number;finalUrl:string;reason?:string;textExtractionMethod?:string;ocrLanguage?:string;ocrPages?:number;ocrLayoutFallbackPages?:number[];ocrNeedsReview?:boolean;ocrError?:string;discoveredLinks?:Array<{url:string;label:string;rightsReview?:string}>;originalBase64?:string;originalSha256?:string;originalSizeBytes?:number;originalExtension?:string};
     try{capture=await fetchPublicLead(lead);}
     catch(error){
       const attempts=Number(lead.attempts||0)+1;
