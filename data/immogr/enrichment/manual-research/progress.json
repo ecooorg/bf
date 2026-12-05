@@ -7824,62 +7824,47 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 10 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 10 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:44:00.267Z",
+  "note": "Official Heidiland/BnB and Graubünden Tourism pages added exact addresses, room counts, area and public contact verification for CASA CASPARIS, Bergesrueh, Bergsicht Malix and Freude am Berg. The two Bergsicht canonical IDs remain separate.",
+  "lastUpdatedAt": "2026-12-05T18:15:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T18:00:00.000Z",
-    "requestedCount": 10,
+    "date": "2026-12-05T18:15:00.000Z",
+    "requestedCount": 5,
     "newResearchCount": 0,
-    "recheckedCount": 10,
+    "recheckedCount": 5,
     "selectedPositions": [
-      301,
-      302,
-      303,
-      304,
-      306,
-      307,
-      308,
-      310,
-      311,
-      312
+      323,
+      343,
+      344,
+      345,
+      346
     ],
     "selectedPropertyIds": [
-      "backup-8e11b64a29c53a6f0d",
-      "backup-d1ff6f0ae421f379ee",
-      "backup-9d225daa08ee0b0917",
-      "backup-a2478fb2161e279cf4",
-      "backup-304768017034fa7094",
-      "backup-51758d11e16666abfd",
-      "backup-16afe15ba036651bb5",
-      "backup-518438d71e8c0df3d6",
-      "backup-ff346874dd05e624a5",
-      "backup-a424d93407aad7e19b"
+      "backup-3c5f32d23f90a6630c",
+      "backup-570e1ff81527d78ae5",
+      "backup-13f4972f3b8e93e81b",
+      "rental-27d16d98bd56a45f19",
+      "backup-15a5cd4b241d270bd3"
     ],
     "completeCount": 0,
-    "partialCount": 10,
+    "partialCount": 5,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-ten-more-official-pages.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
     "newPositions": [],
-    "note": "All 10 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 10 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 10,
-    "integratedAt": "2026-12-05T13:44:00.267Z"
+    "note": "Official Heidiland/BnB and Graubünden Tourism pages added exact addresses, room counts, area and public contact verification for CASA CASPARIS, Bergesrueh, Bergsicht Malix and Freude am Berg. The two Bergsicht canonical IDs remain separate."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-ten-more-official-pages.jsonl",
-    "integratedCount": 10,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 10,
+    "partialCount": 5,
     "blockedCount": 0,
-    "evidenceAdded": 10,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:44:00.267Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9173,6 +9158,35 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-ten-more-official-pages.jsonl",
       "newPositions": [],
       "note": "Official Graubünden Tourism, Switzerland Tourism, Bestzeit, MeTour and ServusFewo pages add room counts, areas, seasonal tariffs and renovation year for ten Lenzerheide apartments."
+    },
+    {
+      "date": "2026-12-05T18:15:00.000Z",
+      "requestedCount": 5,
+      "newResearchCount": 0,
+      "recheckedCount": 5,
+      "selectedPositions": [
+        323,
+        343,
+        344,
+        345,
+        346
+      ],
+      "selectedPropertyIds": [
+        "backup-3c5f32d23f90a6630c",
+        "backup-570e1ff81527d78ae5",
+        "backup-13f4972f3b8e93e81b",
+        "rental-27d16d98bd56a45f19",
+        "backup-15a5cd4b241d270bd3"
+      ],
+      "completeCount": 0,
+      "partialCount": 5,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
+      "newPositions": [],
+      "note": "Official Heidiland/BnB and Graubünden Tourism pages added exact addresses, room counts, area and public contact verification for CASA CASPARIS, Bergesrueh, Bergsicht Malix and Freude am Berg. The two Bergsicht canonical IDs remain separate."
     }
   ]
 }
