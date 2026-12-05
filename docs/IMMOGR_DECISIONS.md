@@ -99,3 +99,8 @@ The ImmoGR button must search only the selected locality's checked-in archive un
 6. Every write must fail closed if any pre-write ID is missing from the post-write set. Regression tests cover ambiguous, incomplete, aggregate-looking, building-level, flagged and same-address/different-ID records.
 
 The former exact-address/rooms/area merge rule, listing-URL/EWID deduplication, and aggregate-to-exclusion behavior remain historical research heuristics only; they are not canonical identity rules.
+
+
+## D-IMMOGR-053 — Branch/PR default for ImmoGR changes (2026-12-05)
+
+**Latest Owner instruction, aligned with D-2026-12-05-01.** Earlier instructions to commit every ImmoGR task directly to GitHub `main` (including D-IMMOGR-050 item 9 and any manual-enrichment write-through wording) are superseded where they would trigger an unapproved Render production deploy. Use a feature branch and PR by default. A request to research/enrich cards or update documentation does not itself authorize merging to `main` or deployment. Direct-to-main commits and PR merges require explicit authorization for the production-impacting action. Scheduled workflows may continue writing to `main` under their already configured, Owner-authorized automation contract; this decision does not alter their scope or credentials.

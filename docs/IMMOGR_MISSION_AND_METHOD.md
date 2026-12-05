@@ -202,7 +202,7 @@ Show property cards first, then source/method coverage. Count separately:
 - current public offers found;
 - unresolved candidate records;
 - commercial/hotel records excluded;
-- duplicate records merged;
+- possible-duplicate relationships annotated without merging distinct propertyIds;
 - sources/pages not processed, blocked, unsupported, or pending.
 
 Never use URL, page, agency, or catalogue counts as property counts. State numerator, denominator, dates, and limitations. Do not claim completeness from partial processing.
@@ -238,11 +238,11 @@ Tschiertschen is the test locality only. No locality-specific name, URL, seed, p
 1. **Admission before queue.** A URL enters the fetch queue only if it comes from an approved source family or is a same-site link of an approved page, **and** a locality signal (name, postal code, historic name) or a direct property signal appears in its address, anchor text, title or parent context. Generic words such as holiday home, apartment, rent never qualify on their own. Off-locality, foreign-country, advertising and tracking URLs are dropped before queueing and counted with a reason.
 2. **No onward crawling of external sites.** Pages reached through search-engine results or aggregators are read once; their outgoing links are not followed. Expansion happens only inside an approved catalogue, archive, tourist-office or owner site.
 3. **Three separate queues.** Sources (approved sites and document families), Candidates (discovered links or entries with parent URL, origin and locality evidence), Properties (verified units). A candidate never becomes a property without verification.
-4. **One property at a time.** Take a candidate, confirm locality and that it is a self-contained unit, find its primary page or entry, find other pages and offers of the same unit, attribute owner and contact roles, deduplicate, save the complete record with evidence, then continue. Missing price, rooms or contact never blocks saving.
+4. **One property at a time.** Take a candidate, confirm locality and that it is a self-contained unit, find its primary page or entry, find other pages and offers of the same unit, attribute owner and contact roles, annotate possible identity matches without merging distinct propertyIds, save the complete record with evidence, then continue. Missing price, rooms or contact never blocks saving.
 5. **Caps and stop rules.** Per-source and global queue caps are mandatory. A source stops after a configured number of consecutive pages with no new property or evidence, and the stop reason is reported.
 6. **Specialised extractors** by source type: catalogue with enumeration and pagination, tourist-office shop, brochure or PDF (entry by entry), owner site, archive snapshot, search-engine results (links only), aggregator (hints only).
 7. **Rotating catalogues.** If a catalogue returns a different subset on each load, re-read it until repeated loads reveal no new entries. Observed on the Chur Tourismus shop on 2026-12-01: two runs saw 24 and 11 detail pages, 27 together.
-8. **Efficiency metrics in every report:** share of queued URLs that are on-locality; new verified properties per 100 fetched pages; yield per source; duplicates merged. These are reported next to, never instead of, the counts in section 8.
+8. **Efficiency metrics in every report:** share of queued URLs that are on-locality; new verified properties per 100 fetched pages; yield per source; possible-duplicate annotations. These are reported next to, never instead of, the counts in section 8.
 
 ## 13.9 Scheduled archive throughput (Owner directive, 2026-12-03)
 
@@ -254,7 +254,7 @@ A reference list in `data/` is never a search input. Only when the Owner explici
 
 ## 15. Session end
 
-Before its final message an assistant must deliver its work: commit to `main` when write access works, otherwise a ZIP with only the changed files at their repository paths. Work left only in chat is a failed session. When context is nearly exhausted, export first and summarise afterwards.
+Before its final message an assistant must deliver its work in a reviewable branch/PR when `main` triggers Render Auto-Deploy. Merge or commit to `main` only when the Owner explicitly authorizes that production-impacting action; otherwise leave a complete reviewable PR. Work left only in chat is a failed session. When context is nearly exhausted, export first and summarise afterwards.
 
 ## 16. Scope (Owner, 2026-12-01)
 
@@ -279,5 +279,5 @@ Every residential home in the locality that has ever been rented, short-term or 
 2. The button starts deterministic, locality-scoped extraction over documents already present in that locality archive, persists new/changed property evidence, then reloads saved cards. It must not start external search/source discovery or treat an existing card as a new discovery seed.
 3. Collection resumes from persisted locality and provider cursors in the GitHub `main` inventory. Discovery handles one locality per collector cycle; catalogue page cursors advance even when a page contains no new leads. Previously recorded URLs are excluded from new queue admission. Wayback CDX is re-probed no more than once per locality per 24 hours.
 4. The external GitHub Actions collector runs every 5 minutes, captures at most two pending sources per cycle, and uses a 150-second work budget. A separate GitHub Actions processor runs every 10 minutes and extracts one locality per cycle with a durable round-robin cursor. Both workflows write to GitHub `main` using the workflow-scoped repository token and non-force ref updates. Render KeepAlive is liveness-only by default and is not the source-collection scheduler. A manual New search request runs extraction immediately for exactly the selected locality and does not move the scheduled cursor. Keep the GitHub text cache byte-bounded and never load all locality archives into one process heap.
-5. Property extraction checkpoints each document by parser version and extracted-text SHA-256. If neither changes, skip parsing it. A second manual search therefore processes only new/changed documents; genuinely new evidence is merged into existing property identities, not duplicated. Increment the parser version only for deliberate full reprocessing.
-6. New evidence merges into existing property identity. Do not duplicate a property merely because another source or catalogue entry was discovered. Keep all archive writes on GitHub `main` with non-force ref updates.
+5. Property extraction checkpoints each document by parser version and extracted-text SHA-256. If neither changes, skip parsing it. A second manual search therefore processes only new/changed documents; genuinely new evidence is added to the exact same `propertyId` only; distinct IDs remain separate. Increment the parser version only for deliberate full reprocessing.
+6. New evidence enriches an existing property only when `propertyId` matches exactly. Do not merge distinct IDs or create a new ID merely because another source or catalogue entry was discovered. Keep all archive writes on GitHub `main` with non-force ref updates.
