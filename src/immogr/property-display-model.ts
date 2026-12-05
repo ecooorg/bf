@@ -400,13 +400,14 @@ export function renderPropertyCardsHtml(
     const model = toPropertyDisplayModel(card);
     const mapUrl = model.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' +
       encodeURIComponent([model.address, model.locality].filter(Boolean).join(', ') || model.title));
-    const contacts = model.contacts.length ? model.contacts.map(htmlContact).join(' · ') : 'Не указаны';
+    const missing = (value: string) => '<span class="missing-value">' + htmlEscape(value) + '</span>';
+    const contacts = model.contacts.length ? model.contacts.map(htmlContact).join(' · ') : missing('Не указаны');
     const title = '';
     const characteristicText = compactPropertyCharacteristics(model);
-    const characteristics = '<p><strong>Тип и характеристики:</strong> ' + htmlEscape(characteristicText || 'Не указаны') + '</p>';
+    const characteristics = '<p><strong>Тип и характеристики:</strong> ' + characteristicText ? htmlEscape(characteristicText) : missing('Не указаны') + '</p>';
     const propertyPage = model.propertyUrl
       ? '<p><strong>Страница объекта:</strong> ' + htmlLink(model.propertyUrl, model.propertyUrlTitle || 'Открыть страницу объекта') + '</p>'
-      : '<p><strong>Страница объекта:</strong> Прямая ссылка не найдена</p>';
+      : '<p><strong>Страница объекта:</strong> ' + missing('Прямая ссылка не найдена') + '</p>';
     const parties = [
       model.ownerOrLandlord.length ? '<p><strong>Владелец / арендодатель:</strong> ' + htmlEscape(model.ownerOrLandlord.join('; ')) + '</p>' : '',
       model.ownerPostalAddresses.length ? '<p><strong>Почтовый адрес владельца:</strong> ' + htmlEscape(model.ownerPostalAddresses.map(item => item.name + ': ' + item.address).join('; ')) + '</p>' : '',
@@ -435,18 +436,18 @@ export function renderPropertyCardsHtml(
     return '<article class="card" id="property-' + htmlEscape(card.id) + '" data-search="' +
       htmlEscape([model.title, model.locality, model.address, model.description, ...model.contacts.map(item => item.value)].join(' ').toLocaleLowerCase('de-CH')) + '">' +
       title +
-      '<p><strong>Адрес:</strong> ' + htmlEscape(model.address || 'Не указан') + '</p>' +
+      '<p><strong>Адрес:</strong> ' + model.address ? htmlEscape(model.address) : missing('Не указан') + '</p>' +
       characteristics + propertyPage +
-      '<p><strong>Количество комнат:</strong> ' + htmlEscape(model.rooms == null ? 'Не указано' : model.rooms) + '</p>' +
-      '<p><strong>Цена:</strong> ' + htmlEscape(model.price || 'Не указана') + '</p>' +
+      '<p><strong>Количество комнат:</strong> ' + model.rooms == null ? missing('Не указано') : htmlEscape(model.rooms) + '</p>' +
+      '<p><strong>Цена:</strong> ' + model.price ? htmlEscape(model.price) : missing('Не указана') + '</p>' +
       '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Открыть карту') + '</p>' +
       '<p><strong>Контактная информация:</strong> ' + contacts + '</p>' +
-      '<p><strong>Описание:</strong> ' + htmlEscape(model.description || 'Описание не указано') + '</p>' +
+      '<p><strong>Описание:</strong> ' + model.description ? htmlEscape(model.description) : missing('Описание не указано') + '</p>' +
       '<details><summary>Дополнительно</summary><div class="extra">' +
       parties + rental +
       '<p><strong>Статус:</strong> ' + htmlEscape(model.marketingStatus) + '</p>' +
       '<p><strong>Проверка:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
-      '<p><strong>Последняя проверка:</strong> ' + htmlEscape(model.lastChecked || 'Не указана') + '</p>' +
+      '<p><strong>Последняя проверка:</strong> ' + model.lastChecked ? htmlEscape(model.lastChecked) : missing('Не указана') + '</p>' +
       aliases + contactProvenance + flags + sources + supportingDocuments + evidence + backupDetails +
       '</div></details></article>';
   };
@@ -456,15 +457,15 @@ export function renderPropertyCardsHtml(
   return '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<meta name="description" content="Компактный каталог канонических объектов ImmoGR.">' +
     '<title>ImmoGR — компактный каталог объектов</title><style>' +
-    '*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f6f8;color:#202124;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}' +
-    'a,a:visited{color:#0000ee;text-decoration:underline;overflow-wrap:anywhere}a:hover{text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:16px}' +
+    '*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f6f8;color:#000;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}' +
+    'a,a:visited{color:#0000ee;text-decoration:underline;overflow-wrap:anywhere}strong{color:#188038}.missing-value{color:#d93025}a:hover{text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:16px}' +
     '.toc{background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px;margin-bottom:20px}.toc h1{font-size:18px;margin:0 0 10px}' +
-    '.toc-list{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:2px}.toc-list a{white-space:nowrap}.toc-list a:not(:last-child)::after{content:\',\';color:#202124}' +
+    '.toc-list{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:2px}.toc-list a{white-space:nowrap} .toc-list a:not(:last-child)::after{content:\',\';color:#000}' +
     '.locality{scroll-margin-top:12px;margin:0 0 26px}.locality h2{font-size:21px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid #d8e0e7}.locality h2 span{font-size:14px;color:#5b6774;font-weight:400}' +
     '.card{max-width:760px;background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px 14px;margin:0 0 12px;overflow-wrap:anywhere;box-shadow:0 1px 3px #0000000b}' +
-    '.card h3{font-size:17px;margin:0 0 8px}.card p{margin:5px 0}.card details{margin-top:8px;border-top:1px solid #e4e8ec;padding-top:7px}.card summary{color:#0000ee;cursor:pointer;text-decoration:underline}' +
-    '.extra{padding-top:8px}.extra-block{margin:8px 0}.extra ul{margin:4px 0;padding-left:20px}.extra li{margin:4px 0}blockquote{margin:4px 0;padding-left:9px;border-left:2px solid #d8e0e7;color:#4c5965;font-size:12px}' +
-    '.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;background:#f6f7f8;padding:8px;border-radius:6px;font-size:11px}.empty{color:#65717d}' +
+    '.card h3{font-size:17px;margin:0 0 8px}.card p{margin:5px 0}.card details{margin-top:8px;border-top:1px solid #e4e8ec;padding-top:7px} .card summary{color:#0000ee;cursor:pointer;text-decoration:underline}.card{color:#000}' +
+    '.extra{padding-top:8px}.extra-block{margin:8px 0}.extra ul{margin:4px 0;padding-left:20px}.extra li{margin:4px 0}blockquote{margin:4px 0;padding-left:9px;border-left:2px solid #d8e0e7;color:#000;font-size:12px}' +
+    '.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;background:#f6f7f8;padding:8px;border-radius:6px;font-size:11px} .empty{color:#000}' +
     '@media(max-width:480px){.wrap{padding:10px}}' +
     '</style></head><body><main class="wrap"><nav class="toc" aria-label="Оглавление"><h1>Оглавление</h1><div class="toc-list">' + toc + '</div></nav><div id="property-cards">' +
     sections + '</div></main></body></html>';
