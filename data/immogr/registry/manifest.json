@@ -1,10 +1,7 @@
 {
-  "totals": {
-    "propertyRecords": 525
-  },
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-04T22:04:17.889Z",
+  "generatedAt": "2026-12-05T03:23:18.361Z",
   "localities": 45,
   "stagedPropertyRecords": 248,
   "legacyCardsRead": 0,
@@ -15,11 +12,15 @@
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": null,
   "backupArchiveUsage": "audit-only; never read during canonical registry rebuild or runtime rendering",
-  "canonicalResidentialUnits": 494,
+  "canonicalResidentialUnits": 472,
   "excludedAggregateCatalogueRecords": 0,
-  "excludedKnownNonResidentialBuildingRecords": 0,
   "excludedKnownContaminatedOrOutOfScopeRecords": 0,
-  "excludedRecordsAuditCount": 251,
+  "excludedKnownNonResidentialBuildingRecords": 0,
+  "excludedBuildingLevelCandidates": 0,
+  "excludedUnidentifiedRecords": 0,
+  "restoredUnidentifiedRecords": 0,
+  "excludedNonResidentialOrUnidentifiedLegacyCards": 0,
+  "deduplication": "true listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
   "canonicalPropertyFieldCount": 42,
   "canonicalPropertyFields": [
     "address",
@@ -65,6 +66,7 @@
     "unitType",
     "updatedAt"
   ],
+  "canonicalPropertyShape": "Every JSONL record has the same top-level key set; missing optional arrays are empty arrays and missing scalar/object fields are null.",
   "sourceOfTruth": "data/immogr/registry/properties.jsonl",
   "derivedCardOutputs": [
     "data/immogr-properties-compact.html",
@@ -75,6 +77,6 @@
     "data/immogr-properties-607.html",
     "data/immogr/saved-cards.json"
   ],
-  "deduplication": "true property-specific listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
+  "excludedRecordsAuditCount": 251,
   "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced"
-}\n
+}
