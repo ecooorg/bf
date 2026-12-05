@@ -835,7 +835,7 @@ export async function runArchiveScheduledCycle():Promise<Record<string,unknown>>
       captured:(Array.isArray(collection?.results)?collection.results:[]).filter((row:any)=>row.status==='captured').map((row:any)=>({locality:row.locality,sourceId:row.sourceId,textExtractionMethod:row.textExtractionMethod,ocrPages:row.ocrPages||0,ocrNeedsReview:Boolean(row.ocrNeedsReview)}))
     }),
     resolveCandidates:async(extracted:any)=>{
-      const localityIds=[...new Set((extracted?.localitiesProcessed||[]).map(String).filter(Boolean))];
+      const localityIds:string[]=[...new Set<string>(((extracted?.localitiesProcessed||[]) as unknown[]).map(value=>String(value)).filter(Boolean))];
       const results:Record<string,unknown>[]=[];
       for(const localityId of localityIds)results.push({localityId,...await runArchivePropertyProcessingCycle(localityId)});
       return results;
