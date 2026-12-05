@@ -185,6 +185,15 @@ test('filters non-residential objects',()=>{
  assert.equal(rows.find(x=>x.propertyId==='inferred').unitType,'apartment');
 });
 
+test('residential cards are not excluded because descriptions mention parking, garages or lifts',()=>{
+ const rows=canonicalizeResidentialProperties([
+  property('parking-description',{description:'Apartment with parking, garage and lift access.'}),
+  property('hotel-title',{displayName:'Hotelzimmer mit Balkon'}),
+  property('non-residential-classification',{buildingCategoryText:'Gebäude für die kollektive Unterkunft'})
+ ]);
+ assert.deepEqual(rows.map(x=>x.propertyId),['parking-description']);
+});
+
 test('recovers all residential cards from the committed 401-card backup', async () => {
  const markdown = await readFile(new URL('../data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md', import.meta.url), 'utf8');
  const localityNames = new Map(IMMOGR_LOCALITIES.map(item => [item.id, item.name]));
