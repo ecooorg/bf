@@ -1,3 +1,21 @@
+## 2026-12-05 — P133.14g — ImmoGR compact-card synchronization
+
+### Change record
+
+The canonical registry was updated by direct research/enrichment commits without regenerating its derived HTML. The registry contained 525 unique property IDs while `data/immogr-properties-compact.html` contained 494 cards, leaving 31 canonical IDs out of the compact view.
+
+- Made compact rendering automatic on pushes that change the canonical registry or renderer inputs; serialized it with the archive writer.
+- Added a fallback export to the five-minute archive collector. It fetches the latest `main`, runs `npm run immogr:export-cards`, verifies the card count, every canonical property ID and all 45 locality sections, and commits only when the HTML differs.
+- The export fallback runs even if source collection fails, so collection errors cannot block derived-view synchronization.
+- Added regression assertions for the workflow trigger, scheduled export, verification and shell syntax.
+
+### Verification
+
+- GitHub Actions run 363 completed successfully; archive collection and compact export steps both succeeded.
+- Canonical registry: 525 unique records. Compact HTML: 525 cards, 45 locality sections, zero missing canonical IDs.
+- Render service settings were not changed. Auto-deploy remains enabled; generated data-only commits retain the existing skip-render policy.
+- Full npm test suites were not run as part of this repair; the exporter's in-workflow consistency checks passed.
+
 ## 2026-12-05 — P133.14f — ImmoGR manual research (next 50 unresolved cards)
 
 ### Change record
