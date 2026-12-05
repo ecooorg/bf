@@ -115,7 +115,10 @@ test('ImmoGR loads cards exclusively from the canonical registry before manual s
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  const routes=await readFile(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
  assert.match(ui,/useEffect\(\(\)=>/);
- assert.match(ui,/reportCache\.current\.get\(localityId\)/);
+ assert.match(ui,/REGISTRY_SNAPSHOT_KEY/);
+ assert.match(ui,/sessionStorage\.getItem/);
+ assert.match(ui,/const cards=allCards\.filter\(card=>selected==='all'\|\|card\.localityId===selected\)/);
+ assert.match(ui,/fetch\('\/api\/immogr\/search-all'/);
  assert.match(ui,/data-testid="immogr-locality-dropdown" value=\{selected\} onChange=\{e=>setSelected\(e\.target\.value\)\}/);
  assert.doesNotMatch(ui,/selectorOpen|setSelectorOpen/);
  assert.match(ui,/New search/);
@@ -141,7 +144,7 @@ test('New search runs selected-locality extraction before refreshing the cards',
  assert.match(routes,/app\.post\('\/api\/immogr\/process'/);
  assert.match(routes,/runArchiveSearchCycle\(localityId\)/);
  assert.match(ui,/fetch\('\/api\/immogr\/process'/);
- assert.ok(ui.indexOf("fetch('/api/immogr/process'")<ui.indexOf("fetch('/api/immogr/search'",ui.indexOf('async function runSearch')));
+ assert.ok(ui.indexOf("fetch('/api/immogr/process'")<ui.indexOf("fetch('/api/immogr/search-all'",ui.indexOf('async function runSearch')));
  assert.match(ui,/processed\.status===409&&processing\.retryable/);
  assert.match(processor,/selectPropertyProcessingLocalities\(PROPERTY_LOCALITIES,savedPropertyCursor,requestedLocalityId\)/);
  assert.match(processor,/priorExtraction\?\.parserVersion===PROPERTY_EXTRACTION_PARSER_VERSION&&knownTextSha&&priorExtraction\.textSha256===knownTextSha/);
@@ -261,6 +264,7 @@ test('GitHub Actions independently schedules five-minute collection and ten-minu
 });
 
 test('ImmoGR screen loads one all-localities registry snapshot per app mount and filters locally',async()=>{
+ const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.match(ui,/fetch\('\/api\/immogr\/search-all'/);
  assert.match(ui,/\},\[\]\);/);
