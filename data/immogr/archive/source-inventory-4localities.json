@@ -22274,11 +22274,16 @@
       "title": "Wayback snapshot candidate for Malans: /de/portrait/geschichtefs/welcome.php/printversion.pdf",
       "url": "https://web.archive.org/web/20220319171336id_/https://www.malans.ch/de/portrait/geschichtefs/welcome.php/printversion.pdf",
       "period": "Wayback CDX capture 2022",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.malans.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T01:16:20.492Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-fde702b9e3d98a5c",
@@ -22332,8 +22337,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-05T01:13:12.298Z",
+  "collectionCursorLocality": "malans",
+  "lastCollectionAt": "2026-12-05T01:16:20.492Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
