@@ -250,10 +250,10 @@ test('GitHub Actions independently schedules five-minute collection and ten-minu
  assert.match(script,/runArchiveCollectionCycle/);
  assert.doesNotMatch(script,/runArchiveScheduledCycle/);
  assert.match(workflow,/workflow_dispatch/);
- assert.match(workflow,/cron: '1\/5 \* \* \* \*'/);
+ assert.match(workflow,/cron: '1,6,11,16,21,26,31,36,41,46,51,56 \* \* \* \*'/);
  assert.match(workflow,/queue: max/);
  assert.match(processor,/workflow_dispatch/);
- assert.match(processor,/cron: '4\/10 \* \* \* \*'/);
+ assert.match(processor,/cron: '4,14,24,34,44,54 \* \* \* \*'/);
  assert.match(processor,/queue: max/);
  assert.match(server,/startKeepAlive\(\)/);
  assert.doesNotMatch(server,/onScheduledVisit/);
@@ -874,7 +874,8 @@ test('generated archive candidates require locality-linked residential evidence 
 test('new in-memory candidates are validated as parser-generated before insertion',async()=>{
  const {readFile}=await import('node:fs/promises');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
- assert.match(collector,/isValidCurrentTourismPropertyRecord\(\{\.\.\.candidate,extraction:\{\.\.\.\(candidate\.extraction\|\|\{\}\),method:'scheduled_archive_catalogue_parser'\}\},locality\.id\)\)continue/);
+ assert.match(collector,/admissionCheckPassed:isValidCurrentTourismPropertyRecord\(\{\.\.\.candidate,extraction:\{\.\.\.\(candidate\.extraction\|\|\{\}\),method:'scheduled_archive_catalogue_parser'\}\},locality\.id\)/);
+  assert.doesNotMatch(collector,/isValidCurrentTourismPropertyRecord\(\{\.\.\.candidate,extraction:\{\.\.\.\(candidate\.extraction\|\|\{\}\),method:'scheduled_archive_catalogue_parser'\}\},locality\.id\)\)continue/);
 });
 
 
