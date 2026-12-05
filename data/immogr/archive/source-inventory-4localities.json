@@ -23312,11 +23312,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T02:07:59.335Z",
+      "lastProbedAt": "2026-12-05T02:47:05.022Z",
       "leadsAdded": 37,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -23326,19 +23326,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T02:07:59.335Z"
+      "lastWaybackProbedAt": "2026-12-05T02:47:05.022Z"
     },
     {
       "locality": "landquart",
@@ -23352,11 +23352,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T02:07:59.335Z",
+      "lastProbedAt": "2026-12-05T02:47:05.022Z",
       "leadsAdded": 42,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -23366,19 +23366,19 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T02:07:59.335Z"
+      "lastWaybackProbedAt": "2026-12-05T02:47:05.022Z"
     },
     {
       "locality": "maladers",
@@ -23392,7 +23392,47 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T02:07:59.335Z",
+      "lastProbedAt": "2026-12-05T02:47:05.022Z",
+      "leadsAdded": 26,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProviderStatuses": {
+        "wayback": "http_503",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "swiss_newspapers": "archive_home_http_403"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "http_503"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-05T02:47:05.022Z"
+    },
+    {
+      "locality": "malix",
+      "canonicalName": "Malix",
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-05T02:47:05.022Z",
       "leadsAdded": 26,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -23413,56 +23453,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T02:07:59.335Z"
-    },
-    {
-      "locality": "malix",
-      "canonicalName": "Malix",
-      "sourceDomains": [
-        {
-          "domain": "www.churwalden.ch",
-          "localitySpecific": false,
-          "verification": "parent_domain_candidate_pending",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T02:07:59.335Z",
-      "leadsAdded": 26,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
-        "e_periodica": "no_results",
-        "swisscollections": "error:The operation was aborted due to timeout",
-        "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
-          "swisscollections",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ]
-      ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T02:07:59.335Z"
+      "lastWaybackProbedAt": "2026-12-05T02:47:05.022Z"
     },
     {
       "locality": "passugg",
@@ -23556,33 +23552,33 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T02:07:59.335Z",
+      "lastProbedAt": "2026-12-05T02:47:05.022Z",
       "leadsAdded": 52,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "leads_added",
+        "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T02:07:59.335Z"
+      "lastWaybackProbedAt": "2026-12-05T02:47:05.022Z"
     },
     {
       "locality": "rhazuns",
@@ -24901,8 +24897,8 @@
       "lastWaybackProbedAt": "2026-12-05T02:32:22.816Z"
     }
   ],
-  "discoveryCursorLocality": "haldenstein",
-  "lastDiscoveryAt": "2026-12-05T02:42:22.008Z",
+  "discoveryCursorLocality": "reichenau",
+  "lastDiscoveryAt": "2026-12-05T02:47:05.022Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
