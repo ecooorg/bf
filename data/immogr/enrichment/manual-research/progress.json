@@ -4592,14 +4592,14 @@
       "propertyId": "backup-3c5f32d23f90a6630c",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Villa in Maienfeld for 6 guests, 3 bedrooms, 6 beds, 2 bathrooms; host Gian Carlo; no address/owner status.",
+      "outcome": "The exact CASA CASPARIS booking page confirms a 4.5-room first-class apartment with 165 m², three bedrooms and two bathrooms, for 1–6 guests, minimum stay two nights. The BnB Switzerland page gives the exact address Im Zogg 7, 7304 Maienfeld and identifies Gian Carlo Casparis as host (contacts already in the card). TBooking displays a starting price from CHF 280.00; the period is not explicit in the captured page, so it is stored as displayed without a per-night assumption.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-3c5f32d23f90a6630c; evidence source manual-research-2026-12-05-position-323.",
+      "researchCoverage": "Integrated into canonical card backup-3c5f32d23f90a6630c; evidence source manual-research-2026-12-05T18:15:00.000Z-position-323.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4912,64 +4912,64 @@
       "propertyId": "backup-570e1ff81527d78ae5",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Graubünden Tourism page identifies Bergesrueh as a holiday apartment at Prasantjanerweg 2, 7074 Malix and publishes g.pfosi@hotmail.com and +41 79 698 58 58. Contact is a public host route, not proof of legal ownership.",
+      "outcome": "The exact Graubünden Tourism listing confirms Bergesrueh at Prasantjanerweg 2, 7074 Malix and publishes G. Pfosi's public contact (phone/email already in the card). It describes a chalet near the village edge on a slope, but does not state room count or living area.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-570e1ff81527d78ae5; evidence source manual-research-2026-12-05-position-343.",
+      "researchCoverage": "Integrated into canonical card backup-570e1ff81527d78ae5; evidence source manual-research-2026-12-05T18:15:00.000Z-position-343.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 2
+      "contactsAdded": 0
     },
     {
       "position": 344,
       "propertyId": "backup-13f4972f3b8e93e81b",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Graubünden Tourism page resolves Bergsicht Malix to Cartschinsweg 51, 7074 Malix; 4.5-room holiday apartment for up to seven, south-facing balcony, garage parking; public route info@belmontimmo.ch / +41 81 255 30 90. Role is intermediary/booking contact.",
+      "outcome": "The exact Graubünden Tourism page confirms Bergsicht Malix at Cartschinsweg 51, 7074 Malix as a 4.5-room holiday apartment for up to seven people. Belmont Immobilien is the published letting intermediary; its contact details and agency role are already in the card.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-13f4972f3b8e93e81b; evidence source manual-research-2026-12-05-position-344.",
+      "researchCoverage": "Integrated into canonical card backup-13f4972f3b8e93e81b; evidence source manual-research-2026-12-05T18:15:00.000Z-position-344.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 2
+      "contactsAdded": 0
     },
     {
       "position": 345,
       "propertyId": "rental-27d16d98bd56a45f19",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Same official Bergsicht Malix page and same apartment facts/contact as the adjacent distinct canonical record; possible same-unit relationship noted, but this propertyId remains separate and intact.",
+      "outcome": "The same exact Graubünden Tourism page confirms the 4.5-room holiday apartment at Cartschinsweg 51, 7074 Malix. This is a separate canonical propertyId from the matching card at position 344; preserve both IDs and apply the same verified address and room count without merging. Belmont Immobilien contact details are already present.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card rental-27d16d98bd56a45f19; evidence source manual-research-2026-12-05-position-345.",
+      "researchCoverage": "Integrated into canonical card rental-27d16d98bd56a45f19; evidence source manual-research-2026-12-05T18:15:00.000Z-position-345.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 2
+      "contactsAdded": 0
     },
     {
       "position": 346,
       "propertyId": "backup-15a5cd4b241d270bd3",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Graubünden Tourism page identifies Freude am Berg as a 4.5-room chalet at Brambrüeschstrasse 30, 7074 Malix and publishes B.Augustinus@almavastgoed.nl and +31 252 431050; public host contact only.",
+      "outcome": "The exact Graubünden Tourism page confirms Freude am Berg is a comfortable 4.5-room chalet at Brambrüeschstrasse 30, 7074 Malix. It publishes B. Augustinus's public phone and email (already in the card). Booking.com describes three bedrooms and seven beds but shows a suspicious 215 ft² size; no area is transferred.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-15a5cd4b241d270bd3; evidence source manual-research-2026-12-05-position-346.",
+      "researchCoverage": "Integrated into canonical card backup-15a5cd4b241d270bd3; evidence source manual-research-2026-12-05T18:15:00.000Z-position-346.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 2
+      "contactsAdded": 0
     },
     {
       "position": 347,
@@ -7824,8 +7824,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Official Heidiland/BnB and Graubünden Tourism pages added exact addresses, room counts, area and public contact verification for CASA CASPARIS, Bergesrueh, Bergsicht Malix and Freude am Berg. The two Bergsicht canonical IDs remain separate.",
-  "lastUpdatedAt": "2026-12-05T18:15:00.000Z",
+  "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:45:18.571Z",
   "lastRun": {
     "date": "2026-12-05T18:15:00.000Z",
     "requestedCount": 5,
@@ -7850,21 +7850,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
     "newPositions": [],
-    "note": "Official Heidiland/BnB and Graubünden Tourism pages added exact addresses, room counts, area and public contact verification for CASA CASPARIS, Bergesrueh, Bergsicht Malix and Freude am Berg. The two Bergsicht canonical IDs remain separate."
+    "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 5,
+    "integratedAt": "2026-12-05T13:45:18.571Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 5,
     "completeCount": 0,
     "partialCount": 5,
     "blockedCount": 0,
+    "evidenceAdded": 5,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:45:18.571Z"
   },
   "runHistory": [
     {
