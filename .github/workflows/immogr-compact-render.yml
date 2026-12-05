@@ -19,6 +19,7 @@ permissions:
 # Serialize with every other canonical/archive writer. The workflow checks out
 # the newest main after acquiring the lock, then derives HTML from that registry.
 # Registry-only enrichment commits must never leave the checked-in HTML stale.
+# The screen snapshot refactor is covered by the same presentation and type-safety gate.
 concurrency:
   group: immogr-archive-main-writer
   cancel-in-progress: false
