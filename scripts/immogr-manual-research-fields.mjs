@@ -2,6 +2,9 @@ const ALLOWED_FIELDS = new Set([
   'address',
   'rooms',
   'areaSqm',
+  'priceText',
+  'lastRenovationYear',
+  'roles',
   'buildingYear',
   'buildingAreaSqm',
   'buildingFloors',
@@ -14,6 +17,7 @@ const ALLOWED_FIELDS = new Set([
 ]);
 
 const isEmpty = value => value === undefined || value === null || value === '' ||
+  (typeof value === 'string' && /^(not recorded|not specified|unknown|n\\/a|na|—|-)$/i.test(value.trim())) ||
   (Array.isArray(value) && value.length === 0);
 
 const stable = value => JSON.stringify(value);

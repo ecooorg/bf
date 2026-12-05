@@ -3,12 +3,15 @@ import assert from 'node:assert/strict';
 import { applyManualFieldUpdates } from '../scripts/immogr-manual-research-fields.mjs';
 
 test('manual field updates fill empty values and retain per-field provenance', () => {
-  const property = { propertyId: 'p-1', areaSqm: null, reviewFlags: [] };
+  const property = { propertyId: 'p-1', areaSqm: null, priceText: 'Not recorded', lastRenovationYear: null, roles: [], reviewFlags: [] };
   const result = applyManualFieldUpdates(property, {
     propertyId: 'p-1',
     sourceUrl: 'https://example.test/gwr',
     sourceTitle: 'Official register',
     fieldUpdates: {
+      priceText: { value: 'CHF 1,750 gross/month', evidence: { source: { url: 'https://example.test/listing' }, confidence: 'high', reviewStatus: 'requires_confirmation', note: 'Listing price.' } },
+      lastRenovationYear: { value: '2020', evidence: { source: { url: 'https://example.test/listing' }, confidence: 'high', reviewStatus: 'requires_confirmation', note: 'Renovation year.' } },
+      roles: { value: [{ name: 'Example agency', role: 'agency' }], evidence: { source: { url: 'https://example.test/listing' }, confidence: 'high', reviewStatus: 'requires_confirmation', note: 'Listing agency.' } },
       areaSqm: {
         value: 82,
         evidence: {
@@ -20,8 +23,11 @@ test('manual field updates fill empty values and retain per-field provenance', (
       }
     }
   });
-  assert.deepEqual(result, { applied: 1, conflicts: 0 });
+  assert.deepEqual(result, { applied: 4, conflicts: 0 });
   assert.equal(property.areaSqm, 82);
+  assert.equal(property.priceText, 'CHF 1,750 gross/month');
+  assert.equal(property.lastRenovationYear, '2020');
+  assert.equal(property.roles[0].name, 'Example agency');
   assert.equal(property.fieldEvidence.areaSqm.confidence, 'high');
   assert.ok(property.reviewFlags.includes('manual_field_update_requires_confirmation'));
 });
@@ -50,4 +56,14 @@ test('manual field updates reject fields outside the allowlist', () => {
     propertyId: 'p-3',
     fieldUpdates: { ownerName: { value: 'Not allowed' } }
   }), /Unsupported manual field update/);
+});
+
+test('placeholder strings such as Not recorded are treated as empty values', () => {
+  const property = { propertyId: 'p-4', priceText: 'Not recorded' };
+  const result = applyManualFieldUpdates(property, {
+    propertyId: 'p-4',
+    fieldUpdates: { priceText: { value: 'CHF 900/month' } }
+  });
+  assert.equal(result.applied, 1);
+  assert.equal(property.priceText, 'CHF 900/month');
 });

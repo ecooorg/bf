@@ -1,3 +1,9 @@
+## 2026-12-05 — P133.24 — Broader verified field-update coverage
+
+- Expanded the provenance-safe field-update allowlist for price text, renovation year and agency roles; placeholder strings such as `Not recorded` now count as empty rather than blocking useful enrichment.
+- Added regression coverage for placeholder replacement and the additional supported fields.
+- Package patch advanced to 133.24; package-lock root metadata synchronized.
+
 ## 2026-12-05 — P133.23 — Manual field-update regression assertion
 
 - Aligned the new helper regression test with the stable English review flag used by the source-language gate.
