@@ -320,7 +320,16 @@ function sameUnit(a: CanonicalProperty, b: CanonicalProperty): boolean {
   if (a.propertyId && a.propertyId === b.propertyId) return true;
   if (a.localityId !== b.localityId) return false;
   const au = new Set((a.evidence || []).filter(e => e.identityEligible !== false).map(e => listingIdentityUrl(e.url)).filter(Boolean));
-  if ((b.evidence || []).some(e => { const u = e.identityEligible === false ? '' : listingIdentityUrl(e.url); return u && au.has(u); })) return true;
+  const sharedListingDetail = (b.evidence || []).some(e => { const u = e.identityEligible === false ? '' : listingIdentityUrl(e.url); return u && au.has(u); });
+  if (sharedListingDetail) {
+    const aa = addressKey(a), ab = addressKey(b);
+    const conflictingAddress = Boolean(aa && ab && aa !== ab);
+    const conflictingRooms = a.rooms != null && b.rooms != null && Number(a.rooms) !== Number(b.rooms);
+    const conflictingArea = a.areaSqm != null && b.areaSqm != null && Number(a.areaSqm) !== Number(b.areaSqm);
+    // A URL copied onto a catalogue/aggregate card must not collapse distinct
+    // dwellings when their independently recorded addresses or measurements conflict.
+    if (!conflictingAddress && !conflictingRooms && !conflictingArea) return true;
+  }
   const ga = dwellingIdentityKey(a), gb = dwellingIdentityKey(b);
   const fa = unitFingerprint(a), fb = unitFingerprint(b);
   const [ar, aaSqm, an] = fa.split('|'), [br, baSqm, bn] = fb.split('|');
