@@ -22925,11 +22925,17 @@
       "title": "Wayback snapshot candidate for Domat/Ems: /archiv/1881266",
       "url": "https://web.archive.org/web/20241111065714id_/https://www.domat-ems.ch/archiv/1881266",
       "period": "Wayback CDX capture 2024",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.domat-ems.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-b3ccd67089f9e9f0",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-05T02:42:33.538Z",
+      "finalUrl": "https://web.archive.org/web/20241111065714id_/https://www.domat-ems.ch/archiv/1881266",
+      "captureReason": null,
+      "capturedAt": "2026-12-05T02:42:33.538Z"
     },
     {
       "recordId": "src-f64e9a38c0311d98",
@@ -22983,8 +22989,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-05T02:37:15.301Z",
+  "collectionCursorLocality": "domat-ems",
+  "lastCollectionAt": "2026-12-05T02:42:33.538Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
