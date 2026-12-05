@@ -103,6 +103,15 @@ export function selectNextArchiveLead(records:Lead[],cursorLocality?:string,skip
   return null;
 }
 export function stableArchiveId(url:string):string { return 'src-'+createHash('sha256').update(url).digest('hex').slice(0,16); }
+export function queueScannedPdfOcrBackfill(records:Lead[],now:string):number {
+  let queued=0;
+  for(const lead of records){
+    const reason=String(lead.captureReason||lead.manualReviewReason||'');
+    if(lead.fullCaptureStatus!=='manual_review'||lead.ocrBackfillQueuedAt||!/PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED/i.test(reason)||!/\\.pdf(?:$|[?#])/i.test(String(lead.url||'')))continue;
+    lead.fullCaptureStatus='pending';lead.discoveryStatus='metadata_lead';lead.ocrBackfillQueuedAt=now;lead.ocrBackfillReason='one_time_scanned_pdf_ocr_backfill';queued++;
+  }
+  return queued;
+}
 
 export function isArchiveJunkTitle(value:string):boolean {
   const text=String(value||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
@@ -415,6 +424,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     const readText=async(path:string,fallback:string)=>{const item=entries.find((x:any)=>x.path===path);if(!item)return fallback;return readExistingBlobFromTree(entries,path);};
     const inventory=JSON.parse(await readText(INVENTORY_PATH,'{}'));
     const rawRecords:Lead[]=Array.isArray(inventory.records)?inventory.records:[];
+    const ocrBackfillQueued=queueScannedPdfOcrBackfill(rawRecords,new Date().toISOString());
     const preparedQueue=prepareArchiveQueue(rawRecords);
     const records=preparedQueue.records;
     const rejectedRecords=preparedQueue.rejectedJunk;
@@ -424,7 +434,7 @@ async function runArchiveCollectionSingleCycle(skipUrls:string[]=[],runId='untra
     const lead=selectNextArchiveLead(records,String(inventory.collectionCursorLocality||''),skipUrls,requestedLocalityId);
     activeLead=lead||undefined;
     if(lead&&!skipUrls.includes(lead.url))skipUrls.push(lead.url);
-    if(!lead){if(rejectedRecords||rejectedIrrelevant){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,rejectedIrrelevant,manualReviewCount,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES,manualReviewCount};}
+    if(!lead){if(rejectedRecords||rejectedIrrelevant){const cleaned=await persistArchiveChanges({parentSha,entries,inventory,updates:{},now:new Date().toISOString(),leadUrl:'immogr-relevance-cleanup'});return {status:'queue_cleaned',rejectedRecords,rejectedIrrelevant,manualReviewCount,commitSha:cleaned.commitSha};}return {status:'idle',reason:'all_seed_leads_processed',localities:LOCALITIES,manualReviewCount,ocrBackfillQueued};}
     const locality=String(lead.locality);
     const now=new Date().toISOString();
     const sourceId=stableArchiveId(lead.url);
