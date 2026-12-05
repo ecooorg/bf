@@ -73,7 +73,7 @@ export async function extractPrintedDocument(input: Uint8Array,{mimeType='applic
   const mediaType=String(mimeType).split(';')[0].trim().toLowerCase();const isPng=b.length>8&&b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]));const isJpeg=b.length>3&&b[0]===255&&b[1]===216&&b[2]===255;const isTiff=b.length>4&&((b[0]===73&&b[1]===73&&b[2]===42&&b[3]===0)||(b[0]===77&&b[1]===77&&b[2]===0&&b[3]===42));const isBmp=b.length>2&&b[0]===66&&b[1]===77;const isRaster=/^image\/(?:png|jpeg|tiff|bmp)$/i.test(mediaType)||isPng||isJpeg||isTiff||isBmp;
   if(!isPdf&&!isRaster)throw Error('UNSUPPORTED_PRINT_DOCUMENT_TYPE');
   const checksum=hash(b);let pdf:any=null,text='';
-  if(isPdf){pdf=await getDocumentProxy(b,{maxImageSize:16000000});if(pdf.numPages>maxPages)throw Error('PDF_PAGE_LIMIT');const raw=await extractText(pdf,{mergePages:true});text=clean(raw.text);if(text.length>=80)return{text,method:'pdf_text',checksum,pageCount:pdf.numPages,language,needsReview:false};}
+  if(isPdf){pdf=await getDocumentProxy(new Uint8Array(b),{maxImageSize:16000000});if(pdf.numPages>maxPages)throw Error('PDF_PAGE_LIMIT');const raw=await extractText(pdf,{mergePages:true});text=clean(raw.text);if(text.length>=80)return{text,method:'pdf_text',checksum,pageCount:pdf.numPages,language,needsReview:false};}
   const dir=await mkdtemp(join(tmpdir(),'immogr-print-'));
   try{
     const extension=isPdf?'pdf':isPng||mediaType.includes('png')?'png':isTiff||mediaType.includes('tiff')?'tiff':isBmp||mediaType.includes('bmp')?'bmp':'jpg';
