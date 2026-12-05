@@ -22140,37 +22140,11 @@
       "capturedAt": "2026-12-05T00:00:56.083Z"
     },
     {
-      "recordId": "src-c241ea0538d20475",
-      "locality": "st-peter",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for St. Peter: 1930’S TRIP TO ITALY, SWITZERLAND & FRANCE SILENT HOME MOVIE VENICE, ROME, PARIS 57124",
-      "url": "https://archive.org/details/57124-1930s-italy-france-home-movies-mos",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
       "recordId": "src-8808a60e4180536b",
       "locality": "st-peter",
       "family": "internet_archive_discovery",
       "title": "Internet Archive record for St. Peter: The life of Pope Pius IX. and the great events in the history of the Church during his pontificate",
       "url": "https://archive.org/details/TheLifeOfPopePiusIX",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-a6049ee0faf6d565",
-      "locality": "st-peter",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for St. Peter: 1930’S TRIP TO ITALY, SWITZERLAND & FRANCE SILENT HOME MOVIE VENICE, ROME, PARIS 58214",
-      "url": "https://archive.org/details/58214-carrier-landing-mishaps",
       "period": "Public digital archive record; locality and regional context require capture validation.",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
