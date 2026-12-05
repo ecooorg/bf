@@ -57,7 +57,7 @@ jobs:
             for (const id of ids) if (!html.includes('id="property-' + id + '"')) throw new Error("Compact HTML is missing canonical card " + id);
             if ((html.match(/id="locality-/g) || []).length !== 45) throw new Error("Compact HTML must contain all 45 locality sections");
             console.log("Verified " + rows.length + " canonical cards across 45 localities.");
-            NODE
+          NODE
             git add data/immogr-properties-compact.html
             if git diff --cached --quiet; then
               echo "Compact HTML is already synchronized."
