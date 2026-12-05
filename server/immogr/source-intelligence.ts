@@ -5,6 +5,7 @@ import { mkdtemp, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
+import { gunzipSync } from 'node:zlib';
 import { execFile as execFileCallback } from 'node:child_process';
 import { getDocumentProxy, extractText } from 'unpdf';
 
@@ -28,14 +29,16 @@ export async function discoverCommonCrawlCaptures({domain,locality,limit=100,sig
 
 /** Fetch one Common Crawl WARC record by its CDX byte range. The returned payload is the archived HTTP entity, not WARC framing. */
 export function parseCommonCrawlWarcPayload(bytes: Uint8Array) {
-  const raw = Buffer.from(bytes).toString('latin1');
+  let record=Buffer.from(bytes);
+  if(record.length>=2&&record[0]===0x1f&&record[1]===0x8b){try{record=gunzipSync(record,{maxOutputLength:MAX_BYTES});}catch{throw Error('WARC_GZIP_INVALID');}}
+  const raw = record.toString('latin1');
   const first = raw.indexOf('\r\n\r\n');
   if (first < 0) throw Error('WARC_HEADER_INVALID');
   const second = raw.indexOf('\r\n\r\n', first + 4);
   if (second < 0) throw Error('WARC_HTTP_HEADER_INVALID');
   const httpHeaders = raw.slice(first + 4, second);
   const contentType = httpHeaders.match(/^content-type:\s*([^\r\n]+)/im)?.[1] || 'application/octet-stream';
-  const body = Buffer.from(bytes).subarray(second + 4);
+  const body = record.subarray(second + 4);
   if (!body.length) throw Error('WARC_PAYLOAD_EMPTY');
   return { bytes: body, contentType, sha256: hash(body) };
 }
