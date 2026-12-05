@@ -154,6 +154,7 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.match(source, /contents: write/);
       assert.match(source, /github\.token/);
       assert.match(source, /npm run immogr:export-cards/);
+      assert.match(source, /if: always\(\)/);
       assert.match(source, /data\/immogr-properties-compact\.html/);
       assert.match(source, /git fetch origin main/);
       assert.match(source, /Compact HTML card count differs from canonical registry/);
