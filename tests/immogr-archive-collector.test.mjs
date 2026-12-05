@@ -245,7 +245,7 @@ test('GitHub Actions independently schedules five-minute collection and ten-minu
  const keepAlive=await readFile(new URL('../server/keepAlive.ts',import.meta.url),'utf8');
  assert.match(collector,/const ARCHIVE_BATCH_SIZE = 5/);
  assert.match(collector,/selectDiscoveryLocalityBatch\(targets,cursor,ARCHIVE_BATCH_SIZE\)/);
- assert.match(collector,/const \[wayback,ePeriodica,swissCollections,internetArchive,swissNewspapers\]=await Promise\.all/);
+ assert.match(collector,/const \[wayback,ePeriodica,swissCollections,internetArchive,swissNewspapers,commonCrawl,swissArchiveCatalogue\]=await Promise\.all/);
  assert.doesNotMatch(collector,/cooldown_24h|lastWaybackProbedAt[^\n]*24\s*\*\s*60/);
  assert.match(script,/runArchiveCollectionCycle/);
  assert.doesNotMatch(script,/runArchiveScheduledCycle/);
