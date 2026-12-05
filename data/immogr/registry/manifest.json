@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-05T03:59:36.125Z",
+  "generatedAt": "2026-12-05T04:12:35.005Z",
   "localities": 45,
-  "stagedPropertyRecords": 248,
+  "stagedPropertyRecords": 264,
   "legacyCardsRead": 0,
   "legacyResidentialRecordsImported": 0,
   "backupArchiveCardsRead": 0,
@@ -12,7 +12,7 @@
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": null,
   "backupArchiveUsage": "audit-only; never read during canonical registry rebuild or runtime rendering",
-  "canonicalResidentialUnits": 525,
+  "canonicalResidentialUnits": 552,
   "excludedAggregateCatalogueRecords": 0,
   "excludedKnownContaminatedOrOutOfScopeRecords": 0,
   "excludedKnownNonResidentialBuildingRecords": 0,
@@ -20,7 +20,7 @@
   "excludedUnidentifiedRecords": 0,
   "restoredUnidentifiedRecords": 0,
   "excludedNonResidentialOrUnidentifiedLegacyCards": 0,
-  "deduplication": "true listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
+  "deduplication": "true property-specific listing-detail URL, unique dwelling EWID, or same locality + normalized full address + exact rooms + exact dwelling area; missing room/area values never merge by address; shared agency/search pages, EGID and EGAID alone never merge dwellings",
   "canonicalPropertyFieldCount": 42,
   "canonicalPropertyFields": [
     "address",
@@ -77,6 +77,9 @@
     "data/immogr-properties-607.html",
     "data/immogr/saved-cards.json"
   ],
-  "excludedRecordsAuditCount": 215,
-  "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced"
-}
+  "excludedRecordsAuditCount": 216,
+  "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced",
+  "totals": {
+    "propertyRecords": 552
+  }
+}\n
