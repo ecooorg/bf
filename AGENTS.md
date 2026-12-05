@@ -540,3 +540,16 @@ The latest Owner task supersedes older conflicting ImmoGR instructions. Keep unr
 ### ImmoGR compact HTML synchronization (mandatory)
 
 After every manual or automated enrichment that changes `data/immogr/registry/properties.jsonl`, regenerate `data/immogr-properties-compact.html` from the complete canonical registry in the same delivery/commit sequence using `npm run immogr:export-cards`. Never hand-edit the compact HTML as an independent data source. Before finishing, verify that the export contains the same canonical card count and that the updated card IDs, primary fields, links, contacts and supplementary evidence match the registry. If the export command cannot be run, do not claim the compact view is synchronized; record the limitation and keep the registry as the sole source of truth.
+
+
+## Absolute no-delete technical invariant — owner instruction (2026-12-05)
+
+This is a hard runtime invariant, not a review guideline:
+
+- No automated collector, parser, processor, canonicalizer, deduplicator, migration, export, scheduled workflow, or UI projection may delete, suppress, hide, omit, or merge away a saved card or plausible residential lead.
+- The canonical registry is append-only with respect to card identity. Existing `propertyId` values must remain represented after every successful write. Distinct property IDs remain distinct cards even when address, URL, room count, area, title, or building appears similar. Only additive evidence/contact/field enrichment for the exact same `propertyId` is allowed; it must preserve every prior value, contact, role, rental episode, alias and evidence item.
+- Admission filters such as `isValidCurrentTourismPropertyRecord`, `isResidentialUnit`, `isAggregateCatalogueRecord`, `isBuildingLevelCandidate`, source-quality checks and identity heuristics may add review flags or status only. They must never remove an existing card or a newly extracted plausible lead from the canonical registry or rendered inventory.
+- Source-document cleanup may remove a source document from the processing queue only if that action cannot remove or mutate any property card or its provenance. A source-level exclusion is not authority to delete cards.
+- Every registry write must compare the pre-write and post-write propertyId sets and fail closed if any pre-existing ID is absent. CI must test preservation for incomplete, ambiguous, aggregate-looking, building-level, non-residential-flagged and same-address/different-ID records.
+- `data/immogr/registry/excluded-properties.jsonl` is audit metadata only; presence there must never prevent the same card from appearing in `properties.jsonl` and the compact HTML.
+
