@@ -73,5 +73,5 @@ jobs:
             echo "Compact HTML is already up to date."
             exit 0
           fi
-          git commit -m "ImmoGR: regenerate compact HTML from canonical registry"
+          git commit -m "[skip render] [skip ci] ImmoGR: regenerate compact HTML from canonical registry"
           git push origin HEAD:main
