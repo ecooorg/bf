@@ -7816,58 +7816,57 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 8 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 8 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:42:19.078Z",
+  "note": "Official Graubünden Tourism, Switzerland Tourism, Bestzeit, MeTour and ServusFewo pages add room counts, areas, seasonal tariffs and renovation year for ten Lenzerheide apartments.",
+  "lastUpdatedAt": "2026-12-05T18:00:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T17:30:00.000Z",
-    "requestedCount": 8,
+    "date": "2026-12-05T18:00:00.000Z",
+    "requestedCount": 10,
     "newResearchCount": 0,
-    "recheckedCount": 8,
+    "recheckedCount": 10,
     "selectedPositions": [
-      246,
-      266,
-      285,
-      288,
-      294,
-      296,
-      298,
-      300
+      301,
+      302,
+      303,
+      304,
+      306,
+      307,
+      308,
+      310,
+      311,
+      312
     ],
     "selectedPropertyIds": [
-      "backup-b64e860bcee6ac907d",
-      "backup-5caf1f89cacc74c34c",
-      "backup-b4334ca1de09c185cf",
-      "backup-140683e298ac3d1192",
-      "backup-18e26c90e43012ce3b",
-      "backup-015052688658efc066",
-      "backup-597c56d9938187ab28",
-      "backup-9d9a15caa21949cda8"
+      "backup-8e11b64a29c53a6f0d",
+      "backup-d1ff6f0ae421f379ee",
+      "backup-9d225daa08ee0b0917",
+      "backup-a2478fb2161e279cf4",
+      "backup-304768017034fa7094",
+      "backup-51758d11e16666abfd",
+      "backup-16afe15ba036651bb5",
+      "backup-518438d71e8c0df3d6",
+      "backup-ff346874dd05e624a5",
+      "backup-a424d93407aad7e19b"
     ],
     "completeCount": 0,
-    "partialCount": 8,
+    "partialCount": 10,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-laax-eight-cards.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-ten-more-official-pages.jsonl",
     "newPositions": [],
-    "note": "All 8 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 8 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 8,
-    "integratedAt": "2026-12-05T13:42:19.078Z"
+    "note": "Official Graubünden Tourism, Switzerland Tourism, Bestzeit, MeTour and ServusFewo pages add room counts, areas, seasonal tariffs and renovation year for ten Lenzerheide apartments."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-laax-eight-cards.jsonl",
-    "integratedCount": 8,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-ten-more-official-pages.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 8,
+    "partialCount": 10,
     "blockedCount": 0,
-    "evidenceAdded": 8,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:42:19.078Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9122,6 +9121,45 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-laax-eight-cards.jsonl",
       "newPositions": [],
       "note": "Alternative provider sources (ServusFewo, EasyReserve, Graubünden Tourism, Guidle and MeTour) add exact room counts, areas, floor type and seasonal nightly tariffs. Conflicting unit floor/area data for Casa Migiur and Val Mulin 9.1B are explicitly not overwritten."
+    },
+    {
+      "date": "2026-12-05T18:00:00.000Z",
+      "requestedCount": 10,
+      "newResearchCount": 0,
+      "recheckedCount": 10,
+      "selectedPositions": [
+        301,
+        302,
+        303,
+        304,
+        306,
+        307,
+        308,
+        310,
+        311,
+        312
+      ],
+      "selectedPropertyIds": [
+        "backup-8e11b64a29c53a6f0d",
+        "backup-d1ff6f0ae421f379ee",
+        "backup-9d225daa08ee0b0917",
+        "backup-a2478fb2161e279cf4",
+        "backup-304768017034fa7094",
+        "backup-51758d11e16666abfd",
+        "backup-16afe15ba036651bb5",
+        "backup-518438d71e8c0df3d6",
+        "backup-ff346874dd05e624a5",
+        "backup-a424d93407aad7e19b"
+      ],
+      "completeCount": 0,
+      "partialCount": 10,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-lenzerheide-ten-more-official-pages.jsonl",
+      "newPositions": [],
+      "note": "Official Graubünden Tourism, Switzerland Tourism, Bestzeit, MeTour and ServusFewo pages add room counts, areas, seasonal tariffs and renovation year for ten Lenzerheide apartments."
     }
   ]
 }
