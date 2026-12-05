@@ -83,6 +83,18 @@
       "lastCheckedAt": "2026-12-05T16:49:55.304Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c657de0234a9753b",
+      "localityId": "trimmis",
+      "name": "Wayback snapshot candidate for Trimmis: /de/gesellschaftundfreizeitundwirtschaft/tourismus/restaurants/welcome.php",
+      "canonicalUrl": "https://web.archive.org/web/20190928083632id_/http://www.trimmis.ch:80/de/gesellschaftundfreizeitundwirtschaft/tourismus/restaurants/welcome.php?action=showunternehmen&unternehmen_id=35185",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-05T16:50:01.060Z",
+      "lastCheckedAt": "2026-12-05T16:50:01.060Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
