@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** HTTP/API contracts; verify each contract against routes and regression tests. See [the documentation hierarchy](DOCUMENTATION_HIERARCHY.md) for authority and conflict resolution.
+
 ## Property-search API status (2026-11-27)
 
 

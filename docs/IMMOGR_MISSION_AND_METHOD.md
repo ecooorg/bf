@@ -1,3 +1,5 @@
+> **Current method clarification (Owner instruction, 2026-12-05):** The application button is local-archive-only; scheduled collection uses approved registered sources; manual public-web contact enrichment is a separate explicitly requested mode. Preserve all saved `propertyId` values and plausible residential leads. Similarity is a review signal only; distinct IDs are never merged or suppressed. See `src/AGENTS.md` §§2–4.
+
 # ImmoGR — Product Mission and Binding Research Method
 
 **CURRENT OWNER-DIRECTED AUTHORITY (2026-12-02).** Selecting a locality displays its saved cards. Pressing New search runs property extraction against that locality's already captured GitHub archive documents, persists new/updated cards, and refreshes the view. Repeated presses skip unchanged documents by parser-version and extracted-text SHA-256. Parser updates bump the parser version so prior zero-candidate documents are reconsidered under the corrected extraction logic. Locality-scoped historic directories use the locality in their metadata/header as context; off-locality owner contact addresses do not cause their property entries to be discarded. Current tourism catalogues continue to require entry-level locality matching. A residential unit with unknown unit type is retained for review; room-count metadata alone never classifies it as a hotel room. The button never performs external web search or source discovery; scheduled source collection remains separate.
@@ -29,7 +31,7 @@
 
 ## 1. Sole purpose — archive-first ImmoGR
 
-ImmoGR is a locality historical archive and evidence-backed property register. Its user-facing button reads only `data/immogr/archive/<locality-id>/` in the checked-in GitHub repository. It performs no remote web search and does not call Serper, Gemini grounding, DuckDuckGo or BiForge's shared search carousel. Archive discovery and collection run separately, persist source/document/page/entry inventory, and must be resumable. The search result is a deduplicated record of one independent residential unit with rental history and exact source evidence.
+ImmoGR is a locality historical archive and evidence-backed property register. Its user-facing button reads only `data/immogr/archive/<locality-id>/` in the checked-in GitHub repository. It performs no remote web search and does not call Serper, Gemini grounding, DuckDuckGo or BiForge's shared search carousel. Archive discovery and collection run separately, persist source/document/page/entry inventory, and must be resumable. The search result is a propertyId-preserving record of one independent residential unit with rental history and exact source evidence; possible identity matches are review annotations, not destructive merges.
 
 
 
@@ -110,7 +112,7 @@ Find local historical accommodation archives, brochures, municipal documents, to
 2. Enumerate every page, section, appendix, pagination route, and linked public document.
 3. Extract **every individual accommodation entry**, including entries with no live page today.
 4. Capture published name, property type, address/location, owner/host/landlord, public phone/email/site, features/capacity, price and price period if stated, publication year, exact page/entry, and source link.
-5. A 30-entry brochure must yield 30 candidate property records, subject to unit-level deduplication—not one “brochure result”.
+5. A 30-entry brochure must yield 30 candidate property records, with possible identity matches annotated for review, never merged across distinct propertyIds—not one “brochure result”.
 6. Track page-by-page extraction/OCR failures. Do not claim unreadable pages were processed.
 
 ### D. Property resolution
@@ -143,11 +145,12 @@ Outreach priority is a hypothesis, not a fact:
 
 Never claim the owner is willing to switch to long-term rent; only a lawful human conversation can establish that.
 
-### G. Deduplication
-Deduplicate physical properties separately from rental offers and source records. For user-facing cards, merge records when locality, normalized full address, room count and dwelling area match exactly; title, price and portal URL do not block the merge. Union all evidence, aliases, rental episodes, roles and contacts with provenance. If room count or dwelling area is missing, do not merge by this rule; retain the records separately for review.
+### G. Identity analysis without destructive deduplication
+
+Keep Property, RentalOffer and SourceRecord identities separate. The canonical registry preserves each `propertyId` as a distinct card. Never merge, collapse, overwrite, suppress or hide different IDs because locality, address, title, URL, room count, area, EWID or building appear similar. These attributes may create a possible-duplicate annotation and a review task only. Add evidence, aliases, offers, roles and contacts to an existing record only when the `propertyId` is exactly the same. Preserve incomplete, ambiguous, aggregate-looking and building-level records already saved or admitted as plausible residential leads; mark them for review instead of excluding them. This rule supersedes older merge/deduplication language in this document.
 
 ### H. Completeness and quality control
-Every extracted source entry must map to a property, duplicate, exclusion, or unresolved lead. A search is incomplete while high-priority historical catalogues have unprocessed pages/entries or material pending work. Report exact source/page coverage, blocked sources, unsupported PDFs, OCR gaps, unresolved identities, and address conflicts.
+Every extracted source entry must map to a propertyId-linked record, a non-destructive possible-identity annotation, a genuinely non-residential classification made before plausible-lead admission, or an unresolved lead. A classification must never remove an existing saved propertyId. A search is incomplete while high-priority historical catalogues have unprocessed pages/entries or material pending work. Report exact source/page coverage, blocked sources, unsupported PDFs, OCR gaps, unresolved identities, and address conflicts.
 
 ## 6. Entity model
 

@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** ImmoGR lessons/anti-regression notes; mission and current module instructions remain authoritative. See [the documentation hierarchy](DOCUMENTATION_HIERARCHY.md) for authority and conflict resolution.
+
 # ImmoGR — Research Lessons and Binding Corrections
 
 ## 1. Central lesson

@@ -45,17 +45,17 @@ test('npm scripts do not add per-patch test:pNNN entry points', () => {
 
 test('AGENTS.md binds test category rule and hard gates', () => {
   const agents = read('AGENTS.md');
-  assert.match(agents, /Repository minimalism and test lifecycle/);
+  assert.match(agents, /Repository workflow/);
   assert.match(agents, /category suite|TEST_MAP|per-patch/i);
 });
 
 test('repository language policy is separate from multilingual runtime data', () => {
   const agents = read('AGENTS.md');
   const lint = read('scripts/lint-copy.mjs');
-  assert.match(agents, /Repository artifact language rule/);
-  assert.match(agents, /Runtime data language rule/);
-  assert.match(agents, /must never inspect or reject runtime values/);
-  assert.match(agents, /may contain any language or mixture of languages, including Russian, German, French, Italian, Romansh, Ukrainian/);
+  assert.match(agents, /New\/modified maintained code/);
+  assert.match(agents, /runtime data restriction/i);
+  assert.match(agents, /preserve multilingual runtime data exactly/i);
+  assert.match(agents, /This is not a runtime data restriction/);
   assert.match(lint, /rel\.startsWith\('data\/'\)/);
 });
 
@@ -78,7 +78,7 @@ test('docs layout: only allowlisted prose and machine JSON under docs/', () => {
   assert.ok(existsSync(docsDir), 'docs/ must exist');
   const allowProse = new Set([
     'ARCHITECTURE.md', 'API_CONTRACTS.md', 'TESTING_AND_ACCEPTANCE.md',
-    'USER_VALUE_EVALUATION.md', 'SECURITY_AND_PRIVACY.md', 'OPERATIONS_AND_RELEASES.md',
+    'USER_VALUE_EVALUATION.md', 'SECURITY_AND_PRIVACY.md', 'OPERATIONS_AND_RELEASES.md', 'DOCUMENTATION_HIERARCHY.md',
     'DATA_AND_ARTIFACTS.md', 'DECISIONS.md', 'TEST_MAP.md', 'MODEL_REGISTRY.md', 'VIX-CONCEPT.md', 'EXPERIMENTS.md', 'BIFORGE Perestroika.md',
     'IMMOGR_MISSION_AND_METHOD.md', 'IMMOGR_PRODUCT_SPECIFICATION.md', 'IMMOGR_ARCHITECTURE.md', 'IMMOGR_SOURCE_REGISTRY.md', 'IMMOGR_DATA_MODEL.md',
     'IMMOGR_QUALITY_STANDARD.md', 'IMMOGR_ACCEPTANCE_CRITERIA.md', 'IMMOGR_DECISIONS.md', 'IMMOGR_PROBE_READINESS.md', 'audit.md', 'audit301126.md', 'IMMOGR_KNOWLEDGE_EXTRACTION.md', 'IMMOGR_ROADMAP.md', 'IMMOGR_LOCAL_PAGE_FETCHER.md',
@@ -95,14 +95,14 @@ test('docs layout: only allowlisted prose and machine JSON under docs/', () => {
   assert.deepEqual(cycleLike, [], `cycle/audit report markdown forbidden under docs/: ${cycleLike.join(', ')}`);
   const other = names.filter((n) => !n.endsWith('.md') && !n.endsWith('.json') && n !== 'dialogue.zip');
   assert.deepEqual(other, [], `docs/ only .md, .json and the owner-supplied dialogue.zip archive allowed: ${other.join(', ')}`);
-  for (const req of ['ARCHITECTURE.md', 'TEST_MAP.md', 'MODEL_REGISTRY.md', 'DECISIONS.md']) {
+  for (const req of ['ARCHITECTURE.md', 'TEST_MAP.md', 'MODEL_REGISTRY.md', 'DECISIONS.md', 'DOCUMENTATION_HIERARCHY.md']) {
     assert.ok(prose.includes(req), `missing canonical prose ${req}`);
   }
 });
 
 test('AGENTS.md binds documentation layout rule', () => {
   const agents = read('AGENTS.md');
-  assert.match(agents, /Documentation layout \(binding\)/);
+  assert.match(agents, /flat/);
   assert.match(agents, /MODEL_REGISTRY/);
   assert.match(agents, /open only on explicit Navigator request|VIX-CONCEPT/);
 });
@@ -115,7 +115,7 @@ test('scripts layout: no per-patch tools; integrity allowlist present', () => {
   assert.ok(names.includes('scripts-integrity.mjs'), 'scripts-integrity.mjs required');
   assert.ok(names.includes('run-dag.mjs') && names.includes('docs-integrity.mjs'));
   const agents = read('AGENTS.md');
-  assert.match(agents, /Scripts layout \(binding\)/);
+  assert.match(agents, /category suites/);
 });
 
 test('package.json has no no-op retired test:* scripts; DAG ids match real scripts', () => {
@@ -133,6 +133,21 @@ test('package.json has no no-op retired test:* scripts; DAG ids match real scrip
   for (const live of ['test:core', 'test:models', 'docs-integrity', 'build']) {
     assert.ok(ids.includes(live), `manifest missing ${live}`);
   }
+});
+
+test('documentation hierarchy and ImmoGR module invariants are explicit', () => {
+  const agents = read('AGENTS.md');
+  const moduleAgents = read('src/AGENTS.md');
+  const hierarchy = read('docs/DOCUMENTATION_HIERARCHY.md');
+  assert.ok(existsSync(path.join(root, 'src/AGENTS.md')));
+  assert.match(agents, /exactly three user-facing agents/i);
+  assert.match(agents, /ImmoGR is a product module/i);
+  assert.match(hierarchy, /Canonical subject map/);
+  assert.match(moduleAgents, /Explicit task-mode matrix/);
+  assert.match(moduleAgents, /propertyId/);
+  assert.match(moduleAgents, /propertyId.*distinct cards/);
+  assert.match(moduleAgents, /Manual public-web enrichment/);
+  assert.doesNotMatch(agents, /IMMOGR_SOURCE_FIRST/);
 });
 
 test('config has single model-sources.json (no yaml twin)', () => {

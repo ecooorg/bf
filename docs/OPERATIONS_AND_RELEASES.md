@@ -1,3 +1,5 @@
+> **Authority clarification (2026-12-05):** Repository writes and production releases are separate actions. Because the verified Render service auto-deploys commits to `main`, use a branch/PR for changes that should not trigger production deployment. Do not merge or deploy without explicit authorization. Documentation-only changes do not require version/lockfile churn or a production build by default.
+
 
 # Operations and Releases
 
@@ -12,9 +14,9 @@
 
 ### Primary deployment host
 
-- **Current ImmoGR production service: [Render](https://render.com) `immogr` — `https://immogr.onrender.com/`** (service ID `srv-dc4sfk56e07s738ft270`, branch `main`). Confirm the service and deployed commit before operational work; do not assume the historical `biforge.onrender.com` URL is current.
+- **Current Render web service for this repository (verified 2026-12-05):** `forge` — `https://forge-meol.onrender.com/` (service ID `srv-dc8m9lvlot8c73b79s40`, repository `ecooorg/bf`, branch `main`, Auto-Deploy on commit). Confirm the deployed commit and current settings before operational work. The old `immogr` service name/ID and historical `biforge.onrender.com` URL are stale and must not be used.
 - Non-secret Render settings are the table in **Render environment contract** below; secrets stay in the host secret manager only.
-- The Owner has authorized direct commits to `main` through the connected GitHub integration for requested repository changes. Render Auto-Deploy on `main` remains enabled. Verify CI and the exact Render deploy after each logical change; do not create many small commits that cause unnecessary deploys.
+- Earlier direct-to-`main` authorization was task-specific, not a standing production-release authorization. Because `main` has Render Auto-Deploy enabled, the default for changes that should not deploy is a feature branch and PR. Merging to `main` is a production-impacting action and requires explicit authorization. Verify CI and the exact Render deploy after an authorized merge.
 
 ### Secondary / legacy deploy files (not primary)
 

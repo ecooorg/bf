@@ -120,12 +120,12 @@ test('ImmoGR runtime has no retired ImmoFinder migration files or executable mod
 
 
 test('ImmoGR instructions enforce the direct-to-owner historical rental prospect mission', () => {
-  const agents = read('AGENTS.md');
+  const agents = read('src/AGENTS.md');
   const mission = read('docs/IMMOGR_MISSION_AND_METHOD.md');
   const product = read('docs/IMMOGR_PRODUCT_SPECIFICATION.md');
   const acceptance = read('docs/IMMOGR_ACCEPTANCE_CRITERIA.md');
   assert.match(agents, /Potential Landlord Register/);
-  assert.match(agents, /Do not use pre-existing property lists/);
+  assert.match(agents, /Reference lists and benchmark targets are not search inputs/);
   assert.match(mission, /direct-to-owner rental prospecting research system/);
   assert.match(mission, /historical local accommodation evidence/);
   assert.match(mission, /fully enumerated|every individual accommodation entry/i);

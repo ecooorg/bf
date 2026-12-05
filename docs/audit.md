@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** Historical audit evidence; recommendations are not binding until adopted in a canonical document. See [the documentation hierarchy](DOCUMENTATION_HIERARCHY.md) for authority and conflict resolution.
+
 # Search-run audit for commit `54854ef`
 
 > **Summary:** The search on `54854ef` technically finished within five minutes but produced no usable result. Direct crawling found no page mentioning the target localities. All 44 “results” came from Serper, and 43 were saved as candidates even though they were not rental listings. The analysis in the ChatGPT conversation got the counters right but drew two incorrect conclusions (see section 3).

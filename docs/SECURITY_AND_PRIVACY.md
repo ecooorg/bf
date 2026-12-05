@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** Binding security/privacy contract; cannot be weakened by module or implementation documents. See [the documentation hierarchy](DOCUMENTATION_HIERARCHY.md) for authority and conflict resolution.
+
 
 # Security and Privacy
 

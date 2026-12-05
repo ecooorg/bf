@@ -1,3 +1,7 @@
+## D-2026-12-05-01 — Branch/PR default when main auto-deploys
+
+**Owner instruction adopted from the documentation audit (2026-12-05).** Repository write permission and production release permission are separate. Because the connected Render service auto-deploys commits to `main`, use a feature branch and pull request by default for changes that should not immediately affect production. Do not merge the PR or deploy without explicit authorization for that release. Earlier direct-to-main authorization (including D-2026-11-26-01) was task-specific and is not a blanket authorization to trigger production deployment. Documentation-only/data-only changes do not require a package version bump, lockfile churn or production build unless they alter a release contract or the Owner requests it.
+
 ## D-2026-11-27-01 — ImmoFinder retirement and ImmoGR replacement
 
 **Owner decision (2026-11-27):** Stop and permanently archive ImmoFinder. Do not continue its roadmap, reports, source logic, UI, API, scheduled work, or database writes. Build ImmoGR from a clean codebase with independent configuration, data, search processes, UI, API, and tests; use prior work only for abstract lessons documented in IMMOGR_KNOWLEDGE_EXTRACTION.md. All property-search decisions from this date forward are recorded in IMMOGR_DECISIONS.md. Preserve legacy source and records as read-only history.

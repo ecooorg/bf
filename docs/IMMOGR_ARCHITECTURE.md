@@ -1,3 +1,5 @@
+> **Authority correction (2026-12-05):** This architecture describes components and implementation status, not permission for destructive identity resolution. The canonical card key is `propertyId`; preserve every ID, never merge distinct IDs, and keep uncertain or aggregate-looking saved cards visible with review status. See `src/AGENTS.md` §4.
+
 ## Canonical residential property registry (Owner directive 2026-12-04)
 
 `data/immogr/registry/properties.jsonl` is the only source of ImmoGR property cards. The application screen, search endpoints, saved-card API and compact HTML view read this full canonical registry and no other card store. Locality `properties.jsonl` files are ingestion staging only; `saved-cards.json` and the Markdown card export are retired. The only derived card file retained in the repository is `data/immogr-properties-compact.html`.
@@ -6,7 +8,7 @@ The screen and HTML view are generated from the canonical registry. They do not 
 
 The compact screen and HTML cards show property type and characteristics in the primary visible area. They also show a separate `Property page` link only when the canonical evidence contains a stable property-specific detail URL and the source title/entry/quote matches the card's property identity. Locality/category feeds, portal matching lists, agency home pages, and contact/impressum pages are not accepted as object links; cards without a verified direct detail URL display `No direct link found`. Other provenance and supplementary attributes remain in the collapsed `Additional details` section.
 
-Canonical identity is evidence-led: a property-specific listing URL or unique dwelling EWID can identify the same dwelling. In addition, merge when locality, normalized full address, room count and dwelling area all match exactly; title, price and portal URL do not block this match. If room count or dwelling area is missing, do not merge by address alone. Merging unions evidence, aliases, rental episodes, roles and unique contacts with provenance. Residential validation excludes hotel rooms, parking, lift access, offices, commercial premises and other non-dwellings. It also excludes whole multi-unit building-level candidates without a specific rental unit and title-only records missing address, room count, rent/price and dwelling area; those remain in the exclusion ledger.
+Canonical user-facing identity is keyed by `propertyId`. Preserve every existing ID and keep distinct IDs as distinct cards. A listing URL, EWID, exact address, room count, dwelling area or other similarity may be recorded as a candidate identity signal or possible-duplicate annotation, but must never merge distinct IDs or remove/hide a card. Additive evidence enrichment is allowed only for the exact same `propertyId`. Existing uncertain, incomplete, aggregate-looking, building-level or validation-flagged records remain in the canonical registry and rendered inventory with review status. The exclusion ledger is audit-only and never suppresses a card. This is the operative identity contract; earlier merge/exclusion heuristics are superseded.
 
 # ImmoGR — Architecture and Implementation Boundary
 
@@ -35,7 +37,7 @@ ImmoGR is a historical-first, direct-to-owner prospect research system. The user
 
 - Every fact must retain its source URL/document ID, exact page/section or entry, quotation/field, publication date when known, retrieval date and confidence.
 - A source record, URL, page or catalogue is never a property count.
-- A catalogue with multiple eligible entries must yield multiple candidate units, subject to unit-level deduplication.
+- A catalogue with multiple eligible entries must yield multiple candidate units; possible identity matches are annotated for review and distinct propertyIds are never merged.
 - A search-result snippet is a lead, not property or owner evidence.
 - A host/contact is not automatically the legal owner.
 - Missing owner/contact/current listing does not exclude a supported historical rental candidate.
@@ -77,7 +79,7 @@ The former Surface A / Surface B split, five-fact monthly-rent gate, 3.5–5.5 r
 
 ## 7. Owner-approved archive-first architecture
 
-The ImmoGR button invokes locality-scoped extraction over already captured `documents.jsonl` and extracted text in `data/immogr/archive/<locality-id>/`, persists new/updated `properties.jsonl` records on `main`, then reloads the locality archive. It never invokes the shared BiForge search carousel, external search engines, or source discovery. Repeated clicks skip unchanged documents by parser-version + extracted-text SHA-256 and deduplicate property identities.
+The ImmoGR button invokes locality-scoped extraction over already captured `documents.jsonl` and extracted text in `data/immogr/archive/<locality-id>/`, persists new/updated `properties.jsonl` records on `main`, then reloads the locality archive. It never invokes the shared BiForge search carousel, external search engines, or source discovery. Repeated clicks skip unchanged documents by parser-version + extracted-text SHA-256 and enrich only the exact same propertyId; similarity matches are review annotations, never destructive merges.
 
 Archive collection is separate and resumable. Durable locality files include `manifest.json`, `source-registry.json`, `documents.jsonl` and `properties.jsonl`. The global source inventory and queue/year-coverage summary live under `data/immogr/archive/`. Missing files or empty catalogues mean “not yet archived”, not “no property exists”.
 
@@ -102,7 +104,7 @@ Diagnostic counts distinguish source documents, extracted candidates, saved prop
 - Selecting a locality reads saved `properties.jsonl` records before the user presses New search. New search runs targeted extraction over the selected locality's already captured documents, then refreshes the cards. It does not clear cards or invoke external search/source discovery.
 - The collector rotates one locality per discovery cycle, persists provider cursors even when a page contains no new leads, and deduplicates against the saved source inventory. Wayback CDX has a 24-hour per-locality cooldown.
 - Each KeepAlive collection cycle captures at most two sources within 150 seconds. Property processing remains one locality per 10-minute cycle; its round-robin cursor is persisted to the GitHub inventory even when a locality has no new evidence.
-- A document extraction checkpoint records parser version, text SHA-256 and candidate count. Unchanged documents are skipped on repeated button presses; only new or changed evidence is processed. Existing property records are loaded first and merged by property identity rather than rebuilt.
+- A document extraction checkpoint records parser version, text SHA-256 and candidate count. Unchanged documents are skipped on repeated button presses; only new or changed evidence is processed. Existing property records are loaded first and enriched additively only when propertyId matches exactly; distinct IDs remain distinct.
 
 
 The canonical `properties.jsonl` file is strict JSONL (one complete JSON object per physical line). `manifest.json` records the source-row count, exclusion counts and final canonical residential-unit count. A successful build commits the canonical registry, exclusion ledger and single compact HTML derivative to `main`.

@@ -1,8 +1,10 @@
+> **Current plan clarification (2026-12-05):** This is the sole active ImmoGR roadmap. It describes targets, not verified implementation. Preserve every saved `propertyId` and plausible residential lead; identity similarities are review annotations, not destructive merges or exclusions. See `src/AGENTS.md` §4.
+
 # ImmoGR — Product and Engineering Roadmap
 
 **North-star outcome:** an evidence-backed direct-to-owner rental prospect register. Historical rental discovery and owner/contact intelligence take precedence over current portal inventory.
 
-**Presentation and identity quality:** the canonical card renderer applies bounded field budgets with expandable overflow; shared source documents are not dwelling identities; catalogue aggregates are preserved for audit but excluded from runtime property cards.
+**Presentation and identity quality:** the canonical card renderer applies bounded field budgets with expandable overflow; shared source documents are not dwelling identities; catalogue aggregates are preserved for audit and plausible residential leads remain in the canonical registry and rendered inventory with review annotations, never destructively excluded.
 
 ## P0 — Research foundation
 - Implement a locality profile with exact boundaries, historic names, address renumbering, local language vocabulary, and research period.
@@ -15,7 +17,7 @@
 - Verify self-contained residential unit and exact locality.
 - Reconcile historical/current addresses.
 - Preserve each rental episode with dates, season, format, and price period if stated.
-- Deduplicate physical units without merging separate apartments.
+- Preserve distinct propertyIds as distinct cards. Identity similarities may be annotated for review but do not merge or hide records.
 
 ## P2 — Owner/contact intelligence
 - Attribute owner/landlord only with evidence.

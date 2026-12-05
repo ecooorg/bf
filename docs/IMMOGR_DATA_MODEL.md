@@ -1,3 +1,5 @@
+> **Document control (2026-12-05):** This is the ImmoGR entity model. The non-destructive identity contract in `src/AGENTS.md` §4 governs all canonical writes and projections.
+
 # ImmoGR — Data Model
 
 **Purpose:** persist a direct-to-owner rental prospect register. This is the target conceptual model; implementation/schema status must be verified separately.
@@ -37,8 +39,9 @@
 - Every role and contact attribution references evidence.
 - Property 1:N ProspectAssessment over time.
 
-## 4. Deduplication
-Canonical URL is evidence, not identity. Resolve identity using independently supported combinations of exact address, historic/current address mapping, unit name, building/unit identifiers, owner/landlord evidence, and property-specific characteristics. Do not merge separate apartments in one building. Do not merge by owner name or similar title alone. If unresolved, preserve separate provisional properties and link possible duplicates.
+## 4. Identity relationships and preservation
+
+The canonical registry key is `propertyId`. Distinct IDs always remain distinct records and cards. Similarity across exact address, historic/current address mapping, unit name, building/unit identifiers, owner/landlord evidence or property-specific characteristics may be represented as a `possible_duplicate_of` or review relationship only. It must not merge, overwrite, suppress or hide records with different IDs. Additive enrichment is allowed only when the incoming and stored `propertyId` values match exactly. Preserve uncertainty and conflicting evidence. Never infer identity from owner name, title or shared building alone. The registry write contract must assert that all pre-write IDs remain in the post-write set.
 
 ## 5. Status labels
 Marketing status: CURRENT_PUBLIC_OFFER_FOUND, HISTORICAL_ONLY_IN_SEARCHED_SOURCES, CURRENT_STATUS_UNKNOWN.
@@ -67,4 +70,4 @@ Internal identifiers, aliases, map references, raw role payloads, source/documen
 
 ## Implemented canonical registry projection (2026-12-03)
 
-The runtime property-card store is `data/immogr/registry/properties.jsonl`. It contains one record per evidenced residential unit and is rebuilt by `buildCanonicalRegistryFromCheckout` after scheduled extraction and contact enrichment. Locality archive files are ingestion staging, not runtime query sources. The canonicalizer merges unique evidence, aliases, rental episodes, roles and contact points without losing provenance. It does not merge apartments merely because they share a building address or EGID/EGAID. Legacy saved cards are migration-only input and are included only when a residential unit can be identified; extracted legacy contacts retain source attribution and require confirmation.
+The runtime property-card store is `data/immogr/registry/properties.jsonl`. It contains one record per evidenced residential unit and is rebuilt by `buildCanonicalRegistryFromCheckout` after scheduled extraction and contact enrichment. Locality archive files are ingestion staging, not runtime query sources. The canonicalizer enriches a record only when `propertyId` matches exactly, unioning new evidence, aliases, rental episodes, roles and contact points without losing provenance. Distinct IDs are never merged; similarity is recorded as a review relationship. It does not merge apartments merely because they share a building address or EGID/EGAID. Legacy saved cards are migration-only input and are included only when a residential unit can be identified; extracted legacy contacts retain source attribution and require confirmation.
