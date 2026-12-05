@@ -861,6 +861,9 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isBuildingLevelCandidate(row) && !isRejected(row));
   // Absolute preservation: no admission filter or cross-ID merge may remove a saved card.
   const properties = preserveAllPropertyCards([...existingCanonical, ...staged]);
+  const preservedIds = new Set(properties.map(row => String(row.propertyId)));
+  const missingSavedIds = existingCanonical.filter(row => !preservedIds.has(String(row.propertyId))).map(row => String(row.propertyId));
+  if (missingSavedIds.length) throw new Error('IMMOGR_CARD_PRESERVATION_INVARIANT_VIOLATION: ' + missingSavedIds.join(','));
   // Do not infer owner/landlord from phrases such as "ownership unverified".
   // Use a named role from the card where available; otherwise keep the contact unclassified.
   for (const property of properties) {
