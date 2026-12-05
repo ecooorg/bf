@@ -5,7 +5,9 @@ on:
     paths:
       - 'data/immogr/registry/properties.jsonl'
       - 'data/immogr/enrichment/manual-research/**'
+      - 'data/immogr/discovery/**'
       - 'scripts/immogr-integrate-manual-research.mjs'
+      - 'scripts/immogr-integrate-discovery-batch.mjs'
       - 'scripts/immogr-property-card-export.mjs'
       - 'server/immogr/canonical-registry.ts'
       - 'src/immogr/property-display-model.ts'
@@ -44,6 +46,8 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: Integrate pending manual research into canonical property cards
         run: node scripts/immogr-integrate-manual-research.mjs
+      - name: Integrate pending manually researched discovery records additively
+        run: node scripts/immogr-integrate-discovery-batch.mjs
       - name: Render HTML exclusively from the canonical registry and verify the derived view
         run: |
           npm run immogr:export-cards
