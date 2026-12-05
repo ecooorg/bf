@@ -22701,6 +22701,84 @@
       "lastError": "SOURCE_HTTP_404",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
       "failureClass": "access_restricted_or_not_found"
+    },
+    {
+      "recordId": "src-0c664c4e2c442ac3",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 7",
+      "url": "https://archive.org/details/Alpine_flora_7",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-cb35b55b96ee375e",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 6",
+      "url": "https://archive.org/details/Alpine_flora_6",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-2eb464093b8ed5c0",
+      "locality": "maienfeld",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Maienfeld: Alpine flora 8",
+      "url": "https://archive.org/details/Alpine_flora_8",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-82bd91d73aa171c1",
+      "locality": "mastrils",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Mastrils: /leben/soziale-angebote/mittagstisch-mastrils/",
+      "url": "https://web.archive.org/web/20211024125231id_/https://www.landquart.ch/leben/soziale-angebote/mittagstisch-mastrils/",
+      "period": "Wayback CDX capture 2021",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.landquart.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-9ac7e625cffbba92",
+      "locality": "mastrils",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Mastrils: /liegengebliebene-schuhe-und-kleidungsstuecke-in-den-schulhaeusern-igis-landquart-und-mastrils-2/",
+      "url": "https://web.archive.org/web/20190720062435id_/https://www.landquart.ch/liegengebliebene-schuhe-und-kleidungsstuecke-in-den-schulhaeusern-igis-landquart-und-mastrils-2/",
+      "period": "Wayback CDX capture 2019",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.landquart.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-1e03d67137d8a293",
+      "locality": "mastrils",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Mastrils: /liegengebliebene-schuhe-und-kleidungstuecke-in-den-schulhaeusern-igis-landquart-und-mastrils/",
+      "url": "https://web.archive.org/web/20250620131008id_/https://www.landquart.ch/liegengebliebene-schuhe-und-kleidungstuecke-in-den-schulhaeusern-igis-landquart-und-mastrils/",
+      "period": "Wayback CDX capture 2025",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.landquart.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -23952,7 +24030,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:16:07.424Z",
+      "lastProbedAt": "2026-12-05T01:44:29.633Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -23973,12 +24051,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:16:07.424Z"
+      "lastWaybackProbedAt": "2026-12-05T01:44:29.633Z"
     },
     {
       "locality": "maienfeld",
@@ -23992,17 +24070,17 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:16:07.424Z",
-      "leadsAdded": 63,
+      "lastProbedAt": "2026-12-05T01:44:29.633Z",
+      "leadsAdded": 66,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
+        "internet_archive": "leads_added",
         "swiss_newspapers": "archive_home_http_403"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
@@ -24013,12 +24091,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:16:07.424Z"
+      "lastWaybackProbedAt": "2026-12-05T01:44:29.633Z"
     },
     {
       "locality": "malans",
@@ -24032,8 +24110,48 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:16:07.424Z",
+      "lastProbedAt": "2026-12-05T01:44:29.633Z",
       "leadsAdded": 35,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "swiss_newspapers": "archive_home_http_403"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-05T01:44:29.633Z"
+    },
+    {
+      "locality": "mastrils",
+      "canonicalName": "Mastrils",
+      "sourceDomains": [
+        {
+          "domain": "www.landquart.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-05T01:44:29.633Z",
+      "leadsAdded": 32,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "leads_added",
@@ -24049,52 +24167,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:16:07.424Z"
-    },
-    {
-      "locality": "mastrils",
-      "canonicalName": "Mastrils",
-      "sourceDomains": [
-        {
-          "domain": "www.landquart.ch",
-          "localitySpecific": false,
-          "verification": "parent_domain_candidate_pending",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:16:07.424Z",
-      "leadsAdded": 29,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
-      "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ]
-      ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:16:07.424Z"
+      "lastWaybackProbedAt": "2026-12-05T01:44:29.633Z"
     },
     {
       "locality": "parpan",
@@ -24108,7 +24186,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:16:07.424Z",
+      "lastProbedAt": "2026-12-05T01:44:29.633Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -24129,12 +24207,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:16:07.424Z"
+      "lastWaybackProbedAt": "2026-12-05T01:44:29.633Z"
     },
     {
       "locality": "pratval",
@@ -24533,8 +24611,8 @@
       "lastWaybackProbedAt": "2026-12-05T01:25:58.139Z"
     }
   ],
-  "discoveryCursorLocality": "laax",
-  "lastDiscoveryAt": "2026-12-05T01:39:34.274Z",
+  "discoveryCursorLocality": "parpan",
+  "lastDiscoveryAt": "2026-12-05T01:44:29.633Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
