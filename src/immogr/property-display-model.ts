@@ -436,18 +436,18 @@ export function renderPropertyCardsHtml(
     return '<article class="card" id="property-' + htmlEscape(card.id) + '" data-search="' +
       htmlEscape([model.title, model.locality, model.address, model.description, ...model.contacts.map(item => item.value)].join(' ').toLocaleLowerCase('de-CH')) + '">' +
       title +
-      '<p><strong>Адрес:</strong> ' + model.address ? htmlEscape(model.address) : missing('Не указан') + '</p>' +
+      '<p><strong>Адрес:</strong> ' + (model.address ? htmlEscape(model.address) : missing('Не указан')) + '</p>' +
       characteristics + propertyPage +
-      '<p><strong>Количество комнат:</strong> ' + model.rooms == null ? missing('Не указано') : htmlEscape(model.rooms) + '</p>' +
-      '<p><strong>Цена:</strong> ' + model.price ? htmlEscape(model.price) : missing('Не указана') + '</p>' +
+      '<p><strong>Количество комнат:</strong> ' + (model.rooms == null ? missing('Не указано') : htmlEscape(model.rooms)) + '</p>' +
+      '<p><strong>Цена:</strong> ' + (model.price ? htmlEscape(model.price) : missing('Не указана')) + '</p>' +
       '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Открыть карту') + '</p>' +
       '<p><strong>Контактная информация:</strong> ' + contacts + '</p>' +
-      '<p><strong>Описание:</strong> ' + model.description ? htmlEscape(model.description) : missing('Описание не указано') + '</p>' +
+      '<p><strong>Описание:</strong> ' + (model.description ? htmlEscape(model.description) : missing('Описание не указано')) + '</p>' +
       '<details><summary>Дополнительно</summary><div class="extra">' +
       parties + rental +
       '<p><strong>Статус:</strong> ' + htmlEscape(model.marketingStatus) + '</p>' +
       '<p><strong>Проверка:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
-      '<p><strong>Последняя проверка:</strong> ' + model.lastChecked ? htmlEscape(model.lastChecked) : missing('Не указана') + '</p>' +
+      '<p><strong>Последняя проверка:</strong> ' + (model.lastChecked ? htmlEscape(model.lastChecked) : missing('Не указана')) + '</p>' +
       aliases + contactProvenance + flags + sources + supportingDocuments + evidence + backupDetails +
       '</div></details></article>';
   };
