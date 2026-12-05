@@ -23032,19 +23032,6 @@
       "finalUrl": "https://web.archive.org/web/20190928072035id_/http://www.trimmis.ch:80/de/gesellschaftundfreizeitundwirtschaft/tourismus/restaurants/welcome.php?action=showunternehmen&unternehmen_id=60721",
       "captureReason": null,
       "capturedAt": "2026-12-05T16:50:06.448Z"
-    },
-    {
-      "recordId": "src-4e683f52bf36b76b",
-      "locality": "flasch",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Fläsch: Philatelica Hu. 1980 91",
-      "url": "https://archive.org/details/philatelica-hu.-1980-91",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Fl%C3%A4sch%22%20OR%20description%3A%22Fl%C3%A4sch%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
