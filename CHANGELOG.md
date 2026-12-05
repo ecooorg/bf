@@ -1,3 +1,9 @@
+## 2026-12-05 — ImmoGR discovery batch integrated
+
+- Integrated all five staged discoveries into the canonical registry; record count increased from 558 to 563 and the compact HTML export now contains 563 cards.
+- Verified that every pre-existing propertyId was preserved and that none of the five new candidates matched an existing locality/address pair.
+- Compact-render workflow passed after rebase-safe integration; Core CI for the integration-fix commit passed. This changelog commit ensures the deployed app build includes the refreshed registry snapshot.
+
 ## 2026-12-05 — ImmoGR low-count locality rental discovery
 
 - Identified and staged five additional rental-history property candidates across Felsberg, Grüsch, Malans and Rodels using regional tourism catalogues, a tourism long-term-rental directory and a project-specific rental page.
