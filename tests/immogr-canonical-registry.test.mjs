@@ -155,6 +155,15 @@ test('does not treat a locality rental search page as one property listing',()=>
  ]);
  assert.equal(rows.length,2);
 });
+
+test('does not treat a shared Chur Tourismus locality directory as a property identity',()=>{
+ const directoryUrl='https://shop.churtourismus.ch/Tschiertschen/ukv';
+ const rows=canonicalizeResidentialProperties([
+  property('bazar',{localityId:'tschiertschen',displayName:'Ferienwohnung Bazar',address:'Bächli 34, 7064 Tschiertschen',rooms:4.5,areaSqm:77,evidence:[{sourceId:'bazar-directory',url:directoryUrl,title:'Chur Tourismus accommodation directory'}]}),
+  property('casa-irina',{localityId:'tschiertschen',displayName:'Ferienwohnung Casa Irina',address:'Aegerta 1 F, 7064 Tschiertschen',rooms:2.5,areaSqm:null,evidence:[{sourceId:'casa-directory',url:directoryUrl,title:'Chur Tourismus accommodation directory'}]})
+ ]);
+ assert.equal(rows.length,2);
+});
 test('merges same locality, normalized address, rooms and dwelling area regardless of title or price',()=>{
  const rows=canonicalizeResidentialProperties([
   property('a',{displayName:'4.5 Zimmer Wohnung Stationsstrasse 12',priceText:'CHF 1,850'}),
