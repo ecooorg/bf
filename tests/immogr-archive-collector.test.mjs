@@ -1007,8 +1007,9 @@ test('rental portal extraction keeps the selected locality and rejects portal UI
 
 
 test('stale archive writes preserve every latest remote card ID and union same-ID evidence',()=>{
- const latest=[property('remote-a',{evidence:[{sourceId:'old-a',quote:'old'}]}),property('remote-b')];
- const staleProposal=[property('remote-a',{evidence:[{sourceId:'new-a',quote:'new'}]}),property('new-c')];
+ const make=(id,evidence=[])=>({propertyId:id,localityId:'mastrils',displayName:id,unitType:'apartment',evidence,contacts:[],roles:[],aliases:[],rentalEpisodes:[]});
+ const latest=[make('remote-a',[{sourceId:'old-a',quote:'old'}]),make('remote-b')];
+ const staleProposal=[make('remote-a',[{sourceId:'new-a',quote:'new'}]),make('new-c')];
  const merged=mergePropertyCardsForArchiveWrite(latest,staleProposal);
  assert.deepEqual(merged.map(row=>row.propertyId).sort(),['new-c','remote-a','remote-b']);
  assert.deepEqual(merged.find(row=>row.propertyId==='remote-a').evidence.map(item=>item.sourceId),['old-a','new-a']);
