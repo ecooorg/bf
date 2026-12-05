@@ -339,8 +339,4 @@ Module-specific instructions are stored with the relevant module. They apply onl
 
 ## ImmoGR
 
-ImmoGR is a product module, not a fourth user-facing agent. For any ImmoGR task—including source code, UI, API, data, archive, documentation, testing or manual research—read `docs/AGENTS_IMMOGR.md`. It contains the ImmoGR task-mode matrix, non-destructive property identity invariant, evidence rules and delivery contract. Do not duplicate the full module rule set in this root file.
-
-For the canonical ImmoGR subject documents, see `docs/DOCUMENTATION_HIERARCHY.md`. The current mission is `docs/IMMOGR_MISSION_AND_METHOD.md`; the active module roadmap is `docs/IMMOGR_ROADMAP.md`. Use the mission and source registry as the current research-method authorities; do not rely on a retired workflow-summary document.
-
-ImmoFinder was retired on 2026-11-27. Its roadmap and technical material are historical context only; they are not current ImmoGR requirements.
+For any ImmoGR code, UI, API, data, archive, research, test or documentation task, read the module-specific instruction file: `docs/AGENTS_IMMOGR.md`. It owns ImmoGR task modes, module invariants, evidence rules, delivery requirements and the module's canonical document index. Do not duplicate ImmoGR rules in this root file.
