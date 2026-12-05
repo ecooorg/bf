@@ -3,8 +3,8 @@
   "campaign": "immogr-manual-external-enrichment",
   "inventory": "data/immogr/registry/properties.jsonl",
   "selectionOrder": "canonical JSONL order",
-  "lastConsecutiveCompletedPosition": 428,
-  "nextPosition": 429,
+  "lastConsecutiveCompletedPosition": 435,
+  "nextPosition": 436,
   "completed": [
     {
       "position": 1,
@@ -5920,106 +5920,488 @@
       "researchCoverage": "Integrated into canonical card other-067; evidence source manual-research-2026-12-05-position-428.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
+    },
+    {
+      "position": 429,
+      "propertyId": "other-066",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "No corroborated 2.5-room unit at Compognaparkweg 1. A separate 5.5-room listing at the same address exists; it is not the same unit, so facts/contact were not transferred."
+    },
+    {
+      "position": 430,
+      "propertyId": "supplied-20261203-b1-024",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Homegate confirms 2.5 rooms, 52 m², 3rd floor, CHF 1,100 gross, available 01.12.2026. Advertiser Francesco Polti; phone hidden. No owner role/direct phone established."
+    },
+    {
+      "position": 431,
+      "propertyId": "supplied-20261203-b1-026",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Altdorfstrasse 31: 4.5 rooms, 80 m², 2nd floor, CHF 2,190 gross, built 1900. Huber Immobilien advertiser; Marius Spiller is agency contact, not proven owner/landlord."
+    },
+    {
+      "position": 432,
+      "propertyId": "supplied-20261203-b1-025",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Schulweg 7a (not 7): 4.5-room attic, 102 m², 4th floor, CHF 2,105 gross, from 01.01.2027; built 2010. No verified owner/direct contact."
+    },
+    {
+      "position": 433,
+      "propertyId": "other-069",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-address search did not corroborate a separate dwelling at Schulweg 7 (without suffix a). Schulweg 7a is a different address; no transfer."
+    },
+    {
+      "position": 434,
+      "propertyId": "supplied-20261203-b1-027",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Newhome confirms 5.5 rooms, 2nd floor, CHF 2,300/month, four bedrooms, two bathrooms, south balcony and optional garage. Blaesi Immobilien AG/Mariella Loser are intermediary; existing agency phones reconfirmed."
+    },
+    {
+      "position": 435,
+      "propertyId": "backup-53fd783ee556194a9d",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Graubünden Tourism lists self-contained Ferienwohnung Viamalablick at Compognaparkweg 5, Thusis. No property-specific owner name or direct contact published."
+    },
+    {
+      "position": 436,
+      "propertyId": "backup-8b8472b3d29402c18c",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Card combines Viamalablick with aliases Wohnung Kübler, Wohnung Urwyler and Löserweg. Independent sources identify Viamalablick at Compognaparkweg 5 and Wohnung Kübler at Roflaweg 7; identities conflict. No verified Wohnung Urwyler match. Do not merge or transfer facts."
+    },
+    {
+      "position": 437,
+      "propertyId": "backup-88aa7a41a8ab2201ea",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Graubünden Tourism lists Wohnung Kübler as a holiday apartment on the 2nd floor of a chalet at Roflaweg 7; weekly rate CHF 600 up to four persons. No owner/host name or direct contact on page."
+    },
+    {
+      "position": 438,
+      "propertyId": "backup-c302170d9f9f1a8bc4",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name/locality checks did not establish a separate property/contact for Wohnung Urwyler. No address or person inferred from Viamalablick/Kübler records."
+    },
+    {
+      "position": 439,
+      "propertyId": "backup-fad2929e14f84730e5",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Trimmis rental index checked for the unaddressed 4.5-room candidate; no exact property/address match. No contact or address transferred from nearby listings."
+    },
+    {
+      "position": 440,
+      "propertyId": "supplied-20261203-b2-039",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Graubünden property valuation identifies Cholplatzweg 22 as a 4.5-room apartment on the 1st floor (east) and records sole ownership. It does not establish a letting mandate or public owner contact; none added."
+    },
+    {
+      "position": 441,
+      "propertyId": "backup-28fdb2cef67498224c",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Card title/aliases mix a 4.5-room Montalinstrass 31 unit with a 1-room Galbutz 13 studio. Newhome identifies Galbutz 13 as a separate 1-room, 25 m² ground-floor studio (CHF 850 gross; renovated 2026), advertiser Nadia Kocher. Do not attach Montalinstrass facts to this unit."
+    },
+    {
+      "position": 442,
+      "propertyId": "rental-fca2355695458b3295",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Montalinstrass 31 listing: 4.5 rooms, 100 m², 3rd floor, CHF 2,250/month, replacement tenant from 01.03.2027. Conflicts with inherited Galbutz 13/1-room contact data. Advertiser private/anonymised; no owner identity/contact. Identity conflict retained."
+    },
+    {
+      "position": 443,
+      "propertyId": "backup-a4f01cc69667210b01",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Homegate confirms Montalinstrass 31 as a 4.5-room, 100 m² apartment at CHF 2,250/month, available for replacement tenant from 01.03.2027. Private advertiser anonymised; no owner/public contact. Address-linked business records not treated as letting contacts."
+    },
+    {
+      "position": 444,
+      "propertyId": "backup-9bc98b3e95598330e4",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Newhome confirms Rüfiwisweg 4a, 4.5 rooms, CHF 2,275 gross, 1st floor, available 01.01.2027. Advertiser anonymous; address-linked business records do not establish management mandate."
+    },
+    {
+      "position": 445,
+      "propertyId": "supplied-20261203-b1-028",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Homegate confirms Via Zespet 4: 1.5-room loft, 93 m² living (110 m² usable), 1st floor, built 2022, CHF 1,750/month, available 15.01.2027. Martin Bauert named; phone already in card; role not owner-confirmed."
+    },
+    {
+      "position": 446,
+      "propertyId": "other-113",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact address/locality search and current Trin rental index did not corroborate a property-specific detail page for Visut 33. No contact/facts added."
+    },
+    {
+      "position": 447,
+      "propertyId": "backup-6dbd66c56d150978e7",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Switzerland Tourism lists Casa Hirundella as a separate holiday-apartment entry in Trin Mulin. Flims Laax Falera Management AG is booking intermediary only; no legal owner/direct contact verified."
+    },
+    {
+      "position": 448,
+      "propertyId": "rental-b843559052d0a98da4",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official catalogue confirms Casa Hirundella. This propertyId remains separate from the other Casa Hirundella/Caflisch records; no identity consolidation performed."
+    },
+    {
+      "position": 449,
+      "propertyId": "backup-188c24563dfdcc6ca7",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Switzerland Tourism separately lists Caflisch Jacob und Erika in Trin Mulin. Flims Laax Falera Management AG is content/booking contact, not owner. No additional direct owner contact/address established."
+    },
+    {
+      "position": 450,
+      "propertyId": "backup-ac0ea4c720c0296dd0",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Trin catalogue lists Casa Hirundella as a distinct entry. Same building/area is not sufficient to merge with Caflisch or Abitaziun Patgific IDs; booking intermediary remains intermediary-only."
+    },
+    {
+      "position": 451,
+      "propertyId": "supplied-20261203-b1-029",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Switzerland Tourism confirms B&B La Scala at Via Begl dil Pre 2 and publishes +41 78 636 02 63. Page describes boutique B&B, not clearly a self-contained apartment; unit-type uncertainty remains. Existing phone reconfirmed."
+    },
+    {
+      "position": 452,
+      "propertyId": "backup-d260699d0db55ff186",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Guidle confirms Panorama da muntognas as a self-contained 2-room, 59 m² apartment, 1st floor, renovated 2023, in Casa Crap Sogn Barcazi, Trin. Not the Casa Crap guesthouse at Via Davos Crap 18. No public owner/direct contact."
+    },
+    {
+      "position": 453,
+      "propertyId": "manual-web-trin-digg-casa-crap-holiday-complex",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Graubünden Tourism describes Casa Crap at Via Davos Crap 18 as a guesthouse with multiple bedrooms, shared kitchens/bathrooms; it does not evidence four self-contained apartments. Card preserved; residential-unit classification unresolved."
+    },
+    {
+      "position": 454,
+      "propertyId": "other-186",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Comparis exact listing and Trin Mulin address checks did not produce a property-specific detail page/contact for Via Ruegna 6. Nearby Via Ruegna addresses not used to infer a match."
+    },
+    {
+      "position": 455,
+      "propertyId": "other-187",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Dreamo exact listing URL and Trin Mulin searches checked; no independently accessible detail/contact could be corroborated. No owner/address alias/contact inferred beyond saved card."
+    },
+    {
+      "position": 456,
+      "propertyId": "backup-1b7ca007f3be0485f5",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Chur Tourismus verifies Ferienhaus Aegerta at Aegerta 18: 3-storey holiday home, two double bedrooms, living/dining room, kitchen, shower/WC and garage. Host Elfrieda Stucki; public phone already in card. Ownership not inferred."
+    },
+    {
+      "position": 457,
+      "propertyId": "supplied-20261203-b1-030",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Card says Aegerta 17; current tourism entry found is Panoramablick-Galerie at Aegerta 17 H, two-level apartment for up to eight, host Michaela Miebach. Suffix/address differs; no contact/facts transferred. Exact unit unresolved."
+    },
+    {
+      "position": 458,
+      "propertyId": "backup-87f52ff1893e120943",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists Bächli 58 as a 4-room, 120 m² holiday apartment and Simon Held-Fili as contact. Official municipal renumbering maps old Bächli 58 to current Oberdorfstrasse 9. Existing phone already present; address alias only."
+    },
+    {
+      "position": 459,
+      "propertyId": "backup-a6fbde81e4884fa76a",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists Bächlistall and Anna Willi, phone 081 373 11 06; contact postal reference is Dorfladen, not verified property address. Existing phone present; no independent residential address/ownership evidence."
+    },
+    {
+      "position": 460,
+      "propertyId": "backup-0b8ffc7d01088ec111",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists Bazar at Bächli 34 as 4.5 rooms/77 m²/five beds, contact Kathrin & Silvio Brüesch. Current municipal/tourism pages identify Bächli 34 as a farm shop/kiosk. Address overlap does not prove whether dwelling is separate or current shop contact manages it."
+    },
+    {
+      "position": 461,
+      "propertyId": "backup-e0b34dc305c9b63fd9",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists Calanda as a 3-room/four-bed rental and Fam. Bergmann-Beck as published contact, with postal address in Elgg. Existing phone present. Postal address not treated as property address; ownership unverified."
+    },
+    {
+      "position": 462,
+      "propertyId": "backup-af9e2b6d6e26688698",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Chur Tourismus confirms Chalet Högger at Runcs 55g: five-room renovated chalet, three bedrooms, max six guests; host Roland Högger, phone already recorded. Host not automatically legal owner."
+    },
+    {
+      "position": 463,
+      "propertyId": "backup-1601092171db7590a4",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists Christoffel as four-room holiday apartment and Georg Christoffel as published contact. Existing three phones match brochure; no street address or legal ownership verified."
+    },
+    {
+      "position": 464,
+      "propertyId": "backup-41572387ec95fa33fb",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Chur Tourismus verifies Ferienhaus Clüsbuel at Clüsstrasse 26, host Jürg and Ruth Zinsli, phone already recorded. Listing classifies as holiday house/apartment/Maiensäss; ownership not inferred."
+    },
+    {
+      "position": 465,
+      "propertyId": "backup-03f9aebd795df5a716",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists Enderdorf as 3.5 rooms/four beds and Jürg/Marianne Kohler as historical contact. Existing phone present. Bad Ragaz postal address not copied to property; no street address/ownership verified."
+    },
+    {
+      "position": 466,
+      "propertyId": "backup-93068387e154f139cb",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists Engi Café as two rooms/65 m²/four beds, contact Graziella Engi/Jörg Schönfelder. Existing phones reconfirmed. Café website/address does not establish independent dwelling or ownership; unit remains review point."
+    },
+    {
+      "position": 467,
+      "propertyId": "legacy-13669403403e8936ad",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Chur Tourismus verifies Ferienhaus Aux Losanges, five-room chalet at Enderdorfstrasse 33, rented whole for up to 12 guests. Host Armin Zink; public phone +41 78 711 64 34. Host role, not legal ownership."
+    },
+    {
+      "position": 468,
+      "propertyId": "legacy-afa33c9007a9652ac8",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Historical brochure lists a 4.5-room/77 m² Bazar rental at Bächli 34; current municipal pages describe the same address as farm shop/kiosk. This distinct propertyId is retained, not merged with the other Bazar card; dwelling/shop relationship unresolved."
+    },
+    {
+      "position": 469,
+      "propertyId": "legacy-3bdef18c5b8e2d33d8",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Chur Tourismus directory confirms Ferienwohnung Casa Irina at Aegerta 1 F and phone already present. No named owner/legal ownership added."
+    },
+    {
+      "position": 470,
+      "propertyId": "legacy-7163a245fc6a3c5de9",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Chur Tourismus directory confirms Ferienwohnung Hirt at Enderdorf 55 and existing phone. No legal ownership inference or new contact."
+    },
+    {
+      "position": 471,
+      "propertyId": "legacy-1d3e826912c1bc5a45",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Chur Tourismus confirms Ferienwohnung Jucker at Enderdorfstrasse 22, one holiday apartment/four beds; named host Jonas Jucker and existing phone. Host is not automatically legal owner."
+    },
+    {
+      "position": 472,
+      "propertyId": "legacy-7430a856c33842dfef",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search and official accommodation catalogue review did not corroborate an address/current detail/additional direct contact for Schaffert-Coray. Three-room candidate retained; no identity inferred."
+    },
+    {
+      "position": 473,
+      "propertyId": "legacy-156c539e8f308924d6",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official detail confirms Speranza at Aegerta 17G: self-contained two-room apartment, optional extra room; long-term rental on request. Named host Regula Pfenniger, public phone 079 309 02 49. Ownership not inferred."
+    },
+    {
+      "position": 474,
+      "propertyId": "backup-ea92b4b0d2919bef56",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists Haus 18 and Christian Suter with phone already present and postal address in Feldmeilen. No rental-unit address/exact physical match; contact postal address not copied to property."
+    },
+    {
+      "position": 475,
+      "propertyId": "legacy-c8d8148fded4c8c477",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Chur Tourismus Jucker page identifies Enderdorfstrasse 22, host Jonas Jucker and public phone +41 77 416 76 12. Separate propertyId preserved despite possible same-unit relation to another Jucker card; no merge."
+    },
+    {
+      "position": 476,
+      "propertyId": "backup-5b56ba598ca7e10d40",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists J.O.Y. as 3.5 rooms/60 m²/four beds, Otto Geiger as historical contact, with both phone numbers already in card. No street address/current owner mandate verified."
+    },
+    {
+      "position": 477,
+      "propertyId": "backup-11da2fa95b283d63d4",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2015/16 brochure lists Luzi Sprecher as three rooms/five beds and publishes two phone numbers already in card. No exact street address or additional direct contact found; host/proprietor candidate only."
+    },
+    {
+      "position": 478,
+      "propertyId": "legacy-3f4f4f64c2654c8526",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Chur Tourismus directory confirms Maiensäss Spinazmann at Spinezman 112 and existing phone. No named owner/legal ownership evidence found."
     }
   ],
-  "note": "All 33 research outcomes were applied additively to canonical cards. 33 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T10:47:10.881Z",
+  "note": "50 canonical cards (429–478) researched: 43 COMPLETE, 7 PARTIAL due documented identity/unit-role conflicts. Integration pending; consecutive cursor stops at 435.",
+  "lastUpdatedAt": "2026-12-05",
   "lastRun": {
-    "date": "2026-12-05T11:42:00Z",
-    "requestedCount": 33,
+    "date": "2026-12-05",
+    "requestedCount": 50,
     "selectedPositions": [
-      212,
-      220,
-      221,
-      253,
-      259,
-      265,
-      266,
-      273,
-      294,
-      298,
-      347,
-      349,
-      350,
-      352,
-      353,
-      358,
-      359,
-      360,
-      362,
-      363,
-      364,
-      365,
-      366,
-      368,
-      369,
-      370,
-      371,
-      372,
-      373,
-      374,
-      375,
-      377,
-      378
+      429,
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444,
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478
     ],
     "selectedPropertyIds": [
-      "backup-a9cd128b72fff483fd",
-      "backup-3e2da791a1d4d42e47",
-      "rental-ef7e0ed54e85fbbe5e",
-      "backup-173c492af70b5b8f25",
-      "backup-1f256afa9e071b82b0",
-      "backup-a7479452c386d6ac3b",
-      "backup-5caf1f89cacc74c34c",
-      "supplied-20261203-b2-037",
-      "backup-18e26c90e43012ce3b",
-      "backup-597c56d9938187ab28",
-      "manual-web-mastrils-2022-25-67",
-      "manual-web-mastrils-2022-ragazerstrasse5-3r",
-      "other-188",
-      "manual-web-mastrils-2022-45-91",
-      "manual-web-mastrils-2022-holiday-60",
-      "backup-410923aa13b2a54e1f",
-      "backup-354160ad1cf374715d",
-      "backup-9bf3eecdf4a35e6af8",
-      "backup-c403f8f27ec9c1dc9a",
-      "backup-6876c0a065a5e42247",
-      "backup-8c4e795d4cf439b7ed",
-      "backup-d911c2009ee8fbb642",
-      "backup-0c814df3c64952dcda",
-      "backup-192dc2a8e8702d4f1e",
-      "backup-b3d72dd773f9bca9e8",
-      "backup-7798990e6e9c2f4294",
-      "backup-156aad977f60713d26",
-      "backup-618593709ce21ca890",
-      "backup-27ff114c27320a5f43",
-      "backup-149c4344d3871fc438",
-      "backup-4ccb49b1b5297b95a4",
-      "backup-f653ba5859b6b13d69",
-      "rental-4c282fe2cf49094646"
+      "other-066",
+      "supplied-20261203-b1-024",
+      "supplied-20261203-b1-026",
+      "supplied-20261203-b1-025",
+      "other-069",
+      "supplied-20261203-b1-027",
+      "backup-53fd783ee556194a9d",
+      "backup-8b8472b3d29402c18c",
+      "backup-88aa7a41a8ab2201ea",
+      "backup-c302170d9f9f1a8bc4",
+      "backup-fad2929e14f84730e5",
+      "supplied-20261203-b2-039",
+      "backup-28fdb2cef67498224c",
+      "rental-fca2355695458b3295",
+      "backup-a4f01cc69667210b01",
+      "backup-9bc98b3e95598330e4",
+      "supplied-20261203-b1-028",
+      "other-113",
+      "backup-6dbd66c56d150978e7",
+      "rental-b843559052d0a98da4",
+      "backup-188c24563dfdcc6ca7",
+      "backup-ac0ea4c720c0296dd0",
+      "supplied-20261203-b1-029",
+      "backup-d260699d0db55ff186",
+      "manual-web-trin-digg-casa-crap-holiday-complex",
+      "other-186",
+      "other-187",
+      "backup-1b7ca007f3be0485f5",
+      "supplied-20261203-b1-030",
+      "backup-87f52ff1893e120943",
+      "backup-a6fbde81e4884fa76a",
+      "backup-0b8ffc7d01088ec111",
+      "backup-e0b34dc305c9b63fd9",
+      "backup-af9e2b6d6e26688698",
+      "backup-1601092171db7590a4",
+      "backup-41572387ec95fa33fb",
+      "backup-03f9aebd795df5a716",
+      "backup-93068387e154f139cb",
+      "legacy-13669403403e8936ad",
+      "legacy-afa33c9007a9652ac8",
+      "legacy-3bdef18c5b8e2d33d8",
+      "legacy-7163a245fc6a3c5de9",
+      "legacy-1d3e826912c1bc5a45",
+      "legacy-7430a856c33842dfef",
+      "legacy-156c539e8f308924d6",
+      "backup-ea92b4b0d2919bef56",
+      "legacy-c8d8148fded4c8c477",
+      "backup-5b56ba598ca7e10d40",
+      "backup-11da2fa95b283d63d4",
+      "legacy-3f4f4f64c2654c8526"
     ],
-    "completeCount": 33,
-    "partialCount": 0,
+    "completeCount": 43,
+    "partialCount": 7,
     "blockedCount": 0,
-    "firstUncompletedPosition": 429,
-    "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-repeat-33-r2.jsonl",
-    "note": "All 33 research outcomes were applied additively to canonical cards. 33 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 33,
-    "integratedAt": "2026-12-05T10:47:10.881Z"
+    "firstUncompletedPosition": 436,
+    "status": "PENDING",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-429-478.jsonl",
+    "note": "50 canonical cards (429–478) researched: 43 COMPLETE, 7 PARTIAL due documented identity/unit-role conflicts. Integration pending; consecutive cursor stops at 435."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-repeat-33-r2.jsonl",
-    "integratedCount": 33,
-    "completeCount": 33,
-    "partialCount": 0,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-429-478.jsonl",
+    "integratedCount": 0,
+    "completeCount": 43,
+    "partialCount": 7,
     "blockedCount": 0,
-    "evidenceAdded": 33,
+    "evidenceAdded": 0,
     "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T10:47:10.881Z"
+    "propertyIdSetPreserved": null,
+    "integratedAt": null
   }
 }
