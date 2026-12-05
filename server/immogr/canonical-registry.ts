@@ -805,7 +805,7 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   const existingCanonical: CanonicalProperty[] = [];
   for (const line of existingText.split(/\r?\n/)) {
     if (!line.trim()) continue;
-    try { const row = JSON.parse(line); if (row?.propertyId && Array.isArray(row.evidence)) existingCanonical.push(row); } catch {}
+    try { const row = JSON.parse(line); if (row?.propertyId) existingCanonical.push(row); } catch {}
   }
   const staged: CanonicalProperty[] = [];
   for (const locality of IMMOGR_LOCALITIES) {
