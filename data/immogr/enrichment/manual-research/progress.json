@@ -7155,7 +7155,7 @@
         "https://www.interhome.ch/schweiz/mittelbuenden/valbella/"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card backup-b488d183f2900b6ab1; evidence source manual-research-2026-12-05-position-532.",
+      "researchCoverage": "Integrated into canonical card backup-b488d183f2900b6ab1; evidence source manual-research-2026-12-05T12:44:30.000Z-position-532.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7183,7 +7183,7 @@
         "https://www.interhome.ch/schweiz/mittelbuenden/valbella/"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card backup-32b6be0377edfed574; evidence source manual-research-2026-12-05-position-534.",
+      "researchCoverage": "Integrated into canonical card backup-32b6be0377edfed574; evidence source manual-research-2026-12-05T12:44:30.000Z-position-534.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7295,7 +7295,7 @@
         "https://realadvisor.ch/de/mieten/7205-zizers/wohnung"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-061; evidence source manual-research-2026-12-05-position-542.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-061; evidence source manual-research-2026-12-05T12:44:30.000Z-position-542.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7365,7 +7365,7 @@
         "https://realadvisor.ch/de/mieten/7205-zizers/wohnung"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card backup-59487d36373e2173d3; evidence source manual-research-2026-12-05-position-547.",
+      "researchCoverage": "Integrated into canonical card backup-59487d36373e2173d3; evidence source manual-research-2026-12-05T12:44:30.000Z-position-547.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7435,7 +7435,7 @@
         "https://www.comparis.ch/immobilien/marktplatz/details/show/36946005"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-065; evidence source manual-research-2026-12-05-position-552.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-065; evidence source manual-research-2026-12-05T12:44:30.000Z-position-552.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7463,7 +7463,7 @@
         "https://www.comparis.ch/immobilien/marktplatz/details/show/35266728"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-064; evidence source manual-research-2026-12-05-position-554.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-064; evidence source manual-research-2026-12-05T12:44:30.000Z-position-554.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7523,8 +7523,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Append a uniquely keyed follow-up evidence record for each of the six PARTIAL cards rechecked in this run. The previous same-day run was integrated idempotently but reused source IDs already present from earlier same-day batches; this follow-up uses a timestamped run date to retain the new evidence without changing PARTIAL statuses.",
-  "lastUpdatedAt": "2026-12-05T12:44:30.000Z",
+  "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T12:45:13.534Z",
   "lastRun": {
     "date": "2026-12-05T12:44:30.000Z",
     "requestedCount": 6,
@@ -7551,21 +7551,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554-followup.jsonl",
     "newPositions": [],
-    "note": "Append a uniquely keyed follow-up evidence record for each of the six PARTIAL cards rechecked in this run. The previous same-day run was integrated idempotently but reused source IDs already present from earlier same-day batches; this follow-up uses a timestamped run date to retain the new evidence without changing PARTIAL statuses."
+    "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 6,
+    "integratedAt": "2026-12-05T12:45:13.534Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554-followup.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 6,
     "completeCount": 0,
     "partialCount": 6,
     "blockedCount": 0,
+    "evidenceAdded": 6,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T12:45:13.534Z"
   },
   "runHistory": [
     {
