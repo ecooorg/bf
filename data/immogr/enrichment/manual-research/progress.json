@@ -1457,11 +1457,11 @@
       "address": "Girabodawäg 2, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Girabodawäg 2, 7075 Churwalden. EGID 1208192, EGAID 100741713, EGRID CH453408770081, parcel 21039. Building year 1978, building footprint 358 m², floors 4, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The property manager's exact Ruggli page confirms a 4.5-room holiday apartment at Girabodawäg 2 with 120 m², six beds and occupancy up to five adults plus one child. The apartment is on the 1st floor and at the rear on ground-floor level. Published tariffs: summer CHF 180/day or CHF 1,260/week; winter CHF 290/day or CHF 2,030/week; linen CHF 28/person/week and final cleaning CHF 180. Existing Bestzeit/Bosshard contact details remain unchanged.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "Integrated into canonical card backup-7ed9a773143fab6e99; evidence source manual-research-2026-12-05T13:20:00.000Z-position-105.",
+      "researchCoverage": "Integrated into canonical card backup-7ed9a773143fab6e99; evidence source manual-research-2026-12-05T15:00:00.000Z-position-105.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -1495,11 +1495,11 @@
       "address": "Girabodawäg 5, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Girabodawäg 5, 7075 Churwalden. EGID 1208194, EGAID 102011198, EGRID CH340008772324, parcel 20966. Building year 1972, building footprint 295 m², floors 5, registered dwellings at entrance 12. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The current Bestzeit Ferienwohnungen homepage lists the exact Churwalden property Seeli as a 4.5-room holiday apartment with a winter-season starting price from CHF 1,820/week. This is a seasonal starting tariff, not a fixed weekly price; no area is published on the accessible page. Existing agency contact details are already present in the card.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "Integrated into canonical card backup-5e8ed8f48cc5ce1fe9; evidence source manual-research-2026-12-05T13:20:00.000Z-position-108.",
+      "researchCoverage": "Integrated into canonical card backup-5e8ed8f48cc5ce1fe9; evidence source manual-research-2026-12-05T15:00:00.000Z-position-108.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -2632,13 +2632,13 @@
       "address": "Via Stenna 3, Haus Muntogna, 7017 Flims",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "A separate Booking.com accommodation named Edelweiss Ferienwohnung Stenna Bergblick is listed at Via Stenna 3 with two bedrooms and 732 ft² (about 68 m²). This card is a named Haus Muntogna ski-in/ski-out apartment at the same address. No unit number or host evidence links the two names; no area or contacts are transferred.",
+      "outcome": "The exact-name Booking.com listing for Flims Stenna 3.5 Zimmer direkt an der Bergbahn, Haus Muntogna, confirms Via Stenna 3, Flims, 3.5 rooms, 61 m², two bedrooms and two bathrooms. The property name, address and room count match the canonical card; the 61 m² is therefore attributed to this specific unit, not the separate Edelweiss Ferienwohnung at the same address.",
       "sourcesChecked": [
         "Exact property detail page",
         "Official accommodation or listing page",
         "Public business/contact context where applicable"
       ],
-      "researchCoverage": "Integrated into canonical card backup-e75698aa88b0db77b2; evidence source manual-research-2026-12-05T13:45:00.000Z-position-193.",
+      "researchCoverage": "Integrated into canonical card backup-e75698aa88b0db77b2; evidence source manual-research-2026-12-05T15:00:00.000Z-position-193.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3334,14 +3334,14 @@
       "address": "Cuolm Liung 30, 7032 Laax Murschetg",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "The official Graubünden Tourism page confirms Alp Resort Ski In/Ski Out at Cuolm Liung 30, Laax Murschetg, a 4.5-room holiday apartment for six guests. It identifies Flims Laax Falera Management AG as the responsible destination-content provider. The card already has the booking intermediary contact; no area or owner attribution is published.",
+      "outcome": "The exact official Flims Laax accommodation page lists the Alp Resort Ski In/Ski Out apartment at 95 m²; the exact-name Switzerland Tourism and Booking.com listings state 93 m². Both sources confirm the 4.5-room apartment for six guests at Cuolm Liung 30, but the living-area figures differ by 2 m². Keep areaSqm empty pending reconciliation rather than choosing one value. No owner or direct host is exposed by the tourism page.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Integrated into canonical card backup-3cea4088a8c7c5ed0b; evidence source manual-research-2026-12-05T13:45:00.000Z-position-240.",
+      "researchCoverage": "Integrated into canonical card backup-3cea4088a8c7c5ed0b; evidence source manual-research-2026-12-05T15:00:00.000Z-position-240.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -7774,8 +7774,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Exact provider pages for Ruggli and Seeli plus Booking.com for the named Stenna/Haus Muntogna unit. Ruggli's 120 m² and seasonal tariffs are added; Seeli receives a date-dependent starting rate; Stenna's 61 m² is unit-specific; Alp Resort area discrepancy (93 vs 95 m²) is preserved without filling.",
-  "lastUpdatedAt": "2026-12-05T15:00:00.000Z",
+  "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:27:00.881Z",
   "lastRun": {
     "date": "2026-12-05T15:00:00.000Z",
     "requestedCount": 4,
@@ -7798,21 +7798,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-bestzeit-and-flims-four-cards.jsonl",
     "newPositions": [],
-    "note": "Exact provider pages for Ruggli and Seeli plus Booking.com for the named Stenna/Haus Muntogna unit. Ruggli's 120 m² and seasonal tariffs are added; Seeli receives a date-dependent starting rate; Stenna's 61 m² is unit-specific; Alp Resort area discrepancy (93 vs 95 m²) is preserved without filling."
+    "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 4,
+    "integratedAt": "2026-12-05T13:27:00.881Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-bestzeit-and-flims-four-cards.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 4,
     "completeCount": 0,
     "partialCount": 4,
     "blockedCount": 0,
+    "evidenceAdded": 4,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:27:00.881Z"
   },
   "runHistory": [
     {
