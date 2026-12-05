@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-05T03:23:18.361Z",
+  "generatedAt": "2026-12-05T03:27:58.226Z",
   "localities": 45,
   "stagedPropertyRecords": 248,
   "legacyCardsRead": 0,
@@ -12,7 +12,7 @@
   "backupArchivePath": "data/immogr/recovery/PROPERTY_CARDS_ARCHIVE_401.original.md",
   "backupArchiveSha256": null,
   "backupArchiveUsage": "audit-only; never read during canonical registry rebuild or runtime rendering",
-  "canonicalResidentialUnits": 472,
+  "canonicalResidentialUnits": 516,
   "excludedAggregateCatalogueRecords": 0,
   "excludedKnownContaminatedOrOutOfScopeRecords": 0,
   "excludedKnownNonResidentialBuildingRecords": 0,
@@ -77,6 +77,6 @@
     "data/immogr-properties-607.html",
     "data/immogr/saved-cards.json"
   ],
-  "excludedRecordsAuditCount": 251,
+  "excludedRecordsAuditCount": 215,
   "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced"
 }
