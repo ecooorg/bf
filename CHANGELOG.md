@@ -1,3 +1,8 @@
+## 2026-12-05 — P133.29a — Core CI docs-integrity allowlist repair
+
+- Added the maintained ImmoGR print-source intelligence document to the canonical `docs/` prose allowlist. The failing Core CI check was governance-only; no application logic changed.
+- Synchronized the non-product patch identity in `package.json` and the four root identity fields in `package-lock.json`.
+
 ## 2026-12-05 — P133.29 — ImmoGR print intelligence integration
 
 - Wired the six-stage source pipeline into the scheduled archive collector while preserving discovery, capture and property-processing receipts.
