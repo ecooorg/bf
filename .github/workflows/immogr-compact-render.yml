@@ -66,7 +66,7 @@ jobs:
       - name: Rebase on latest main and render the latest registry snapshot
         run: |
           git fetch origin main
-          git rebase origin/main
+          git reset --hard origin/main
           node scripts/immogr-integrate-manual-research.mjs
           npm run immogr:export-cards
           node --input-type=module -e 'import { readFileSync } from "node:fs"; const rows=readFileSync("data/immogr/registry/properties.jsonl","utf8").split(/\r?\n/).filter(Boolean); const html=readFileSync("data/immogr-properties-compact.html","utf8"); const cards=(html.match(/<article class="card"/g)||[]).length; if(cards!==rows.length) throw new Error("Compact HTML count "+cards+" does not match canonical registry count "+rows.length);'
