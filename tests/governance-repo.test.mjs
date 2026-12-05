@@ -104,7 +104,7 @@ test('AGENTS.md binds documentation layout rule', () => {
   const agents = read('AGENTS.md');
   assert.match(agents, /nested folders under/);
   assert.match(agents, /MODEL_REGISTRY/);
-  assert.match(agents, /open only on explicit Navigator request|VIX-CONCEPT/);
+  assert.match(agents, /open only on explicit Owner request|VIX-CONCEPT/);
 });
 
 test('scripts layout: no per-patch tools; integrity allowlist present', () => {
