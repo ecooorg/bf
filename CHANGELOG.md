@@ -1,3 +1,8 @@
+## 2026-12-05 — P133.30 — Fix scanned-PDF OCR input type
+
+- Fixed PDF.js input normalization: the OCR pipeline now passes a plain `Uint8Array` rather than Node `Buffer`, as required by `unpdf`. This restores processing of image-only scanned PDFs instead of failing before Poppler/Tesseract fallback.
+- Added the failure found by the real Tesseract/Poppler CI fixture to the regression evidence; Core CI is rerun with the scanned-PDF test enabled.
+
 ## 2026-12-05 — P133.29a — Core CI docs-integrity allowlist repair
 
 - Added the maintained ImmoGR print-source intelligence document to the canonical `docs/` prose allowlist. The failing Core CI check was governance-only; no application logic changed.
