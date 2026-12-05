@@ -2,7 +2,7 @@
  * Keep-alive for Render free tier (sleeps after ~15 min without inbound HTTP).
  *
  * Strategy:
- *  - schedule the *next* ping on a hard five-minute timer, never blocked by a hung visit;
+ *  - schedule the *next* liveness ping on a hard twelve-minute timer;
  *  - each visit has a short AbortSignal timeout so the public liveness endpoint /health cannot stall the loop;
  *  - first ping 20–60s after boot;
  *  - on failure, retry in 30–60s without postponing the regular cadence forever;
@@ -12,8 +12,8 @@
  * way to wake an already-sleeping free instance.
  */
 
-const MIN_GAP_MS = 5 * 60_000;
-const MAX_GAP_MS = 5 * 60_000; // exact five-minute archive cadence; safely below Render's idle window
+const MIN_GAP_MS = 12 * 60_000;
+const MAX_GAP_MS = 12 * 60_000; // liveness-only cadence, with margin below Render's 15-minute idle window
 const RETRY_MIN_MS = 30_000;
 const RETRY_MAX_MS = 60_000;
 const REQUEST_TIMEOUT_MS = 15_000;
@@ -47,7 +47,7 @@ function resolveBaseUrl(): string {
   return '';
 }
 
-export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void> | void } = {}): () => void {
+export function startKeepAlive(): () => void {
   if (process.env.KEEP_ALIVE === 'false' || process.env.KEEP_ALIVE === '0') {
     // Render free tier sleeps after ~15 min idle. Without keep-alive, the first
     // user request pays a cold-start tax (often >60s) and schedule ticks cannot run.
@@ -65,8 +65,6 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
   let inFlight = false;
   let stopped = false;
   let timer: ReturnType<typeof setTimeout> | null = null;
-
-  const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
 
   async function request(path: string, kind: 'api' | 'html', referer?: string, parent?: AbortSignal): Promise<{ status: number }> {
     const id: Identity = { ua: pick(USER_AGENTS), lang: pick(LANGUAGES) };
@@ -110,15 +108,6 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
       }
       // Optional soft HTML touch; ignore failures — health is the contract.
       await request('/', 'html', home, budget.signal).catch(() => undefined);
-      if (options.onScheduledVisit) {
-        const probeStarted = Date.now();
-        try {
-          await options.onScheduledVisit();
-          console.info(`[KeepAlive] ImmoGR scheduled source probe finished in ${Date.now() - probeStarted}ms`);
-        } catch (error) {
-          console.warn('[KeepAlive] ImmoGR scheduled source probe failed', String((error as Error)?.message || error).slice(0, 140));
-        }
-      }
       visits += 1;
       const ms = Date.now() - started;
       console.log(`[KeepAlive] ok #${visits} health=${health.status} in ${ms}ms; cadence 5 min`);
@@ -141,8 +130,7 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
       schedule(retry);
       return;
     }
-    // Start the next timer independently of the long collection callback. If it fires
-    // during a batch, the inFlight guard defers only 30–60s instead of waiting a full cadence.
+    // Schedule liveness independently of any archive or property-processing workflow.
     schedule(nextGapMs());
     const ok = await visit();
     if (stopped) return;
@@ -165,7 +153,7 @@ export function startKeepAlive(options: { onScheduledVisit?: () => Promise<void>
     timer.unref?.();
   };
 
-  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 5 min (health + scheduled five-locality ImmoGR archive batch)`);
+  console.log(`[KeepAlive] started, target: ${baseUrl}, cadence 12 min (liveness only; archive work runs in GitHub Actions)`);
   schedule(rnd(FIRST_PING_MIN_MS, FIRST_PING_MAX_MS));
 
   return () => {

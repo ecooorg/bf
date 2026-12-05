@@ -107,38 +107,24 @@ test('source crawl collapses language variants and prioritizes German rental lin
 test('background continuation resumes one persisted source at a time and retains run diagnostics',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');assert.match(s,/JOIN immogr_source_crawl_state c ON c\.session_id=s\.id/);assert.match(s,/sourceIds:\[session\.source_id\]/);assert.match(s,/diagnostics=CASE WHEN \$4 THEN diagnostics ELSE \$3::jsonb END/);});
 
 
-test('scheduled ImmoGR monitor sweeps one source at a time for Chur and Tschiertschen without paid providers',()=>{
- const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');
+test('Render KeepAlive is a liveness-only 12-minute pinger; scheduled writers run in GitHub Actions',()=>{
  const keep=readFileSync(new URL('../server/keepAlive.ts',import.meta.url),'utf8');
  const server=readFileSync(new URL('../server.ts',import.meta.url),'utf8');
- const migration=readFileSync(new URL('../migrations/050_immogr_scheduled_source_monitor.sql',import.meta.url),'utf8');
- assert.match(s,/monitorLocalityIds = \['chur', 'tschiertschen'\]/);
- assert.match(s,/while \(backgroundCrawlBusy && Date\.now\(\) < backgroundWaitDeadline\)/);
- assert.match(s,/if\(backgroundCrawlBusy\|\|scheduledMonitorBusy\)return/);
- assert.match(s,/sourceIds: \[sourceId\]/);
- assert.match(s,/__backgroundResume: true/);
- assert.match(s,/immogr_scheduled_source_monitor_runs/);
- assert.ok(s.includes("SET next_source_index=(next_source_index+1) % $2"));
- assert.ok(!s.includes("const pending = await pool.query"));
- assert.match(s,/const resumable = Boolean\(session\.rows\[0\]\?\.active\)/);
- assert.match(s,/UPDATE immogr_scheduled_source_monitor_runs SET status=\$2,last_polled_at=now\(\)/);
- assert.equal((s.match(/setHeader\(_name: string, _value: string\)/g)||[]).length,1);
- assert.equal((s.match(/setHeader\(_name:string,_value:string\)/g)||[]).length,1);
- assert.match(s,/sourceRegistry\.sources\[nextIndex\]\.id/);
- assert.match(keep,/MIN_GAP_MS = 10 \* 60_000/);
+ const collector=readFileSync(new URL('../.github/workflows/immogr-archive-collector.yml',import.meta.url),'utf8');
+ const processor=readFileSync(new URL('../.github/workflows/immogr-archive-processing.yml',import.meta.url),'utf8');
  assert.match(keep,/MAX_GAP_MS = 12 \* 60_000/);
- assert.match(keep,/cadence 10–12 min/);
- assert.match(keep,/options\.onScheduledVisit\(\)/);
- assert.match(server,/startKeepAlive\(\{ onScheduledVisit: runImmoGRScheduledSourceMonitorTick \}\)/);
- assert.match(migration,/CREATE TABLE IF NOT EXISTS immogr_scheduled_source_monitor_state/);
- assert.match(migration,/CREATE TABLE IF NOT EXISTS immogr_scheduled_source_monitor_runs/);
+ assert.match(keep,/request\('\/health', 'api', home, budget\.signal\)/);
+ assert.doesNotMatch(keep,/onScheduledVisit/);
+ assert.match(server,/startKeepAlive\(\)/);
+ assert.match(collector,/cron: '1-56\/5 \* \* \* \*'/);
+ assert.match(processor,/cron: '4-54\/10 \* \* \* \*'/);
 });
 
 
 test('large sitemap queues use bounded Set-based deduplication and yield to the event loop',()=>{const s=readFileSync(new URL('../server/immogr/index.ts',import.meta.url),'utf8');const d=readFileSync(new URL('../server/immogr/discovery-scope.ts',import.meta.url),'utf8');assert.match(s,/let queueKeys=new Set<string>\(\)/);assert.match(s,/!queueKeys\.has\(key\)/);assert.match(s,/queue\.length<5000/);assert.match(s,/sitemapIndex%250===0\)await new Promise<void>\(resolve=>setImmediate\(resolve\)\)/);assert.doesNotMatch(s,/queue\.some\(\(entry\)=>crawlUrlKey\(entry\.url\)/);assert.match(d,/Math\.min\(maxUrls, 5000\)/);});
 
 
-test('KeepAlive uses the dedicated public liveness endpoint before the locality source probe',()=>{const keep=readFileSync(new URL('../server/keepAlive.ts',import.meta.url),'utf8');const routes=readFileSync(new URL('../server/healthRoutes.ts',import.meta.url),'utf8');assert.match(keep,/request\('\/health', 'api', home, budget\.signal\)/);assert.match(routes,/app\.get\('\/health'/);assert.match(keep,/options\.onScheduledVisit\(\)/);});
+test('KeepAlive pings the dedicated public liveness endpoint only',()=>{const keep=readFileSync(new URL('../server/keepAlive.ts',import.meta.url),'utf8');const routes=readFileSync(new URL('../server/healthRoutes.ts',import.meta.url),'utf8');assert.match(keep,/request\('\/health', 'api', home, budget\.signal\)/);assert.match(routes,/app\.get\('\/health'/);assert.doesNotMatch(keep,/onScheduledVisit/);});
 
 
 test('provider leads are locality hints and personal Facebook profile URLs are rejected', async () => {

@@ -41,5 +41,5 @@ jobs:
             echo "Official GWR enrichment is unchanged."
             exit 0
           fi
-          git commit -m "data(immogr): refresh public GWR locality enrichment"
+          git commit -m "[skip render] [skip ci] data(immogr): refresh public GWR locality enrichment"
           git push origin HEAD:main

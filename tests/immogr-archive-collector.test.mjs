@@ -231,7 +231,7 @@ test('archive source IDs are stable and content extraction removes active markup
  assert.equal(parsed.links[0].label,'Chronik');
 });
 
-test('five-minute Render KeepAlive dispatches a serialized five-locality by five-provider collection and extraction cycle',async()=>{
+test('GitHub Actions independently schedules five-minute collection and ten-minute extraction; Render KeepAlive is liveness-only',async()=>{
  const {readFile}=await import('node:fs/promises');
  const collector=await readFile(new URL('../server/immogr/archive-collector.ts',import.meta.url),'utf8');
  const script=await readFile(new URL('../scripts/immogr-archive-collect.mjs',import.meta.url),'utf8');
@@ -244,17 +244,30 @@ test('five-minute Render KeepAlive dispatches a serialized five-locality by five
  assert.match(collector,/selectDiscoveryLocalityBatch\(targets,cursor,ARCHIVE_BATCH_SIZE\)/);
  assert.match(collector,/const \[wayback,ePeriodica,swissCollections,internetArchive,swissNewspapers\]=await Promise\.all/);
  assert.doesNotMatch(collector,/cooldown_24h|lastWaybackProbedAt[^\n]*24\s*\*\s*60/);
- assert.match(script,/runArchiveScheduledCycle/);
+ assert.match(script,/runArchiveCollectionCycle/);
+ assert.doesNotMatch(script,/runArchiveScheduledCycle/);
  assert.match(workflow,/workflow_dispatch/);
- assert.doesNotMatch(workflow,/schedule:/);
+ assert.match(workflow,/cron: '1-56\/5 \* \* \* \*'/);
  assert.match(workflow,/queue: max/);
  assert.match(processor,/workflow_dispatch/);
- assert.doesNotMatch(processor,/schedule:/);
- assert.match(server,/startKeepAlive\(\{ onScheduledVisit: runImmoGRKeepAliveCallback \}\)/);
- assert.match(routes,/dispatchArchiveScheduledWorkflow/);
- assert.match(keepAlive,/MIN_GAP_MS = 5 \* 60_000/);
- assert.match(keepAlive,/MAX_GAP_MS = 5 \* 60_000/);
- assert.match(keepAlive,/await options\.onScheduledVisit\(\)/);
+ assert.match(processor,/cron: '4-54\/10 \* \* \* \*'/);
+ assert.match(processor,/queue: max/);
+ assert.match(server,/startKeepAlive\(\)/);
+ assert.doesNotMatch(server,/onScheduledVisit/);
+ assert.doesNotMatch(routes,/dispatchArchiveScheduledWorkflow/);
+ assert.match(keepAlive,/MIN_GAP_MS = 12 \* 60_000/);
+ assert.match(keepAlive,/MAX_GAP_MS = 12 \* 60_000/);
+ assert.doesNotMatch(keepAlive,/onScheduledVisit/);
+});
+
+test('ImmoGR screen loads one all-localities registry snapshot per app mount and filters locally',async()=>{
+ const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
+ assert.match(ui,/fetch\('\/api\/immogr\/search-all'/);
+ assert.match(ui,/\},\[\]\);/);
+ assert.match(ui,/REGISTRY_SNAPSHOT_KEY/);
+ assert.match(ui,/sessionStorage\.setItem/);
+ assert.match(ui,/const cards=allCards\.filter\(card=>selected==='all'\|\|card\.localityId===selected\)/);
+ assert.doesNotMatch(ui,/fetch\(endpoint/);
 });
 
 test('IIIF manifest extraction records metadata and scan page references',()=>{

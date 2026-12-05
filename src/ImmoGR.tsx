@@ -103,22 +103,28 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  </article>;
 }
 const SORTED_LOCALITIES=[...LOCALITIES].sort((a,b)=>a[1].localeCompare(b[1],'de-CH'));
+const REGISTRY_SNAPSHOT_KEY='immogr.canonical-registry-snapshot.v1';
 export default function ImmoGR() {
  const [selected,setSelected]=useState('all'),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
  const [report,setReport]=useState<ArchiveReport|null>(null),[error,setError]=useState('');
  const [processingReport,setProcessingReport]=useState<Record<string,any>|null>(null);
- const reportCache=useRef(new Map<string,ArchiveReport>()),requestSequence=useRef(0);
+ const requestSequence=useRef(0);
  useEffect(()=>{
-  let active=true;const localityId=selected,sequence=++requestSequence.current;
-  setReport(reportCache.current.get(localityId)||null);setError('');setProcessingReport(null);setBusy(false);setLoadingSaved(true);
-  const endpoint=localityId==='all'?'/api/immogr/search-all':'/api/immogr/search';
-  void fetch(endpoint,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(localityId==='all'?{}:{localityId})})
-   .then(async response=>{const body=await response.json().catch(()=>({}));if(!response.ok||!body.success)throw new Error(body.error||('Archive load failed ('+response.status+')'));return body as ArchiveReport;})
-   .then(body=>{if(active&&sequence===requestSequence.current){reportCache.current.set(localityId,body);setReport(body);}})
-   .catch(reason=>{if(active&&sequence===requestSequence.current)setError(reason instanceof Error?reason.message:'Could not load saved cards');})
+  let active=true;const sequence=++requestSequence.current;
+  let cached:ArchiveReport|null=null;
+  try{
+   const raw=sessionStorage.getItem(REGISTRY_SNAPSHOT_KEY);
+   if(raw){const parsed=JSON.parse(raw) as ArchiveReport;if(parsed?.success&&parsed.localityId==='all'&&Array.isArray(parsed.cards))cached=parsed;}
+  }catch{/* An invalid or unavailable browser snapshot is ignored safely. */}
+  if(cached)setReport(cached);
+  setError('');setProcessingReport(null);setBusy(false);setLoadingSaved(!cached);
+  void fetch('/api/immogr/search-all',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({})})
+   .then(async response=>{const body=await response.json().catch(()=>({}));if(!response.ok||!body.success||body.localityId!=='all'||!Array.isArray(body.cards))throw new Error(body.error||('Registry load failed ('+response.status+')'));return body as ArchiveReport;})
+   .then(body=>{if(active&&sequence===requestSequence.current){setReport(body);try{sessionStorage.setItem(REGISTRY_SNAPSHOT_KEY,JSON.stringify(body));}catch{/* Snapshot caching is best-effort; in-memory view remains valid. */}}})
+   .catch(reason=>{if(active&&sequence===requestSequence.current&&!cached)setError(reason instanceof Error?reason.message:'Could not load saved cards');})
    .finally(()=>{if(active&&sequence===requestSequence.current)setLoadingSaved(false);});
   return ()=>{active=false;};
- },[selected]);
+ },[]);
  async function runSearch() {
   const localityId=selected,sequence=++requestSequence.current;
   setBusy(true);setLoadingSaved(false);setError('');setProcessingReport(null);
@@ -137,14 +143,14 @@ export default function ImmoGR() {
    }
    if(!processing?.success)throw new Error('Timed out waiting for the archive processor. Please retry.');
    if(sequence===requestSequence.current)setProcessingReport(processing);
-   const r=await fetch('/api/immogr/search',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({localityId})});
-   const b=await r.json().catch(()=>({}));if(!r.ok||!b.success)throw new Error(b.error||('Archive refresh failed ('+r.status+')'));
-   if(sequence===requestSequence.current){const next=b as ArchiveReport;reportCache.current.set(localityId,next);setReport(next);}
+   const r=await fetch('/api/immogr/search-all',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({})});
+   const b=await r.json().catch(()=>({}));if(!r.ok||!b.success||b.localityId!=='all'||!Array.isArray(b.cards))throw new Error(b.error||('Registry refresh failed ('+r.status+')'));
+   if(sequence===requestSequence.current){const next=b as ArchiveReport;setReport(next);try{sessionStorage.setItem(REGISTRY_SNAPSHOT_KEY,JSON.stringify(next));}catch{/* Snapshot caching is best-effort. */}}
   } catch(e) { if(sequence===requestSequence.current)setError(e instanceof Error?e.message:'Could not process the archive'); }
   finally { if(sequence===requestSequence.current)setBusy(false); }
  }
- const cards=report?.localityId===selected?report.cards||[]:[];
- const allCards=reportCache.current.get('all')?.cards|| (selected==='all'?cards:[]);
+ const allCards=report?.localityId==='all'?report.cards||[]:[];
+ const cards=allCards.filter(card=>selected==='all'||card.localityId===selected);
  const localityCounts=new Map<string,number>(SORTED_LOCALITIES.map(([id])=>[id,0]));
  for(const card of allCards){const id=card.localityId||String(card.id||'').split(':')[0];if(localityCounts.has(id))localityCounts.set(id,(localityCounts.get(id)||0)+1);}
  const sections=(selected==='all'?SORTED_LOCALITIES:SORTED_LOCALITIES.filter(([id])=>id===selected)).map(([id,name])=>({

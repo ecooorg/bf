@@ -30,6 +30,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No new extracted evidence or card changes."
           else
-            git commit -m "ImmoGR: persist expanded manual_uploads archives"
+            git commit -m "[skip render] [skip ci] ImmoGR: persist expanded manual_uploads archives"
             git push
           fi

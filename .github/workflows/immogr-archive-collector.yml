@@ -1,7 +1,8 @@
 name: ImmoGR scheduled archive collection
 on:
-  # Render KeepAlive dispatches this workflow every five minutes.
   workflow_dispatch:
+  schedule:
+    - cron: '1-56/5 * * * *' # five-minute source-collection cadence, offset from the hour
 
 permissions:
   contents: write

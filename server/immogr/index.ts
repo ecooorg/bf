@@ -1,5 +1,5 @@
 import { invalidateLocalityArchiveCache, readLocalityArchiveStatus, searchAllLocalitiesArchive, searchLocalityArchive } from './locality-archive.ts';
-import { dispatchArchiveScheduledWorkflow, runArchivePropertyProcessingCycle, runArchiveSearchCycle } from './archive-collector.ts';
+import { runArchivePropertyProcessingCycle, runArchiveSearchCycle } from './archive-collector.ts';
 import type { Express } from 'express';
 import { randomUUID } from 'node:crypto';
 import { timingSafeEqual } from 'node:crypto';
@@ -16,7 +16,7 @@ const validPricePeriods = new Set(['month', 'week', 'night', 'season', 'unknown'
 const validPropertyTypes = new Set(['apartment', 'house', 'chalet', 'room', 'other', 'unknown']);
 const validAccessOutcomes = new Set(['reviewed', 'in_progress', 'request_failed', 'no_relevant_inventory']);
 /** Owner-scoped standalone registered-source retrieval and isolated research routes. */
-export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): () => Promise<void> {
+export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependencies = {}): void {
   const requireOwner = (req: any, res: any): boolean => {
     if (!dependencies.appAuthEnabled || !dependencies.authenticated?.(req)) {
       res.status(401).json({ success: false, error: 'Personal ImmoGR notebook requires application authentication', code: 'UNAUTHORIZED' });
@@ -35,8 +35,8 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
     batchAutoStartTimer.unref?.();
   }
 
-  // The five-minute KeepAlive callback now performs discovery -> source capture -> card extraction
-  // as one strictly ordered cycle. Do not run a competing independent extraction timer.
+  // Scheduled source collection and property extraction are independent GitHub Actions workflows.
+  // Render KeepAlive is liveness-only and must never dispatch or execute archive writers.
 
 
   const retiredForegroundPaths = [
@@ -462,6 +462,5 @@ export function registerImmoGRRoutes(app: Express, dependencies: ImmoGRDependenc
   // Temporary owner-token pilot: four localities × four selected sources, sequentially.
   // It uses search-engine grounding only; it never fetches source listing pages.
   app.post('/api/immogr/pilot', (req, res) => { if (!requireOwner(req, res)) return; return res.status(410).json({ success: false, code: 'LEGACY_SEARCH_DISABLED', error: 'Provider-based pilot search is disabled.' }); });
-  // Render KeepAlive is the sole five-minute trigger; the GitHub runner owns the serialized archive cycle.
-  return async () => { const result = await dispatchArchiveScheduledWorkflow(); console.info('[ImmoGRArchive] KeepAlive dispatched ordered discovery-capture-extraction workflow', result); if (result.status !== 'dispatched') throw new Error(String(result.reason || result.status)); };
+
 }

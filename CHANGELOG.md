@@ -1,3 +1,17 @@
+## 2026-12-05 — P133.14h — Independent ImmoGR schedules and stable card snapshots
+
+### Change record
+
+- Moved the five-minute archive collector schedule into GitHub Actions and separated ten-minute canonical property extraction into its own workflow.
+- Reduced Render KeepAlive to a liveness-only ping every 12 minutes; it no longer dispatches archive workflows.
+- Changed ImmoGR startup to fetch one complete canonical registry snapshot, cache it for the browser session, and filter all 45 localities locally. Data is refreshed on a new app mount or after an explicitly requested New Search.
+- Added Render skip markers to automated data-only workflow commits so registry, archive, compact HTML and GWR data updates do not trigger application deploys.
+
+### Verification
+
+- Added regression assertions for schedule separation, liveness-only KeepAlive, data-only commit markers and one-snapshot UI loading.
+- Render service settings were not modified; automatic deploy remains enabled for application-code changes.
+
 ## 2026-12-05 — P133.14g — ImmoGR compact-card synchronization
 
 ### Change record

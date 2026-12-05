@@ -1,8 +1,8 @@
 name: ImmoGR scheduled property extraction
 on:
-  # Scheduled extraction is part of the collector's five-minute ordered cycle.
-  # Keep manual dispatch for explicit operator reprocessing only.
   workflow_dispatch:
+  schedule:
+    - cron: '4-54/10 * * * *' # separate ten-minute property-extraction cadence
 
 permissions:
   contents: write
@@ -51,7 +51,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/immogr/archive
           if ! git diff --cached --quiet; then
-            git commit -m "ImmoGR: unpack and index supplied archives"
+            git commit -m "[skip render] [skip ci] ImmoGR: unpack and index supplied archives"
             git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
             git pull --rebase origin main
             git push
@@ -79,7 +79,7 @@ jobs:
               echo "No enrichment or canonical registry changes to commit."
               exit 0
             fi
-            git commit -m "ImmoGR: persist enriched canonical residential registry"
+            git commit -m "[skip render] [skip ci] ImmoGR: persist enriched canonical residential registry"
             if git push origin HEAD:main; then
               echo "Canonical registry and enrichment committed to main."
               exit 0

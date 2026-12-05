@@ -115,7 +115,7 @@ test('Railway deployment configuration and runtime hooks stay retired', () => {
   }
 });
 
-test('Provider-free Core CI and scoped ImmoGR archive regression run on main pushes; Render KeepAlive is five-minute scheduler', () => {
+test('Provider-free CI, independently scheduled ImmoGR writers and liveness-only Render KeepAlive are configured', () => {
   const workflowDir = path.join(root, '.github/workflows');
   const workflowFiles = readdirSync(workflowDir).filter((name) => name.endsWith('.yml') || name.endsWith('.yaml'));
   assert.ok(workflowFiles.includes('core-ci.yml'), 'minimal Core CI must exist');
@@ -148,8 +148,9 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.ok(source.includes("'server/immogr/**'"));
       assert.ok(source.includes("'tests/immogr-archive-collector.test.mjs'"));
     } else if (name === 'immogr-archive-collector.yml') {
-      // Render KeepAlive is the sole five-minute scheduler; GitHub Actions serializes the actual writer.
-      assert.deepEqual(events, ['workflow_dispatch']);
+      // GitHub Actions owns source collection; Render KeepAlive only pings /health.
+      assert.deepEqual(events, ['workflow_dispatch', 'schedule']);
+      assert.match(source, /cron: '1-56\/5 \* \* \* \*'/);
       assert.match(source, /queue: max/);
       assert.match(source, /contents: write/);
       assert.match(source, /github\.token/);
@@ -160,14 +161,19 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.match(source, /Compact HTML card count differs from canonical registry/);
       assert.match(source, /\n          NODE\n/);
       const collectorRoutes = readFileSync(path.join(root, 'server/immogr/index.ts'), 'utf8');
-      assert.ok(collectorRoutes.includes('dispatchArchiveScheduledWorkflow'));
+      assert.doesNotMatch(collectorRoutes, /dispatchArchiveScheduledWorkflow/);
       const server = readFileSync(path.join(root, 'server.ts'), 'utf8');
-      assert.match(server, /startKeepAlive\(\{ onScheduledVisit: runImmoGRKeepAliveCallback \}\)/);
+      assert.match(server, /startKeepAlive\(\)/);
+      assert.doesNotMatch(server, /onScheduledVisit/);
+      const keepAlive = readFileSync(path.join(root, 'server/keepAlive.ts'), 'utf8');
+      assert.match(keepAlive, /MAX_GAP_MS = 12 \* 60_000/);
+      assert.match(keepAlive, /liveness only/);
     } else if (name === 'immogr-archive-processing.yml') {
-      // Manual reprocessing only; scheduled extraction is part of the collector's five-minute cycle.
-      assert.deepEqual(events, ['workflow_dispatch']);
+      // Property extraction has its own ten-minute schedule and retains manual reprocessing.
+      assert.deepEqual(events, ['workflow_dispatch', 'schedule']);
+      assert.match(source, /cron: '4-54\/10 \* \* \* \*'/);
       assert.ok(source.includes('node --import tsx scripts/immogr-archive-process.mjs'));
-      assert.ok(!source.includes("'*/10 * * * *'"));
+      assert.match(source, /\[skip render\] \[skip ci\] ImmoGR: persist enriched canonical residential registry/);
       assert.match(source, /queue: max/);
       assert.match(source, /contents: write/);
       assert.match(source, /github\.token/);
@@ -183,6 +189,10 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.deepEqual(events, ['workflow_dispatch', 'schedule', 'push'], 'official public GWR enrichment is scheduled and updates only its data snapshot');
       assert.match(source, /contents: write/);
       assert.ok(source.includes("'scripts/immogr-gwr-enrichment.py'"));
+      assert.match(source, /\[skip render\] \[skip ci\] data\(immogr\): refresh public GWR locality enrichment/);
+    } else if (name === 'immogr-manual-zip-import.yml') {
+      assert.deepEqual(events, ['workflow_dispatch']);
+      assert.match(source, /\[skip render\] \[skip ci\] ImmoGR: persist expanded manual_uploads archives/);
     } else assert.deepEqual(events, ['workflow_dispatch'], name + ' must remain manual-only');
   }
 });
