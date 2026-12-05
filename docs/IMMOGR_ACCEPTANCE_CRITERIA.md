@@ -1,4 +1,4 @@
-> **Document control (2026-12-05):** These are ImmoGR acceptance checks. All persistence and rendering checks must enforce the non-destructive `propertyId` invariant in `src/AGENTS.md` §4.
+> **Document control (2026-12-05):** These are ImmoGR acceptance checks. All persistence and rendering checks must enforce the non-destructive `propertyId` invariant in `docs/AGENTS_IMMOGR.md` §4.
 
 # ImmoGR — Acceptance Criteria
 
