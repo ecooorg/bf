@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-05T04:13:13.386Z",
+  "updatedAt": "2026-12-05T04:14:54.864Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -282,7 +282,7 @@
     ]
   },
   "processing": {
-    "lastProcessedAt": "2026-12-05T04:13:13.386Z",
+    "lastProcessedAt": "2026-12-05T04:14:54.864Z",
     "documentsScanned": 15,
     "extractedCandidates": 0,
     "newCards": 0,
