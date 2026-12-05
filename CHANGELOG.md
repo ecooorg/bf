@@ -7375,6 +7375,13 @@ This unified history records implementation facts and verification evidence only
 **Summary:** AGENTS.md, ROADMAP, TECHNICAL_REPORT, CHANGELOG remain single source of truth; append-only history. AGENTS.md, ROADMAP, TECHNICAL_REPORT, CHANGELOG remain single source of truth; append-only history.
 
 ## 2026-12-05 — P133.27 — ImmoGR print-source intelligence foundations
+## 2026-12-05 — P133.27 follow-up — Scheduled PDF OCR and one-time backfill
+
+- Wired printed-document extraction into scheduled archive capture: born-digital PDF text is preferred; scanned pages fall back to Poppler/Tesseract OCR, with extraction method, language, page count and review diagnostics persisted in document records.
+- Added conditional OCR runtime installation to the archive collector, locality/property-gated graph-link extraction for captured HTML, and a one-time requeue for legacy scanned PDFs previously marked OCR-required.
+- A scheduled collector run completed successfully and confirmed OCR runtime installation, but its five-locality discovery pass produced zero new leads; no scanned-PDF OCR success is claimed yet.
+- The Common Crawl and generic Swiss-catalogue adapters remain reusable but are not yet part of the scheduled discovery fan-out; the six-stage runner remains an explicit pipeline contract rather than the collector's top-level orchestrator.
+
 
 - Added bounded Wayback and Common Crawl historical discovery, registered Swiss archive catalogue retrieval, and locality/property-gated web-graph discovery primitives.
 - Added born-digital PDF extraction with a Poppler/Tesseract OCR fallback and an observable six-stage source-to-archive pipeline contract.
