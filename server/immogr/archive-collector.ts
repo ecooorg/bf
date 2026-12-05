@@ -4,7 +4,7 @@ import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
 import { IMMOGR_LOCALITIES } from './localities.ts';
-import { canonicalizeResidentialProperties, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, isBuildingLevelCandidate, normalizeReviewStrings, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
+import { canonicalizeResidentialProperties, preserveAllPropertyCards, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, isBuildingLevelCandidate, normalizeReviewStrings, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
 import { ARCHIVE_LOCALITIES, ARCHIVE_LOCALITY_IDS, archivePeriodForLocality, hasLocalitySignal, inferLocalityFromText } from './archive-locality-config.ts';
 export { hasLocalitySignal } from './archive-locality-config.ts';
 
@@ -1082,7 +1082,7 @@ export function dedupeRentalPortalPropertyRecords(records:any[]):any[] {
   else if(/(?:CHF|EUR|USD|GBP)\s*\d[\d'’.,]*\s*m²\s*\/\s*(?:jahr|year)/i.test(quotes.join(' ')))property.areaSqm=null;
   return property;
  });
- return canonicalizeResidentialProperties(normalized);
+ return preserveAllPropertyCards(normalized);
 }
 
 export function isValidCurrentTourismPropertyRecord(property:any,localityId:string):boolean {
@@ -1164,7 +1164,8 @@ async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:st
     const manualDocs=await readManualUploadDocuments(locality.id);
     const allDocs=[...docs,...manualDocs];
     console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'locality_archive_loaded',runId,localityId:locality.id,sourceDocuments:storedDocs.length,retainedDocuments:docs.length,removedDocuments:removedDocs.length,manualDocuments:manualDocs.length,properties:storedProperties.length,documentTextChars:docs.reduce((sum:number,doc:any)=>sum+String(doc.extractedText||'').length,0),memory:memory()}));
-    const properties=dedupeRentalPortalPropertyRecords(storedProperties.filter((item:any)=>isValidCurrentTourismPropertyRecord(item,locality.id)));
+    // Never filter or deduplicate previously saved cards. They remain in the inventory even when validation changes.
+    const properties=preserveAllPropertyCards(storedProperties);
     const byId=new Map<string,any>(properties.map((item:any)=>[String(item.propertyId),item]));
     let extracted=0,added=0,updated=0,deduplicated=0;
     for(const doc of allDocs){
@@ -1183,77 +1184,35 @@ async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:st
       extractionStateChanged=true;
       console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'document_extraction_completed',runId,localityId:locality.id,documentId:doc.documentId||null,sourceId:doc.sourceId||null,sourceFamily:doc.sourceFamily||'unknown',title:String(doc.title||'').slice(0,180),textChars:text.length,pageCount:Number(doc.pageCount||0),candidateCount:documentCandidates.length,extractionMethod:'scheduled_archive_catalogue_parser'}));
       for(const candidate of documentCandidates){
-        if(!isValidCurrentTourismPropertyRecord({...candidate,extraction:{...(candidate.extraction||{}),method:'scheduled_archive_catalogue_parser'}},locality.id))continue;
+        // Candidate admission checks are review signals, never deletion gates.
         extracted++;
-        console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'property_card_candidate_formed',runId,localityId:locality.id,propertyId:candidate.propertyId,title:String(candidate.displayName||'').slice(0,180),unitType:candidate.unitType,evidenceCount:(candidate.evidence||[]).length,rentalEpisodeCount:(candidate.rentalEpisodes||[]).length,publicContactCount:(candidate.contacts||[]).length,hasAddress:Boolean(candidate.address),status:candidate.status}));
-        const values=[...byId.values()];
-        if(candidate.unitType==='house'&&candidate.mapReference&&candidate.rooms!=null&&candidate.areaSqm!=null){
-          const componentUnits=values.filter((item:any)=>item.unitType==='apartment'&&normalizePropertyIdentity(item.displayName).startsWith(normalizePropertyIdentity(candidate.displayName)+' ')&&item.mapReference===candidate.mapReference&&item.rooms!=null&&item.areaSqm!=null);
-          const componentRooms=componentUnits.reduce((sum:number,item:any)=>sum+Number(item.rooms),0);
-          const componentArea=componentUnits.reduce((sum:number,item:any)=>sum+Number(item.areaSqm),0);
-          if(componentUnits.length>=2&&Math.abs(componentRooms-Number(candidate.rooms))<=0.5&&Math.abs(componentArea-Number(candidate.areaSqm))<=5){
-            for(const unit of componentUnits){
-              const evidence=[...(unit.evidence||[])];let unitChanged=false;
-              for(const item of candidate.evidence||[]){
-                const wholeEvidence={...item,entry:String(candidate.displayName)+' (whole house)',scope:'whole_property'};
-                const sameEvidenceIndex=evidence.findIndex((other:any)=>other.documentId===wholeEvidence.documentId&&other.entry===wholeEvidence.entry&&other.url===wholeEvidence.url&&String(other.page||'')===String(wholeEvidence.page||''));if(sameEvidenceIndex<0){evidence.push(wholeEvidence);unitChanged=true;}else if(wholeEvidence.quote&&(!evidence[sameEvidenceIndex].quote||String(wholeEvidence.quote).length<String(evidence[sameEvidenceIndex].quote).length)){evidence[sameEvidenceIndex]={...evidence[sameEvidenceIndex],...wholeEvidence};unitChanged=true;}
-              }
-              const rentalEpisodes=[...(unit.rentalEpisodes||[])];
-              for(const episode of candidate.rentalEpisodes||[]){
-                const incoming={...episode,scope:'whole_property',format:'whole-house holiday rental listing; unit-specific rental not established'};
-                const current=rentalEpisodes.find((item:any)=>String(item.from||'')===String(incoming.from||''));
-                if(!current){rentalEpisodes.push(incoming);unitChanged=true;}
-                else {
-                  const ids=[...new Set([...(current.evidenceIds||[]),...(incoming.evidenceIds||[])])];
-                  if(ids.length!==(current.evidenceIds||[]).length){current.evidenceIds=ids;unitChanged=true;}
-                }
-              }
-              if(unitChanged){byId.set(String(unit.propertyId),{...unit,evidence,rentalEpisodes,updatedAt:now});updated++;}
-            }
-            const wholeHouseDuplicate=values.find((item:any)=>item.extraction?.method==='scheduled_archive_catalogue_parser'&&normalizePropertyIdentity(item.displayName)===normalizePropertyIdentity(candidate.displayName)&&item.mapReference===candidate.mapReference&&item.rooms===candidate.rooms&&item.areaSqm===candidate.areaSqm);
-            if(wholeHouseDuplicate){byId.delete(String(wholeHouseDuplicate.propertyId));deduplicated++;}
-            continue;
-          }
+        const byIdMatch=byId.get(String(candidate.propertyId));
+        if(!byIdMatch){
+          byId.set(String(candidate.propertyId),{...candidate,status:candidate.status||'needs_review'});
+          added++;
+          console.info('[ImmoGRDiagnostics]',JSON.stringify({schemaVersion:1,module:'property-card-processor',event:'property_card_candidate_preserved',runId,localityId:locality.id,propertyId:candidate.propertyId,title:String(candidate.displayName||'').slice(0,180),admissionCheckPassed:isValidCurrentTourismPropertyRecord({...candidate,extraction:{...(candidate.extraction||{}),method:'scheduled_archive_catalogue_parser'}},locality.id)}));
+          continue;
         }
-        const byIdMatch=byId.get(candidate.propertyId);
-        const matchesIdentity=(item:any,allowBuildingPrefix:boolean)=>{
-          const existingName=normalizePropertyIdentity(item.displayName),candidateName=normalizePropertyIdentity(candidate.displayName);
-          if(existingName!==candidateName&&(!allowBuildingPrefix||!existingName.startsWith(candidateName+' ')))return false;
-          if(candidate.mapReference&&item.mapReference!==candidate.mapReference)return false;
-          if(candidate.rooms!==null&&candidate.rooms!==undefined&&item.rooms!==candidate.rooms)return false;
-          if(candidate.areaSqm!==null&&candidate.areaSqm!==undefined&&item.areaSqm!==candidate.areaSqm)return false;
-          const sameNameAndMap=values.filter((other:any)=>{const name=normalizePropertyIdentity(other.displayName),baseName=normalizePropertyIdentity(candidate.displayName);return (name===baseName||name.startsWith(baseName+' '))&&(!candidate.mapReference||other.mapReference===candidate.mapReference);});
-          return (candidate.rooms!=null||candidate.areaSqm!=null||sameNameAndMap.length===1);
+        const union=(left:any[]=[],right:any[]=[])=>{
+          const seen=new Set(left.map(value=>JSON.stringify(value)));
+          return [...left,...right.filter(value=>{const key=JSON.stringify(value);if(seen.has(key))return false;seen.add(key);return true;})];
         };
-        const identityMatch=values.find((item:any)=>String(item.propertyId)!==candidate.propertyId&&item.extraction?.method!=='scheduled_archive_catalogue_parser'&&matchesIdentity(item,true));
-        const legacyGeneratedMatch=values.find((item:any)=>String(item.propertyId)!==candidate.propertyId&&item.extraction?.method==='scheduled_archive_catalogue_parser'&&matchesIdentity(item,false));
-        const match=identityMatch||legacyGeneratedMatch||byIdMatch;
-        if(identityMatch&&legacyGeneratedMatch){byId.delete(String(legacyGeneratedMatch.propertyId));deduplicated++;}
-        if(identityMatch&&byIdMatch){byId.delete(candidate.propertyId);deduplicated++;}
-        if(!match){byId.set(candidate.propertyId,candidate);added++;continue;}
-        const evidence=[...(match.evidence||[])];let changed=false;
-        const unitType=reconcileUnitType(String(match.unitType||'unknown'),String(candidate.unitType||'unknown'));
-        if(unitType!==match.unitType)changed=true;
-        const address=match.address||candidate.address||null;
-        if(address!==match.address)changed=true;
-        const contacts=[...(match.contacts||[])];
-        for(const incoming of candidate.contacts||[])if(!contacts.some((item:any)=>item.type===incoming.type&&item.value===incoming.value)){contacts.push(incoming);changed=true;}
-        const roles=[...(match.roles||[])];
-        for(const incoming of candidate.roles||[]){
-          const existingRole=roles.find((item:any)=>normalizePropertyIdentity(item.name||'')===normalizePropertyIdentity(incoming.name||'')&&String(item.role||'')===String(incoming.role||''));
-          if(!existingRole){roles.push(incoming);changed=true;}
-          else if(!existingRole.contactAddress&&incoming.contactAddress){existingRole.contactAddress=incoming.contactAddress;changed=true;}
+        const merged:any={...byIdMatch};
+        for(const [key,value] of Object.entries(candidate)){
+          if(['evidence','contacts','roles','aliases','rentalEpisodes','reviewFlags'].includes(key))continue;
+          if((merged[key]===null||merged[key]===undefined||merged[key]==='')&&value!==null&&value!==undefined&&value!=='')merged[key]=value;
         }
-        for(const item of candidate.evidence||[]){const sameEvidenceIndex=evidence.findIndex((other:any)=>other.documentId===item.documentId&&other.entry===item.entry&&other.url===item.url&&String(other.page||'')===String(item.page||''));if(sameEvidenceIndex<0){evidence.push(item);changed=true;}else if(item.quote&&(!evidence[sameEvidenceIndex].quote||String(item.quote).length<String(evidence[sameEvidenceIndex].quote).length)){evidence[sameEvidenceIndex]={...evidence[sameEvidenceIndex],...item};changed=true;}}
-        const rentalEpisodes=[...(match.rentalEpisodes||[])];
-        for(const incoming of candidate.rentalEpisodes||[]){
-          const current=rentalEpisodes.find((episode:any)=>String(episode.from||'')===String(incoming.from||''));
-          if(!current){rentalEpisodes.push(incoming);changed=true;continue;}
-          const ids=[...(current.evidenceIds||[])];
-          for(const evidenceId of incoming.evidenceIds||[])if(!ids.includes(evidenceId)){ids.push(evidenceId);changed=true;}
-          if(ids.length)current.evidenceIds=ids;
+        merged.evidence=union(byIdMatch.evidence||[],candidate.evidence||[]);
+        merged.contacts=union(byIdMatch.contacts||[],candidate.contacts||[]);
+        merged.roles=union(byIdMatch.roles||[],candidate.roles||[]);
+        merged.aliases=union(byIdMatch.aliases||[],candidate.aliases||[]);
+        merged.rentalEpisodes=union(byIdMatch.rentalEpisodes||[],candidate.rentalEpisodes||[]);
+        merged.reviewFlags=union(byIdMatch.reviewFlags||[],candidate.reviewFlags||[]);
+        if(JSON.stringify(merged)!==JSON.stringify(byIdMatch)){
+          merged.updatedAt=now;
+          byId.set(String(candidate.propertyId),merged);
+          updated++;
         }
-        if(changed){byId.set(String(match.propertyId),{...match,evidence,rentalEpisodes,unitType,address,contacts,roles,status:['verified','cross_checked_historical_current'].includes(match.status)?match.status:'needs_review',updatedAt:now});updated++;}
       }
     }
     const registryBefore=JSON.parse(await readExistingBlobFromTree(entries,base+'/source-registry.json')||'{"sources":[]}');
@@ -1263,7 +1222,7 @@ async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:st
     const removedSearchSources=rowsBefore.filter(sourceIsJunk).length;
     const expectedOwnerSources=manualDocs.filter((doc:any)=>doc.sourceFamily==='owner_supplied_public_exports').length;
     const currentOwnerFamily=(manifestBefore.sourceFamilies||[]).find((family:any)=>family.id==='owner_supplied_public_exports');
-    const existingFamilyIds=new Set((manifestBefore.sourceFamilies||[]).map((family:any)=>String(family.id)));const finalProperties=dedupeRentalPortalPropertyRecords([...byId.values()]).sort((a:any,b:any)=>String(a.displayName).localeCompare(String(b.displayName),'de-CH'));const needsManifestRefresh=manifestBefore.localityId!==locality.id||manifestBefore.localityName!==locality.name||!manifestBefore.researchPeriod||!Array.isArray(manifestBefore.sourceFamilies)||ARCHIVE_SOURCE_FAMILIES.some(([family])=>!existingFamilyIds.has(family))||Number(manifestBefore.totals?.sources??-1)!==rowsBefore.length-removedSearchSources+manualDocs.length||Number(manifestBefore.totals?.documents??-1)!==docs.length||Number(manifestBefore.totals?.propertyRecords??-1)!==finalProperties.length||Number(manifestBefore.processing?.manualDocuments??-1)!==manualDocs.length||Number(currentOwnerFamily?.sourceCount||0)!==expectedOwnerSources;
+    const existingFamilyIds=new Set((manifestBefore.sourceFamilies||[]).map((family:any)=>String(family.id)));const finalProperties=preserveAllPropertyCards([...byId.values()]);const needsManifestRefresh=manifestBefore.localityId!==locality.id||manifestBefore.localityName!==locality.name||!manifestBefore.researchPeriod||!Array.isArray(manifestBefore.sourceFamilies)||ARCHIVE_SOURCE_FAMILIES.some(([family])=>!existingFamilyIds.has(family))||Number(manifestBefore.totals?.sources??-1)!==rowsBefore.length-removedSearchSources+manualDocs.length||Number(manifestBefore.totals?.documents??-1)!==docs.length||Number(manifestBefore.totals?.propertyRecords??-1)!==finalProperties.length||Number(manifestBefore.processing?.manualDocuments??-1)!==manualDocs.length||Number(currentOwnerFamily?.sourceCount||0)!==expectedOwnerSources;
     if(added||updated||deduplicated||removedDocs.length||removedSearchSources||needsManifestRefresh||extractionStateChanged){
       const rows=rowsBefore.map((row:any)=>manualReviewSourceIds.has(String(row.sourceId||''))?{...row,status:'manual_review',manualReviewReason:'EPERIODICA_FULLTEXT_OR_OCR_REQUIRED'}:row);
       for(const row of inventory.records||[])if(manualReviewSourceIds.has(String(row.sourceId||''))){row.fullCaptureStatus='manual_review';row.manualReviewReason='EPERIODICA_FULLTEXT_OR_OCR_REQUIRED';}
@@ -1487,7 +1446,8 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
  addExcluded(rejectedRows,'Addressless duplicate accommodation row or property outside the configured target locality; retained for audit and excluded from runtime cards.');
  addExcluded(nonResidentialRows,'Official building category/class identifies a hotel, collective accommodation or non-residential building rather than an independent dwelling.');
  addExcluded(buildingLevelRows,'Whole multi-unit building-level candidate; no specific dwelling unit is identified for rent.');
- const canonical=canonicalizeResidentialProperties(allRows.filter(row=>!isAggregateCatalogueRecord(row)&&!isRejected(row)&&!hasNonResidentialBuildingContext(row)&&!isBuildingLevelCandidate(row)));
+ // Absolute card preservation: exclusion classifications are audit annotations only; never remove a card from the runtime registry.
+ const canonical=preserveAllPropertyCards(allRows);
  updates[registryPath]=jsonl(canonical);
  updates[excludedPath]=jsonl([...excludedMap.values()].map(normalizeReviewStrings));
  updates['data/immogr-properties-compact.html']=renderCanonicalPropertyCardsHtml(canonical);
