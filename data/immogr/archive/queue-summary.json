@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:37:15.301Z",
+  "generatedAt": "2026-12-05T02:42:22.008Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -1467,8 +1467,8 @@
     },
     "domat-ems": {
       "queue": {
-        "total": 30,
-        "pending": 0,
+        "total": 33,
+        "pending": 3,
         "captured": 18,
         "metadata_only": 1,
         "manual_review": 11,
@@ -1495,13 +1495,13 @@
           "total": 1
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 4,
           "metadata_only": 0,
           "manual_review": 5,
           "error": 0,
           "other": 0,
-          "total": 9
+          "total": 12
         },
         "swisscollections_bibliographic_discovery": {
           "pending": 0,
@@ -1617,7 +1617,7 @@
           "propertyCandidates": 0
         },
         "2024": {
-          "sourcePeriodClaims": 2,
+          "sourcePeriodClaims": 5,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
