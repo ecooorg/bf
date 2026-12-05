@@ -3360,12 +3360,12 @@
       "propertyId": "backup-0a5326893c09d8a935",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The exact-name Armeria listing describes an entire 78 m² apartment for four guests, with two bedrooms and two bathrooms, hosted through Interhome. It identifies the property as the Armeria apartment house on the outskirts of Laax, but gives no street number or independently verifiable unit identifier. The generic catalogue card therefore gains useful capacity/layout details but remains PARTIAL.",
+      "outcome": "The exact-name Guidle page identifies Armeria as a 3-room, 78 m² apartment for four guests. Houfy independently describes the same Interhome-hosted Armeria as an entire 78 m² apartment with two bedrooms and two bathrooms. Both sources agree on the 78 m² unit size; the exact street address remains unpublished in the card.",
       "sourcesChecked": [
         "Switzerland Tourism — Laax holiday-apartment catalogue",
         "https://chalet.myswitzerland.com/ferienwohnung/laax"
       ],
-      "researchCoverage": "Integrated into canonical card backup-0a5326893c09d8a935; evidence source manual-research-2026-12-05T12:46:30.000Z-position-242.",
+      "researchCoverage": "Integrated into canonical card backup-0a5326893c09d8a935; evidence source manual-research-2026-12-05T14:30:00.000Z-position-242.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3655,12 +3655,12 @@
       "propertyId": "backup-d2da40284748d741c5",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The public Superior Alpine results show multiple distinct unit variants under the same generic name: one listing numbered 60 is a 3-bedroom/2-bathroom apartment for six; another numbered 64 is a 2-bedroom/1-bathroom apartment for four. Both are described as Interhome-hosted units in rocksresort, Laax-Murschetg. Without a unit number or matching floorplan in the canonical card, neither variant can safely be assigned; keep PARTIAL.",
+      "outcome": "Guidle's exact-name Superior Alpine page describes a 3-room, 61 m² apartment. However, other public sources show multiple Superior Alpine unit variants in rocksresort (including numbered 60 and 64 variants) and the canonical card has no unit number or exact street address. Do not transfer the 61 m² or room count to this generic card; preserve the unit-identity conflict.",
       "sourcesChecked": [
         "Switzerland Tourism — Laax holiday-apartment catalogue",
         "https://chalet.myswitzerland.com/ferienwohnung/laax"
       ],
-      "researchCoverage": "Integrated into canonical card backup-d2da40284748d741c5; evidence source manual-research-2026-12-05T12:46:30.000Z-position-263.",
+      "researchCoverage": "Integrated into canonical card backup-d2da40284748d741c5; evidence source manual-research-2026-12-05T14:30:00.000Z-position-263.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -7398,13 +7398,13 @@
       "propertyId": "backup-b488d183f2900b6ab1",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Follow-up search confirms the named holiday house Haus Tschuetta in Interhome's Valbella catalogue. The accessible catalogue context describes a 112 m² whole-house rental for up to eight guests with four bedrooms. No property-specific detail page, exact street address, named host or direct contact was exposed. Do not infer an address from the locality or neighbouring Valbella records; retain PARTIAL.",
+      "outcome": "The exact-name Haus Tschuetta listing describes an entire 112 m² holiday house for eight guests with four bedrooms, hosted through Interhome. Interhome's own Valbella catalogue independently lists the named house at 112 m². The 620 m² figure on Houfy is the property/grounds size, not the house living area; only 112 m² is added. No street address or total room count is inferred.",
       "sourcesChecked": [
         "Interhome — Haus Tschuetta, Valbella holiday-home catalogue",
         "https://www.interhome.ch/schweiz/mittelbuenden/valbella/"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card backup-b488d183f2900b6ab1; evidence source manual-research-2026-12-05T12:44:30.000Z-position-532.",
+      "researchCoverage": "Integrated into canonical card backup-b488d183f2900b6ab1; evidence source manual-research-2026-12-05T14:30:00.000Z-position-532.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7426,13 +7426,13 @@
       "propertyId": "backup-32b6be0377edfed574",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The exact-name Guidle page confirms Im Park 2 is a 2.5-room holiday apartment. It describes a double bedroom with bunk bed, two additional single beds in the living room, a fully equipped kitchen and family amenities; seasonal 2026/27 nightly prices are published. The accessible page does not expose a street number or named direct host/contact. Preserve the existing locality/address label and keep PARTIAL pending property-specific address/contact verification.",
+      "outcome": "Interhome's current Valbella catalogue identifies Im Park 2 as a 58 m² holiday apartment for up to six guests, with one bedroom. Guidle's exact-name page independently confirms the apartment has 2.5 rooms. The address and property name match the canonical card. Interhome's catalogue starting price is from CHF 140/night, date/season dependent.",
       "sourcesChecked": [
         "Interhome — Ferienwohnung Im Park 2, Valbella",
         "https://www.interhome.ch/schweiz/mittelbuenden/valbella/"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card backup-32b6be0377edfed574; evidence source manual-research-2026-12-05T12:44:30.000Z-position-534.",
+      "researchCoverage": "Integrated into canonical card backup-32b6be0377edfed574; evidence source manual-research-2026-12-05T14:30:00.000Z-position-534.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7678,13 +7678,13 @@
       "propertyId": "supplied-20261203-b2-065",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Exact BFS/GWR level-A match for Friedaustrasse 5, 7205 Zizers. EGID 1213726, EGAID 100769425, EGRID CH770078918971, parcel 326. Building year 1948, building footprint 172 m², floors 4, registered dwellings at entrance 4. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact Comparis listing states the 4-room, 82 m² apartment at Friedaustrasse 5 was built in 1958 and renovated in 2018. The canonical card already contains the 82 m² area and GWR-derived building year 1948. The 1958 year is recorded as a conflict for review; the existing GWR value is not overwritten. The listing's renovation year 2018 is added as a separate fact.",
       "sourcesChecked": [
         "Comparis — 4-room apartment candidate, Friedaustrasse 5",
         "https://www.comparis.ch/immobilien/marktplatz/details/show/36946005"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-065; evidence source manual-research-2026-12-05T13:20:00.000Z-position-552.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-065; evidence source manual-research-2026-12-05T14:30:00.000Z-position-552.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7772,8 +7772,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Alternative-source research using Guidle, Houfy/Interhome and Comparis. Exact-name apartment data was applied where unique; generic Superior Alpine variants remain unresolved; GWR/Comparis building-year conflicts are preserved.",
-  "lastUpdatedAt": "2026-12-05T14:30:00.000Z",
+  "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:23:02.849Z",
   "lastRun": {
     "date": "2026-12-05T14:30:00.000Z",
     "requestedCount": 5,
@@ -7798,21 +7798,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-laax-valbella-zizers.jsonl",
     "newPositions": [],
-    "note": "Alternative-source research using Guidle, Houfy/Interhome and Comparis. Exact-name apartment data was applied where unique; generic Superior Alpine variants remain unresolved; GWR/Comparis building-year conflicts are preserved."
+    "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 5,
+    "integratedAt": "2026-12-05T13:23:02.849Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-laax-valbella-zizers.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 5,
     "completeCount": 0,
     "partialCount": 5,
     "blockedCount": 0,
+    "evidenceAdded": 5,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:23:02.849Z"
   },
   "runHistory": [
     {
