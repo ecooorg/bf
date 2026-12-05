@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:11:31.999Z",
-  "totalManualReview": 275,
+  "generatedAt": "2026-12-05T01:11:56.262Z",
+  "totalManualReview": 276,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 182,
+  "manualActionRequiredCandidates": 183,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1262,6 +1262,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-05T01:11:31.999Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "flasch",
+      "title": "Wayback snapshot candidate for Fläsch: /aktuelles/mid/435/details/4746/title/amtliche-publikationen",
+      "url": "https://web.archive.org/web/20220124105035id_/https://www.flaesch.ch/aktuelles/mid/435/details/4746/title/amtliche-publikationen",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T01:11:56.262Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:11:31.999Z",
+  "generatedAt": "2026-12-05T01:11:56.262Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4366,10 +4366,10 @@
     "flasch": {
       "queue": {
         "total": 16,
-        "pending": 1,
+        "pending": 0,
         "captured": 11,
         "metadata_only": 1,
-        "manual_review": 3,
+        "manual_review": 4,
         "error": 0,
         "other": 0
       },
@@ -4411,10 +4411,10 @@
           "total": 3
         },
         "wayback_discovery": {
-          "pending": 1,
+          "pending": 0,
           "captured": 4,
           "metadata_only": 0,
-          "manual_review": 1,
+          "manual_review": 2,
           "error": 0,
           "other": 0,
           "total": 6
