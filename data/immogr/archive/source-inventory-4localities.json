@@ -23032,19 +23032,6 @@
       "finalUrl": "https://web.archive.org/web/20190928072035id_/http://www.trimmis.ch:80/de/gesellschaftundfreizeitundwirtschaft/tourismus/restaurants/welcome.php?action=showunternehmen&unternehmen_id=60721",
       "captureReason": null,
       "capturedAt": "2026-12-05T16:50:06.448Z"
-    },
-    {
-      "recordId": "src-cb35b55b96ee375e",
-      "locality": "maienfeld",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Maienfeld: Alpine flora 6",
-      "url": "https://archive.org/details/Alpine_flora_6",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -23073,7 +23060,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-05T18:05:37.780Z",
+  "lastCollectionAt": "2026-12-05T18:05:41.763Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
