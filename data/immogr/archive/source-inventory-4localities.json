@@ -22853,11 +22853,16 @@
       "title": "Wayback snapshot candidate for Grüsch: /gemeinde/newspublikationen/aktuelles/detailseite-aktuelles.html/115",
       "url": "https://web.archive.org/web/20260422091256id_/https://www.gruesch.ch/gemeinde/newspublikationen/aktuelles/detailseite-aktuelles.html/115",
       "period": "Wayback CDX capture 2026",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.gruesch.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T02:18:41.066Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -22886,7 +22891,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "grusch",
-  "lastCollectionAt": "2026-12-05T02:18:17.360Z",
+  "lastCollectionAt": "2026-12-05T02:18:41.066Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
