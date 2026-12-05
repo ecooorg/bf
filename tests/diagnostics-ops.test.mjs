@@ -165,6 +165,13 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.match(source, /queue: max/);
       assert.match(source, /contents: write/);
       assert.match(source, /github\.token/);
+    } else if (name === 'immogr-compact-render.yml') {
+      assert.deepEqual(events, ['push', 'workflow_dispatch']);
+      assert.ok(source.includes('branches: [main]'));
+      assert.ok(source.includes("'data/immogr/registry/properties.jsonl'"));
+      assert.match(source, /npm run immogr:export-cards/);
+      assert.match(source, /group: immogr-archive-main-writer/);
+      assert.match(source, /queue: max/);
     } else if (name === 'immogr-gwr-enrichment.yml') {
       assert.deepEqual(events, ['workflow_dispatch', 'schedule', 'push'], 'official public GWR enrichment is scheduled and updates only its data snapshot');
       assert.match(source, /contents: write/);
