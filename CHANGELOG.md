@@ -1,3 +1,11 @@
+## 2026-12-05 — P133.29 — ImmoGR print intelligence integration
+
+- Wired the six-stage source pipeline into the scheduled archive collector while preserving discovery, capture and property-processing receipts.
+- Connected Common Crawl WARC byte-range retrieval and registered Swiss archive catalogue discovery to scheduled locality fan-out; added per-provider yield/error telemetry.
+- Extended OCR from scanned PDFs to PNG, JPEG, TIFF and BMP; added Tesseract TSV line geometry for review of tables and newspaper columns, plus mode-6 fallback diagnostics.
+- Added a raster OCR regression fixture and corrected the OCR capture result typing. End-to-end OCR and the one-time legacy PDF backfill still require a successful scheduled run with the OCR runtime.
+- Package patch advanced to 133.29; package-lock root metadata synchronized.
+
 ## 2026-12-05 — ImmoGR discovery batch integrated
 
 - Integrated all five staged discoveries into the canonical registry; record count increased from 558 to 563 and the compact HTML export now contains 563 cards.
