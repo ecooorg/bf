@@ -59,6 +59,15 @@ test('shared brochure URLs are provenance, not proof of one dwelling identity',(
  assert.equal(rows.length,2);
 });
 
+test('a shared detail URL cannot merge dwellings with conflicting full addresses',()=>{
+ const detailUrl='https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012339506280';
+ const rows=canonicalizeResidentialProperties([
+  property('bazar',{localityId:'tschiertschen',displayName:'Ferienwohnung Bazar',address:'Bächli 34, 7064 Tschiertschen',rooms:4.5,areaSqm:77,evidence:[{url:detailUrl}]}),
+  property('aegerta',{localityId:'tschiertschen',displayName:'Aegerta Alte Schreinerei',address:'Aegerta 17, 7064 Tschiertschen',rooms:4.5,areaSqm:77,evidence:[{url:detailUrl}]})
+ ]);
+ assert.equal(rows.length,2);
+});
+
 test('aggregate catalogue records are excluded from runtime cards',()=>{
  const aggregate=property('aggregate',{
   displayName:'Haus Sunnegga 2x STANDARD-WOHNUNG Zufriedenstellende Infrastruktur Zweckmässige Ausstattung',
