@@ -9,7 +9,7 @@
     "to": 2026
   },
   "createdAt": "2026-12-02T15:58:10.689Z",
-  "updatedAt": "2026-12-05T04:17:56.141Z",
+  "updatedAt": "2026-12-05T04:23:05.051Z",
   "status": "collecting",
   "sourceFamilies": [
     {
@@ -402,7 +402,7 @@
     "2022": {
       "sourcePeriodClaims": 0,
       "publishedDocuments": 0,
-      "propertyCandidates": 0
+      "propertyCandidates": 4
     },
     "2023": {
       "sourcePeriodClaims": 0,
