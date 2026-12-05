@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, selectDiscoveryLocalityBatch, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parseSwissNewspaperSearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
+import { archiveLocalityPriority, classifyArchiveCaptureFailure, selectNextArchiveLead, buildManualDownloadQueue, selectPropertyProcessingBatch, selectPropertyProcessingLocalities, selectNextDiscoveryLocality, selectPriorityArchiveLocalities, selectDiscoveryLocalityBatch, stableArchiveId, extractArchiveHtml, extractIIIFManifest, mergeArchiveRecords, mergePropertyCardsForArchiveWrite, mayStoreArchiveOriginal, normalizeArchiveDiscoveredLinks, inferArchiveLinkLocality, canExpandArchiveSourceFamily, isSameSiteUrl, safeUrl, isArchiveJunkTitle, isArchiveJunkDocument, isArchiveSearchListingUrl, isOutsideArchivePeriod, hasLocalitySignal, isRelevantArchiveLead, prepareArchiveQueue, mayExpandArchiveQueue, shouldExpandArchiveChildren, extractArchivedRentalCandidates, isPropertyExtractionSourceFamily, isValidCurrentTourismPropertyRecord, isIrrelevantCurrentTourismSource, reconcileUnitType, isEPeriodicaBoilerplateText, parseWaybackCdxResponse, extractArchiveCatalogueLinks, parseInternetArchiveSearchResponse, isAccommodationCatalogueRecordTitle, parseSwissNewspaperSearchResults, dedupeRentalPortalPropertyRecords } from '../server/immogr/archive-collector.ts';
 import { ARCHIVE_LOCALITIES, inferLocalityFromText } from '../server/immogr/archive-locality-config.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 import { buildAllLocalityArchiveCards } from '../server/immogr/locality-archive.ts';
@@ -1006,6 +1006,13 @@ test('rental portal extraction keeps the selected locality and rejects portal UI
 });
 
 
+test('stale archive writes preserve every latest remote card ID and union same-ID evidence',()=>{
+ const latest=[property('remote-a',{evidence:[{sourceId:'old-a',quote:'old'}]}),property('remote-b')];
+ const staleProposal=[property('remote-a',{evidence:[{sourceId:'new-a',quote:'new'}]}),property('new-c')];
+ const merged=mergePropertyCardsForArchiveWrite(latest,staleProposal);
+ assert.deepEqual(merged.map(row=>row.propertyId).sort(),['new-c','remote-a','remote-b']);
+ assert.deepEqual(merged.find(row=>row.propertyId==='remote-a').evidence.map(item=>item.sourceId),['old-a','new-a']);
+});
 test('same-address rental portal candidates retain separate card IDs and evidence',()=>{
  const base={localityId:'bonaduz',unitType:'apartment',address:'Dorfstrasse 34, 7402 Bonaduz',rooms:1.5,areaSqm:31,
   extraction:{sourceFamily:'rental_portals',method:'scheduled_archive_catalogue_parser'},rentalEpisodes:[],contacts:[],roles:[],aliases:[]};
