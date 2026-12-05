@@ -6,7 +6,7 @@ Researched exactly 50 next not-yet-COMPLETE canonical records after cursor 184. 
 
 ### Technical record
 
-- **DATA:** 37 COMPLETE, 13 PARTIAL. 525 canonical property cards and IDs preserved. Progress ledger updated in place with 50 outcomes; first unresolved canonical position is 204. The Bahnhofstrasse 3/Sonnenheimstrasse 3 card-label conflict and the separate Mühleweg 4 listing were retained as PARTIAL; no split/merge performed.
+- **DATA:** 37 COMPLETE, 13 PARTIAL. 525 canonical property cards and IDs preserved. Progress ledger now records all 50 outcomes exactly once; 25 previously untracked IDs were added to the ledger. First unresolved canonical position is 204. The Bahnhofstrasse 3/Sonnenheimstrasse 3 card-label conflict and the separate Mühleweg 4 listing were retained as PARTIAL; no split/merge performed.
 - **CONTACTS:** Added/verified booking or listing contacts for Stenna, Via Uletsch 8, Schulstrasse 53 and Bahnhofstrasse 7; tourism-office contacts remain regional routing only. No new legal-owner attribution.
 - **SOURCES:** Switzerland Tourism / Flims Laax accommodation detail pages, Guidle, Homegate, ImmoScout24, newhome and Alpine Market; German/English exact-name and address searches plus local directory checks.
 - **VERSION:** Non-product patch advanced to 133.14e; package-lock root patch synchronized.
