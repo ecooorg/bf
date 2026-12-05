@@ -7776,50 +7776,51 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:34:15.699Z",
+  "note": "Alternative-source Churwalden pass: ServusFewo, Houfy/Interhome, Graubünden Tourism, Guidle and Switzerland Tourism. Exact unit address/room/area/floor and published seasonal rates are added; plot size is not mislabelled as living area.",
+  "lastUpdatedAt": "2026-12-05T16:30:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T16:00:00.000Z",
-    "requestedCount": 4,
+    "date": "2026-12-05T16:30:00.000Z",
+    "requestedCount": 7,
     "newResearchCount": 0,
-    "recheckedCount": 4,
+    "recheckedCount": 7,
     "selectedPositions": [
-      28,
-      31,
-      275,
-      489
+      96,
+      98,
+      99,
+      104,
+      107,
+      109,
+      91
     ],
     "selectedPropertyIds": [
-      "supplied-20261203-b1-002",
-      "other-097",
-      "supplied-20261203-b2-034",
-      "backup-92922ce82041f126ab"
+      "backup-f06b64ef7b537427ac",
+      "backup-48c83fc425bdcc2b4a",
+      "backup-3dceba20fea635d1de",
+      "backup-aadc3778f1479f6124",
+      "backup-a841d407a1ca45ec6c",
+      "backup-f503a39b4493596f96",
+      "backup-9937eeac3a23c7fddc"
     ],
     "completeCount": 0,
-    "partialCount": 4,
+    "partialCount": 7,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-invariant-multiunit-areas.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-churwalden-official-tourism-seven-cards.jsonl",
     "newPositions": [],
-    "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 4,
-    "integratedAt": "2026-12-05T13:34:15.699Z"
+    "note": "Alternative-source Churwalden pass: ServusFewo, Houfy/Interhome, Graubünden Tourism, Guidle and Switzerland Tourism. Exact unit address/room/area/floor and published seasonal rates are added; plot size is not mislabelled as living area."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-invariant-multiunit-areas.jsonl",
-    "integratedCount": 4,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-churwalden-official-tourism-seven-cards.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 4,
+    "partialCount": 7,
     "blockedCount": 0,
-    "evidenceAdded": 4,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:34:15.699Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8967,6 +8968,39 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-invariant-multiunit-areas.jsonl",
       "newPositions": [],
       "note": "Second-pass GWR enrichment applies area only when every dwelling at the exact entrance matching the card's room count has the identical registered area. Unit/floor identity remains unresolved; no floor or contact is inferred."
+    },
+    {
+      "date": "2026-12-05T16:30:00.000Z",
+      "requestedCount": 7,
+      "newResearchCount": 0,
+      "recheckedCount": 7,
+      "selectedPositions": [
+        96,
+        98,
+        99,
+        104,
+        107,
+        109,
+        91
+      ],
+      "selectedPropertyIds": [
+        "backup-f06b64ef7b537427ac",
+        "backup-48c83fc425bdcc2b4a",
+        "backup-3dceba20fea635d1de",
+        "backup-aadc3778f1479f6124",
+        "backup-a841d407a1ca45ec6c",
+        "backup-f503a39b4493596f96",
+        "backup-9937eeac3a23c7fddc"
+      ],
+      "completeCount": 0,
+      "partialCount": 7,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-churwalden-official-tourism-seven-cards.jsonl",
+      "newPositions": [],
+      "note": "Alternative-source Churwalden pass: ServusFewo, Houfy/Interhome, Graubünden Tourism, Guidle and Switzerland Tourism. Exact unit address/room/area/floor and published seasonal rates are added; plot size is not mislabelled as living area."
     }
   ]
 }
