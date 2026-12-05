@@ -1,4 +1,4 @@
-> **Current method clarification (Owner instruction, 2026-12-05):** The application button is local-archive-only; scheduled collection uses approved registered sources; manual public-web contact enrichment is a separate explicitly requested mode. Preserve all saved `propertyId` values and plausible residential leads. Similarity is a review signal only; distinct IDs are never merged or suppressed. See `src/AGENTS.md` §§2–4.
+> **Current method clarification (Owner instruction, 2026-12-05):** The application button is local-archive-only; scheduled collection uses approved registered sources; manual public-web contact enrichment is a separate explicitly requested mode. Preserve all saved `propertyId` values and plausible residential leads. Similarity is a review signal only; distinct IDs are never merged or suppressed. See `docs/AGENTS_IMMOGR.md` §§2–4.
 
 # ImmoGR — Product Mission and Binding Research Method
 
