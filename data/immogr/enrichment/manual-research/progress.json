@@ -3392,15 +3392,16 @@
     {
       "propertyId": "supplied-20261203-b2-036",
       "position": 265,
-      "status": "COMPLETE",
+      "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Exact Immomax listing confirms 4.5 rooms/89 m², 1st floor and CHF 1,740 gross/month; directory contact remains unverified.",
+      "outcome": "Search result exposes an exact Immomax/Flatfox Montalinstrasse 1 offer, but the direct detail page could not be opened; price, floor and Rhätische Bahn AG provider/contact remain discovery leads only. Existing candidate data retained.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Property-specific listing/detail page or catalogue cross-check",
-        "Public contact and intermediary-role review"
+        "Exact-address search",
+        "Immomax exact-listing search result; detail page blocked on open",
+        "Flatfox direct listing search; page inaccessible",
+        "local.ch directory contact cross-check"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Research pass completed but exact detail page and provider/contact could not be inspected; no search-result-only details promoted."
     },
     {
       "propertyId": "supplied-20261203-b2-035",
@@ -3914,7 +3915,7 @@
       "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
     }
   ],
-  "note": "Manual external research batches 1-10, 11-30, 31-80, 81-130, and 131-180 completed and documented. Exact listing facts are promoted only where property-specific pages corroborate identity; category-index-only and ambiguous candidates remain explicitly unresolved. Batch 2026-12-05: 50 additional canonical cards researched and recorded; first unresolved canonical position is 212.",
+  "note": "Manual external research batches 1-10, 11-30, 31-80, 81-130, and 131-180 completed and documented. Exact listing facts are promoted only where property-specific pages corroborate identity; category-index-only and ambiguous candidates remain explicitly unresolved. Batch 2026-12-05: 50 additional canonical cards researched and recorded (37 COMPLETE, 13 PARTIAL); first unresolved canonical position is 212.",
   "lastUpdatedAt": "2026-12-05T03:00:00+01:00",
   "lastRun": {
     "date": "2026-12-05",
@@ -4023,10 +4024,10 @@
       "backup-f31c2ae3ea46a27ed4",
       "backup-6b6f2480fce71a6c11"
     ],
-    "completeCount": 38,
-    "partialCount": 12,
+    "completeCount": 37,
+    "partialCount": 13,
     "blockedCount": 0,
     "firstUncompletedPosition": 212,
-    "note": "Selected exactly the next 50 not-yet-COMPLETE canonical cards after the durable cursor, skipping only previously COMPLETE IDs. All 50 received an independent search outcome; unresolved identity, expired pages and conflicting details remain PARTIAL. No cards merged, deleted or suppressed."
+    "note": "Selected exactly the next 50 not-yet-COMPLETE canonical cards after the durable cursor, skipping only previously COMPLETE IDs. All 50 received an independent search outcome; 13 remain PARTIAL because of unresolved identity, inaccessible detail pages or conflicting attributes. No cards merged, deleted or suppressed."
   }
 }
