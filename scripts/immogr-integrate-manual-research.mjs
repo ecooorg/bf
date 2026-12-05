@@ -56,9 +56,9 @@ if (alreadyApplied) {
     const normalizedContacts = [];
     for (const contact of property.contacts || []) {
       const original = String(contact.value || '');
-      const normalized = original.replace(/\\s*\\($/, '').trim();
+      const normalized = original.replace(/\s*\($/, '').trim();
       if (normalized !== original) { contact.value = normalized; correctedContacts++; }
-      const key = String(contact.type || '') + ':' + normalized.replace(/\\s+/g, '');
+      const key = String(contact.type || '') + ':' + normalized.replace(/\s+/g, '');
       const prior = seen.get(key);
       if (prior) {
         const sources = [...(prior.sources || []), ...(contact.sources || [])];
@@ -76,12 +76,12 @@ if (alreadyApplied) {
   if (correctedContacts) {
     const afterIds = properties.map(property => property.propertyId);
     if (afterIds.length !== beforeIds.length || beforeIds.some(id => !afterIds.includes(id))) throw new Error('Contact repair changed the propertyId set.');
-    writeAtomic(registryPath, properties.map(property => JSON.stringify(property)).join('\\n') + '\\n');
+    writeAtomic(registryPath, properties.map(property => JSON.stringify(property)).join('\n') + '\n');
     progress.registrySync.contactsAdded = Math.max(0, Number(progress.registrySync.contactsAdded || 0) - correctedContacts);
     progress.registrySync.correctedMalformedContacts = correctedContacts;
     progress.registrySync.integratedAt = new Date().toISOString();
     progress.lastUpdatedAt = progress.registrySync.integratedAt;
-    writeAtomic(progressPath, JSON.stringify(progress, null, 2) + '\\n');
+    writeAtomic(progressPath, JSON.stringify(progress, null, 2) + '\n');
   }
   console.log(JSON.stringify({ alreadyApplied: true, correctedMalformedContacts: correctedContacts, propertyIdSetPreserved: true }, null, 2));
   process.exit(0);
