@@ -27,7 +27,26 @@ export async function discoverHistoricalSnapshots({domain,locality,from=2006,to=
 export async function discoverCommonCrawlCaptures({domain,locality,limit=100,signal}: {domain:string;locality:Locality;limit?:number;signal?:AbortSignal}){if(!domain||!locality?.name)throw Error('DOMAIN_AND_LOCALITY_REQUIRED');const {bytes}=await fetchPublic('https://index.commoncrawl.org/collinfo.json',{signal,accept:'application/json'});const indexes=JSON.parse(bytes.toString());if(!Array.isArray(indexes))throw Error('COMMON_CRAWL_INDEX_INVALID');const out=[];for(const idx of indexes.slice(0,3)){if(out.length>=limit)break;const u=new URL(idx['cdx-api']);u.searchParams.set('url','*.'+domain.replace(/^\*\./,'')+'/*');u.searchParams.set('output','json');u.searchParams.set('filter','status:200');u.searchParams.append('filter','mime:(text/html|application/pdf)');u.searchParams.set('collapse','urlkey');try{const r=await fetchPublic(u,{signal,accept:'application/json'});for(const line of r.bytes.toString().split(/\r?\n/).filter(Boolean)){let x;try{x=JSON.parse(line);}catch{continue;}if(!localityHit(x.url,locality))continue;out.push({family:'common_crawl',index:idx.id,timestamp:x.timestamp,originalUrl:x.url,mimeType:x.mime,archiveUrl:'https://data.commoncrawl.org/'+x.filename,warcFilename:x.filename,warcOffset:Number(x.offset),warcLength:Number(x.length),originalUrl:x.url,localityId:locality.id,status:'metadata_lead'});if(out.length>=limit)break;}}catch(e){out.push({family:'common_crawl',index:idx.id,localityId:locality.id,status:'source_error',errorCode:String(e instanceof Error ? e.message : e).slice(0,80)});}}return out;}
 
 /** Fetch one Common Crawl WARC record by its CDX byte range. The returned payload is the archived HTTP entity, not WARC framing. */
-export function parseCommonCrawlWarcPayload(bytes:Uint8Array){const raw=Buffer.from(bytes).toString('latin1');const first=raw.indexOf('\\r\\n\\r\\n');if(first<0)throw Error('WARC_HEADER_INVALID');const second=raw.indexOf('\\r\\n\\r\\n',first+4);if(second<0)throw Error('WARC_HTTP_HEADER_INVALID');const httpHeaders=raw.slice(first+4,second),contentType=httpHeaders.match(/^content-type:\\s*([^\\r\\n]+)/im)?.[1]||'application/octet-stream';const body=Buffer.from(bytes).subarray(second+4);if(!body.length)throw Error('WARC_PAYLOAD_EMPTY');return{bytes:body,contentType,sha256:hash(body)};}\nexport async function fetchCommonCrawlWarcRecord({filename,offset,length,signal}:{filename:string;offset:number|string;length:number|string;signal?:AbortSignal}){const file=String(filename||'').replace(/^\\/+/,''),start=Number(offset),size=Number(length);if(!/^[A-Za-z0-9._/-]+$/.test(file)||file.split('/').includes('..')||!Number.isSafeInteger(start)||start<0||!Number.isSafeInteger(size)||size<1||size>MAX_BYTES)throw Error('COMMON_CRAWL_RANGE_INVALID');const {bytes}=await fetchPublic('https://data.commoncrawl.org/'+file,{signal,range:'bytes='+start+'-'+(start+size-1)});return parseCommonCrawlWarcPayload(bytes);}
+export function parseCommonCrawlWarcPayload(bytes: Uint8Array) {
+  const raw = Buffer.from(bytes).toString('latin1');
+  const first = raw.indexOf('\r\n\r\n');
+  if (first < 0) throw Error('WARC_HEADER_INVALID');
+  const second = raw.indexOf('\r\n\r\n', first + 4);
+  if (second < 0) throw Error('WARC_HTTP_HEADER_INVALID');
+  const httpHeaders = raw.slice(first + 4, second);
+  const contentType = httpHeaders.match(/^content-type:\s*([^\r\n]+)/im)?.[1] || 'application/octet-stream';
+  const body = Buffer.from(bytes).subarray(second + 4);
+  if (!body.length) throw Error('WARC_PAYLOAD_EMPTY');
+  return { bytes: body, contentType, sha256: hash(body) };
+}
+
+export async function fetchCommonCrawlWarcRecord({ filename, offset, length, signal }: { filename: string; offset: number | string; length: number | string; signal?: AbortSignal }) {
+  const file = String(filename || '').replace(/^\/+/, '');
+  const start = Number(offset), size = Number(length);
+  if (!/^[A-Za-z0-9._/-]+$/.test(file) || file.split('/').includes('..') || !Number.isSafeInteger(start) || start < 0 || !Number.isSafeInteger(size) || size < 1 || size > MAX_BYTES) throw Error('COMMON_CRAWL_RANGE_INVALID');
+  const { bytes } = await fetchPublic('https://data.commoncrawl.org/' + file, { signal, range: 'bytes=' + start + '-' + (start + size - 1) });
+  return parseCommonCrawlWarcPayload(bytes);
+}
 
 /** Tool 3 — registered Swiss archive catalogue templates only. */
 export async function discoverSwissArchiveRecords({source,locality,signal}: {source:{id:string;family?:string;searchUrlTemplates:string[]};locality:Locality;signal?:AbortSignal}){if(!source?.id||!Array.isArray(source.searchUrlTemplates)||!locality?.name)throw Error('REGISTERED_SOURCE_REQUIRED');const out=[];for(const t of source.searchUrlTemplates.slice(0,8)){const u=urlOf(t.replaceAll('{locality}',encodeURIComponent(locality.name)));if(!u)continue;try{const r=await fetchPublic(u,{signal,accept:'text/html,application/json'});const html=r.bytes.toString();out.push({sourceId:source.id,family:source.family||'swiss_archive_catalogue',queryUrl:u.href,finalUrl:r.finalUrl,localityId:locality.id,pageTitle:clean(html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]).slice(0,300),links:links(html,r.finalUrl).filter(x=>localityHit(x.text+' '+x.url,locality)||PROPERTY.test(x.text)).slice(0,100),status:'catalogue_page_retrieved'});}catch(e){out.push({sourceId:source.id,queryUrl:u.href,localityId:locality.id,status:'source_error',errorCode:String(e?.message||e).slice(0,80)});}}return out;}
