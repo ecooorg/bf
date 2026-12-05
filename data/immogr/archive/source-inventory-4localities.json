@@ -22811,32 +22811,6 @@
       "failureClass": "transient"
     },
     {
-      "recordId": "src-a567b6962f80f650",
-      "locality": "flims",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Flims: Hecate (1982) Cinema Suisse 360p Trailer",
-      "url": "https://archive.org/details/hecate-cinema-suisse-360p-trailer",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-741341d7311445ae",
-      "locality": "flims",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Flims: The Written Face - Das geschriebene Gesicht (1995) Schweizer Film Trailer Filmo.ch",
-      "url": "https://archive.org/details/the-written-face-1995-schweizer-film-trailer-filmo.ch",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
       "recordId": "src-d5241b81c72347f7",
       "locality": "flims",
       "family": "internet_archive_discovery",
