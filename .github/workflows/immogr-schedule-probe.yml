@@ -1,19 +1,13 @@
 name: ImmoGR schedule probe
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/immogr-schedule-probe.yml'
   workflow_dispatch:
-  schedule:
-    - cron: '1/5 * * * *'
 permissions:
   contents: read
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Report scheduled trigger
+      - name: Report manually requested trigger
         run: |
           echo "event=${GITHUB_EVENT_NAME}"
           echo "schedule=${{ github.event.schedule }}"
