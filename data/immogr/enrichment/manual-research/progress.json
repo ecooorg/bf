@@ -7766,64 +7766,49 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 11 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 11 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:19:15.344Z",
+  "note": "Alternative holiday-rental source pass using Switzerland Tourism's chalet.myswitzerland.com directory and ImmoScout24. Weekly prices are stored as starting tariffs with date/season caveats; no fixed rent is inferred. Contact correction uses international phone format.",
+  "lastUpdatedAt": "2026-12-05T14:00:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T13:45:00.000Z",
-    "requestedCount": 11,
+    "date": "2026-12-05T14:00:00.000Z",
+    "requestedCount": 6,
     "newResearchCount": 0,
-    "recheckedCount": 11,
+    "recheckedCount": 6,
     "selectedPositions": [
-      192,
-      424,
-      431,
-      434,
-      440,
-      503,
-      511,
-      191,
-      193,
-      239,
-      240
+      295,
+      297,
+      299,
+      315,
+      542,
+      431
     ],
     "selectedPropertyIds": [
-      "supplied-20261203-b1-012",
-      "other-185",
-      "supplied-20261203-b1-026",
-      "supplied-20261203-b1-027",
-      "supplied-20261203-b2-039",
-      "backup-3fcbba919d34f32c4a",
-      "other-075",
-      "backup-ae9cdcd5b4e6f395bc",
-      "backup-e75698aa88b0db77b2",
-      "supplied-20261203-b1-014",
-      "backup-3cea4088a8c7c5ed0b"
+      "backup-ac27f19cc7e2f45199",
+      "backup-660d0e30ee339da7bc",
+      "backup-7ab26001d5e74c0e94",
+      "backup-6b6f2480fce71a6c11",
+      "supplied-20261203-b2-061",
+      "supplied-20261203-b1-026"
     ],
     "completeCount": 0,
-    "partialCount": 11,
+    "partialCount": 6,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-11-more-cards.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-6-holiday-rentals.jsonl",
     "newPositions": [],
-    "note": "All 11 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 11 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 11,
-    "integratedAt": "2026-12-05T13:19:15.344Z"
+    "note": "Alternative holiday-rental source pass using Switzerland Tourism's chalet.myswitzerland.com directory and ImmoScout24. Weekly prices are stored as starting tariffs with date/season caveats; no fixed rent is inferred. Contact correction uses international phone format."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-11-more-cards.jsonl",
-    "integratedCount": 11,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-6-holiday-rentals.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 11,
+    "partialCount": 6,
     "blockedCount": 0,
-    "evidenceAdded": 11,
-    "contactsAdded": 1,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:19:15.344Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8730,6 +8715,37 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-11-more-cards.jsonl",
       "newPositions": [],
       "note": "Follow-up using destination-owned accommodation catalogues, Swiss Tourism/Booking/Homegate/ImmoScout24/Newhome and property-provider pages. Exact unit facts are applied only where name/address/room-count align; same-address listings with different names or room counts are recorded as conflicts without transfer."
+    },
+    {
+      "date": "2026-12-05T14:00:00.000Z",
+      "requestedCount": 6,
+      "newResearchCount": 0,
+      "recheckedCount": 6,
+      "selectedPositions": [
+        295,
+        297,
+        299,
+        315,
+        542,
+        431
+      ],
+      "selectedPropertyIds": [
+        "backup-ac27f19cc7e2f45199",
+        "backup-660d0e30ee339da7bc",
+        "backup-7ab26001d5e74c0e94",
+        "backup-6b6f2480fce71a6c11",
+        "supplied-20261203-b2-061",
+        "supplied-20261203-b1-026"
+      ],
+      "completeCount": 0,
+      "partialCount": 6,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-6-holiday-rentals.jsonl",
+      "newPositions": [],
+      "note": "Alternative holiday-rental source pass using Switzerland Tourism's chalet.myswitzerland.com directory and ImmoScout24. Weekly prices are stored as starting tariffs with date/season caveats; no fixed rent is inferred. Contact correction uses international phone format."
     }
   ]
 }
