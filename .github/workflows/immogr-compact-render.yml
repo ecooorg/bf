@@ -1,13 +1,27 @@
 name: Regenerate ImmoGR compact cards
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/immogr/registry/properties.jsonl'
+      - 'scripts/immogr-property-card-export.mjs'
+      - 'server/immogr/canonical-registry.ts'
+      - 'src/immogr/property-display-model.ts'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.nvmrc'
+      - '.github/workflows/immogr-compact-render.yml'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# Serialize with every other canonical/archive writer. The workflow checks out
+# the newest main after acquiring the lock, then derives HTML from that registry.
 concurrency:
-  group: immogr-compact-card-render
+  group: immogr-archive-main-writer
   cancel-in-progress: false
+  queue: max
 
 jobs:
   render:
@@ -24,6 +38,10 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
+      - name: Test card presentation and type safety
+        run: |
+          npm run test:immogr:archive
+          npm run typecheck
       - name: Render HTML exclusively from the canonical registry and verify the derived view
         run: |
           npm run immogr:export-cards
@@ -39,10 +57,12 @@ jobs:
             }
           }
           NODE
-      - name: Test card presentation and type safety
+      - name: Rebase on latest main and render the latest registry snapshot
         run: |
-          npm run test:immogr:archive
-          npm run typecheck
+          git fetch origin main
+          git rebase origin/main
+          npm run immogr:export-cards
+          node --input-type=module -e 'import { readFileSync } from "node:fs"; const rows=readFileSync("data/immogr/registry/properties.jsonl","utf8").split(/\r?\n/).filter(Boolean); const html=readFileSync("data/immogr-properties-compact.html","utf8"); const cards=(html.match(/<article class="card"/g)||[]).length; if(cards!==rows.length) throw new Error("Compact HTML count "+cards+" does not match canonical registry count "+rows.length);'
       - name: Commit the single derived HTML representation
         run: |
           git config user.name "github-actions[bot]"
