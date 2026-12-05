@@ -7772,48 +7772,47 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 3 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 3 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:21:59.136Z",
+  "note": "Alternative-source research using Guidle, Houfy/Interhome and Comparis. Exact-name apartment data was applied where unique; generic Superior Alpine variants remain unresolved; GWR/Comparis building-year conflicts are preserved.",
+  "lastUpdatedAt": "2026-12-05T14:30:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T14:15:00.000Z",
-    "requestedCount": 3,
+    "date": "2026-12-05T14:30:00.000Z",
+    "requestedCount": 5,
     "newResearchCount": 0,
-    "recheckedCount": 3,
+    "recheckedCount": 5,
     "selectedPositions": [
-      468,
-      469,
-      470
+      242,
+      263,
+      532,
+      534,
+      552
     ],
     "selectedPropertyIds": [
-      "legacy-afa33c9007a9652ac8",
-      "legacy-3bdef18c5b8e2d33d8",
-      "legacy-7163a245fc6a3c5de9"
+      "backup-0a5326893c09d8a935",
+      "backup-d2da40284748d741c5",
+      "backup-b488d183f2900b6ab1",
+      "backup-32b6be0377edfed574",
+      "supplied-20261203-b2-065"
     ],
     "completeCount": 0,
-    "partialCount": 3,
+    "partialCount": 5,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-chur-tourism-tschiertschen-3-cards.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-laax-valbella-zizers.jsonl",
     "newPositions": [],
-    "note": "All 3 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 3 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 3,
-    "integratedAt": "2026-12-05T13:21:59.136Z"
+    "note": "Alternative-source research using Guidle, Houfy/Interhome and Comparis. Exact-name apartment data was applied where unique; generic Superior Alpine variants remain unresolved; GWR/Comparis building-year conflicts are preserved."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-chur-tourism-tschiertschen-3-cards.jsonl",
-    "integratedCount": 3,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-laax-valbella-zizers.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 3,
+    "partialCount": 5,
     "blockedCount": 0,
-    "evidenceAdded": 3,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:21:59.136Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8776,6 +8775,35 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-chur-tourism-tschiertschen-3-cards.jsonl",
       "newPositions": [],
       "note": "Current Chur Tourismus provider pages were reopened for three Tschiertschen holiday rentals. Exact unit floor, host identity, renovation year and published seasonal tariffs were added; no living area was inferred where none is published."
+    },
+    {
+      "date": "2026-12-05T14:30:00.000Z",
+      "requestedCount": 5,
+      "newResearchCount": 0,
+      "recheckedCount": 5,
+      "selectedPositions": [
+        242,
+        263,
+        532,
+        534,
+        552
+      ],
+      "selectedPropertyIds": [
+        "backup-0a5326893c09d8a935",
+        "backup-d2da40284748d741c5",
+        "backup-b488d183f2900b6ab1",
+        "backup-32b6be0377edfed574",
+        "supplied-20261203-b2-065"
+      ],
+      "completeCount": 0,
+      "partialCount": 5,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-laax-valbella-zizers.jsonl",
+      "newPositions": [],
+      "note": "Alternative-source research using Guidle, Houfy/Interhome and Comparis. Exact-name apartment data was applied where unique; generic Superior Alpine variants remain unresolved; GWR/Comparis building-year conflicts are preserved."
     }
   ]
 }
