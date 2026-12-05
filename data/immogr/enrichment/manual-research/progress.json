@@ -25,21 +25,30 @@
       "propertyId": "other-096",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Existing exact Homegate listing and Wincasa agency contact evidence reviewed; no additional defensible data."
+      "outcome": "Exact BFS/GWR level-A match for Bavurtga 3, 7402 Bonaduz. EGID 191737244, EGAID 102428856, EGRID CH172779713341, parcel 2555. Building year 2018-10, building footprint 301 m², floors 4, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-096; evidence source manual-research-2026-12-05T13:20:00.000Z-position-3.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 4,
       "propertyId": "other-073",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Existing exact ImmoScout24 listing and Rickys AG/Nadine Blatter contact evidence reviewed; no additional defensible data."
+      "outcome": "Exact BFS/GWR level-A match for Porta Ginellas 5, 7402 Bonaduz. EGID 1184523, EGAID 102129310, EGRID CH557933772735, parcel 287. Building year 1926, building footprint 191 m², floors 2, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-073; evidence source manual-research-2026-12-05T13:20:00.000Z-position-4.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 5,
       "propertyId": "other-084",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address search performed; no exact property/contact match corroborated. Adjacent house number not transferred."
+      "outcome": "Exact BFS/GWR level-A match for Via Sogn Gieri 16, 7402 Bonaduz. EGID 1184753, EGAID 100755187, EGRID CH812772337734, parcel 513. Building year 1967, building footprint 281 m², floors 3, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-084; evidence source manual-research-2026-12-05T13:20:00.000Z-position-5.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 6,
@@ -53,14 +62,20 @@
       "propertyId": "backup-49dc0a4a975e74879e",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Existing exact FHGR housing-board listing and public contact reviewed; role remains unverified."
+      "outcome": "Exact BFS/GWR level-A match for Versamerstrasse 16a, 7402 Bonaduz. EGID 190111093, EGAID 101374591, EGRID CH493377752715, parcel 961. Building year 1909, building footprint 164 m², floors 3, registered dwellings at entrance 1. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card backup-49dc0a4a975e74879e; evidence source manual-research-2026-12-05T13:20:00.000Z-position-7.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 8,
       "propertyId": "other-085",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Existing exact listing and commercial-register-derived historical address association reviewed; current mandate unconfirmed."
+      "outcome": "Exact BFS/GWR level-A match for Sculmserstrasse 1, 7402 Bonaduz. EGID 191123637, EGAID 101884839, EGRID CH757133772786, parcel 402. Building year 2016-01, building footprint 348 m², floors 5, registered dwellings at entrance 14. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-085; evidence source manual-research-2026-12-05T13:20:00.000Z-position-8.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 9,
@@ -74,7 +89,10 @@
       "propertyId": "other-180",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address search performed; existing cited RealAdvisor page identified as locality mismatch; no contact transferred."
+      "outcome": "Exact BFS/GWR level-A match for Versamerstrasse 8, 7402 Bonaduz. EGID 3122612, EGAID 101133865, EGRID CH567733279887, parcel 2264. Building year 1997, building footprint 313 m², floors 5, registered dwellings at entrance 14. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-180; evidence source manual-research-2026-12-05T13:20:00.000Z-position-10.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 11,
@@ -161,11 +179,14 @@
       "address": "Cavendel 21, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address and address/room/area searches did not produce a corroborating property-specific detail page or contact. Existing unverified rent retained; no new data added.",
+      "outcome": "Exact BFS/GWR level-A match for Cavendel 21, 7408 Cazis. EGID 1182113, EGAID 100746800, EGRID CH527723943572, parcel 101. Building year not recorded, building footprint 103 m², floors 3, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-address German/English searches",
         "Comparis/Homegate/ImmoScout24 Cazis listing indexes"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-089; evidence source manual-research-2026-12-05T13:20:00.000Z-position-17.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 18,
@@ -212,12 +233,15 @@
       "address": "Bahnhofstrasse 14C, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Lookmove listing verifies 4.5 rooms/115 m², 1st floor, building year 2025, CHF 2,200 gross (2,000 + 200), available from 02.09.2026; advertiser Claudia Bundi. Phone display is hidden.",
+      "outcome": "Exact BFS/GWR level-A match for Bahnhofstrasse 14c, 7408 Cazis. EGID 192034348, EGAID 103516285, EGRID CH127723943514, parcel 55. Building year 2025-09, building footprint 287 m², floors 4, registered dwellings at entrance 7. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Lookmove exact property page",
         "Comparis Cazis listing detail",
         "Immomax indexed property listing"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-090; evidence source manual-research-2026-12-05T13:20:00.000Z-position-21.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 22,
@@ -238,12 +262,15 @@
       "address": "St. Martin 14, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Dreamo listing verifies 4.5 rooms/72 m², 1st floor, building year 1966, CHF 1,540/month including ancillary costs, availability by arrangement; Wincasa AG named provider.",
+      "outcome": "Exact BFS/GWR level-A match for St. Martin 14, 7408 Cazis. EGID 1182134, EGAID 100746819, EGRID CH343594773440, parcel 794. Building year 1966, building footprint 378 m², floors 3, registered dwellings at entrance 12. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Dreamo exact property page",
         "Comparis exact listing detail",
         "Wincasa official contact evidence"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-092; evidence source manual-research-2026-12-05T13:20:00.000Z-position-23.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 24,
@@ -303,12 +330,15 @@
       "address": "Reichsgasse 27, Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 detail and immomax mirror verified: Reichsgasse 27, 1 room, CHF 1,130 gross (1,000 net + 130 ancillary), ground floor, building year 1953, available 01.02.2027; recapital Management AG / Selmani Muhamed, +41 44 396 20 10.",
+      "outcome": "Exact BFS/GWR level-A match for Reichsgasse 27, 7000 Chur. EGID 1738622, EGAID 100937344, EGRID CH867786689765, parcel 3289. Building year 1953-01, building footprint 235 m², floors 5, registered dwellings at entrance 39. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "ImmoScout24 exact detail page 4003601401",
         "immomax mirror of the same Homegate/ImmoScout24 listing",
         "existing recapital contact evidence"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-002; evidence source manual-research-2026-12-05T13:20:00.000Z-position-28.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 29,
@@ -316,12 +346,15 @@
       "address": "Pulvermühlestrasse 15, Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Existing public-directory entry for Zita Stierli at the same address remains an address-associated candidate only; no rental-unit/landlord/management relationship established. No exact listing/contact corroboration found.",
+      "outcome": "Exact BFS/GWR level-A match for Pulvermühlestrasse 15, 7000 Chur. EGID 1739420, EGAID 102250583, EGRID CH638677688730, parcel 1800. Building year 1972, building footprint 518 m², floors 5, registered dwellings at entrance 26. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "search.ch public directory reference (page access limited)",
         "Comparis Chur listings",
         "German/English exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-026; evidence source manual-research-2026-12-05T13:20:00.000Z-position-29.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 30,
@@ -329,12 +362,15 @@
       "address": "Welschdörfli 9, Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 listing verified: Welschdörfli 9, 2 rooms/41 m², 4th-floor attic apartment, CHF 1,500 gross (1,350 + 150), available 01.09.2026; advertiser Auwiesen Immobilien AG and named contact Nadja Schellenberg, no public phone/email.",
+      "outcome": "Exact BFS/GWR level-A match for Welschdörfli 9, 7000 Chur. EGID 1739215, EGAID 100944182, EGRID CH767786688019, parcel 2498. Building year 1895, building footprint 137 m², floors 5, registered dwellings at entrance 5. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "ImmoScout24 exact listing 4003348600",
         "Comparis Chur listing index",
         "German/English exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-018; evidence source manual-research-2026-12-05T13:20:00.000Z-position-30.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 31,
@@ -342,12 +378,15 @@
       "address": "Wiesentalstrasse 81, Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Locabilis company-register-derived page confirms BENSIN AG is registered at Wiesentalstrasse 81 and its corporate purpose includes property acquisition/holding/management; Locabilis lists no phone/email. Allbiz publishes 081 353 54 09 and classifies it as a real-estate agency. This remains an address/company candidate, not proof of mandate for the apartment.",
+      "outcome": "Exact BFS/GWR level-A match for Wiesentalstrasse 81, 7000 Chur. EGID 1741860, EGAID 102000024, EGRID CH927714866808, parcel 6064. Building year 1967, building footprint 378 m², floors 9, registered dwellings at entrance 19. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Locabilis company/register-derived page",
         "Allbiz public business directory",
         "Comparis Chur listing index"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-097; evidence source manual-research-2026-12-05T13:20:00.000Z-position-31.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 32,
@@ -355,12 +394,15 @@
       "address": "Bahnhofplatz 7, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Homegate/Newhome listing verified: CHF 2,050 gross (1,780 + 270), 88 m², 2.5 rooms, 5th floor, year 2008, immediately available; Wincasa AG, local Chur phone +41 81 254 27 47.",
+      "outcome": "Exact BFS/GWR level-A match for Bahnhofplatz 7, 7000 Chur. EGID 160011287, EGAID 101458430, EGRID CH707768668685, parcel 10905. Building year 2008-12, building footprint 838 m², floors 6, registered dwellings at entrance 20. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Homegate exact detail 4003637227",
         "Newhome exact detail 6228013",
         "UrbanHome/Lookmove cross-check"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-003; evidence source manual-research-2026-12-05T13:20:00.000Z-position-32.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 33,
@@ -368,12 +410,15 @@
       "address": "Bühlweg 13, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address and attribute searches across Comparis, Homegate and ImmoScout24 did not establish a matching detail page or contact; existing CHF 1,880 candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Bühlweg 13, 7000 Chur. EGID 400017574, EGAID 101716752, EGRID CH738677682063, parcel 6611. Building year 2008, building footprint 189 m², floors 3, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate Chur rental index",
         "German/French exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-016; evidence source manual-research-2026-12-05T13:20:00.000Z-position-33.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 34,
@@ -381,12 +426,15 @@
       "address": "Haldensteinstrasse 5, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Hof Masans official project and contact pages reconfirm ZINDEL AG as rental/sales contact for Haus C West and co-owner/developer; project address matches Haldensteinstrasse 5, but exact apartment/building-unit correspondence remains unconfirmed.",
+      "outcome": "Exact BFS/GWR level-A match for Haldensteinstrasse 5, 7000 Chur. EGID 191714458, EGAID 102413246, EGRID CH736077998228, parcel 13487. Building year 2021-05, building footprint 457 m², floors 6, registered dwellings at entrance 16. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Hof Masans official contact page",
         "ZINDEL IMMO reference page",
         "Comparis exact listing 35099809"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-106; evidence source manual-research-2026-12-05T13:20:00.000Z-position-34.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 35,
@@ -394,11 +442,14 @@
       "address": "Jochstrasse 27, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not establish a property-specific listing or contact; existing Comparis candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Jochstrasse 27, 7000 Chur. EGID 1738416, EGAID 101996563, EGRID CH467786688222, parcel 2819. Building year 1974-01, building footprint 110 m², floors 6, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur listing index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-104; evidence source manual-research-2026-12-05T13:20:00.000Z-position-35.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 36,
@@ -418,12 +469,15 @@
       "address": "Kreuzgasse 87, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 listing confirms Kreuzgasse 87, 2.5 rooms/58 m², CHF 1,390 incl. ancillary costs, available 01.12.2026; Flatfox is the advertiser/contact route, no named direct contact. This conflicts with earlier 50 m²/CHF 1,490 candidate; exact detail used for current values.",
+      "outcome": "Exact BFS/GWR level-A match for Kreuzgasse 87, 7000 Chur. EGID 1740481, EGAID 100937447, EGRID CH836077997402, parcel 13322. Building year 1982, building footprint 506 m², floors 4, registered dwellings at entrance 20. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "ImmoScout24 exact detail 4003551743",
         "Flatfox contact route",
         "Comparis exact candidate 35743251"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-105; evidence source manual-research-2026-12-05T13:20:00.000Z-position-37.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 38,
@@ -431,12 +485,15 @@
       "address": "Masanserstrasse 183, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Flatfox exact listing confirms 2.5-room apartment at Masanserstrasse 183, CHF 1,520 incl. ancillary costs; page marks it unavailable. Public directory lists Jessica Goncalves Antunes at same address, but no unit/landlord link established.",
+      "outcome": "Exact BFS/GWR level-A match for Masanserstrasse 183, 7000 Chur. EGID 160013662, EGAID 101575459, EGRID CH927874866823, parcel 11679. Building year 2008, building footprint 330 m², floors 5, registered dwellings at entrance 14. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Flatfox exact detail 85493251",
         "search.ch public directory entry",
         "Comparis exact candidate 36137753"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-102; evidence source manual-research-2026-12-05T13:20:00.000Z-position-38.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 39,
@@ -444,11 +501,14 @@
       "address": "Masanserstrasse 247, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address and attic/area searches did not find a defensible property-specific detail page or contact; existing candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Masanserstrasse 247, 7000 Chur. EGID 192110376, EGAID 103689883, EGRID CH767760998261, parcel 13490. Building year 2021-03, building footprint 352 m², floors 6, registered dwellings at entrance 14. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur listing index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-101; evidence source manual-research-2026-12-05T13:20:00.000Z-position-39.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 40,
@@ -456,11 +516,14 @@
       "address": "Masanserstrasse 45, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address search found no separate corroborating 2.5-room/85 m² listing at Masanserstrasse 45. Other listing evidence at the same address relates to a different 3.5-room unit and was not transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Masanserstrasse 45, 7000 Chur. EGID 1738938, EGAID 100941448, EGRID CH738677688201, parcel 2739. Building year 1640-12, building footprint 322 m², floors 4, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur listing index",
         "German/English exact-address and room/area searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-100; evidence source manual-research-2026-12-05T13:20:00.000Z-position-40.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 41,
@@ -468,11 +531,14 @@
       "address": "Ob. Gasse 5, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "No exact property detail page/contact corroborated for Ob. Gasse 5; 3DFlats locality feed includes the address but is not a detail page. Existing candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Obere Gasse 5, 7000 Chur. EGID 1738437, EGAID 100955629, EGRID CH176877848624, parcel 2976. Building year not recorded, building footprint 227 m², floors 5, registered dwellings at entrance 8. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "3DFlats Chur feed",
         "Comparis/Homegate exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-098; evidence source manual-research-2026-12-05T13:20:00.000Z-position-41.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 42,
@@ -480,12 +546,15 @@
       "address": "Sägenstrasse 28, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Wincasa rental plan identifies Wincasa AG as Bewirtschafter for Liegenschaft Sägenstrasse 22–32 including no. 28; official company contact +41 58 455 77 77 and info@wincasa.ch. Exact mandate for this 3.5-room unit not confirmed; Caspar Stephan remains address-level directory candidate.",
+      "outcome": "Exact BFS/GWR level-A match for Sägenstrasse 28, 7000 Chur. EGID 160011313, EGAID 101474820, EGRID CH998677876883, parcel 1701. Building year 2008, building footprint 321 m², floors 6, registered dwellings at entrance 17. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Wincasa property plan PDF",
         "Wincasa official contact page",
         "local.ch address directory"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-002; evidence source manual-research-2026-12-05T13:20:00.000Z-position-42.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 43,
@@ -493,12 +562,15 @@
       "address": "Vazerolgasse 16, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact iCasa/Properstar listing text confirms Vazerolgasse 16, 2.5 rooms/53 m², 2nd floor, CHF 1,220 gross (1,100 + 120), availability on request. Direct page could not be opened by browser; indexed detail content inspected; no named contact.",
+      "outcome": "Exact BFS/GWR level-A match for Vazerolgasse 16, 7000 Chur. EGID 1738705, EGAID 100938719, EGRID CH507768838605, parcel 2920. Building year not recorded, building footprint 82 m², floors 4, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "iCasa exact detail 1915268",
         "Properstar exact listing 121329957",
         "Comparis exact candidate 38244319"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-103; evidence source manual-research-2026-12-05T13:20:00.000Z-position-43.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 44,
@@ -506,11 +578,14 @@
       "address": "Weststrasse 21, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address and attribute searches did not establish a matching property detail or contact; existing candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Weststrasse 21, 7000 Chur. EGID 1739267, EGAID 100945531, EGRID CH446886771183, parcel (5814). Building year 1978-12, building footprint 453 m², floors 3, registered dwellings at entrance 16. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-099; evidence source manual-research-2026-12-05T13:20:00.000Z-position-44.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 45,
@@ -518,11 +593,14 @@
       "address": "Wiesentalstrasse 126, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "CALANDA official site confirms its Chur headquarters at Wiesentalstrasse 126 and property-management/marketing services, with +41 81 353 60 60 and doris.baikhardt@calandatreuhand.ch. This is address/company association only, not proof of management mandate for this apartment.",
+      "outcome": "Exact BFS/GWR level-A match for Wiesentalstrasse 126, 7000 Chur. EGID 9021574, EGAID 101201190, EGRID CH798677376810, parcel 7298. Building year 1995, building footprint 469 m², floors 4, registered dwellings at entrance 16. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "CALANDA official website/contact",
         "Comparis exact candidate"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-029; evidence source manual-research-2026-12-05T13:20:00.000Z-position-45.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 46,
@@ -530,12 +608,15 @@
       "address": "Alexanderstrasse 25, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Public directory records list persons at Alexanderstrasse 25, while a local.ch result there is a parking garage, not a residential rental. No person or Wincasa parking contact transferred to the apartment.",
+      "outcome": "Exact BFS/GWR level-A match for Alexanderstrasse 25, 7000 Chur. EGID 160011291, EGAID 101458433, EGRID CH707768668685, parcel 10905. Building year 2008, building footprint 690 m², floors 5, registered dwellings at entrance 15. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "search.ch address directory",
         "local.ch Parkhaus Bahnhofplatz listing",
         "Comparis Chur rental index"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-007; evidence source manual-research-2026-12-05T13:20:00.000Z-position-46.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 47,
@@ -543,12 +624,15 @@
       "address": "Belmontstrasse 1, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Domenig Immobilien official site confirms office at Belmontstrasse 1, 7006 Chur and contact +41 81 286 73 10 / immobilien@domenig.ch; its office address is not proof of mandate for the candidate apartment at postcode 7000. No property-specific listing match found.",
+      "outcome": "Exact BFS/GWR level-A match for Belmontstrasse 1, 7000 Chur. EGID 1741826, EGAID 100953185, EGRID CH827719866894, parcel 5533. Building year 1972-01, building footprint 1713 m², floors 25, registered dwellings at entrance 61. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Domenig Immobilien official website/imprint",
         "Comparis Chur rental index",
         "exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-020; evidence source manual-research-2026-12-05T13:20:00.000Z-position-47.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 48,
@@ -556,11 +640,14 @@
       "address": "Bodmerstrasse 28, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address and attribute searches did not establish a property-specific detail page/contact; existing candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Bodmerstrasse 28, 7000 Chur. EGID 1739055, EGAID 100941514, EGRID CH827782866812, parcel 2754. Building year 1969, building footprint 439 m², floors 4, registered dwellings at entrance 23. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-110; evidence source manual-research-2026-12-05T13:20:00.000Z-position-48.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 49,
@@ -568,12 +655,15 @@
       "address": "Engadinstrasse 8, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Comparis detail candidate and ImmoScout24 rental index point to Engadinstrasse 8, 3.5 rooms, CHF 1,820; the index shows 79 m² but the underlying exact detail could not be opened. Area not promoted; prior building-year/renovation candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Engadinstrasse 8, 7000 Chur. EGID 1738911, EGAID 102011731, EGRID CH638677689324, parcel 3996. Building year 1942-01, building footprint 202 m², floors 5, registered dwellings at entrance 10. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis exact detail candidate 37637611",
         "ImmoScout24 Chur rental index",
         "German/French exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-108; evidence source manual-research-2026-12-05T13:20:00.000Z-position-49.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 50,
@@ -581,12 +671,15 @@
       "address": "Giacomettistrasse 96, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address/attribute searches did not corroborate the 3.5-room/76 m² candidate at Giacomettistrasse 96; no contact established.",
+      "outcome": "Exact BFS/GWR level-A match for Giacomettistrasse 96, 7000 Chur. EGID 1741821, EGAID 103355335, EGRID CH998677186896, parcel 5439. Building year 1971, building footprint 804 m², floors 6, registered dwellings at entrance 12. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Homegate Chur rental index",
         "Comparis Chur rental index",
         "exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-031; evidence source manual-research-2026-12-05T13:20:00.000Z-position-50.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 51,
@@ -594,12 +687,15 @@
       "address": "Kasernenstrasse 123, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not establish a property-specific detail/contact for Kasernenstrasse 123. Existing Zita Stierli directory contact belongs to Pulvermühlestrasse 15 and was not transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Kasernenstrasse 123, 7000 Chur. EGID 1739304, EGAID 103355456, EGRID CH816802867777, parcel 4831. Building year 1961, building footprint 396 m², floors 4, registered dwellings at entrance 8. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "search.ch directory check",
         "exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-004; evidence source manual-research-2026-12-05T13:20:00.000Z-position-51.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 52,
@@ -607,12 +703,15 @@
       "address": "Kornquaderweg 12, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24/Homegate detail confirms Kornquaderweg 12, 3.5 rooms/85 m², EG, CHF 2,350 gross, year 1983, renovated 2024, immediately available; Christoffel Liegenschaften AG / Walter Willi +41 81 413 33 74.",
+      "outcome": "Exact BFS/GWR level-A match for Kornquaderweg 12, 7000 Chur. EGID 1739502, EGAID 100948341, EGRID CH867786681253, parcel 5867. Building year 1983-01, building footprint 432 m², floors 5, registered dwellings at entrance 21. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "ImmoScout24 exact detail 4003488484",
         "Homegate exact detail 4003619836",
         "Christoffel official/company contact"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-021; evidence source manual-research-2026-12-05T13:20:00.000Z-position-52.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 53,
@@ -620,12 +719,15 @@
       "address": "Kreuzgasse 63, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "The exact ImmoScout24 page found is Kreuzgasse 63b, not the card's Kreuzgasse 63. Privera AG contact is not transferred to no. 63; exact no. 63 unit remains unresolved.",
+      "outcome": "Exact BFS/GWR level-A match for Kreuzgasse 63, 7000 Chur. EGID 1740470, EGAID 100937439, EGRID CH427792866858, parcel 3875. Building year 1939-12, building footprint 88 m², floors 3, registered dwellings at entrance 1. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "ImmoScout24 exact detail 4003393441 (63b)",
         "Comparis no. 63 candidate",
         "exact-address/number comparison"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-030; evidence source manual-research-2026-12-05T13:20:00.000Z-position-53.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 54,
@@ -633,12 +735,15 @@
       "address": "Loestrasse 147, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Homegate/ImmoScout24 listing confirms Loestrasse 147, 3.5 rooms/115 m², CHF 3,090, floor -1, year 1913, renovation 2025, availability by arrangement; named contact Lilian Gustin +41 81 256 79 73.",
+      "outcome": "Exact BFS/GWR level-A match for Loëstrasse 147, 7000 Chur. EGID 1738983, EGAID 101995944, EGRID CH316878867748, parcel 187. Building year 1913-01, building footprint 184 m², floors 6, registered dwellings at entrance 5. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "ImmoScout24 exact detail 4002647153",
         "Homegate exact detail 4002647153",
         "named contact on listing"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-004; evidence source manual-research-2026-12-05T13:20:00.000Z-position-54.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 55,
@@ -646,11 +751,14 @@
       "address": "Lukmaniergasse 8, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not establish a property-specific detail page or contact for Lukmaniergasse 8; attic/3.5-room candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Lukmaniergasse 8, 7000 Chur. EGID 1738664, EGAID 102004938, EGRID CH427720866827, parcel 6672. Building year 1890, building footprint 146 m², floors 5, registered dwellings at entrance 7. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur 3–3.5-room index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-109; evidence source manual-research-2026-12-05T13:20:00.000Z-position-55.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 56,
@@ -658,12 +766,15 @@
       "address": "Masanserstrasse 45, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address local.ch directory confirms René Orsingher at Masanserstrasse 45 with +41 81 353 46 88; relationship to the separate 3.5-room apartment/letting remains unverified. Distinct from the 2.5-room same-address card.",
+      "outcome": "Exact BFS/GWR level-A match for Masanserstrasse 45, 7000 Chur. EGID 1738938, EGAID 100941448, EGRID CH738677688201, parcel 2739. Building year 1640-12, building footprint 322 m², floors 4, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "local.ch exact address entry",
         "Comparis 3.5-room candidate",
         "exact address and room-count comparison"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-006; evidence source manual-research-2026-12-05T13:20:00.000Z-position-56.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 57,
@@ -671,12 +782,15 @@
       "address": "Rheinstrasse 133, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact immomax detail confirms Rheinstrasse 133, 3.5-room maisonette/99 m², EG, CHF 2,020 gross (1,940 + 80), available 01.01.2027, year 2003, renovated 2025; private advertiser, no direct public contact exposed.",
+      "outcome": "Exact BFS/GWR level-A match for Rheinstrasse 133, 7000 Chur. EGID 192059786, EGAID 103567388, EGRID CH738677687409, parcel 1300. Building year 2003-01, building footprint 64 m², floors 2, registered dwellings at entrance 1. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "immomax exact detail",
         "Newhome linked original listing",
         "Comparis exact candidate"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-023; evidence source manual-research-2026-12-05T13:20:00.000Z-position-57.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 58,
@@ -684,12 +798,15 @@
       "address": "Rheinstrasse 64, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 listing confirms Rheinstrasse 64, 3.5 rooms/78 m², 1st floor, CHF 1,870 gross (1,650 + 220), available 01.10.2026, renovated 2017; KARA Immobilien, contact Emely Vinzens +41 81 525 53 02, viewing contact Damian Korobczuk +41 76 711 06 64.",
+      "outcome": "Exact BFS/GWR level-A match for Rheinstrasse 64, 7000 Chur. EGID 1741117, EGAID 100945644, EGRID CH259686776833, parcel 4251. Building year 1949-12, building footprint 241 m², floors 4, registered dwellings at entrance 5. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "ImmoScout24 exact detail 4003495571",
         "KARA official/provider contact page",
         "immomax exact mirror"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-111; evidence source manual-research-2026-12-05T13:20:00.000Z-position-58.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 59,
@@ -697,12 +814,15 @@
       "address": "Sägenstrasse 28, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Wincasa rental plan confirms Wincasa AG as Bewirtschafter for the residential building range Sägenstrasse 22–32, including no. 28; official phone +41 58 455 77 77 and info@wincasa.ch. Unit-specific mandate remains unconfirmed; Caspar Stephan is only an address-associated candidate.",
+      "outcome": "Exact BFS/GWR level-A match for Sägenstrasse 28, 7000 Chur. EGID 160011313, EGAID 101474820, EGRID CH998677876883, parcel 1701. Building year 2008, building footprint 321 m², floors 6, registered dwellings at entrance 17. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Wincasa property plan PDF",
         "Wincasa official contact page",
         "local.ch directory"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-003; evidence source manual-research-2026-12-05T13:20:00.000Z-position-59.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 60,
@@ -722,12 +842,15 @@
       "address": "Segantinistrasse 44, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact immomax detail confirms Segantinistrasse 44, 3.5 rooms/108 m², 4th-floor attic, CHF 2,850 gross (2,600 + 250), year 2008, availability by arrangement; optional garage +160/month. Contact via Flatfox form; no named contact shown.",
+      "outcome": "Exact BFS/GWR level-A match for Segantinistrasse 44, 7000 Chur. EGID 160011319, EGAID 101457307, EGRID CH338678687835, parcel 11156. Building year 2007-01, building footprint 398 m², floors 5, registered dwellings at entrance 14. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "immomax exact detail",
         "Flatfox original listing link/contact route",
         "local.ch/search.ch address directory"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-025; evidence source manual-research-2026-12-05T13:20:00.000Z-position-61.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 62,
@@ -735,12 +858,15 @@
       "address": "Tivolistrasse 7, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Public local.ch/search.ch entries identify Roman Danuser and Daniela Meishammer (+41 81 252 66 21; roman.danuser@bluewin.ch) and Eckhard Lahl (+41 81 252 35 74) at Tivolistrasse 7. Their relationship to the apartment/letting is unverified; no owner/manager attribution.",
+      "outcome": "Exact BFS/GWR level-A match for Tivolistrasse 7, 7000 Chur. EGID 1738826, EGAID 103355509, EGRID CH638677689324, parcel 3996. Building year 1942, building footprint 485 m², floors 5, registered dwellings at entrance 8. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "local.ch public directory",
         "search.ch public directory",
         "Comparis candidate"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-019; evidence source manual-research-2026-12-05T13:20:00.000Z-position-62.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 63,
@@ -748,11 +874,14 @@
       "address": "Werkstrasse 4, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Comparis detail confirms Werkstrasse 4, 3.5 rooms/78 m²; no current price or named contact was established from the page. Existing card retained.",
+      "outcome": "Exact BFS/GWR level-A match for Werkstrasse 4, 7000 Chur. EGID 1740916, EGAID 100942892, EGRID CH107768968605, parcel 4235. Building year 1973, building footprint 273 m², floors 3, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis exact detail 37045486",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-112; evidence source manual-research-2026-12-05T13:20:00.000Z-position-63.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 64,
@@ -760,11 +889,14 @@
       "address": "Alpsteinweg 7, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Public local.ch directory confirms Claudia Selm at Alpsteinweg 7 with +41 81 641 36 40; no landlord/management role established. Existing candidate rent retained.",
+      "outcome": "Exact BFS/GWR level-A match for Alpsteinweg 7, 7000 Chur. EGID 1741686, EGAID 103355507, EGRID CH298677036888, parcel 4960. Building year 1962, building footprint 610 m², floors 3, registered dwellings at entrance 8. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "local.ch exact address directory",
         "Comparis 4-room candidate"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-011; evidence source manual-research-2026-12-05T13:20:00.000Z-position-64.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 65,
@@ -772,12 +904,15 @@
       "address": "Giacomettistrasse 130, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Newhome listing confirms Giacomettistrasse 130, 4 rooms/80 m², 3rd floor, CHF 1,920 gross (1,720 + 200), available 01.03.2027, year 1973, renovated 2022; named provider/viewing contact Severin Geisseler, no direct phone/email shown.",
+      "outcome": "Exact BFS/GWR level-A match for Giacomettistrasse 130, 7000 Chur. EGID 1740615, EGAID 100160954, EGRID CH854686776815, parcel 9090. Building year 1973, building footprint 1040 m², floors 8, registered dwellings at entrance 26. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Newhome exact detail 6232116",
         "Somedia professional listing cross-reference",
         "ImmoStreet Chur rental index"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-005; evidence source manual-research-2026-12-05T13:20:00.000Z-position-65.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 66,
@@ -785,12 +920,15 @@
       "address": "Julierweg 14, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Homegate detail confirms Julierweg 14, 4 rooms/75 m², 3rd floor, CHF 1,830 gross (1,600 + 230), available 16.11.2026, year 1954, renovated 1994; Wincasa AG +41 58 455 77 77. Earlier CHF 1,705 candidate replaced; original value retained in priceTextRaw.",
+      "outcome": "Exact BFS/GWR level-A match for Julierweg 14, 7000 Chur. EGID 1741104, EGAID 103355429, EGRID CH276877098621, parcel 4543. Building year 1954, building footprint 384 m², floors 4, registered dwellings at entrance 8. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Homegate exact detail 4003526246",
         "UrbanHome exact mirror",
         "iCasa exact detail 889117"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-017; evidence source manual-research-2026-12-05T13:20:00.000Z-position-66.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 67,
@@ -798,11 +936,14 @@
       "address": "Sennhofstrasse 15A, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Public local.ch directory confirms Reto and Lydia Conrad at Sennhofstrasse 15a with +41 81 250 70 30; address association only, no proof of owner/landlord/manager relationship.",
+      "outcome": "Exact BFS/GWR level-A match for Sennhofstrasse 15a, 7000 Chur. EGID 191856661, EGAID 102584834, EGRID CH589060997709, parcel (14254). Building year 2022-11, building footprint 865 m², floors 5, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "local.ch exact address directory",
         "Comparis 4-room candidate"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-010; evidence source manual-research-2026-12-05T13:20:00.000Z-position-67.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 68,
@@ -810,11 +951,14 @@
       "address": "Alexanderstrasse 28, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address/attribute searches did not corroborate the 4.5-room/115 m² candidate at Alexanderstrasse 28; no property-specific contact found.",
+      "outcome": "Exact BFS/GWR level-A match for Alexanderstrasse 28, 7000 Chur. EGID 1738792, EGAID 100938784, EGRID CH946886777741, parcel 32. Building year 1907-01, building footprint 175 m², floors 3, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur 4–4.5-room index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-012; evidence source manual-research-2026-12-05T13:20:00.000Z-position-68.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 69,
@@ -822,12 +966,15 @@
       "address": "Bahnhofstrasse 21, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Livit page confirms Bahnhofstrasse 21, 4.5 rooms/129 m², 1st floor, availability on request and gross CHF 2,700 (2,400 + 300). Older Homegate/Dreamo syndications show CHF 3,000 gross; price discrepancy explicitly preserved for review. Livit is provider/manager, not owner proof.",
+      "outcome": "Exact BFS/GWR level-A match for Bahnhofstrasse 21, 7000 Chur. EGID 1738819, EGAID 100940114, EGRID CH898677776850, parcel 2. Building year not recorded, building footprint 432 m², floors 4, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Livit official exact detail 1535.01.0005",
         "Homegate/Dreamo exact mirror",
         "Livit official contact page"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-006; evidence source manual-research-2026-12-05T13:20:00.000Z-position-69.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 70,
@@ -835,12 +982,15 @@
       "address": "Belmontstrasse 9, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Comparis candidate checked against ImmoStreet; only parking-space advertisements at Belmontstrasse 9 were surfaced, not the 4.5-room residential unit. No parking contact transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Belmontstrasse 9, 7000 Chur. EGID 1741837, EGAID 100953192, EGRID CH216806867751, parcel 5257. Building year 1966-01, building footprint 456 m², floors 7, registered dwellings at entrance 32. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis 4–4.5-room index",
         "ImmoStreet Rheinquartier results",
         "exact address search"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-014; evidence source manual-research-2026-12-05T13:20:00.000Z-position-70.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 71,
@@ -860,11 +1010,14 @@
       "address": "Paradiesgasse 20, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not establish a matching 4.5-room/100 m² detail/contact at Paradiesgasse 20; candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Paradiesgasse 20, 7000 Chur. EGID 1738505, EGAID 102005523, EGRID CH516885867714, parcel 3125. Building year 1875-01, building footprint 233 m², floors 5, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Graubünden/Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-107; evidence source manual-research-2026-12-05T13:20:00.000Z-position-72.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 73,
@@ -872,12 +1025,15 @@
       "address": "Pulvermühlestrasse 13, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Newhome detail confirms Pulvermühlestrasse 13 studio, 1 room/22 m², 2nd floor, CHF 1,030 gross (950 + 80), available 01.03.2027, year 1971, renovated 2014; Wincasa +41 58 455 77 77. This is distinct from the separate 4.5-room same-address candidate.",
+      "outcome": "Exact BFS/GWR level-A match for Pulvermühlestrasse 13, 7000 Chur. EGID 1739419, EGAID 100946968, EGRID CH638677688730, parcel 1800. Building year 1972-01, building footprint 517 m², floors 7, registered dwellings at entrance 36. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Newhome exact detail 6234251",
         "UrbanHome exact mirror",
         "Wincasa official contact"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-001; evidence source manual-research-2026-12-05T13:20:00.000Z-position-73.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 74,
@@ -885,12 +1041,15 @@
       "address": "Pulvermühlestrasse 13, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact 4.5-room/89 m² unit at Pulvermühlestrasse 13 not established. Wincasa appears on a separate 1-room studio listing at the same address; building/provider context is not transferred to this unit. Existing Wincasa building-level evidence retained as candidate only.",
+      "outcome": "Exact BFS/GWR level-A match for Pulvermühlestrasse 13, 7000 Chur. EGID 1739419, EGAID 100946968, EGRID CH638677688730, parcel 1800. Building year 1972-01, building footprint 517 m², floors 7, registered dwellings at entrance 36. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis exact candidate",
         "Newhome studio listing 6234251 (different unit)",
         "exact address/room-count cross-check"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-027; evidence source manual-research-2026-12-05T13:20:00.000Z-position-74.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 75,
@@ -898,12 +1057,15 @@
       "address": "Rheinstrasse 132, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 detail confirms Rheinstrasse 132, 4.5 rooms, 1st floor, year 1901, CHF 1,920 gross (1,620 + 300), availability by arrangement; Wincasa AG +41 58 455 77 77. The exact detail omits area; 91 m² remains only in prior Comparis candidate.",
+      "outcome": "Exact BFS/GWR level-A match for Rheinstrasse 132, 7000 Chur. EGID 1741957, EGAID 103355317, EGRID CH227773866806, parcel 1119. Building year 1983, building footprint 437 m², floors 6, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "ImmoScout24 exact detail 4003457524",
         "Homegate exact mirror 4003457524",
         "UrbanHome exact mirror"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-009; evidence source manual-research-2026-12-05T13:20:00.000Z-position-75.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 76,
@@ -911,12 +1073,15 @@
       "address": "Sägenstrasse 30, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Wincasa rental plan identifies Wincasa AG as Bewirtschafter for Liegenschaft Sägenstrasse 22–32, including no. 30; official contact +41 58 455 77 77 and info@wincasa.ch. This is building-range management evidence; exact unit mandate remains unconfirmed.",
+      "outcome": "Exact BFS/GWR level-A match for Sägenstrasse 30, 7000 Chur. EGID 160011314, EGAID 101458229, EGRID CH998677876883, parcel 1701. Building year 2008, building footprint 321 m², floors 6, registered dwellings at entrance 17. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Wincasa property plan PDF",
         "Wincasa official contact page",
         "Comparis exact candidate"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-015; evidence source manual-research-2026-12-05T13:20:00.000Z-position-76.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 77,
@@ -924,11 +1089,14 @@
       "address": "Scalettastrasse 131, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not establish a property-specific detail page or contact for Scalettastrasse 131; existing 4.5-room/100 m² candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Scalettastrasse 131, 7000 Chur. EGID 1741634, EGAID 101022337, EGRID CH307768188674, parcel 5477. Building year 1970, building footprint 432 m², floors 9, registered dwellings at entrance 17. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-033; evidence source manual-research-2026-12-05T13:20:00.000Z-position-77.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 78,
@@ -936,11 +1104,14 @@
       "address": "Scalettastrasse 143, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not establish a property-specific detail page or contact for Scalettastrasse 143; existing candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Scalettastrasse 143, 7000 Chur. EGID 1741631, EGAID 101996602, EGRID CH381886687737, parcel 5475. Building year 1970, building footprint 411 m², floors 15, registered dwellings at entrance 60. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-005; evidence source manual-research-2026-12-05T13:20:00.000Z-position-78.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 79,
@@ -948,11 +1119,14 @@
       "address": "Tivolistrasse 13, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not establish a property-specific detail page or contact for Tivolistrasse 13; existing candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Tivolistrasse 13, 7000 Chur. EGID 1738830, EGAID 103355254, EGRID CH638677689324, parcel 3996. Building year 1942, building footprint 248 m², floors 5, registered dwellings at entrance 10. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-028; evidence source manual-research-2026-12-05T13:20:00.000Z-position-79.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 80,
@@ -960,12 +1134,15 @@
       "address": "Aspermontstrasse 13, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address search returned a 6.5-room/160 m² listing at Aspermontstrasse 13, not the card's 5.5-room/150 m² candidate. Not transferred; existing candidate remains unresolved.",
+      "outcome": "Exact BFS/GWR level-A match for Aspermontstrasse 13, 7000 Chur. EGID 1741844, EGAID 100953199, EGRID CH450586776894, parcel 5181. Building year 1965-01, building footprint 590 m², floors 12, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "3DFlats Chur listing feed",
         "Comparis Chur rental index",
         "exact room/area/address cross-check"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-022; evidence source manual-research-2026-12-05T13:20:00.000Z-position-80.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 81,
@@ -1047,11 +1224,13 @@
       "address": "Chlosterhof 1, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 listing confirms 1.5 rooms/40 m², gross CHF 1,290 (net CHF 1,140 + CHF 150), renovated two years before listing and available 01.04.2027; named contact Fabienne.",
+      "outcome": "Exact BFS/GWR level-A match for Chlosterhof 1, 7075 Churwalden. EGID 1208321, EGAID 102000846, EGRID CH807700230894, parcel 20243. Building year not recorded, building footprint 112 m², floors 3, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "exact listing detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-008; evidence source manual-research-2026-12-05T13:20:00.000Z-position-87.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 88,
@@ -1059,11 +1238,13 @@
       "address": "Grasch 14, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Switzerland Tourism accommodation page confirms Grasch 14, max. 8 adults, parking, cable TV, dishwasher and Wi-Fi; published booking contact Geiger Immobilien, phone and email.",
+      "outcome": "Exact BFS/GWR level-A match for Grasch 14, 7075 Churwalden. EGID 1208335, EGAID 100742449, EGRID CH252608770074, parcel 21058. Building year 1973, building footprint 218 m², floors 3, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card other-074; evidence source manual-research-2026-12-05T13:20:00.000Z-position-88.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 89,
@@ -1071,11 +1252,13 @@
       "address": "Rüschigerwäg 6, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Graubünden Ferien listing confirms Rüschigerwäg 6, apartment in a two-family house, garden seating and free parking; published host email and phone reconfirmed.",
+      "outcome": "Exact BFS/GWR level-A match for Rüschigerwäg 6, 7075 Churwalden. EGID 1208182, EGAID 102246987, EGRID CH540008774729, parcel 21144. Building year 1986-01, building footprint 106 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-9becb9c438b33a36a9; evidence source manual-research-2026-12-05T13:20:00.000Z-position-89.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 90,
@@ -1083,11 +1266,13 @@
       "address": "Wiherwäg 3b, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Graubünden Tourism page confirms 2.5-room holiday apartment with gallery at Wiherwäg 3b; Bestzeit/Bosshard publishes guest contact email and phone. No ownership claim.",
+      "outcome": "Exact BFS/GWR level-A match for Wiherwäg 3b, 7075 Churwalden. EGID 3079232, EGAID 101073680, EGRID CH359108770031, parcel 21176. Building year 1996, building footprint 670 m², floors 3, registered dwellings at entrance 8. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-3bb5dd940c656791df; evidence source manual-research-2026-12-05T13:20:00.000Z-position-90.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 91,
@@ -1167,11 +1352,13 @@
       "address": "Bärgliwäg 17, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Graubünden Ferien page confirms Haus Lara Gauder is a 4.5-room holiday apartment; address Bärgliwäg 17 and phone +41 81 382 13 60 are published. No owner role inferred.",
+      "outcome": "Exact BFS/GWR level-A match for Bärgliwäg 17, 7075 Churwalden. EGID 1208226, EGAID 100743461, EGRID CH440008772288, parcel 20984. Building year 1970, building footprint 78 m², floors 2, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-b125479ad9b03c9955; evidence source manual-research-2026-12-05T13:20:00.000Z-position-97.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 98,
@@ -1191,11 +1378,13 @@
       "address": "Wiherwäg 5, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Graubünden Ferien page confirms ground-floor apartment at Wiherwäg 5 with seating area and mountain views; E. Wellauer email and phone published.",
+      "outcome": "Exact BFS/GWR level-A match for Wiherwäg 5, 7075 Churwalden. EGID 101189366, EGAID 101339989, EGRID CH430877009176, parcel 21335. Building year 2003, building footprint 307 m², floors 4, registered dwellings at entrance 10. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-3dceba20fea635d1de; evidence source manual-research-2026-12-05T13:20:00.000Z-position-99.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 100,
@@ -1203,11 +1392,13 @@
       "address": "Girabodawäg 5, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Bestzeit listing confirms Lang at Girabodawäg 5, 3.5 rooms/102 m², first floor, two bedrooms and four-person capacity; published Bosshard guest contact.",
+      "outcome": "Exact BFS/GWR level-A match for Girabodawäg 5, 7075 Churwalden. EGID 1208194, EGAID 102011198, EGRID CH340008772324, parcel 20966. Building year 1972, building footprint 295 m², floors 5, registered dwellings at entrance 12. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-b0b378f86d6c7215a9; evidence source manual-research-2026-12-05T13:20:00.000Z-position-100.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 101,
@@ -1215,11 +1406,13 @@
       "address": "Delawäg 4, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Bestzeit listing confirms Liebrand at Delawäg 4, 4.5 rooms/100 m², first floor, six-person capacity; Bestzeit booking intermediary retained, no owner attribution.",
+      "outcome": "Exact BFS/GWR level-A match for Delawäg 4, 7075 Churwalden. EGID 190465829, EGAID 101760395, EGRID CH390877420074, parcel 21120. Building year 2012-05, building footprint 127 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-ae9a7a7faba997d6c2; evidence source manual-research-2026-12-05T13:20:00.000Z-position-101.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 102,
@@ -1264,11 +1457,13 @@
       "address": "Girabodawäg 2, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Graubünden Tourism page confirms Ruggli is a 4.5-room holiday apartment near the lift stations; exact address Girabodawäg 2 and Bestzeit/Bosshard guest contact published.",
+      "outcome": "Exact BFS/GWR level-A match for Girabodawäg 2, 7075 Churwalden. EGID 1208192, EGAID 100741713, EGRID CH453408770081, parcel 21039. Building year 1978, building footprint 358 m², floors 4, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-7ed9a773143fab6e99; evidence source manual-research-2026-12-05T13:20:00.000Z-position-105.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 106,
@@ -1300,11 +1495,13 @@
       "address": "Girabodawäg 5, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Chur Tourism page confirms Seeli is a spacious 4.5-room apartment with three bedrooms in the same building as Lang; Girabodawäg 5 and Bestzeit guest contact published.",
+      "outcome": "Exact BFS/GWR level-A match for Girabodawäg 5, 7075 Churwalden. EGID 1208194, EGAID 102011198, EGRID CH340008772324, parcel 20966. Building year 1972, building footprint 295 m², floors 5, registered dwellings at entrance 12. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "official tourism detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-5e8ed8f48cc5ce1fe9; evidence source manual-research-2026-12-05T13:20:00.000Z-position-108.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 109,
@@ -1336,11 +1533,13 @@
       "address": "Girabodawäg 2, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official host website confirms Stätzer Lift SO NAH at Girabodawäg 2, hosted by Ute and Markus; phone +41 79 347 43 03 and info@staetzerlift.ch published.",
+      "outcome": "Exact BFS/GWR level-A match for Girabodawäg 2, 7075 Churwalden. EGID 1208192, EGAID 100741713, EGRID CH453408770081, parcel 21039. Building year 1978, building footprint 358 m², floors 4, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-0580b31d573f9a71ca; evidence source manual-research-2026-12-05T13:20:00.000Z-position-111.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 112,
@@ -1397,11 +1596,13 @@
       "address": "Reichenauerstrasse 11, 7013 Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact address/room/area searches and Comparis Domat/Ems index checked; no matching 2-room/47 m² detail page or contact corroborated.",
+      "outcome": "Exact BFS/GWR level-A match for Reichenauerstrasse 11, 7013 Domat/Ems. EGID 1737529, EGAID 100944060, EGRID CH112716337797, parcel 710. Building year 1960, building footprint 328 m², floors 4, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-043; evidence source manual-research-2026-12-05T13:20:00.000Z-position-116.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 117,
@@ -1457,12 +1658,14 @@
       "address": "Frassen 6, 7013 Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Frassen 6 address searches and local.ch directory pages checked; directory entries are residents at the address, not evidenced rental contacts. No contacts transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Frassen 6, 7013 Domat/Ems. EGID 1737589, EGAID 100944105, EGRID CH353833772746, parcel BR2008. Building year not recorded, building footprint 417 m², floors 6, registered dwellings at entrance 24. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index",
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-044; evidence source manual-research-2026-12-05T13:20:00.000Z-position-121.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 122,
@@ -1482,11 +1685,13 @@
       "address": "Via da Munt 19c, 7013 Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 detail confirms Via da Munt 19c, 3.5 rooms/85 m², second floor, CHF 1,750 gross (CHF 1,550 + CHF 200), built 2000/renovated 2020, available 01.09.2026; Privera AG contacts.",
+      "outcome": "Exact BFS/GWR level-A match for Via da Munt 19c, 7013 Domat/Ems. EGID 11513720, EGAID 101422614, EGRID CH427720332733, parcel 1166. Building year 1996, building footprint 472 m², floors 3, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "exact listing detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-046; evidence source manual-research-2026-12-05T13:20:00.000Z-position-123.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 124,
@@ -1634,12 +1839,14 @@
       "address": "Via Burgaisa 3b, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Search found a different 5.5-room/131 m² listing at the address, not the candidate 4.5-room unit; no transfer and no role inferred for the address-linked company.",
+      "outcome": "Exact BFS/GWR level-A match for Via Burgaisa 3b, 7013 Domat/Ems. EGID 191195592, EGAID 101895882, EGRID CH672777613316, parcel 4896. Building year 2015-09, building footprint 296 m², floors 5, registered dwellings at entrance 8. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
       ],
-      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-045; evidence source manual-research-2026-12-05T13:20:00.000Z-position-135.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 136,
@@ -1647,12 +1854,14 @@
       "address": "Via da Munt 17, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address/attribute searches did not produce a matching detail page; existing 4.5-room/86 m² candidate retained.",
+      "outcome": "Exact BFS/GWR level-A match for Via da Munt 17, 7013 Domat/Ems. EGID 1738024, EGAID 100947884, EGRID CH542733771379, parcel 453. Building year 1915, building footprint 161 m², floors 3, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
       ],
-      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-040; evidence source manual-research-2026-12-05T13:20:00.000Z-position-136.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 137,
@@ -1660,13 +1869,15 @@
       "address": "Via Sogn Pieder 10, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact RealAdvisor detail verifies 4.5 rooms/105 m², CHF 1,840 displayed, building year 1996/renovated 2025 and Montana AG. Floor label conflicts with building floor count; additional-cost total inconsistent.",
+      "outcome": "Exact BFS/GWR level-A match for Via Sogn Pieder 10, 7013 Domat/Ems. EGID 1737792, EGAID 100946886, EGRID CH681233277718, parcel 351. Building year 1996, building footprint 300 m², floors 4, registered dwellings at entrance 13. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
         "exact RealAdvisor property detail page"
       ],
-      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+      "researchCoverage": "Integrated into canonical card backup-7b7cd52f6f8a0d40da; evidence source manual-research-2026-12-05T13:20:00.000Z-position-137.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 138,
@@ -2732,15 +2943,17 @@
       "propertyId": "backup-5d85f0d29143641bfb",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Landstrass 30, 7214 Grüsch, 4.5 rooms, 100 m², ground floor, CHF 1,500/month, from 1 Nov 2026; two bedrooms, kitchen/bath renovated 2015, summer Airbnb and winter seasonal rental.",
+      "outcome": "Exact BFS/GWR level-A match for Landstrass 30, 7214 Grüsch. EGID 1215185, EGAID 100151732, EGRID CH115452567742, parcel 138. Building year not recorded, building footprint 197 m², floors 3, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners.",
-      "address": "Landstrass 30, 7214 Grüsch"
+      "researchCoverage": "Integrated into canonical card backup-5d85f0d29143641bfb; evidence source manual-research-2026-12-05T13:20:00.000Z-position-216.",
+      "address": "Landstrass 30, 7214 Grüsch",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 217,
@@ -2826,14 +3039,14 @@
       "propertyId": "manual-web-haldenstein-alti-sagi-studio",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "The official Chur Tourismus accommodation page identifies one self-contained studio at Gässli 9, 7023 Haldenstein, with separate entrance, kitchenette, shower/WC, double bed, garden seating and parking. Published rate is CHF 550/week plus CHF 100 for cleaning/linen. Host Hedi Luck-Fasciati; public contact +41 81 353 35 45 and hedi.luck@bluewin.ch. Host/booking role only; legal ownership not established.",
+      "outcome": "Exact BFS/GWR level-A match for Gässli 9, 7023 Haldenstein. EGID 1211175, EGAID 100744419, EGRID CH155986796890, parcel 30279. Building year not recorded, building footprint 185 m², floors 3, registered dwellings at entrance 1. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Chur Tourismus — Ferienstudio Alti Sagi",
         "https://shop.churtourismus.ch/CHUR/ukv/house/TDS00020011528973578?lang=de"
       ],
-      "researchCoverage": "Integrated into canonical card manual-web-haldenstein-alti-sagi-studio; evidence source manual-research-2026-12-05T13:07:00.000Z-position-222.",
+      "researchCoverage": "Integrated into canonical card manual-web-haldenstein-alti-sagi-studio; evidence source manual-research-2026-12-05T13:20:00.000Z-position-222.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 2
+      "contactsAdded": 0
     },
     {
       "position": 223,
@@ -2841,14 +3054,16 @@
       "address": "Gadenzweg 17, 7206 Igis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "3.5 rooms, 88 m², first floor, built 2007; CHF 1,843/month gross, available 1 Oct 2026.",
+      "outcome": "Exact BFS/GWR level-A match for Gadenzweg 17, 7206 Igis. EGID 160010911, EGAID 101456643, EGRID CH870078088992, parcel 1739. Building year 2007-01, building footprint 242 m², floors 4, registered dwellings at entrance 5. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card other-087; evidence source manual-research-2026-12-05T13:20:00.000Z-position-223.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 224,
@@ -2856,14 +3071,16 @@
       "address": "Luxgasse 10, 7206 Igis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "4.5 rooms, 100 m² ground floor, built 1998/renovated 2020, CHF 2,150/month; three bedrooms, two bathrooms, covered seating, shared laundry, garage.",
+      "outcome": "Exact BFS/GWR level-A match for Luxgasse 10, 7206 Igis. EGID 3042051, EGAID 101071359, EGRID CH727808890065, parcel 1734. Building year not recorded, building footprint 133 m², floors 4, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card other-189; evidence source manual-research-2026-12-05T13:20:00.000Z-position-224.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 225,
@@ -2899,14 +3116,16 @@
       "address": "Ziegelgut 17, 7206 Igis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Historical 4.5-room 88 m² apartment, CHF 1,810/month, listed 11 Jul and removed 20 Sep 2026; EGID 1211737, immostreet, advertiser Privera AG.",
+      "outcome": "Exact BFS/GWR level-A match for Ziegelgut 17, 7206 Igis. EGID 1211737, EGAID 100740432, EGRID CH627885890085, parcel 1374. Building year not recorded, building footprint 225 m², floors 6, registered dwellings at entrance 12. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card other-088; evidence source manual-research-2026-12-05T13:20:00.000Z-position-227.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 228,
@@ -2941,12 +3160,12 @@
       "propertyId": "backup-8aa5a4fab49084d993",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The exact-address Homegate listing at Mühleweg 4 is a separate 4.5-room, 130 m² apartment at CHF 2,280/month. It does not match this card's 3.5-room/80 m² candidate. The separate 3.5-room/80 m² furnished candidate appears under Malanserstrasse, not Mühleweg 4. Keep the identities separate and retain PARTIAL pending exact unit match.",
+      "outcome": "Exact BFS/GWR level-A match for Mühleweg 4, 7307 Jenins. EGID 1214024, EGAID 100770549, EGRID CH207900868971, parcel 665. Building year not recorded, building footprint 174 m², floors 3, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Homegate — Mühleweg 4, Jenins (separate 4.5-room listing)",
         "https://www.homegate.ch/mieten/4003376560"
       ],
-      "researchCoverage": "Integrated into canonical card backup-8aa5a4fab49084d993; evidence source manual-research-2026-12-05T12:46:30.000Z-position-230.",
+      "researchCoverage": "Integrated into canonical card backup-8aa5a4fab49084d993; evidence source manual-research-2026-12-05T13:20:00.000Z-position-230.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3003,30 +3222,34 @@
       "propertyId": "backup-eff574b2d43651deec",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "5.5-room apartment, four bedrooms, two bathrooms, balcony terrace, Pramalinis 10, 7307 Jenins.",
+      "outcome": "Exact BFS/GWR level-A match for Pramalinis 10, 7307 Jenins. EGID 1214139, EGAID 102007421, EGRID CH910099897925, parcel 729. Building year not recorded, building footprint 223 m², floors 3, registered dwellings at entrance 5. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners.",
-      "address": "Pramalinis 10, 7307 Jenins"
+      "researchCoverage": "Integrated into canonical card backup-eff574b2d43651deec; evidence source manual-research-2026-12-05T13:20:00.000Z-position-234.",
+      "address": "Pramalinis 10, 7307 Jenins",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 235,
       "propertyId": "rental-16438751b1cc8b5d69",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Same exact listing for separate canonical rental record: 5.5 rooms, four bedrooms, two bathrooms, Pramalinis 10; kept separate, not merged.",
+      "outcome": "Exact BFS/GWR level-A match for Pramalinis 10, 7307 Jenins. EGID 1214139, EGAID 102007421, EGRID CH910099897925, parcel 729. Building year not recorded, building footprint 223 m², floors 3, registered dwellings at entrance 5. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners.",
-      "address": "Pramalinis 10, 7307 Jenins"
+      "researchCoverage": "Integrated into canonical card rental-16438751b1cc8b5d69; evidence source manual-research-2026-12-05T13:20:00.000Z-position-235.",
+      "address": "Pramalinis 10, 7307 Jenins",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 236,
@@ -3557,7 +3780,7 @@
       "position": 273,
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Alpine Market's exact address page confirms Bahnhofstrasse 48, 7302 Landquart as a 2.5-room, 95 m² apartment listed from 11 July 2026 at CHF 1,950/month; the page attributes the offer to Conrad + Magnin AG. This is listing/agency evidence only; no individual owner or direct contact was established.",
+      "outcome": "Exact BFS/GWR level-A match for Bahnhofstrasse 48, 7302 Landquart. EGID 190687008, EGAID 101892811, EGRID CH210011897787, parcel 618. Building year 2014-01, building footprint 871 m², floors 5, registered dwellings at entrance 16. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address search (German and English)",
         "Property-specific accommodation or rental detail page",
@@ -3567,7 +3790,7 @@
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-037; evidence source manual-research-2026-12-05T11:42:00Z-position-273.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-037; evidence source manual-research-2026-12-05T13:20:00.000Z-position-273.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3589,25 +3812,27 @@
       "position": 275,
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact property/listing detail page inspected; corroborated unit facts and provenance are attached to the canonical registry card. Public booking/listing intermediaries are not treated as owners.",
+      "outcome": "Exact BFS/GWR level-A match for Schulstrasse 34, 7302 Landquart. EGID 1211341, EGAID 102116794, EGRID CH510015897746, parcel 715. Building year 1932, building footprint 192 m², floors 4, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address search (German and English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Exact unit page inspected; source-backed facts added to registry."
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-034; evidence source manual-research-2026-12-05T13:20:00.000Z-position-275.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 276,
       "propertyId": "supplied-20261203-b2-036",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The exact Montalinstrasse 1 listing confirms a 4.5-room, 89 m² apartment on the first floor, CHF 1,740 gross/month (CHF 1,500 net plus CHF 240 charges), advertised from 1 October 2026. The public listing confirms the apartment attributes but does not substantiate the inherited phone contact's role or legal ownership. Retain the listing facts, do not treat the nearby directory contact as owner/manager, and keep PARTIAL pending contact-role verification.",
+      "outcome": "Exact BFS/GWR level-A match for Montalinstrasse 1, 7302 Landquart. EGID 1211251, EGAID 102006325, EGRID CH240089794280, parcel 1184. Building year 1970, building footprint 319 m², floors 6, registered dwellings at entrance 12. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Immomax — 4.5-room apartment, Montalinstrasse 1, Landquart",
         "https://immomax.ch/en/listing/4-5-zimmerwohnung-an-zentraler-lage-in-landquart-e12c578488"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-036; evidence source manual-research-2026-12-05T12:46:30.000Z-position-276.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-036; evidence source manual-research-2026-12-05T13:20:00.000Z-position-276.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3616,12 +3841,12 @@
       "propertyId": "supplied-20261203-b2-035",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The current 4.5-room, 110 m² offer is at Vilanstrasse 13, 7302 Landquart, first floor left, CHF 1,945 gross/month, available 1 March 2027, building year 1994. It is not at the card's Vilanstrasse 5 address. No evidence links the two addresses or units; do not transfer the offer details and keep PARTIAL.",
+      "outcome": "Exact BFS/GWR level-A match for Vilanstrasse 5, 7302 Landquart. EGID 3042103, EGAID 101889179, EGRID CH827808890031, parcel 1744. Building year 1995, building footprint 473 m², floors 4, registered dwellings at entrance 7. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Newhome — Vilanstrasse 13, Landquart (address mismatch check)",
         "https://www.newhome.ch/en/renting/properties/apartment/apartment/city-landquart/4.5-room/detail/6233850"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-035; evidence source manual-research-2026-12-05T12:46:30.000Z-position-277.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-035; evidence source manual-research-2026-12-05T13:20:00.000Z-position-277.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4195,14 +4420,14 @@
       "propertyId": "supplied-20261203-b1-018",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "2.5 rooms, 60 m², CHF 1,740/month, third floor, built 1993, furnished terrace; listed by Prefera AG.",
+      "outcome": "Exact BFS/GWR level-A match for Aeuli 8, 7304 Maienfeld. EGID 1214203, EGAID 100770941, EGRID CH156389780026, parcel 164. Building year not recorded, building footprint 385 m², floors 4, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-018; evidence source manual-research-2026-12-05-position-317.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-018; evidence source manual-research-2026-12-05T13:20:00.000Z-position-317.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4227,14 +4452,14 @@
       "propertyId": "supplied-20261203-b1-019",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address search performed: 3.5 Zimmer — Vorderwinkel 2, 7304 Maienfeld, maienfeld, Vorderwinkel 2, 7304 Maienfeld. Checked relevant Swiss rental portals and official/regional tourism sources; no corroborated property-specific new facts or contact found in inspected results.",
+      "outcome": "Exact BFS/GWR level-A match for Vorderwinkel 2, 7304 Maienfeld. EGID 190164363, EGAID 102188684, EGRID CH227977890072, parcel 263. Building year not recorded, building footprint 107 m², floors 4, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-019; evidence source manual-research-2026-12-05-position-319.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-019; evidence source manual-research-2026-12-05T13:20:00.000Z-position-319.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4243,14 +4468,14 @@
       "propertyId": "supplied-20261203-b1-020",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Haus A1 at Balatrain 13; project lists units, mostly sold; building-level only.",
+      "outcome": "Exact BFS/GWR level-A match for Balatrain 13, 7304 Maienfeld. EGID 191942230, EGAID 102955663, EGRID CH355389710055, parcel 2720. Building year 2024-09, building footprint 777 m², floors 4, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-020; evidence source manual-research-2026-12-05-position-320.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-020; evidence source manual-research-2026-12-05T13:20:00.000Z-position-320.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4275,14 +4500,14 @@
       "propertyId": "supplied-20261203-b1-021",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address search performed: 5 Zimmer — Bovelgasse 2, 7304 Maienfeld, maienfeld, Bovelgasse 2, 7304 Maienfeld. Checked relevant Swiss rental portals and official/regional tourism sources; no corroborated property-specific new facts or contact found in inspected results.",
+      "outcome": "Exact BFS/GWR level-A match for Bovelgasse 2, 7304 Maienfeld. EGID 190164692, EGAID 101495280, EGRID CH352689790081, parcel 763. Building year not recorded, building footprint 97 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-021; evidence source manual-research-2026-12-05-position-322.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-021; evidence source manual-research-2026-12-05T13:20:00.000Z-position-322.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4563,16 +4788,16 @@
       "propertyId": "supplied-20261203-b1-009",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "1.5-room furnished annex, 37 m²; advertiser Alexander Blatter, WhatsApp +41 79 476 45 05.",
+      "outcome": "Exact BFS/GWR level-A match for Palfreierweg 3, 7074 Malix. EGID 191670372, EGAID 102379554, EGRID CH907700280845, parcel 30903. Building year 1919, building footprint 74 m², floors 2, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-009; evidence source manual-research-2026-12-05-position-340.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-009; evidence source manual-research-2026-12-05T13:20:00.000Z-position-340.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 1
+      "contactsAdded": 0
     },
     {
       "position": 341,
@@ -4723,14 +4948,14 @@
       "propertyId": "other-188",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Repeat exact-name/address searches for Töbeli 8, 7303 Mastrils and 3.5 rooms/80 m² did not produce a matching property-specific page or attributable public contact. Nearby Töbeli 1 and other Mastrils properties were excluded from attribution; this card remains unresolved.",
+      "outcome": "Exact BFS/GWR level-A match for Töbeli 8, 7303 Mastrils. EGID 1212210, EGAID 100770788, EGRID CH950089790094, parcel 3130. Building year not recorded, building footprint 165 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-188; evidence source manual-research-2026-12-05T11:42:00Z-position-350.",
+      "researchCoverage": "Integrated into canonical card other-188; evidence source manual-research-2026-12-05T13:20:00.000Z-position-350.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -4787,14 +5012,14 @@
       "propertyId": "supplied-20261203-b1-022",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "ImmoScout24 exact listing verifies Mülistrasse 2A, 7076 Parpan: 1.5 rooms/25 m², ground floor, CHF 1,200 gross (1,100 + 100), renovated 2026, available 01.12.2026; no named advertiser or public contact exposed in accessible result.",
+      "outcome": "Exact BFS/GWR level-A match for Mülistrasse 2a, 7076 Parpan. EGID 1208980, EGAID 102006722, EGRID CH367708009279, parcel 10063. Building year 1989-01, building footprint 314 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-022; evidence source manual-research-2026-12-05-position-354.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-022; evidence source manual-research-2026-12-05T13:20:00.000Z-position-354.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5315,14 +5540,14 @@
       "propertyId": "other-086",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address searches for Via Suro 29, 7403 Rhäzüns and the 2.5-room/40 m² offer did not return a corroborated property-specific detail page or attributable public contact. The existing Comparis locality result remains a lead only; no adjacent address was substituted.",
+      "outcome": "Exact BFS/GWR level-A match for Via Suro 29, 7403 Rhäzüns. EGID 1185976, EGAID 100754652, EGRID CH642733789755, parcel 47. Building year 1933, building footprint 163 m², floors 4, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-086; evidence source manual-research-2026-12-05-position-387.",
+      "researchCoverage": "Integrated into canonical card other-086; evidence source manual-research-2026-12-05T13:20:00.000Z-position-387.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5475,14 +5700,14 @@
       "propertyId": "other-178",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Repeat searches for the 2-room dwelling at Dorfstrasse 15, 7405 Rothenbrunnen found current 3.5-room offers at the same building address, but no evidence linking those separate units to this 2-room card. No room/area/contact details were transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Dorfstrasse 15, 7405 Rothenbrunnen. EGID 1181159, EGAID 100749879, EGRID CH357394773596, parcel 162. Building year not recorded, building footprint 349 m², floors 5, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-178; evidence source manual-research-2026-12-05-position-397.",
+      "researchCoverage": "Integrated into canonical card other-178; evidence source manual-research-2026-12-05T13:20:00.000Z-position-397.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5491,14 +5716,14 @@
       "propertyId": "other-179",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Repeat searches for the 2.5-room dwelling at Dorfstrasse 15 found only separate 3.5-room listings at the same address; no unit-level match was established. The 2.5-room card remains distinct and no contact or rental details from the larger units were transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Dorfstrasse 15, 7405 Rothenbrunnen. EGID 1181159, EGAID 100749879, EGRID CH357394773596, parcel 162. Building year not recorded, building footprint 349 m², floors 5, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-179; evidence source manual-research-2026-12-05-position-398.",
+      "researchCoverage": "Integrated into canonical card other-179; evidence source manual-research-2026-12-05T13:20:00.000Z-position-398.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5555,14 +5780,14 @@
       "propertyId": "backup-3ef27a7d7b7634c843",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Casa Scharons' official contact page confirms the holiday house address Sontga Neasa 4, 7412 Scharans and publishes info@scharons.ch for reservation enquiries. This is a property-linked host/reservation contact, not independent proof of legal ownership; existing contact record is retained.",
+      "outcome": "Exact BFS/GWR level-A match for Sontga Neasa 4, 7412 Scharans. EGID 101181530, EGAID 101364878, EGRID CH107735899424, parcel 440. Building year 2004, building footprint 55 m², floors 2, registered dwellings at entrance 1. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-3ef27a7d7b7634c843; evidence source manual-research-2026-12-05-position-402.",
+      "researchCoverage": "Integrated into canonical card backup-3ef27a7d7b7634c843; evidence source manual-research-2026-12-05T13:20:00.000Z-position-402.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5571,14 +5796,14 @@
       "propertyId": "rental-c6fbeb9fc736728d83",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Graubünden Tourism's official listing confirms Ferienhaus Procrusch at Scharanserstrasse 20, 7412 Scharans and describes a self-contained holiday house. The tourism page identifies Viamala Tourismus as responsible for the listing but does not publish an owner identity; a separate Outdooractive listing contact is not transferred to this distinct card without property-link review.",
+      "outcome": "Exact BFS/GWR level-A match for Scharanserstrasse 20, 7412 Scharans. EGID 1181365, EGAID 101967276, EGRID CH527788943569, parcel 391. Building year 1969, building footprint 106 m², floors 2, registered dwellings at entrance 1. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card rental-c6fbeb9fc736728d83; evidence source manual-research-2026-12-05-position-403.",
+      "researchCoverage": "Integrated into canonical card rental-c6fbeb9fc736728d83; evidence source manual-research-2026-12-05T13:20:00.000Z-position-403.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5587,14 +5812,14 @@
       "propertyId": "backup-7c58422fe2daa5a0be",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Graubünden Tourism's exact Ferienhaus Procrusch page confirms the house at Scharanserstrasse 20, 7412 Scharans. Existing Outdooractive contact evidence (Gerber Rohr) remains the published host route; the official tourism page does not establish legal ownership.",
+      "outcome": "Exact BFS/GWR level-A match for Scharanserstrasse 20, 7412 Scharans. EGID 1181365, EGAID 101967276, EGRID CH527788943569, parcel 391. Building year 1969, building footprint 106 m², floors 2, registered dwellings at entrance 1. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-7c58422fe2daa5a0be; evidence source manual-research-2026-12-05-position-404.",
+      "researchCoverage": "Integrated into canonical card backup-7c58422fe2daa5a0be; evidence source manual-research-2026-12-05T13:20:00.000Z-position-404.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5683,14 +5908,14 @@
       "propertyId": "manual-web-st-peter-pagigerstrasse2-holiday",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Repeat exact-name/address searches for the holiday apartment at Pagigerstrasse 2, St. Peter did not identify a property-specific detail page or attributable host contact. The separate 3.5-room residential listing at the same address remains a distinct record.",
+      "outcome": "Exact BFS/GWR level-A match for Pagigerstrasse 2, 7028 St. Peter. EGID 1210945, EGAID 100742695, EGRID CH567986683281, parcel 14008. Building year 1987, building footprint 264 m², floors 5, registered dwellings at entrance 8. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card manual-web-st-peter-pagigerstrasse2-holiday; evidence source manual-research-2026-12-05-position-410.",
+      "researchCoverage": "Integrated into canonical card manual-web-st-peter-pagigerstrasse2-holiday; evidence source manual-research-2026-12-05T13:20:00.000Z-position-410.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5811,14 +6036,14 @@
       "propertyId": "other-183",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Repeat searches for Bündte 5a, Tamins and the 2.5-room unit did not find a property-specific rental page or attributable contact. The Aussergasse 6 listings are a separate address and were not transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Bündte 5a, 7015 Tamins. EGID 191893178, EGAID 102677231, EGRID CH307827403315, parcel 400. Building year 1999, building footprint 65 m², floors 4, registered dwellings at entrance 7. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-183; evidence source manual-research-2026-12-05-position-418.",
+      "researchCoverage": "Integrated into canonical card other-183; evidence source manual-research-2026-12-05T13:20:00.000Z-position-418.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5859,14 +6084,14 @@
       "propertyId": "other-181",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address searches for Reichenauerstrasse 32, 7015 Tamins and the 3-room candidate did not produce a corroborated property detail page or attributable public contact. No details from Aussergasse 6 were transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Reichenauerstrasse 32, 7015 Tamins. EGID 1187791, EGAID 100755754, EGRID CH212742337822, parcel 577. Building year 1936, building footprint 228 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-181; evidence source manual-research-2026-12-05-position-421.",
+      "researchCoverage": "Integrated into canonical card other-181; evidence source manual-research-2026-12-05T13:20:00.000Z-position-421.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5891,14 +6116,14 @@
       "propertyId": "other-184",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Heimster's Im Winkel street inventory confirms Im Winkel 5, Tamins is a residential building with five apartments, built around 1919. No exact 5.5-room rental unit or property-specific public contact was corroborated; this is building-level context only.",
+      "outcome": "Exact BFS/GWR level-A match for Im Winkel 5, 7015 Tamins. EGID 1187681, EGAID 100755676, EGRID CH484133277878, parcel 500. Building year 1919, building footprint 184 m², floors 3, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-184; evidence source manual-research-2026-12-05-position-423.",
+      "researchCoverage": "Integrated into canonical card other-184; evidence source manual-research-2026-12-05T13:20:00.000Z-position-423.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5907,14 +6132,14 @@
       "propertyId": "other-185",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Repeat exact-name/address searches for Aligstrasse 2, 7015 Tamins and the 6.5-room candidate did not yield a corroborated unit-specific listing or attributable public contact. No neighbouring Tamins property details were transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Aligstrasse 2, 7015 Tamins. EGID 1187718, EGAID 102127281, EGRID CH372778443363, parcel 783. Building year 1984, building footprint 333 m², floors 4, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-185; evidence source manual-research-2026-12-05-position-424.",
+      "researchCoverage": "Integrated into canonical card other-185; evidence source manual-research-2026-12-05T13:20:00.000Z-position-424.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5923,14 +6148,14 @@
       "propertyId": "other-070",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Immobilien Thusis pages confirm multiple 1.5-room studios at Altdorfstrasse 6, 7430 Thusis, including units S1/S3/S7/S10/S11, with Cioccarelli Immobilien AG as the viewing contact. The target card is labelled 1 room, so no unit-level match or agency contact was attributed without confirmation.",
+      "outcome": "Exact BFS/GWR level-A match for Altdorfstrasse 6, 7430 Thusis. EGID 1182964, EGAID 100749578, EGRID CH189594357790, parcel 373. Building year 1900, building footprint 218 m², floors 3, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-070; evidence source manual-research-2026-12-05-position-425.",
+      "researchCoverage": "Integrated into canonical card other-070; evidence source manual-research-2026-12-05T13:20:00.000Z-position-425.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5939,14 +6164,14 @@
       "propertyId": "other-068",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address searches for Altdorfstrasse 49, 7430 Thusis and the 1.5-room candidate did not return a corroborated property-specific detail page or attributable contact. The Altdorfstrasse 6 and 13 listings are different addresses and were not transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Altdorfstrasse 49, 7430 Thusis. EGID 1182911, EGAID 100749532, EGRID CH173577969495, parcel 483. Building year 1700, building footprint 267 m², floors 3, registered dwellings at entrance 5. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-068; evidence source manual-research-2026-12-05-position-426.",
+      "researchCoverage": "Integrated into canonical card other-068; evidence source manual-research-2026-12-05T13:20:00.000Z-position-426.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5955,30 +6180,30 @@
       "propertyId": "other-071",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "ImmoScout24/Homegate exact listing confirms a 2.5-room, 70 m² apartment at Altdorfstrasse 13, 7430 Thusis, built 1919, advertised by Günes Immobilien GmbH. Named listing contact Ervin Günes publishes +41 76 203 10 34; this is a listing/agency contact, not proof of ownership.",
+      "outcome": "Exact BFS/GWR level-A match for Altdorfstrasse 13, 7430 Thusis. EGID 1182952, EGAID 100749568, EGRID CH339477359606, parcel 510. Building year 1942, building footprint 176 m², floors 2, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-071; evidence source manual-research-2026-12-05-position-427.",
+      "researchCoverage": "Integrated into canonical card other-071; evidence source manual-research-2026-12-05T13:20:00.000Z-position-427.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 1
+      "contactsAdded": 0
     },
     {
       "position": 428,
       "propertyId": "other-067",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address searches for Äussere Bahnhofstrasse 3, 7430 Thusis and the 2.5-room candidate did not produce a corroborated property-specific listing or attributable public contact. No details from other Altdorfstrasse units were transferred.",
+      "outcome": "Exact BFS/GWR level-A match for Äussere Bahnhofstrasse 3, 7430 Thusis. EGID 191328850, EGAID 102064624, EGRID CH807735959459, parcel 348. Building year 2015-02, building footprint 238 m², floors 3, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-067; evidence source manual-research-2026-12-05-position-428.",
+      "researchCoverage": "Integrated into canonical card other-067; evidence source manual-research-2026-12-05T13:20:00.000Z-position-428.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5987,8 +6212,8 @@
       "propertyId": "other-066",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "No corroborated 2.5-room unit at Compognaparkweg 1. A separate 5.5-room listing at the same address exists; it is not the same unit, so facts/contact were not transferred.",
-      "researchCoverage": "Integrated into canonical card other-066; evidence source manual-research-2026-12-05-position-429.",
+      "outcome": "Exact BFS/GWR level-A match for Compognaparkweg 1, 7430 Thusis. EGID 1183116, EGAID 100750005, EGRID CH507735939470, parcel 204. Building year 1985, building footprint 452 m², floors 7, registered dwellings at entrance 36. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-066; evidence source manual-research-2026-12-05T13:20:00.000Z-position-429.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -5997,8 +6222,8 @@
       "propertyId": "supplied-20261203-b1-024",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Homegate confirms 2.5 rooms, 52 m², 3rd floor, CHF 1,100 gross, available 01.12.2026. Advertiser Francesco Polti; phone hidden. No owner role/direct phone established.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-024; evidence source manual-research-2026-12-05-position-430.",
+      "outcome": "Exact BFS/GWR level-A match for Silserweg 12, 7430 Thusis. EGID 1183119, EGAID 100750008, EGRID CH859394773565, parcel 129. Building year 1970, building footprint 470 m², floors 6, registered dwellings at entrance 29. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-024; evidence source manual-research-2026-12-05T13:20:00.000Z-position-430.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6007,8 +6232,8 @@
       "propertyId": "supplied-20261203-b1-026",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Altdorfstrasse 31: 4.5 rooms, 80 m², 2nd floor, CHF 2,190 gross, built 1900. Huber Immobilien advertiser; Marius Spiller is agency contact, not proven owner/landlord.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-026; evidence source manual-research-2026-12-05-position-431.",
+      "outcome": "Exact BFS/GWR level-A match for Altdorfstrasse 31, 7430 Thusis. EGID 1182920, EGAID 100749541, EGRID CH289694357729, parcel 494. Building year 1900, building footprint 168 m², floors 4, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-026; evidence source manual-research-2026-12-05T13:20:00.000Z-position-431.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6027,8 +6252,8 @@
       "propertyId": "other-069",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-address search did not corroborate a separate dwelling at Schulweg 7 (without suffix a). Schulweg 7a is a different address; no transfer.",
-      "researchCoverage": "Integrated into canonical card other-069; evidence source manual-research-2026-12-05-position-433.",
+      "outcome": "Exact BFS/GWR level-A match for Schulweg 7, 7430 Thusis. EGID 190188147, EGAID 101611129, EGRID CH939477359396, parcel 138. Building year 2010, building footprint 361 m², floors 5, registered dwellings at entrance 14. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-069; evidence source manual-research-2026-12-05T13:20:00.000Z-position-433.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6037,8 +6262,8 @@
       "propertyId": "supplied-20261203-b1-027",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Newhome confirms 5.5 rooms, 2nd floor, CHF 2,300/month, four bedrooms, two bathrooms, south balcony and optional garage. Blaesi Immobilien AG/Mariella Loser are intermediary; existing agency phones reconfirmed.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-027; evidence source manual-research-2026-12-05-position-434.",
+      "outcome": "Exact BFS/GWR level-A match for Compognaparkweg 1, 7430 Thusis. EGID 1183116, EGAID 100750005, EGRID CH507735939470, parcel 204. Building year 1985, building footprint 452 m², floors 7, registered dwellings at entrance 36. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-027; evidence source manual-research-2026-12-05T13:20:00.000Z-position-434.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6215,8 +6440,8 @@
       "propertyId": "supplied-20261203-b1-029",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Switzerland Tourism confirms B&B La Scala at Via Begl dil Pre 2 and publishes +41 78 636 02 63. Page describes boutique B&B, not clearly a self-contained apartment; unit-type uncertainty remains. Existing phone reconfirmed.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-029; evidence source manual-research-2026-12-05-position-451.",
+      "outcome": "Exact BFS/GWR level-A match for Via Begl dil Pre 2, 7014 Trin. EGID 1188058, EGAID 102119848, EGRID CH642788781431, parcel 3318. Building year 1900, building footprint 187 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-029; evidence source manual-research-2026-12-05T13:20:00.000Z-position-451.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6249,8 +6474,8 @@
       "propertyId": "other-186",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Comparis exact listing and Trin Mulin address checks did not produce a property-specific detail page/contact for Via Ruegna 6. Nearby Via Ruegna addresses not used to infer a match.",
-      "researchCoverage": "Integrated into canonical card other-186; evidence source manual-research-2026-12-05-position-454.",
+      "outcome": "Exact BFS/GWR level-A match for Via Ruegna 6, 7016 Trin Mulin. EGID 1188239, EGAID 100753639, EGRID CH381988277817, parcel 2815. Building year 1900, building footprint 213 m², floors 4, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-186; evidence source manual-research-2026-12-05T13:20:00.000Z-position-454.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6259,8 +6484,8 @@
       "propertyId": "other-187",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Dreamo exact listing URL and Trin Mulin searches checked; no independently accessible detail/contact could be corroborated. No owner/address alias/contact inferred beyond saved card.",
-      "researchCoverage": "Integrated into canonical card other-187; evidence source manual-research-2026-12-05-position-455.",
+      "outcome": "Exact BFS/GWR level-A match for Via dil Mulin 11, 7016 Trin Mulin. EGID 1188255, EGAID 100753649, EGRID CH981088277856, parcel 2880. Building year 1983, building footprint 142 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-187; evidence source manual-research-2026-12-05T13:20:00.000Z-position-455.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6353,8 +6578,8 @@
       "propertyId": "backup-41572387ec95fa33fb",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Chur Tourismus verifies Ferienhaus Clüsbuel at Clüsstrasse 26, host Jürg and Ruth Zinsli, phone already recorded. Listing classifies as holiday house/apartment/Maiensäss; ownership not inferred.",
-      "researchCoverage": "Integrated into canonical card backup-41572387ec95fa33fb; evidence source manual-research-2026-12-05-position-464.",
+      "outcome": "Exact BFS/GWR level-A match for Clüsstrasse 26, 7064 Tschiertschen. EGID 1209285, EGAID 100746252, EGRID CH107799766006, parcel 70688. Building year not recorded, building footprint 52 m², floors 2, registered dwellings at entrance 1. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card backup-41572387ec95fa33fb; evidence source manual-research-2026-12-05T13:20:00.000Z-position-464.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6427,8 +6652,8 @@
       "propertyId": "legacy-1d3e826912c1bc5a45",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Chur Tourismus confirms Ferienwohnung Jucker at Enderdorfstrasse 22, one holiday apartment/four beds; named host Jonas Jucker and existing phone. Host is not automatically legal owner.",
-      "researchCoverage": "Integrated into canonical card legacy-1d3e826912c1bc5a45; evidence source manual-research-2026-12-05-position-471.",
+      "outcome": "Exact BFS/GWR level-A match for Enderdorfstrasse 22, 7064 Tschiertschen. EGID 1209194, EGAID 100752064, EGRID CH567886685288, parcel 70208. Building year not recorded, building footprint 56 m², floors 4, registered dwellings at entrance 1. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card legacy-1d3e826912c1bc5a45; evidence source manual-research-2026-12-05T13:20:00.000Z-position-471.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6627,8 +6852,8 @@
       "propertyId": "backup-92922ce82041f126ab",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Official Chur Tourismus confirms Haus Sunnegga is a three-family house with two holiday apartments; the published current host is Urs Weber-Scheffer at Tumabüelstrasse 18 (formerly Äegertli 68B), phone +41 79 352 69 01. The 2015/16 brochure lists two Sunnegga apartments (3 rooms and 4 rooms) under Urs Weber and historic phone +41 44 740 41 53. Existing +41 78 627 06 99 belongs to Peter Vinzens, not Sunnegga; unit-specific floor/area assignment and contact cleanup remain open. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Integrated into canonical card backup-92922ce82041f126ab; evidence source manual-research-2026-12-05T13:07:00.000Z-position-489.",
+      "outcome": "Exact BFS/GWR level-A match for Tumabüelstrasse 18, 7064 Tschiertschen. EGID 1209222, EGAID 100752091, EGRID CH107868518616, parcel 70067. Building year not recorded, building footprint 100 m², floors 4, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card backup-92922ce82041f126ab; evidence source manual-research-2026-12-05T13:20:00.000Z-position-489.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -6641,8 +6866,8 @@
       "propertyId": "backup-16ee17aa4c521881e3",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Same Haus Sunnegga property as the other card, but the brochure enumerates two distinct apartments (3-room and 4-room) in the building; Chur Tourismus confirms two apartments and current host Urs Weber-Scheffer, Tumabüelstrasse 18, +41 79 352 69 01. The current detail page exposes a 3-room, 75 m² apartment and identifies a second apartment, but does not unambiguously map all inherited area/phone data to this card. +41 78 627 06 99 belongs to Vinzens, not Sunnegga. No merge performed. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Integrated into canonical card backup-16ee17aa4c521881e3; evidence source manual-research-2026-12-05T13:07:00.000Z-position-490.",
+      "outcome": "Exact BFS/GWR level-A match for Tumabüelstrasse 18, 7064 Tschiertschen. EGID 1209222, EGAID 100752091, EGRID CH107868518616, parcel 70067. Building year not recorded, building footprint 100 m², floors 4, registered dwellings at entrance 3. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card backup-16ee17aa4c521881e3; evidence source manual-research-2026-12-05T13:20:00.000Z-position-490.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -6665,8 +6890,8 @@
       "propertyId": "legacy-fea95fe0fd1f084df9",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Official municipal tourism and Switzerland Tourism pages identify The Alpina Mountain Resort at Tumabüelstrasse 30 as a hotel opened in 1897, with 27 rooms/suites, restaurants, bar and spa—not a standalone private holiday apartment. Public hotel contact is +41 81 868 80 88 and welcome@the-alpina.com; keep the card but flag its accommodation class as hotel/commercial, not a residential rental unit. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Integrated into canonical card legacy-fea95fe0fd1f084df9; evidence source manual-research-2026-12-05T13:07:00.000Z-position-492.",
+      "outcome": "Exact BFS/GWR level-A match for Tumabüelstrasse 30, 7064 Tschiertschen. EGID 1209229, EGAID 100229095, EGRID CH967886685150, parcel 70063. Building year not recorded, building footprint 1007 m², floors 4, registered dwellings at entrance 1. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card legacy-fea95fe0fd1f084df9; evidence source manual-research-2026-12-05T13:20:00.000Z-position-492.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -6693,8 +6918,8 @@
       "propertyId": "backup-dfdecee6299e2ba247",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Official Chur Tourismus confirms Uf Aegerta is a 3-room self-contained apartment; the older address Aegerta 1E is retained in the tourism directory and host contact is Janine Gisler, +41 81 373 11 24. Inherited card contains unrelated numbers belonging to Walser, Panoramablick, Rufer and Sunnegga; these are not supported for Uf Aegerta. No phone transfer; exact address renumbering/current unit match should be cleaned up separately. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Integrated into canonical card backup-dfdecee6299e2ba247; evidence source manual-research-2026-12-05T13:07:00.000Z-position-494.",
+      "outcome": "Exact BFS/GWR level-A match for Ägerta 18, 7064 Tschiertschen. EGID 1209214, EGAID 100752083, EGRID CH738678685123, parcel 70040. Building year not recorded, building footprint 109 m², floors 3, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card backup-dfdecee6299e2ba247; evidence source manual-research-2026-12-05T13:20:00.000Z-position-494.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -6759,8 +6984,8 @@
       "propertyId": "other-095",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The inherited Comparis candidate remains a 3.5-room, 78 m² rental at Cosenzstrasse 18, Untervaz, but no matching current unit-level listing/contact was independently corroborated. GWR-based building reference indicates the address is a multi-unit residential building (11 dwellings, building year 2020); that building-level count/area must not be assigned to this individual apartment. Exact unit, floor, landlord and rental period remain unverified. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Integrated into canonical card other-095; evidence source manual-research-2026-12-05T13:07:00.000Z-position-499.",
+      "outcome": "Exact BFS/GWR level-A match for Cosenzstrasse 18, 7204 Untervaz. EGID 191746231, EGAID 102437709, EGRID CH598977800033, parcel 728. Building year 2020-12, building footprint 282 m², floors 4, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-095; evidence source manual-research-2026-12-05T13:20:00.000Z-position-499.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -6873,8 +7098,8 @@
       "propertyId": "other-094",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The existing Comparis candidate remains a 7.5-room, 166 m² apartment at Claraweg 10, Untervaz, with 2026 rental history. Exact floor, price/availability dates, advertiser, owner and direct contact were not corroborated from an accessible unit-level listing. Keep as an unverified candidate; do not infer details from neighbouring buildings. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Integrated into canonical card other-094; evidence source manual-research-2026-12-05T13:07:00.000Z-position-508.",
+      "outcome": "Exact BFS/GWR level-A match for Claraweg 10, 7204 Untervaz. EGID 1213154, EGAID 102119833, EGRID CH338977008860, parcel 596. Building year 1994, building footprint 127 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card other-094; evidence source manual-research-2026-12-05T13:20:00.000Z-position-508.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -6929,8 +7154,8 @@
       "propertyId": "supplied-20261203-b1-032",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Homegate confirms Voa Dils Lareschs 4, Valbella: furnished 3.5-room, 80 m² apartment, 2nd floor, seasonal winter rental for up to five, CHF 3,000/month gross (CHF 2,600 net + CHF 400 charges), one parking space and pets allowed. Advertiser Uehlinger Alpine Living AG; named contact Monika Hofer, +41 81 384 18 18. Agency/letting intermediary, not verified owner.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-032; evidence source manual-research-2026-12-05-position-512.",
+      "outcome": "Exact BFS/GWR level-A match for Voa dils Lareschs 4, 7077 Valbella. EGID 1170570, EGAID 100810579, EGRID CH507800900865, parcel 1563. Building year not recorded, building footprint 205 m², floors 2, registered dwellings at entrance 5. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-032; evidence source manual-research-2026-12-05T13:20:00.000Z-position-512.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6963,8 +7188,8 @@
       "propertyId": "backup-207dfc83178a4fb22f",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official CANOLS#32 website and Graubünden Tourism confirm a two-room holiday apartment at Voa Canols 32, a few metres from Heidsee, four sleeping places (recommended for three adults or two adults plus two children), direct garden access and free parking. Hosts Beni and Kathrin; Kathrin accepts reservations at +41 76 517 12 73 / kathrin.ott@hotmail.com. Existing contact retained; no legal ownership inferred.",
-      "researchCoverage": "Integrated into canonical card backup-207dfc83178a4fb22f; evidence source manual-research-2026-12-05-position-515.",
+      "outcome": "Exact BFS/GWR level-A match for Voa Canols 32, 7077 Valbella. EGID 191663203, EGAID 102374937, EGRID CH190878680055, parcel 5647. Building year 2018-10, building footprint 100 m², floors 3, registered dwellings at entrance 2. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "researchCoverage": "Integrated into canonical card backup-207dfc83178a4fb22f; evidence source manual-research-2026-12-05T13:20:00.000Z-position-515.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -7373,13 +7598,13 @@
       "propertyId": "supplied-20261203-b2-060",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "The exact listing confirms a 3.5-room, approximately 83 m² apartment at Calandastrasse 9, 7205 Zizers, CHF 1,750/month including ancillary costs, ground floor, built 1973/1974, available by agreement/from mid-September 2026. Features include open kitchen, two bedrooms, bath, balcony and seating area, cellar and two outdoor parking spaces. Advertiser/contact Minir Salihi, +41 76 424 88 99. Public listing contact; ownership/mandate is not independently established.",
+      "outcome": "Exact BFS/GWR level-A match for Calandastrasse 9, 7205 Zizers. EGID 1213758, EGAID 100768483, EGRID CH767889000748, parcel 480. Building year 1974, building footprint 214 m², floors 4, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "ImmoScout24 / Lookmove — 3.5-room apartment, Calandastrasse 9",
         "https://www.immoscout24.ch/rent/4003459196"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-060; evidence source manual-research-2026-12-05-position-548.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-060; evidence source manual-research-2026-12-05T13:20:00.000Z-position-548.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7429,13 +7654,13 @@
       "propertyId": "supplied-20261203-b2-065",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The Comparis property record identifies a 4-room, 82 m² apartment at Friedaustrasse 5, 7205 Zizers, built 1958 and renovated 2018. A secondary current result suggests CHF 1,395/month, but no accessible property-specific detail or advertiser was corroborated. A local.ch directory entry for Daniele Pola at the same street address is an address association only and establishes no rental, management or ownership role; do not transfer the existing phone. Keep PARTIAL.",
+      "outcome": "Exact BFS/GWR level-A match for Friedaustrasse 5, 7205 Zizers. EGID 1213726, EGAID 100769425, EGRID CH770078918971, parcel 326. Building year 1948, building footprint 172 m², floors 4, registered dwellings at entrance 4. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
       "sourcesChecked": [
         "Comparis — 4-room apartment candidate, Friedaustrasse 5",
         "https://www.comparis.ch/immobilien/marktplatz/details/show/36946005"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-065; evidence source manual-research-2026-12-05T12:44:30.000Z-position-552.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-065; evidence source manual-research-2026-12-05T13:20:00.000Z-position-552.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7523,8 +7748,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Official BFS/GWR public level-A snapshot matched by exact locality, street, house number and postcode. Building-level facts and entrance coordinates are attached; dwelling rooms/area are transferred only for one unique dwelling matching the existing room count. No owner/contact data is exposed by this dataset; unresolved cards remain PARTIAL.",
-  "lastUpdatedAt": "2026-12-05T13:20:00.000Z",
+  "note": "All 130 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 130 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:11:02.297Z",
   "lastRun": {
     "date": "2026-12-05T13:20:00.000Z",
     "requestedCount": 130,
@@ -7799,21 +8024,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-canonical-empty-fields.jsonl",
     "newPositions": [],
-    "note": "Official BFS/GWR public level-A snapshot matched by exact locality, street, house number and postcode. Building-level facts and entrance coordinates are attached; dwelling rooms/area are transferred only for one unique dwelling matching the existing room count. No owner/contact data is exposed by this dataset; unresolved cards remain PARTIAL."
+    "note": "All 130 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 130 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 130,
+    "integratedAt": "2026-12-05T13:11:02.297Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-canonical-empty-fields.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 130,
     "completeCount": 0,
     "partialCount": 130,
     "blockedCount": 0,
+    "evidenceAdded": 130,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:11:02.297Z"
   },
   "runHistory": [
     {
