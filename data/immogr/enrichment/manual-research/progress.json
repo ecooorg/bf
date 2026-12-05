@@ -4101,13 +4101,15 @@
       "propertyId": "backup-ac27f19cc7e2f45199",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official unit page confirms Haus Montana 1/6: 3.5 rooms, Fadail 1, shared building manager.",
+      "outcome": "The exact Switzerland Tourism accommodation record confirms Haus Montana 1/6 at Fadail 1, a 3.5-room holiday apartment for up to five adults. The Lenzerheide directory lists a starting weekly price from CHF 1,461. This is a date-dependent starting tariff, not a fixed weekly rate; no floor area is published.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-ac27f19cc7e2f45199; evidence source manual-research-2026-12-05T14:00:00.000Z-position-295.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 296,
@@ -4127,13 +4129,15 @@
       "propertyId": "backup-660d0e30ee339da7bc",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official unit page confirms Haus Montana 2/4: 3.5 rooms, Fadail 3, shared building manager.",
+      "outcome": "The official holiday-rental record identifies Haus Montana 2/4 at Fadail 3 as a 3.5-room apartment. Switzerland Tourism's Lenzerheide directory lists a starting weekly price from CHF 931. This is a date-dependent starting tariff, not a fixed rate; the existing shared Haus Montana management contact is retained.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-660d0e30ee339da7bc; evidence source manual-research-2026-12-05T14:00:00.000Z-position-297.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 298,
@@ -4159,13 +4163,15 @@
       "propertyId": "backup-7ab26001d5e74c0e94",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official unit page confirms Haus Montana 3/5: 2 rooms, Fadail 3, shared building manager.",
+      "outcome": "The exact Switzerland Tourism accommodation record confirms Haus Montana 3/5 at Fadail 3 as a 2-room holiday apartment for up to four adults. The Lenzerheide directory lists a starting weekly price from CHF 1,218. This is a date-dependent starting tariff; no dwelling area is published.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-7ab26001d5e74c0e94; evidence source manual-research-2026-12-05T14:00:00.000Z-position-299.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 300,
@@ -4405,7 +4411,7 @@
       "propertyId": "backup-6b6f2480fce71a6c11",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address search performed: Studio Bossihang, lenzerheide, Sot God 10, 7078 Lenzerheide. Checked relevant Swiss rental portals and official/regional tourism sources; no corroborated property-specific new facts or contact found in inspected results.",
+      "outcome": "The exact Switzerland Tourism page confirms Studio Bossihang at Sot God 10, 7078 Lenzerheide, a small studio for up to two adults. The Lenzerheide directory lists a starting weekly price from CHF 620. The page publishes bossihang@hotmail.com as the booking contact. No living area is stated; no ownership claim is made.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -4413,9 +4419,9 @@
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable"
       ],
-      "researchCoverage": "Integrated into canonical card backup-6b6f2480fce71a6c11; evidence source manual-research-2026-12-05-position-315.",
+      "researchCoverage": "Integrated into canonical card backup-6b6f2480fce71a6c11; evidence source manual-research-2026-12-05T14:00:00.000Z-position-315.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 316,
@@ -6250,8 +6256,8 @@
       "propertyId": "supplied-20261203-b1-026",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "The exact ImmoScout24 listing confirms 4.5 rooms at Altdorfstrasse 31, 7430 Thusis, CHF 2,190 gross/month (CHF 1,990 net + CHF 200 ancillary), 2nd floor, building year 1900, and advertiser Huber Immobilien. Listing says the building has three floors; the canonical GWR-derived buildingFloors value is four. Preserve that discrepancy as a conflict. Public contact is Marius Spiller, 081 651 08 80.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-026; evidence source manual-research-2026-12-05T13:45:00.000Z-position-431.",
+      "outcome": "Follow-up confirms the exact listing's public contact number for Marius Spiller at Huber Immobilien is +41 81 651 08 80. The earlier integration attempt used a local-format number and did not parse it; this international-format correction adds the listing contact. It remains an agency contact, not an owner attribution.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-026; evidence source manual-research-2026-12-05T14:00:00.000Z-position-431.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
@@ -7532,13 +7538,13 @@
       "propertyId": "supplied-20261203-b2-061",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-address follow-up found two separate 3.5-room offers at Bildgasse 2: a ground-floor 70 m² apartment at CHF 2,050 gross/month and a second-floor attic apartment at CHF 2,600 gross/month. Neither matches this card's 2.5-room unit. No 2.5-room property-specific detail page was found; the Auwiesen contacts and rents belong to the separate 3.5-room offers and are not transferred. Keep this distinct propertyId PARTIAL.",
+      "outcome": "ImmoScout24's indexed listing result confirms a separate 2.5-room apartment at Bildgasse 2, 7205 Zizers, CHF 1,720/month, on the 1st floor and available by arrangement. The room count matches this card; the same building also has separate 3.5-room offers, whose 70 m²/other floor details are not transferred. The existing Auwiesen contact remains only an address-associated candidate, not a confirmed contact for this unit.",
       "sourcesChecked": [
         "RealAdvisor — Zizers rental listings; Bildgasse 2 cross-check",
         "https://realadvisor.ch/de/mieten/7205-zizers/wohnung"
       ],
       "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-061; evidence source manual-research-2026-12-05T12:44:30.000Z-position-542.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-061; evidence source manual-research-2026-12-05T14:00:00.000Z-position-542.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7766,8 +7772,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Alternative holiday-rental source pass using Switzerland Tourism's chalet.myswitzerland.com directory and ImmoScout24. Weekly prices are stored as starting tariffs with date/season caveats; no fixed rent is inferred. Contact correction uses international phone format.",
-  "lastUpdatedAt": "2026-12-05T14:00:00.000Z",
+  "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:20:49.148Z",
   "lastRun": {
     "date": "2026-12-05T14:00:00.000Z",
     "requestedCount": 6,
@@ -7794,21 +7800,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-6-holiday-rentals.jsonl",
     "newPositions": [],
-    "note": "Alternative holiday-rental source pass using Switzerland Tourism's chalet.myswitzerland.com directory and ImmoScout24. Weekly prices are stored as starting tariffs with date/season caveats; no fixed rent is inferred. Contact correction uses international phone format."
+    "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 6,
+    "integratedAt": "2026-12-05T13:20:49.148Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-6-holiday-rentals.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 6,
     "completeCount": 0,
     "partialCount": 6,
     "blockedCount": 0,
+    "evidenceAdded": 6,
+    "contactsAdded": 2,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:20:49.148Z"
   },
   "runHistory": [
     {
