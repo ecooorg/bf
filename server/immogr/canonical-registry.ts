@@ -60,9 +60,12 @@ export function hasNonResidentialBuildingContext(p: Partial<CanonicalProperty>):
 }
 export function isResidentialUnit(p: Partial<CanonicalProperty>): boolean {
   const context = (p as any).buildingContext || {};
-  const text = [p.displayName, p.address, p.description, ...(p.aliases || []), context.category, context.class,
-    (p as any).buildingCategoryText, (p as any).buildingClassText].join(' ');
-  if (nonResidentialWords.test(text) || hasNonResidentialBuildingContext(p)) return false;
+  // Parking, garage and lift references are ordinary apartment amenities. Only
+  // reject explicit non-residential signals in the property identity or official
+  // building classification; never scan free-form descriptions for these words.
+  const identityAndClassification = [p.displayName, ...(p.aliases || []), context.category, context.class,
+    (p as any).buildingCategoryText, (p as any).buildingClassText, (p as any).buildingTypeLabel].join(' ');
+  if (nonResidentialWords.test(identityAndClassification) || hasNonResidentialBuildingContext(p)) return false;
   return normalizedUnitType(p) !== 'unknown';
 }
 function addressKey(p: CanonicalProperty): string {
