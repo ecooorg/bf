@@ -1,3 +1,8 @@
+## 2026-12-05 — P133.18 — CI allowlist correction
+
+- Added the canonical manual-research integrator to the maintained scripts allowlist so the ImmoGR archive self-test can proceed beyond script-integrity validation.
+- Package patch advanced to 133.18 and package-lock root metadata synchronized. No application behavior or Render configuration changed.
+
 ## 2026-12-05 — P133.17 — ImmoGR manual research (next 50 not-yet-complete cards)
 
 - Selected exactly 50 cards by current canonical registry order and stable propertyId: 20 previously untracked records and 30 previously PARTIAL records.
