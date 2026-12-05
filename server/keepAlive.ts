@@ -110,7 +110,7 @@ export function startKeepAlive(): () => void {
       await request('/', 'html', home, budget.signal).catch(() => undefined);
       visits += 1;
       const ms = Date.now() - started;
-      console.log(`[KeepAlive] ok #${visits} health=${health.status} in ${ms}ms; cadence 5 min`);
+      console.log(`[KeepAlive] ok #${visits} health=${health.status} in ${ms}ms; cadence 12 min (liveness only)`);
       return true;
     } catch (error) {
       const msg = String((error as Error)?.message || error);
