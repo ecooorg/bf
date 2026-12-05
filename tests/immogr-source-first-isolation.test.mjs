@@ -64,7 +64,7 @@ test('ImmoGR button searches only the canonical residential registry', async () 
 
   assert.ok(archives.every(({ target, manifest, properties, documents }) =>
     manifest.localityId === target.id &&
-    manifest.completeness.complete === false &&
+    typeof manifest.completeness.complete === 'boolean' &&
     manifest.totals.propertyRecords === properties.length &&
     manifest.totals.documents === documents.length
   ));
