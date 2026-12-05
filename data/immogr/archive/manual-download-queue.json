@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:54:35.650Z",
-  "totalManualReview": 297,
+  "generatedAt": "2026-12-05T01:54:41.190Z",
+  "totalManualReview": 298,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 57,
-  "manualActionRequiredCandidates": 204,
+  "manualActionRequiredCandidates": 205,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -3836,6 +3836,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T22:51:55.241Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "valbella",
+      "title": "Wayback snapshot candidate for Valbella: /aktuell/allgemein/informationen-zur-gefaellten-fichte-in-valbella",
+      "url": "https://web.archive.org/web/20230605195800id_/https://www.vazobervaz.ch/aktuell/allgemein/informationen-zur-gefaellten-fichte-in-valbella",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T01:54:41.190Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,

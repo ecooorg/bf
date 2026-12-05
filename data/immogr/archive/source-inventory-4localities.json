@@ -22763,11 +22763,16 @@
       "title": "Wayback snapshot candidate for Valbella: /aktuell/allgemein/informationen-zur-gefaellten-fichte-in-valbella",
       "url": "https://web.archive.org/web/20230605195800id_/https://www.vazobervaz.ch/aktuell/allgemein/informationen-zur-gefaellten-fichte-in-valbella",
       "period": "Wayback CDX capture 2023",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.vazobervaz.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T01:54:41.190Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-7925ffbdd4cb3df1",
@@ -22821,8 +22826,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-05T01:54:35.650Z",
+  "collectionCursorLocality": "valbella",
+  "lastCollectionAt": "2026-12-05T01:54:41.190Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
