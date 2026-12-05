@@ -383,6 +383,18 @@
       "lastCheckedAt": "2026-12-05T01:40:30.394Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-621087432ef8b5c3",
+      "localityId": "flims",
+      "name": "Fotoalbum",
+      "canonicalUrl": "https://web.archive.org/web/20200918100726id_/http://www.gemeindeflims.ch/de/portrait/fotoalbum",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-05T01:40:34.959Z",
+      "lastCheckedAt": "2026-12-05T01:40:34.959Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
