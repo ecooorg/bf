@@ -2461,12 +2461,14 @@
       "address": "Via Cangina 8B, Flims",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches found no property-specific Casa Admisa detail page; existing unverified public contact leads retained.",
+      "outcome": "The exact official accommodation page confirms Casa Admisa is a 3.5-room apartment with two bedrooms, two showers and two toilets, on the ground floor (Parterre). The same page gives two different area figures: 85 m² in the headline/description and 83 m² in the structured size field. Do not choose between them; leave areaSqm empty pending reconciliation.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
       ],
-      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+      "researchCoverage": "Integrated into canonical card backup-c7cfff851509f78fb6; evidence source manual-research-2026-12-05T17:00:00.000Z-position-180.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 181,
@@ -2530,13 +2532,15 @@
       "address": "Via Caglims 7b, 7017 Flims",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official Graubünden Ferien page checked; exact address and accommodation features corroborated.",
+      "outcome": "The exact official destination listing confirms Casa Primavera B21 at Via Caglims 7b as a 2.5-room holiday apartment with 44 m², one bedroom, one bathroom and capacity for four guests. It is on the 2nd floor and has an east-facing balcony. The property is described as recently completely renovated; no renovation year is stated.",
       "sourcesChecked": [
         "Exact property detail page",
         "Official accommodation or listing page",
         "Public business/contact context where applicable"
       ],
-      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+      "researchCoverage": "Integrated into canonical card backup-51a716773e4f61361b; evidence source manual-research-2026-12-05T17:00:00.000Z-position-185.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 186,
@@ -2600,14 +2604,16 @@
       "address": "Via Las Pleuncas 19b, 7017 Flims Dorf",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Garden apartment at Via Las Pleuncas 19b; direct garage access, ski room, Wi-Fi, shared laundry/dryer, dogs allowed for CHF 30/stay. Listing labels private owner but does not name owner.",
+      "outcome": "The exact official accommodation page confirms Ferienwohnung Prada 2 at Via Las Pleuncas 19b as a 2.5-room garden apartment with 50 m², one bedroom and a ground-floor location (Parterre).",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card backup-599c57dafe9109fc88; evidence source manual-research-2026-12-05T17:00:00.000Z-position-190.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 191,
@@ -2744,14 +2750,16 @@
       "address": "Via Conn 573, 7017 Flims Dorf",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official website publishes Guido Casty, +41 79 433 67 49, casty@conn.ch; tourism detail describes 2.5-room 60 m² cabin at Via Conn 573, 7017 Flims Dorf.",
+      "outcome": "The exact official listing confirms Holzerheim at Via Conn 573 as a 2.5-room Maiensäss hut with 60 m², four beds, two bedrooms and a ground-floor layout. The regional tourism page independently confirms the exact address and 2.5-room classification.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card backup-1bde0ed3930a54bf5b; evidence source manual-research-2026-12-05T17:00:00.000Z-position-200.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 201,
@@ -2772,14 +2780,16 @@
       "address": "Via Nova 16, 7017 Flims Dorf",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Holiday apartment at Via Nova 16, balcony, Wi-Fi, shared washer/dryer, ski room, bike storage, parking; no pets.",
+      "outcome": "The exact official page confirms Mandola at Via Nova 16 as a 3.5-room apartment with approximately 70 m², two bedrooms and two bathrooms. It states the apartment was completely refurbished in summer 2026. The structured area field also records 70 m².",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card backup-3cebe741d26430051c; evidence source manual-research-2026-12-05T17:00:00.000Z-position-202.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 203,
@@ -2814,14 +2824,16 @@
       "address": "Via Alva 4a, 7017 Flims",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "2.5 rooms, 79 m², four beds, indoor pool, two garage spaces no. 26, laundry, Wi-Fi; Via Alva 4a, 7017 Flims Dorf.",
+      "outcome": "The exact Graubünden Tourism listing confirms Ner B / Hartl at Via Alva 4a, 7017 Flims Dorf as a 2.5-room apartment with 79 m² and four beds (two in the bedroom, two on a foldaway bed). It also describes access to an indoor pool and two garage spaces.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card backup-77ec995ea1d5cd0124; evidence source manual-research-2026-12-05T17:00:00.000Z-position-205.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 206,
@@ -3365,11 +3377,13 @@
       "address": "Via Cristallina 3, 7031 Laax GR",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Attic apartment at Via Cristallina 3; parking no.107, ski locker/dryer, snowboard/bike rooms, shared laundry, dogs allowed.",
+      "outcome": "The exact official accommodation page confirms Alpenbijou Casa Biala at Via Cristallina 3 as a 3⅓-room attic apartment with 78 m², three bedrooms and two bathrooms, located on the 3rd floor. The fractional room count is preserved as 3.33 rather than rounded to 3.5.",
       "sourcesChecked": [
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card backup-45e04677673508f82e; evidence source manual-research-2026-12-05T17:00:00.000Z-position-241.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 242,
@@ -3391,13 +3405,15 @@
       "address": "Via Principala 67, 7031 Laax GR",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact property/listing detail page inspected; corroborated unit facts and provenance are attached to the canonical registry card. Public booking/listing intermediaries are not treated as owners.",
+      "outcome": "The exact Graubünden Tourism page confirms Baumann Laax Riva is an approximately 100 m² chalet-style apartment at Via Principala 67, with three bedrooms, two bathrooms and six standard beds (two extra sofa beds by arrangement). The source does not state the total room count, so rooms remains blank.",
       "sourcesChecked": [
         "Exact-name/address search (German and English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Exact unit page inspected; source-backed facts added to registry."
+      "researchCoverage": "Integrated into canonical card backup-922241355c206f00cf; evidence source manual-research-2026-12-05T17:00:00.000Z-position-243.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 244,
@@ -3519,7 +3535,7 @@
       "position": 253,
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Switzerland Tourism's exact Cristallina Mountain Home page confirms Flat 16 on the third floor at Via Cristallina 1, Laax Uletsch, with pool access, ski locker 16 and parking bay 26. Published booking contact is Flims Laax Falera Management AG (+41 81 927 77 11; reservation@flimslaax.com), an intermediary, not evidence of legal ownership.",
+      "outcome": "The exact official destination page confirms Cristallina Mountain Home at Via Cristallina 1, 7031 Laax Uletsch as a 2.5-room apartment with 68 m². The card previously had no street address or room count.",
       "sourcesChecked": [
         "Exact-name/address search (German and English)",
         "Property-specific accommodation or rental detail page",
@@ -3529,7 +3545,7 @@
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-173c492af70b5b8f25; evidence source manual-research-2026-12-05T11:42:00Z-position-253.",
+      "researchCoverage": "Integrated into canonical card backup-173c492af70b5b8f25; evidence source manual-research-2026-12-05T17:00:00.000Z-position-253.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -3632,13 +3648,15 @@
       "position": 260,
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact property/listing detail page inspected; corroborated unit facts and provenance are attached to the canonical registry card. Public booking/listing intermediaries are not treated as owners.",
+      "outcome": "The exact official page confirms Mountain View Val Mulin 8 is a 3.5-room apartment on the 3rd floor at Via Murschetg 72, 7032 Laax Murschetg. It gives two area figures on the same page: 70 m² in the structured size field and 68 m² in the descriptive text. Keep areaSqm empty pending reconciliation, but add the exact address, room count and floor.",
       "sourcesChecked": [
         "Exact-name/address search (German and English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Exact unit page inspected; source-backed facts added to registry."
+      "researchCoverage": "Integrated into canonical card backup-0aad7205092f87b06f; evidence source manual-research-2026-12-05T17:00:00.000Z-position-260.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "propertyId": "backup-82a7953fe17d96083f",
@@ -7788,8 +7806,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Official Flims Laax/Graubünden accommodation pages filled exact room counts, dwelling areas, addresses, floors and renovation year. Conflicting area figures for Casa Admisa (83/85 m²) and Mountain View Val Mulin 8 (68/70 m²) remain unfilled rather than guessed.",
-  "lastUpdatedAt": "2026-12-05T17:00:00.000Z",
+  "note": "All 10 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 10 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:39:24.497Z",
   "lastRun": {
     "date": "2026-12-05T17:00:00.000Z",
     "requestedCount": 10,
@@ -7824,21 +7842,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-flims-laax-ten-official-property-pages.jsonl",
     "newPositions": [],
-    "note": "Official Flims Laax/Graubünden accommodation pages filled exact room counts, dwelling areas, addresses, floors and renovation year. Conflicting area figures for Casa Admisa (83/85 m²) and Mountain View Val Mulin 8 (68/70 m²) remain unfilled rather than guessed."
+    "note": "All 10 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 10 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 10,
+    "integratedAt": "2026-12-05T13:39:24.497Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-flims-laax-ten-official-property-pages.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 10,
     "completeCount": 0,
     "partialCount": 10,
     "blockedCount": 0,
+    "evidenceAdded": 10,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:39:24.497Z"
   },
   "runHistory": [
     {
