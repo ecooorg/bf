@@ -22703,19 +22703,6 @@
       "failureClass": "access_restricted_or_not_found"
     },
     {
-      "recordId": "src-2eb464093b8ed5c0",
-      "locality": "maienfeld",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Maienfeld: Alpine flora 8",
-      "url": "https://archive.org/details/Alpine_flora_8",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Maienfeld%22%20OR%20description%3A%22Maienfeld%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
       "recordId": "src-82bd91d73aa171c1",
       "locality": "mastrils",
       "family": "wayback_discovery",
@@ -22781,7 +22768,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-05T01:44:43.273Z",
+  "lastCollectionAt": "2026-12-05T01:44:47.121Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
