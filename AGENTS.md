@@ -1,7 +1,7 @@
 # BiForge — AGENTS.md
 ## Binding rules for all assistants and contributors
 
-This file is the governing universal instruction set for work in the BiForge repository. It defines the order of authority, cross-module safety constraints, execution and delivery requirements. Module-specific instructions are stored in the relevant nested AGENTS.md file and are subordinate to this file.
+This file is the governing universal instruction set for work in the BiForge repository. It defines the order of authority, cross-module safety constraints, execution and delivery requirements. Module-specific instructions are stored in a separately scoped module instruction file and are subordinate to this file.
 
 Read this file before acting. Apply the universal rules to every task. Apply a module section only when the task touches that module. A narrower module rule may add constraints, but it does not silently cancel a universal rule. Where two rules conflict, use the precedence rules below and preserve the conflict resolution in the relevant authoritative documentation.
 
@@ -233,7 +233,7 @@ Mark each multi-step procedure with exactly one label. A `FOR_NAVIGATOR` procedu
 - Never claim PASS for checks not run.
 - Green unit tests/CI are not proof of user value.
 - Never infer remote HEAD or hosted CI from a reconstructed local archive.
-- Apply the ImmoGR-specific deployment-recency gate in §4.1 for ImmoGR search evidence.
+- Apply the ImmoGR-specific deployment-recency gate in `docs/AGENTS_IMMOGR.md` §7 for ImmoGR search evidence.
 
 ### 8.6 Invalid rationalizations
 
@@ -282,7 +282,7 @@ Cycle `C<major>` uses product `version` `<major>`. Patch identifiers are `P<majo
 - Do not create a `tests/` file named for a patch (`pNNN-…`, `…-pNNN…`, `cNNN-…`) or an npm script `test:pNNN-*`.
 - Put patch IDs in `test('…')` titles when useful, not filenames.
 - Do not grow `test:core` with one-off per-patch invocations; category files already run inside it.
-- A new category suite file is allowed only after the Navigator explicitly approves a new row in `docs/TEST_MAP.md`.
+- A new category suite file is allowed only after the Owner explicitly approves a new row in `docs/TEST_MAP.md`.
 - `tests/governance-repo.test.mjs` enforces the no-per-patch-file rule in CI.
 
 ### 10.2 Documentation layout
@@ -339,7 +339,7 @@ Module-specific instructions are stored with the relevant module. They apply onl
 
 ## ImmoGR
 
-ImmoGR is a product module, not a fourth user-facing agent. For any ImmoGR task—including source code, UI, API, data, archive, documentation, testing or manual research—read `src/AGENTS.md`. It contains the ImmoGR task-mode matrix, non-destructive property identity invariant, evidence rules and delivery contract. Do not duplicate the full module rule set in this root file.
+ImmoGR is a product module, not a fourth user-facing agent. For any ImmoGR task—including source code, UI, API, data, archive, documentation, testing or manual research—read `docs/AGENTS_IMMOGR.md`. It contains the ImmoGR task-mode matrix, non-destructive property identity invariant, evidence rules and delivery contract. Do not duplicate the full module rule set in this root file.
 
 For the canonical ImmoGR subject documents, see `docs/DOCUMENTATION_HIERARCHY.md`. The current mission is `docs/IMMOGR_MISSION_AND_METHOD.md`; the active module roadmap is `docs/IMMOGR_ROADMAP.md`. Use the mission and source registry as the current research-method authorities; do not rely on a retired workflow-summary document.
 
