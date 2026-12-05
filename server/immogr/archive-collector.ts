@@ -836,7 +836,7 @@ export async function runArchiveScheduledCycle():Promise<Record<string,unknown>>
   const pipeline=await runSixStageSourcePipeline({},{
     discover:async()=>discoverNextArchiveSources(),
     capture:async(discovery:any)=>{
-      if(!discovery)return {status:'blocked',discovery:{status:'discovery_failed'},localitiesProcessed:[],results:[]};
+      if(!discovery||!Array.isArray(discovery.localitiesProbed))throw new Error('SOURCE_DISCOVERY_FAILED');
       collectionSnapshot=await runArchiveCollectionCycle(undefined,discovery) as Record<string,any>;
       return collectionSnapshot;
     },
