@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:45:16.259Z",
-  "totalManualReview": 296,
+  "generatedAt": "2026-12-05T01:45:39.937Z",
+  "totalManualReview": 297,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 57,
-  "manualActionRequiredCandidates": 203,
+  "manualActionRequiredCandidates": 204,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2302,6 +2302,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-05T01:45:16.259Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "mastrils",
+      "title": "Wayback snapshot candidate for Mastrils: /liegengebliebene-schuhe-und-kleidungstuecke-in-den-schulhaeusern-igis-landquart-und-mastrils/",
+      "url": "https://web.archive.org/web/20250620131008id_/https://www.landquart.ch/liegengebliebene-schuhe-und-kleidungstuecke-in-den-schulhaeusern-igis-landquart-und-mastrils/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T01:45:39.937Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
