@@ -7776,44 +7776,45 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 1 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 1 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:32:43.149Z",
+  "note": "Second-pass GWR enrichment applies area only when every dwelling at the exact entrance matching the card's room count has the identical registered area. Unit/floor identity remains unresolved; no floor or contact is inferred.",
+  "lastUpdatedAt": "2026-12-05T16:00:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T15:45:00.000Z",
-    "requestedCount": 1,
+    "date": "2026-12-05T16:00:00.000Z",
+    "requestedCount": 4,
     "newResearchCount": 0,
-    "recheckedCount": 1,
+    "recheckedCount": 4,
     "selectedPositions": [
-      38
+      28,
+      31,
+      275,
+      489
     ],
     "selectedPropertyIds": [
-      "other-102"
+      "supplied-20261203-b1-002",
+      "other-097",
+      "supplied-20261203-b2-034",
+      "backup-92922ce82041f126ab"
     ],
     "completeCount": 0,
-    "partialCount": 1,
+    "partialCount": 4,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-heiligkreuz-developer-brochure.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-invariant-multiunit-areas.jsonl",
     "newPositions": [],
-    "note": "All 1 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 1 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 1,
-    "integratedAt": "2026-12-05T13:32:43.149Z"
+    "note": "Second-pass GWR enrichment applies area only when every dwelling at the exact entrance matching the card's room count has the identical registered area. Unit/floor identity remains unresolved; no floor or contact is inferred."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-heiligkreuz-developer-brochure.jsonl",
-    "integratedCount": 1,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-invariant-multiunit-areas.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 1,
+    "partialCount": 4,
     "blockedCount": 0,
-    "evidenceAdded": 1,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:32:43.149Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8934,6 +8935,33 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-heiligkreuz-developer-brochure.jsonl",
       "newPositions": [],
       "note": "Original Zindel/Domenig developer brochure for Haus F at Masanserstrasse 183 lists all three 2.5-room units at 58 m²; the same area is attributed to the exact-address 2.5-room card. Unit floor and current rental status remain unresolved."
+    },
+    {
+      "date": "2026-12-05T16:00:00.000Z",
+      "requestedCount": 4,
+      "newResearchCount": 0,
+      "recheckedCount": 4,
+      "selectedPositions": [
+        28,
+        31,
+        275,
+        489
+      ],
+      "selectedPropertyIds": [
+        "supplied-20261203-b1-002",
+        "other-097",
+        "supplied-20261203-b2-034",
+        "backup-92922ce82041f126ab"
+      ],
+      "completeCount": 0,
+      "partialCount": 4,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-gwr-invariant-multiunit-areas.jsonl",
+      "newPositions": [],
+      "note": "Second-pass GWR enrichment applies area only when every dwelling at the exact entrance matching the card's room count has the identical registered area. Unit/floor identity remains unresolved; no floor or contact is inferred."
     }
   ]
 }
