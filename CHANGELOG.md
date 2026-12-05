@@ -6,7 +6,7 @@ Researched the next 50 not-yet-COMPLETE canonical property cards. Added unit-lev
 
 ### Technical record
 
-- **DATA:** 38 COMPLETE, 12 PARTIAL; all 525 canonical IDs preserved. Progress cursor advances to 211 and stops at 212. Corrected Piz Fess, A301, Haus Montana, Nr.08 Haus Sursilvana and Studio 406 address/identity data; retained unresolved Mühleweg, Laax, Landquart, Penasch and Nr.55 address conflicts.
+- **DATA:** 37 COMPLETE, 13 PARTIAL; all 525 canonical IDs preserved. Progress cursor advances to 211 and stops at 212. Corrected Piz Fess, A301, Haus Montana, Nr.08 Haus Sursilvana and Studio 406 address/identity data; retained unresolved Mühleweg, Laax, Landquart (including the blocked Montalinstrasse 1 detail page), Penasch and Nr.55 address conflicts.
 - **CONTACTS:** Added Thoma Immo AG, Luis Krättli, Mayer Alfred / Pensionskasse Graubünden and Meier Carmen; the Im Clois 6 notice explicitly labels Meier Carmen as landlord. Booking, key-collection and public contacts remain intermediaries unless the source says otherwise. No legal-owner attribution.
 - **SOURCES:** Switzerland Tourism, Graubünden Ferien, Bestzeit Ferienwohnungen, Homegate, ImmoScout24, Newhome, Immomax, Flatfox, Guidle, Snowplaza, ServusFewo and Arosa Lenzerheide official rental notice.
 - **VERSION:** Non-product patch advanced to 133.14f; package-lock root metadata synchronized. Product cycle version remains 133 under AGENTS.md.
