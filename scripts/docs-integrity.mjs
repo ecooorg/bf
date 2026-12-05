@@ -8,7 +8,7 @@ let failed = false;
 const fail = (s) => { console.error(`FAIL: ${s}`); failed = true; };
 const ok = (s) => console.log(`PASS: ${s}`);
 const required = [
-  ['AGENTS.md', ['Authority and conflict resolution', 'Canonical documentation map', 'Universal safety and authorization', 'Task protocol', 'Cross-product invariants']],
+  ['AGENTS.md', ['Authority, scope and precedence', 'Canonical authority map', 'Non-negotiable safety, security and authorization', 'Session protocol', 'Repository workflow and delivery hard gates', 'Cross-cutting obligation map']],
   ['src/AGENTS.md', ['Explicit task-mode matrix', 'Non-destructive identity and preservation invariant', 'Manual public-web enrichment']],
   ['docs/DOCUMENTATION_HIERARCHY.md', ['Canonical subject map', 'Conflict resolution', 'External audit adoption']],
   ['TECHNICAL_SPECIFICATION.md', ['CURRENT NORMATIVE CONTRACT', 'Product success is user value, not test completion', 'Architect has one mode and one completion contract']],

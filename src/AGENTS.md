@@ -65,3 +65,32 @@ For every claim that a code change improved/worsened search results, first estab
 - Property identity and uncertainty must not be hidden by presentation filters. Collapsed detail sections may hide supplementary fields, not the existence of a saved card.
 - Distinguish code status, tests, CI, deployment, archive coverage and user-value outcomes.
 - For any manual research task, deliver the requested records/results before ending; do not force a “Next actions” block on every response.
+
+
+## 9. Counted manual enrichment runbook
+
+This runbook applies only when the Owner explicitly requests research/enrichment for a specified number of existing canonical cards (for example, “research the next N cards”). It does not change the application button, scheduled collector or discovery scope.
+
+1. Treat N as the exact number of next not-yet-completed canonical cards. Use `data/immogr/registry/properties.jsonl` as the target inventory and preserve canonical order.
+2. Use `data/immogr/enrichment/manual-research/progress.json` as the durable cursor/completion ledger when present. Reconcile it against Git history and the registry if missing or inconsistent; never guess or silently skip an unresolved card.
+3. Complete all N selected cards in the run where feasible. A no-new-finding card counts only after the required searches/checks were actually performed and the searched scope/limits were recorded. If blocked or time prevents completion, mark PARTIAL/BLOCKED and do not advance the completion cursor past it.
+4. Do not expand or shrink N based on quality, locality, similarity or ease. Never delete, hide, suppress, merge away or omit a selected card.
+5. Inspect the full canonical record and source context. Search exact/variant names, aliases, locality/address/building and historical references in relevant local languages. Open the underlying public pages; snippets are leads, not evidence.
+6. Capture all evidenced public professional contacts and roles relevant to renting/hosting/marketing/managing/brokering/administering the property. Preserve source URL/title, retrieval date, supporting passage, exact published contact, role, directness, property linkage, confidence and review status.
+7. Do not infer legal ownership or current mandate. Keep property-linked contacts distinct from building/address candidates, regional routing contacts and historical contacts. Do not replace reliable facts with weaker conflicting evidence.
+8. Record narrow negative findings and access limits. No outreach, messages, forms, calls, sensitive-data collection or access-control bypass.
+
+### Write and completion
+
+- Make additive, provenance-backed changes to the canonical registry and progress ledger. Verify JSONL parsing, processed IDs, provenance and full pre-write/post-write propertyId preservation.
+- Because `main` triggers Render Auto-Deploy, use a feature branch and PR by default. Merge/commit to `main` only when the Owner explicitly authorizes that production-impacting action; an instruction to research cards alone is not deployment authorization.
+- Do not modify application code, collector behaviour, scheduled workflows or Render settings during a counted enrichment batch unless separately requested.
+- Report requested N and exact COMPLETE/PARTIAL/BLOCKED count; list each processed card and findings or bounded no-finding result; separately count new owner attributions, direct contacts, intermediary contacts and unresolved cases. Link the branch/PR or authorized commit. Never claim completion when any selected card is blocked or partial.
+
+## 10. ImmoGR presentation and response contract
+
+- Application cards and compact HTML use the same canonical display model. Presentation limits may collapse supplementary fields but must never hide the existence of a saved card or mutate canonical data.
+- The compact index covers all 45 configured target localities, including zero-count localities. Group and sort cards consistently with the current display contract in `docs/IMMOGR_QUALITY_STANDARD.md`.
+- Show property facts and evidenced property-specific links; never substitute locality/category feeds, agency home pages or contact pages for an object detail URL.
+- For discovery output, put the property-card count first and present numbered cards before methodology commentary. Separate counts for propertyIds, source records, offers, owner-role attribution, direct contacts, intermediary contacts, unresolved candidates and pending source/page work.
+- Do not force a “Next actions” block at the end of every response. State concrete remaining gaps only when they materially affect the requested outcome.

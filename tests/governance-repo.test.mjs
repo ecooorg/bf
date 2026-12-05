@@ -52,10 +52,10 @@ test('AGENTS.md binds test category rule and hard gates', () => {
 test('repository language policy is separate from multilingual runtime data', () => {
   const agents = read('AGENTS.md');
   const lint = read('scripts/lint-copy.mjs');
-  assert.match(agents, /New\/modified maintained code/);
-  assert.match(agents, /runtime data restriction/i);
-  assert.match(agents, /preserve multilingual runtime data exactly/i);
-  assert.match(agents, /This is not a runtime data restriction/);
+  assert.match(agents, /newly added\/modified source code/);
+  assert.match(agents, /Runtime text may use any language/);
+  assert.match(agents, /Preserve original spelling, diacritics/);
+  assert.match(agents, /Files under the repository-level `data\//);
   assert.match(lint, /rel\.startsWith\('data\/'\)/);
 });
 
@@ -102,7 +102,7 @@ test('docs layout: only allowlisted prose and machine JSON under docs/', () => {
 
 test('AGENTS.md binds documentation layout rule', () => {
   const agents = read('AGENTS.md');
-  assert.match(agents, /flat/);
+  assert.match(agents, /nested folders under/);
   assert.match(agents, /MODEL_REGISTRY/);
   assert.match(agents, /open only on explicit Navigator request|VIX-CONCEPT/);
 });
@@ -115,7 +115,7 @@ test('scripts layout: no per-patch tools; integrity allowlist present', () => {
   assert.ok(names.includes('scripts-integrity.mjs'), 'scripts-integrity.mjs required');
   assert.ok(names.includes('run-dag.mjs') && names.includes('docs-integrity.mjs'));
   const agents = read('AGENTS.md');
-  assert.match(agents, /category suites/);
+  assert.match(agents, /Scripts layout/);
 });
 
 test('package.json has no no-op retired test:* scripts; DAG ids match real scripts', () => {
