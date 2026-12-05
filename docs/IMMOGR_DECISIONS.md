@@ -101,6 +101,10 @@ The ImmoGR button must search only the selected locality's checked-in archive un
 The former exact-address/rooms/area merge rule, listing-URL/EWID deduplication, and aggregate-to-exclusion behavior remain historical research heuristics only; they are not canonical identity rules.
 
 
-## D-IMMOGR-053 — Branch/PR default for ImmoGR changes (2026-12-05)
+## D-IMMOGR-053 — Branch/PR default for ImmoGR changes (2026-12-05; SUPERSEDED)
 
-**Latest Owner instruction, aligned with D-2026-12-05-01.** Earlier instructions to commit every ImmoGR task directly to GitHub `main` (including D-IMMOGR-050 item 9 and any manual-enrichment write-through wording) are superseded where they would trigger an unapproved Render production deploy. Use a feature branch and PR by default. A request to research/enrich cards or update documentation does not itself authorize merging to `main` or deployment. Direct-to-main commits and PR merges require explicit authorization for the production-impacting action. Scheduled workflows may continue writing to `main` under their already configured, Owner-authorized automation contract; this decision does not alter their scope or credentials.
+This temporary branch/PR rule is superseded by D-IMMOGR-054. Retained as historical context.
+
+## D-IMMOGR-054 — Direct-to-main ImmoGR delivery and version discipline (2026-12-05)
+
+**Latest explicit Owner instruction.** ImmoGR development changes are committed directly to GitHub `main`; do not create branches, forks, pull requests or draft PRs. Ordinary Render Auto-Deploy caused by these commits is accepted. Every ImmoGR product-code change increments `package.json` `patch` by one 0.1 step, synchronizes `package-lock.json`, and adds a CHANGELOG entry in the same commit. Existing archive collector/processor workflows retain their separately authorized data-write contracts. Destructive data operations and infrastructure/security changes still require explicit authorization.

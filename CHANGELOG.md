@@ -1,3 +1,17 @@
+## 2026-12-05 — P133.15 — Continuous ImmoGR locality index and direct-main delivery
+
+### Change record
+
+- Replaced the multi-column locality table of contents in the ImmoGR screen and compact HTML export with one continuous, wrapping sequence of links: `All-N, Locality-N, ...`.
+- Added a live total-card link first; locality names remain alphabetically ordered and all counts are derived from the current canonical card set.
+- Established direct-to-`main` development without branches or pull requests, and made a CHANGELOG entry plus a 0.1 patch-sequence increment mandatory for every product-code change.
+
+### Technical record
+
+- Updated the shared HTML renderer, ImmoGR React view, compact HTML artifact and regression tests.
+- Updated root/module agent instructions, release operations and current decisions to reflect the Owner's standing delivery policy.
+- Product patch advanced from `133.14h` to `133.15`; package-lock metadata synchronized. CI and Render verification pending.
+
 ## 2026-12-05 — P133.14h — Independent ImmoGR schedules and stable card snapshots
 
 ### Change record

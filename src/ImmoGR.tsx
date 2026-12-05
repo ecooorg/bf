@@ -157,7 +157,7 @@ export default function ImmoGR() {
   id,name,cards:cards.filter(card=>(card.localityId||selected)===id).sort((a,b)=>a.title.localeCompare(b.title,'de-CH'))
  }));
  return <main data-testid="immogr-root" style={{maxWidth:1180,margin:'0 auto',padding:'16px',fontFamily:'system-ui,sans-serif',fontSize:14,lineHeight:1.5}}>
-  <style>{'.immogr-toc-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(12,auto);grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 14px}.immogr-toc-grid a,.immogr-toc-grid a:visited{color:#0000ee;text-decoration:underline}.immogr-toc-grid a:hover{text-decoration:none}a,a:visited{color:#0000ee}.immogr-card summary{color:#0000ee;cursor:pointer;text-decoration:underline}.immogr-card-list{display:grid;grid-template-columns:minmax(0,760px);gap:12px;align-items:start}@media(max-width:800px){.immogr-toc-grid{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.immogr-toc-grid{grid-template-columns:1fr}}'}</style>
+  <style>{'.immogr-toc-list{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:2px}.immogr-toc-list a,.immogr-toc-list a:visited{color:#0000ee;text-decoration:underline;white-space:nowrap}.immogr-toc-list a:hover{text-decoration:none}.immogr-toc-list a:not(:last-child)::after{content:\',\';color:#202124}a,a:visited{color:#0000ee}.immogr-card summary{color:#0000ee;cursor:pointer;text-decoration:underline}.immogr-card-list{display:grid;grid-template-columns:minmax(0,760px);gap:12px;align-items:start}'}</style>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
    <label data-testid="immogr-locality-select" style={{flex:'1 1 190px',minHeight:48,display:'flex',alignItems:'center',gap:8,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}><span>Show cards:</span><select aria-label="Show cards" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>setSelected(e.target.value)} style={{flex:1,minWidth:0,minHeight:46,appearance:'none',border:0,outline:0,background:'transparent',color:'#eef4ff',font:'inherit',cursor:'pointer'}}><option value="all" style={{background:'#14283e',color:'#eef4ff'}}>All 45 localities</option>{LOCALITIES.map(([id,name])=><option key={id} value={id} style={{background:'#14283e',color:'#eef4ff'}}>{name}</option>)}</select><span aria-hidden="true">▾</span></label>
    <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy||selected==='all'} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Processing archive…':selected==='all'?'Select a locality to start a new search':'New search'}</button>
@@ -169,13 +169,12 @@ export default function ImmoGR() {
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
   <nav data-testid="immogr-locality-toc" aria-label="Оглавление по населённым пунктам" style={{background:'#fff',border:'1px solid #d6dce3',borderRadius:10,padding:12,marginBottom:20}}>
    <h2 style={{fontSize:18,margin:'0 0 10px'}}>Оглавление</h2>
-   <div className="immogr-toc-grid">
-    {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'&&selected!==id){event.preventDefault();setSelected(id);}}} style={{display:'flex',justifyContent:'space-between',gap:8,padding:'3px 4px',color:'#0000ee',overflowWrap:'anywhere'}}>
-     <span>{name}</span><b style={{fontWeight:600}}>{localityCounts.get(id)||0}</b>
-    </a>)}
+   <div className="immogr-toc-list">
+    <a href="#immogr-property-cards" onClick={event=>{if(selected!=='all'){event.preventDefault();setSelected('all');}}}>All-{allCards.length}</a>
+    {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'&&selected!==id){event.preventDefault();setSelected(id);}}}>{name}-{localityCounts.get(id)||0}</a>)}
    </div>
   </nav>
-  <section aria-label="Property cards" aria-live="polite">
+  <section id="immogr-property-cards" aria-label="Property cards" aria-live="polite">
    {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Loading previously saved cards…</p>}
    {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">{selected==='all'?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for this locality yet.'}</p>}
    {cards.length>0&&sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:26}}>

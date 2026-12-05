@@ -163,3 +163,14 @@ test('workflow preflight is read-only and never rewrites verification tests', ()
     'preflight may write only its diagnostic log');
   assert.match(preflight, /writeFileSync\(path\.join\(logDir, '00-preflight\.log'/);
 });
+
+
+test('direct-to-main product patch policy is binding', () => {
+ const agents = read('AGENTS.md');
+ const moduleAgents = read('src/AGENTS.md');
+ assert.match(agents, /Develop directly on GitHub `main`/);
+ assert.match(agents, /do not create branches, forks, pull requests or draft PRs/i);
+ assert.match(agents, /exactly one 0\.1 step/);
+ assert.match(agents, /CHANGELOG entry is mandatory/);
+ assert.match(moduleAgents, /Commit ImmoGR product changes directly to GitHub `main`/);
+});

@@ -254,7 +254,7 @@ A reference list in `data/` is never a search input. Only when the Owner explici
 
 ## 15. Session end
 
-Before its final message an assistant must deliver its work in a reviewable branch/PR when `main` triggers Render Auto-Deploy. Merge or commit to `main` only when the Owner explicitly authorizes that production-impacting action; otherwise leave a complete reviewable PR. Work left only in chat is a failed session. When context is nearly exhausted, export first and summarise afterwards.
+Before its final message an assistant must deliver its work directly to GitHub `main`; do not create branches or PRs. Ordinary Render Auto-Deploy from product-code commits is accepted. Every product-code delivery must increment `package.json` `patch` by one 0.1 step, synchronize `package-lock.json`, and add a CHANGELOG entry in the same commit. Work left only in chat is a failed session. When context is nearly exhausted, export first and summarise afterwards.
 
 ## 16. Scope (Owner, 2026-12-01)
 

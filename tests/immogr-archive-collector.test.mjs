@@ -1212,7 +1212,10 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
  assert.ok(!html.includes('<h3'));
  assert.ok(html.includes('<nav class="toc"'));
  assert.ok(html.includes('<h1>Оглавление</h1>'));
- assert.ok(html.includes('grid-template-columns:repeat(4,minmax(0,1fr))'));
+ assert.ok(html.includes('All-2'));
+ assert.ok(html.includes('class="toc-list"'));
+ assert.ok(html.includes('Bonaduz-2'));
+ assert.ok(html.includes('Araschgen-0'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
  assert.ok(html.includes('Google Maps:'));
  assert.ok(html.includes('Контактная информация:'));
@@ -1228,12 +1231,15 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
  assert.equal((html.match(/class="card"/g)||[]).length,2);
 });
 
-test('ImmoGR app groups alphabetically sorted locality sections under a four-column blue-link index',async()=>{
+test('ImmoGR app groups locality links into one continuous wrapping index with live counts',async()=>{
  const {readFile}=await import('node:fs/promises');
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.ok(ui.includes('data-testid="immogr-locality-toc"'));
- assert.ok(ui.includes('immogr-toc-grid'));
- assert.ok(ui.includes('grid-template-columns:repeat(4,minmax(0,1fr))'));
+ assert.ok(ui.includes('immogr-toc-list'));
+ assert.ok(ui.includes('All-{allCards.length}'));
+ assert.ok(ui.includes('name}-{localityCounts.get(id)||0}'));
+ assert.ok(ui.includes('flex-wrap:wrap'));
+ assert.ok(ui.includes('flex-wrap:wrap'));
  assert.ok(ui.includes('SORTED_LOCALITIES'));
  assert.ok(ui.includes('localityCounts.get(id)'));
  assert.ok(ui.includes('a,a:visited{color:#0000ee}'));
@@ -1250,15 +1256,17 @@ test('generated compact HTML file contains all canonical cards in the same six-f
  const cards=html.split('<article class="card"').slice(1).map(part=>part.split('</article>')[0]);
  assert.equal(cards.length,registryCount);
  assert.equal(html.split('<a href="#locality-').length-1,45);
- const toc=html.slice(html.indexOf('<div class="toc-grid">'),html.indexOf('</div></nav>'));
- const localityNames=toc.split('<a href="#locality-').slice(1).map(part=>part.split('<span>')[1].split('</span>')[0]);
+ assert.ok(html.includes('All-'+registryCount));
+ assert.ok(html.includes('class="toc-list"'));
+ const toc=html.slice(html.indexOf('<div class="toc-list">'),html.indexOf('</div></nav>'));
+ const localityNames=toc.split('<a href="#locality-').slice(1).map(part=>part.split('>')[1].match(/^(.*)-\d+$/)[1]);
  assert.deepEqual(localityNames,[...localityNames].sort((a,b)=>a.localeCompare(b,'de-CH')));
  for(const card of cards){
   for(const label of ['Адрес:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'])assert.ok(card.includes('<strong>'+label+'</strong>'));
   assert.equal(card.split('<summary>Дополнительно</summary>').length-1,1);
  }
  assert.ok(html.indexOf('<nav class="toc"')<html.indexOf('<section class="locality"'));
- assert.ok(html.includes('grid-template-columns:repeat(4,minmax(0,1fr))'));
+ assert.ok(html.includes('flex-wrap:wrap'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
 });
 

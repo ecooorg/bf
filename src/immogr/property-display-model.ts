@@ -394,8 +394,8 @@ export function renderPropertyCardsHtml(
       id, name: id, cards: items.sort((a, b) => a.title.localeCompare(b.title, 'de-CH'))
     });
   }
-  const toc = groups.map(group => '<a href="#locality-' + htmlEscape(group.id) + '">' +
-    '<span>' + htmlEscape(group.name) + '</span><b>' + group.cards.length + '</b></a>').join('');
+  const toc = '<a href="#property-cards">All-' + cards.length + '</a>' + groups.map(group =>
+    '<a href="#locality-' + htmlEscape(group.id) + '">' + htmlEscape(group.name) + '-' + group.cards.length + '</a>').join('');
   const renderCard = (card: PropertyCardInput): string => {
     const model = toPropertyDisplayModel(card);
     const mapUrl = model.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' +
@@ -453,21 +453,19 @@ export function renderPropertyCardsHtml(
   const sections = groups.map(group => '<section class="locality" id="locality-' + htmlEscape(group.id) + '">' +
     '<h2>' + htmlEscape(group.name) + ' <span>(' + group.cards.length + ')</span></h2>' +
     (group.cards.length ? group.cards.map(renderCard).join('') : '<p class="empty">Объектов пока нет.</p>') + '</section>').join('');
-  const columns = Math.ceil(groups.length / 4);
   return '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<meta name="description" content="Компактный каталог канонических объектов ImmoGR.">' +
     '<title>ImmoGR — компактный каталог объектов</title><style>' +
     '*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f6f8;color:#202124;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}' +
     'a,a:visited{color:#0000ee;text-decoration:underline;overflow-wrap:anywhere}a:hover{text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:16px}' +
     '.toc{background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px;margin-bottom:20px}.toc h1{font-size:18px;margin:0 0 10px}' +
-    '.toc-grid{display:grid;grid-auto-flow:column;grid-template-rows:repeat(' + columns + ',auto);grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 14px}' +
-    '.toc-grid a{display:flex;justify-content:space-between;gap:8px;padding:3px 4px}.toc-grid b{font-weight:600}' +
+    '.toc-list{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:2px}.toc-list a{white-space:nowrap}.toc-list a:not(:last-child)::after{content:\',\';color:#202124}' +
     '.locality{scroll-margin-top:12px;margin:0 0 26px}.locality h2{font-size:21px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid #d8e0e7}.locality h2 span{font-size:14px;color:#5b6774;font-weight:400}' +
     '.card{max-width:760px;background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px 14px;margin:0 0 12px;overflow-wrap:anywhere;box-shadow:0 1px 3px #0000000b}' +
     '.card h3{font-size:17px;margin:0 0 8px}.card p{margin:5px 0}.card details{margin-top:8px;border-top:1px solid #e4e8ec;padding-top:7px}.card summary{color:#0000ee;cursor:pointer;text-decoration:underline}' +
     '.extra{padding-top:8px}.extra-block{margin:8px 0}.extra ul{margin:4px 0;padding-left:20px}.extra li{margin:4px 0}blockquote{margin:4px 0;padding-left:9px;border-left:2px solid #d8e0e7;color:#4c5965;font-size:12px}' +
     '.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;background:#f6f7f8;padding:8px;border-radius:6px;font-size:11px}.empty{color:#65717d}' +
-    '@media(max-width:800px){.toc-grid{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.wrap{padding:10px}.toc-grid{grid-template-columns:1fr}}' +
-    '</style></head><body><main class="wrap"><nav class="toc" aria-label="Оглавление"><h1>Оглавление</h1><div class="toc-grid">' + toc + '</div></nav>' +
-    sections + '</main></body></html>';
+    '@media(max-width:480px){.wrap{padding:10px}}' +
+    '</style></head><body><main class="wrap"><nav class="toc" aria-label="Оглавление"><h1>Оглавление</h1><div class="toc-list">' + toc + '</div></nav><div id="property-cards">' +
+    sections + '</div></main></body></html>';
 }

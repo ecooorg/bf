@@ -1,4 +1,4 @@
-> **Authority clarification (2026-12-05):** Repository writes and production releases are separate actions. Because the verified Render service auto-deploys commits to `main`, use a branch/PR for changes that should not trigger production deployment. Do not merge or deploy without explicit authorization. Documentation-only changes do not require version/lockfile churn or a production build by default.
+> **Authority clarification (2026-12-05):** The Owner has directed direct development on GitHub `main` without branches or pull requests and accepts the ordinary Render Auto-Deploy effect of product-code commits. Every product-code change requires a CHANGELOG entry and a one-step (0.1) product patch increment with synchronized package-lock metadata. Documentation-only/data-only changes do not require version/lockfile churn by default.
 
 
 # Operations and Releases
@@ -16,7 +16,7 @@
 
 - **Current Render web service for this repository (verified 2026-12-05):** `forge` — `https://forge-meol.onrender.com/` (service ID `srv-dc8m9lvlot8c73b79s40`, repository `ecooorg/bf`, branch `main`, Auto-Deploy on commit). Confirm the deployed commit and current settings before operational work. The old `immogr` service name/ID and historical `biforge.onrender.com` URL are stale and must not be used.
 - Non-secret Render settings are the table in **Render environment contract** below; secrets stay in the host secret manager only.
-- Earlier direct-to-`main` authorization was task-specific, not a standing production-release authorization. Because `main` has Render Auto-Deploy enabled, the default for changes that should not deploy is a feature branch and PR. Merging to `main` is a production-impacting action and requires explicit authorization. Verify CI and the exact Render deploy after an authorized merge.
+- Standing Owner policy: commit directly to `main`; do not create branches or PRs. Ordinary product-code commits are expected to trigger Render Auto-Deploy. Verify CI and the exact Render deploy after each product-code delivery. Destructive operations, security/access-control changes, billing changes and production infrastructure changes remain separately gated.
 
 ### Secondary / legacy deploy files (not primary)
 

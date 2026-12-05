@@ -83,9 +83,9 @@ This runbook applies only when the Owner explicitly requests research/enrichment
 ### Write and completion
 
 - Make additive, provenance-backed changes to the canonical registry and progress ledger. Verify JSONL parsing, processed IDs, provenance and full pre-write/post-write propertyId preservation.
-- Because `main` triggers Render Auto-Deploy, use a feature branch and PR by default. Merge/commit to `main` only when the Owner explicitly authorizes that production-impacting action; an instruction to research cards alone is not deployment authorization.
+- Commit ImmoGR product changes directly to GitHub `main`; do not create branches or PRs. The Owner has explicitly authorized ordinary Render Auto-Deploy resulting from these commits. For every product-code change, increment `package.json` `patch` by one 0.1 step, synchronize `package-lock.json`, and add a CHANGELOG entry in the same commit.
 - Do not modify application code, collector behaviour, scheduled workflows or Render settings during a counted enrichment batch unless separately requested.
-- Report requested N and exact COMPLETE/PARTIAL/BLOCKED count; list each processed card and findings or bounded no-finding result; separately count new owner attributions, direct contacts, intermediary contacts and unresolved cases. Link the branch/PR or authorized commit. Never claim completion when any selected card is blocked or partial.
+- Report requested N and exact COMPLETE/PARTIAL/BLOCKED count; list each processed card and findings or bounded no-finding result; separately count new owner attributions, direct contacts, intermediary contacts and unresolved cases. Link the direct `main` commit. Never claim completion when any selected card is blocked or partial.
 
 ## 10. ImmoGR presentation and response contract
 

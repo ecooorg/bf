@@ -191,14 +191,14 @@ Before editing, establish the problem/evidence, relevant obligation IDs, user ou
 17. Evaluate the user-visible result. Mark live checks `NOT_RUN` when unavailable. Do not ask the Owner to perform intermediate technical test cycles as a substitute for automated regression checks.
 18. Update `ROADMAP.md` and the top of `CHANGELOG.md` additively where the work warrants a delivery record. Change normative product specifications only with required approval.
 19. Do not prescribe the next session's task. Leave factual status and remaining gaps only.
-20. For substantial tasks, continue through all unblocked implementation and regression work without asking the Owner to repeat the request. Use a branch/PR when a commit to `main` would trigger production deployment; merge/push to `main` and deploy only with the required explicit authorization. If an external blocker prevents part of the work, complete all unblocked items and state the exact blocker and omitted scope.
+20. For substantial tasks, continue through all unblocked implementation and regression work without asking the Owner to repeat the request. Develop directly on GitHub `main`; do not create feature branches, forks, pull requests or draft PRs. The Owner has explicitly accepted the ordinary Render Auto-Deploy effect of product-code commits to `main`. If an external blocker prevents part of the work, complete all unblocked items and state the exact blocker and omitted scope.
 
 ## 8. Repository workflow and delivery hard gates
 
 ### 8.1 Direct repository delivery (G1)
 
-- When repository write access is available, make changes in a reviewable feature branch by default whenever `main` is connected to Render Auto-Deploy or the change should not immediately affect production.
-- Open a pull request for review. Do not merge it or trigger a production deployment without explicit authorization for that release. Direct-to-main is permitted only when the Owner explicitly authorizes the main-branch write and accepts its deployment effect.
+- All repository development changes are committed directly to `main`. Do not create branches, forks, pull requests or draft PRs unless the Owner explicitly changes this standing rule.
+- Treat the Owner's standing direct-to-main instruction as authorization for the ordinary Render Auto-Deploy caused by product-code commits to `main`. Separate explicit authorization is still required for destructive data operations, security/access-control changes, billing changes, production infrastructure changes or other high-impact actions not inherent in the approved code change.
 - Do not create patch ZIPs, handoff bundles or apply guides unless requested or direct repository access is unavailable.
 - Group related code, tests, configuration and documentation into a coherent commit; prefer one atomic Git tree/commit.
 - Do not ask the Owner to perform work the Assistant can perform through connected tools.
@@ -257,10 +257,10 @@ These do not override any gate:
 
 Cycle `C<major>` uses product `version` `<major>`. Patch identifiers are `P<major>.<n>` stored in `package.json` `"patch"`.
 
-- Product patches (behaviour, measurement instrument advancing the plan, user-visible work): numeric only — `127.1`, `127.2`, … `127.99`. Never insert an extra `.0`.
+- Product patches (behaviour, measurement instrument advancing the plan, user-visible work): numeric only — `127.1`, `127.2`, … `127.99`. Every product-code delivery MUST advance `package.json` `patch` by exactly one 0.1 step in the patch sequence (for example `133.14` → `133.15`); keep `version` as the cycle major and synchronize `package-lock.json` in the same commit. Never insert an extra `.0`.
 - Non-product patches (CI green, allowlist, docs-only, harness typo): same numeric stem plus one Latin letter — `127.1a`, `127.2b`. The letter does not advance the product sequence. The next product patch after `127.2` / `127.2a` is `127.3` only when the next product step ships.
 - Sync root lockfile version metadata with `version:sync` / `version:check` when a version/patch bump is required.
-- Documentation-only and data-only changes do not require a package version/patch bump, lockfile churn or full production build unless they alter a release contract or the Owner explicitly requests it.
+- Documentation-only and data-only changes do not require a package version/patch bump, lockfile churn or full production build unless they alter a release contract or the Owner explicitly requests it. Product-code changes are never exempt.
 - Never hard-code the current patch number in tests; derive it from `package.json`.
 - Never rewrite historical version strings in old evidence.
 
@@ -313,14 +313,14 @@ Do not add new cycle/audit/report Markdown (`C12x_*`, diagnostic/audit reports, 
 
 Apply the relevant items to every patch. The ZIP-specific items apply only when a ZIP is explicitly requested or direct repository access is unavailable; they do not override G1.
 
-1. For executable/product patches, update `package.json` `version` / `patch` and keep root lock metadata consistent. Documentation-only/data-only changes are exempt unless they alter a release contract or the Owner requests a versioned release.
+1. For every product-code change, increase `package.json` `patch` by exactly one 0.1 step, keep `version` as the current cycle major, and synchronize `package-lock.json` metadata in the same commit. A matching CHANGELOG entry is mandatory. Documentation-only/data-only changes are exempt unless they alter a release contract or the Owner requests a versioned release.
 2. If preparing a ZIP, include only session-diff paths (G1); review `unzip -l` and ensure zero helper files.
 3. If there are deletions, list deletion paths in chat; do not put deleted files in the ZIP.
 4. Ensure `FOR_NAVIGATOR` steps contain no shell/npm (G2).
 5. For UI/entry changes, address G4 in the same delivery.
 6. Update automable checks/tests/workflows (G3).
 7. State what ran and what is `NOT_RUN` (G5).
-8. Add one combined change/evidence record to `CHANGELOG.md` for a versioned product/code delivery; documentation-only changes may be recorded in the commit/PR without a changelog entry.
+8. Add one combined change/evidence record to `CHANGELOG.md` for every product-code delivery, in the same direct-to-main commit as the code and version bump. Documentation-only changes may be recorded in the commit without a changelog entry.
 9. If a Navigator ZIP handoff is explicitly required, its apply pattern is: open GitHub → replace listed paths from ZIP → commit → open Actions → read result. No local install steps.
 
 ## 12. Cross-cutting obligation map

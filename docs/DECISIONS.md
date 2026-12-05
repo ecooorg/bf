@@ -1,6 +1,10 @@
-## D-2026-12-05-01 — Branch/PR default when main auto-deploys
+## D-2026-12-05-01 — Branch/PR default when main auto-deploys (SUPERSEDED)
 
-**Owner instruction adopted from the documentation audit (2026-12-05).** Repository write permission and production release permission are separate. Because the connected Render service auto-deploys commits to `main`, use a feature branch and pull request by default for changes that should not immediately affect production. Do not merge the PR or deploy without explicit authorization for that release. Earlier direct-to-main authorization (including D-2026-11-26-01) was task-specific and is not a blanket authorization to trigger production deployment. Documentation-only/data-only changes do not require a package version bump, lockfile churn or production build unless they alter a release contract or the Owner requests it.
+This was the temporary default adopted during the documentation audit. It is superseded by D-2026-12-05-02 below. Retained as historical decision context only.
+
+## D-2026-12-05-02 — Direct-to-main development and mandatory product patch record
+
+**Latest explicit Owner instruction (2026-12-05).** Develop directly on GitHub `main`; do not create branches, forks, pull requests or draft PRs. Ordinary Render Auto-Deploy resulting from product-code commits to `main` is accepted under this standing instruction. For every product-code change, increment `package.json` `patch` by exactly one 0.1 step in the repository's patch sequence, keep the cycle-major `version`, synchronize root `package-lock.json` version/patch metadata, and add a matching `CHANGELOG.md` entry in the same commit. Documentation-only/data-only changes do not require a version bump unless the Owner explicitly requests one or the release contract changes. Destructive data operations, security/access-control changes, billing and production-infrastructure changes remain separate high-impact actions requiring explicit authorization.
 
 ## D-2026-11-27-01 — ImmoFinder retirement and ImmoGR replacement
 
