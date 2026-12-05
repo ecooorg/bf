@@ -60,7 +60,7 @@ test('merges same residential unit and retains all distinct evidence and contact
 test('aggregate catalogue rows with twelve or more unrelated aliases are excluded even without contact rows',()=>{
  const aggregate=property('aggregate-alias-only',{aliases:Array.from({length:12},(_,i)=>'Unrelated property '+i)});
  assert.equal(isAggregateCatalogueRecord(aggregate),true);
- assert.equal(canonicalizeResidentialProperties([aggregate]).length,0);
+ assert.equal(canonicalizeResidentialPropertyCandidates([aggregate]).length,0);
 });
 
 test('whole-building candidates are excluded, but title-only residential leads remain for research',()=>{
@@ -68,14 +68,14 @@ test('whole-building candidates are excluded, but title-only residential leads r
  const empty=property('title-only',{address:null,rooms:null,priceText:'Not recorded',areaSqm:null});
  assert.equal(isBuildingLevelCandidate(building),true);
  assert.equal(hasNoCriticalPropertyFields(empty),true);
- assert.deepEqual(canonicalizeResidentialProperties([building,empty]).map(x=>x.propertyId),['title-only']);
+ assert.deepEqual(canonicalizeResidentialPropertyCandidates([building,empty]).map(x=>x.propertyId),['title-only']);
 });
 
 test('Russian review metadata is normalized and GWR default year 1900 is not asserted as verified',()=>{
- const grammar=canonicalizeResidentialProperties([property('grammar',{reviewStatusRaw:'needs_review · требует подтверждение',reviewFlags:['требует подтверждение']})])[0];
+ const grammar=canonicalizeResidentialPropertyCandidates([property('grammar',{reviewStatusRaw:'needs_review · требует подтверждение',reviewFlags:['требует подтверждение']})])[0];
  assert.equal(grammar.reviewStatusRaw,'needs_review · требует подтверждения');
  assert.ok(grammar.reviewFlags.includes('требует подтверждения'));
- const tircal=canonicalizeResidentialProperties([property('backup-c2c19ae778135bba78',{displayName:'4.5 Zimmer — Penthouse Tircal 1, 7013 Domat/Ems',address:'Tircal 1, 7013 Domat/Ems',buildingYear:'1900',buildingContext:{year:'1900'}})])[0];
+ const tircal=canonicalizeResidentialPropertyCandidates([property('backup-c2c19ae778135bba78',{displayName:'4.5 Zimmer — Penthouse Tircal 1, 7013 Domat/Ems',address:'Tircal 1, 7013 Domat/Ems',buildingYear:'1900',buildingContext:{year:'1900'}})])[0];
  assert.equal(tircal.buildingYear,null);
  assert.equal(tircal.buildingContext.year,null);
  assert.ok(tircal.reviewFlags.includes('gwr_year_1900_default_not_verified'));
@@ -83,7 +83,7 @@ test('Russian review metadata is normalized and GWR default year 1900 is not ass
 
 test('shared brochure URLs are provenance, not proof of one dwelling identity',()=>{
  const brochure='https://expydoc.com/doc/5573966/unterkunftsbroschüre';
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('brochure-a',{address:null,displayName:'Aegerta',rooms:3,areaSqm:75,evidence:[{sourceId:'brochure',url:brochure,identityEligible:true,quote:'Aegerta'}]}),
   property('brochure-b',{address:null,displayName:'Sunnegga',rooms:4,areaSqm:100,evidence:[{sourceId:'brochure',url:brochure,identityEligible:true,quote:'Sunnegga'}]})
  ]);
@@ -92,7 +92,7 @@ test('shared brochure URLs are provenance, not proof of one dwelling identity',(
 
 test('a shared detail URL cannot merge dwellings with conflicting full addresses',()=>{
  const detailUrl='https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012339506280';
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('bazar',{localityId:'tschiertschen',displayName:'Ferienwohnung Bazar',address:'Bächli 34, 7064 Tschiertschen',rooms:4.5,areaSqm:77,evidence:[{url:detailUrl}]}),
   property('aegerta',{localityId:'tschiertschen',displayName:'Aegerta Alte Schreinerei',address:'Aegerta 17, 7064 Tschiertschen',rooms:4.5,areaSqm:77,evidence:[{url:detailUrl}]})
  ]);
@@ -107,7 +107,7 @@ test('aggregate catalogue records are excluded from runtime cards',()=>{
   contacts:Array.from({length:41},(_,i)=>({type:'phone',value:'+41 00 000 00 '+String(i).padStart(2,'0')}))
  });
  assert.equal(isAggregateCatalogueRecord(aggregate),true);
- const rows=canonicalizeResidentialProperties([aggregate,property('valid')]);
+ const rows=canonicalizeResidentialPropertyCandidates([aggregate,property('valid')]);
  assert.deepEqual(rows.map(row=>row.propertyId),['valid']);
 });
 
@@ -157,7 +157,7 @@ test('compact display budgets keep oversized cards readable without mutating sou
 });
 
 test('unions source provenance for the same public contact across duplicate cards',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('one',{
    displayName:'4.5 Zimmer Wohnung TOP A301 Stationsstrasse 12',
    contacts:[{type:'email',value:'office@agency.test',role:'agency',directness:'listing_contact'}]
@@ -174,7 +174,7 @@ test('unions source provenance for the same public contact across duplicate card
  assert.ok(rows[0].contacts[0].sources.some(source=>source.url==='https://another.test/flat'));
 });
 test('does not merge separate apartments at the same building address',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('one'),
   property('two',{displayName:'3.5 Zimmer Wohnung Stationsstrasse 12',rooms:3.5,areaSqm:72})
  ]);
@@ -183,7 +183,7 @@ test('does not merge separate apartments at the same building address',()=>{
 
 test('does not merge dwellings on shared agency pages or building EGID when dwelling characteristics differ',()=>{
  const sharedContactPage='https://agency.example/impressum/';
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('a',{address:'Stationsstrasse 12, 7206 Igis',displayName:'4.5 Zimmer TOP A301',areaSqm:95,officialGwr:{identity:{EGID:'123',EGAID:'456'}},evidence:[{url:sharedContactPage}]}),
   property('b',{address:'Stationsstrasse 12, 7206 Igis',displayName:'4.5 Zimmer TOP A302',areaSqm:96,officialGwr:{identity:{EGID:'123',EGAID:'456'}},evidence:[{url:sharedContactPage}]})
  ]);
@@ -191,7 +191,7 @@ test('does not merge dwellings on shared agency pages or building EGID when dwel
 });
 test('does not treat a locality rental search page as one property listing',()=>{
  const searchUrl='https://realadvisor.example/de/mieten/7206-igis/wohnung';
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('a',{address:'Stationsstrasse 12, 7206 Igis',evidence:[{url:searchUrl}]}),
   property('b',{address:'Bahnhofstrasse 3, 7206 Igis',evidence:[{url:searchUrl}]})
  ]);
@@ -200,14 +200,14 @@ test('does not treat a locality rental search page as one property listing',()=>
 
 test('does not treat a shared Chur Tourismus locality directory as a property identity',()=>{
  const directoryUrl='https://shop.churtourismus.ch/Tschiertschen/ukv';
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('bazar',{localityId:'tschiertschen',displayName:'Ferienwohnung Bazar',address:'Bächli 34, 7064 Tschiertschen',rooms:4.5,areaSqm:77,evidence:[{sourceId:'bazar-directory',url:directoryUrl,title:'Chur Tourismus accommodation directory'}]}),
   property('casa-irina',{localityId:'tschiertschen',displayName:'Ferienwohnung Casa Irina',address:'Aegerta 1 F, 7064 Tschiertschen',rooms:2.5,areaSqm:null,evidence:[{sourceId:'casa-directory',url:directoryUrl,title:'Chur Tourismus accommodation directory'}]})
  ]);
  assert.equal(rows.length,2);
 });
 test('merges same locality, normalized address, rooms and dwelling area regardless of title or price',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('a',{displayName:'4.5 Zimmer Wohnung Stationsstrasse 12',priceText:'CHF 1,850'}),
   property('b',{displayName:'Wohnung TOP B mieten',address:'Penthouse mieten Stationsstrasse 12 / 7206 IGIS',priceText:'CHF 2,100',
     evidence:[{sourceId:'second-source',url:'https://second.example/listing',quote:'4.5 rooms, 95 m²'}]})
@@ -217,7 +217,7 @@ test('merges same locality, normalized address, rooms and dwelling area regardle
  assert.equal(rows[0].aliases.includes('Wohnung TOP B mieten'),true);
 });
 test('does not merge same-address records when rooms or dwelling area are missing or different',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('a'),
   property('missing-area',{areaSqm:null}),
   property('different-area',{areaSqm:96}),
@@ -226,7 +226,7 @@ test('does not merge same-address records when rooms or dwelling area are missin
  assert.equal(rows.length,4);
 });
 test('filters non-residential objects',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('flat'),
   property('inferred',{unitType:'unknown',displayName:'Wohnung Bahnhofstrasse 2',address:'Bahnhofstrasse 2, 7206 Igis'}),
   property('lift',{displayName:'Liftzugang zum Studio',unitType:'other',address:null,rooms:null,areaSqm:392}),
@@ -237,7 +237,7 @@ test('filters non-residential objects',()=>{
 });
 
 test('residential cards are not excluded because descriptions mention parking, garages or lifts',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('parking-description',{description:'Apartment with parking, garage and lift access.'}),
   property('hotel-title',{displayName:'Hotelzimmer mit Balkon'}),
   property('non-residential-classification',{buildingCategoryText:'Gebäude für die kollektive Unterkunft'})
@@ -319,7 +319,7 @@ test('restores backup cards without collapsing separate units sharing a catalogu
  assert.equal(result.properties.length,2);
  assert.equal(result.excluded.length,2);
  assert.equal(result.excluded[0].reason,'non_residential_or_not_an_independent_dwelling');
- const rows=canonicalizeResidentialProperties(result.properties);
+ const rows=canonicalizeResidentialPropertyCandidates(result.properties);
  assert.equal(rows.length,2);
  assert.equal(rows[0].contacts.length+rows[1].contacts.length,2);
  assert.equal(rows[0].evidence[0].identityEligible,false);
@@ -505,7 +505,7 @@ test('compact canonical HTML export mirrors the canonical registry and has all 4
 
 
 test('canonicalizer repairs audited address, OCR contact, browser-banner, duplicate-source and rental metadata defects',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('audit-address',{address:'CHF 915, 7012 Felsberg'}),
   property('audit-phone',{address:'Phone Street 2, 7206 Igis',contacts:[{type:'phone',value:'026-12-01)'},{type:'email',value:'valid@example.test'}]}),
   property('audit-banner',{address:'Banner Street 3, 7206 Igis',description:'Sie verwenden einen veralteten Browser. Please update.'}),
@@ -527,7 +527,7 @@ test('canonicalizer repairs audited address, OCR contact, browser-banner, duplic
  assert.equal(rental[0].period,undefined);
 });
 test('canonicalizer excludes hotel and non-residential collective-building listings',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('hotel',{localityId:'laax',displayName:'Peaks Place',address:'Via Uletsch 1, 7031 Laax',buildingContext:{class:'Hotelgebäude'}}),
   property('collective',{localityId:'laax',displayName:'Curnera I/6',address:'Via Prada 15, 7032 Laax Murschetg',buildingContext:{class:'Andere Gebäude für die kollektive Unterkunft'}})
  ]);
@@ -536,12 +536,12 @@ test('canonicalizer excludes hotel and non-residential collective-building listi
 test('canonicalizer excludes institutional Mehrfamilienhaus building-level records instead of reclassifying them as apartments',()=>{
  const multi=property('multi',{unitType:'house',displayName:'Mehrfamilienhaus — Austrasse 1A/1B, 7000 Chur',localityId:'chur',address:'Austrasse 1A/1B, 7000 Chur',roles:[{name:'Pensionskasse Graubünden',role:'other_party_per_source'}]});
  assert.equal(isBuildingLevelCandidate(multi),true);
- assert.equal(canonicalizeResidentialProperties([multi]).length,0);
+ assert.equal(canonicalizeResidentialPropertyCandidates([multi]).length,0);
 });
 
 test('canonicalizer normalizes mixed-language price notes without discarding the original text',()=>{
  const raw="1'520 CHF / month (unverified; requires confirmation)";
- const rows=canonicalizeResidentialProperties([property('audit-price',{address:'Price Street 6, 7206 Igis',priceText:raw})]);
+ const rows=canonicalizeResidentialPropertyCandidates([property('audit-price',{address:'Price Street 6, 7206 Igis',priceText:raw})]);
  assert.equal(rows[0].priceText,"1'520 CHF / месяц (цена требует подтверждения)");
  assert.equal(rows[0].priceTextRaw,raw);
 });
@@ -554,7 +554,7 @@ test('display model hides boilerplate descriptions and exposes reported area and
 
 
 test('GWR building area and annual price-per-square-metre are never exposed as dwelling area',()=>{
- const rows=canonicalizeResidentialProperties([
+ const rows=canonicalizeResidentialPropertyCandidates([
   property('area-building',{areaSqm:281,buildingAreaSqm:281,evidence:[{sourceId:'gwr',url:'https://example.test/property',quote:'Building area: 281 m² (not dwelling area)'}]}),
   property('area-rate',{areaSqm:285,evidence:[{sourceId:'rate',url:'https://example.test/rate',quote:'CHF 285 m² / Jahr'}]})
  ]);
