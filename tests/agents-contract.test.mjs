@@ -120,7 +120,7 @@ test('ImmoGR runtime has no retired ImmoFinder migration files or executable mod
 
 
 test('ImmoGR instructions enforce the direct-to-owner historical rental prospect mission', () => {
-  const agents = read('src/AGENTS.md');
+  const agents = read('docs/AGENTS_IMMOGR.md');
   const mission = read('docs/IMMOGR_MISSION_AND_METHOD.md');
   const product = read('docs/IMMOGR_PRODUCT_SPECIFICATION.md');
   const acceptance = read('docs/IMMOGR_ACCEPTANCE_CRITERIA.md');
