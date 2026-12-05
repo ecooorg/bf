@@ -7774,50 +7774,41 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:27:00.881Z",
+  "note": "Newhome and Huusbro cross-portal evidence for two exact rental addresses. Vordere Gasse 49 receives verified asking rent and public listing contact; Cosenzstrasse 2 receives an independent price/availability corroboration.",
+  "lastUpdatedAt": "2026-12-05T15:15:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T15:00:00.000Z",
-    "requestedCount": 4,
+    "date": "2026-12-05T15:15:00.000Z",
+    "requestedCount": 2,
     "newResearchCount": 0,
-    "recheckedCount": 4,
+    "recheckedCount": 2,
     "selectedPositions": [
-      105,
-      108,
-      193,
-      240
+      150,
+      503
     ],
     "selectedPropertyIds": [
-      "backup-7ed9a773143fab6e99",
-      "backup-5e8ed8f48cc5ce1fe9",
-      "backup-e75698aa88b0db77b2",
-      "backup-3cea4088a8c7c5ed0b"
+      "backup-a6a921df0f8b324538",
+      "backup-3fcbba919d34f32c4a"
     ],
     "completeCount": 0,
-    "partialCount": 4,
+    "partialCount": 2,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-bestzeit-and-flims-four-cards.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-newhome-and-huusbro-two-cards.jsonl",
     "newPositions": [],
-    "note": "All 4 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 4 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 4,
-    "integratedAt": "2026-12-05T13:27:00.881Z"
+    "note": "Newhome and Huusbro cross-portal evidence for two exact rental addresses. Vordere Gasse 49 receives verified asking rent and public listing contact; Cosenzstrasse 2 receives an independent price/availability corroboration."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-bestzeit-and-flims-four-cards.jsonl",
-    "integratedCount": 4,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-newhome-and-huusbro-two-cards.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 4,
+    "partialCount": 2,
     "blockedCount": 0,
-    "evidenceAdded": 4,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:27:00.881Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8867,6 +8858,29 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-bestzeit-and-flims-four-cards.jsonl",
       "newPositions": [],
       "note": "Exact provider pages for Ruggli and Seeli plus Booking.com for the named Stenna/Haus Muntogna unit. Ruggli's 120 m² and seasonal tariffs are added; Seeli receives a date-dependent starting rate; Stenna's 61 m² is unit-specific; Alp Resort area discrepancy (93 vs 95 m²) is preserved without filling."
+    },
+    {
+      "date": "2026-12-05T15:15:00.000Z",
+      "requestedCount": 2,
+      "newResearchCount": 0,
+      "recheckedCount": 2,
+      "selectedPositions": [
+        150,
+        503
+      ],
+      "selectedPropertyIds": [
+        "backup-a6a921df0f8b324538",
+        "backup-3fcbba919d34f32c4a"
+      ],
+      "completeCount": 0,
+      "partialCount": 2,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-newhome-and-huusbro-two-cards.jsonl",
+      "newPositions": [],
+      "note": "Newhome and Huusbro cross-portal evidence for two exact rental addresses. Vordere Gasse 49 receives verified asking rent and public listing contact; Cosenzstrasse 2 receives an independent price/availability corroboration."
     }
   ]
 }
