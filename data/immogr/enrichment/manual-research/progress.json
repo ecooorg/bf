@@ -99,8 +99,8 @@
         "Lookmove — Sculmserstrasse 14, Bonaduz",
         "https://www.lookmove.ch/de/angebot/mieten/zum-mieten-wohnung-in-bonaduz%2C14811983"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId rental-db45593dce95078fbb; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card rental-db45593dce95078fbb; evidence source manual-research-2026-12-05T13:07:00.000Z-position-12.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -1748,8 +1748,8 @@
         "Comparis — 4½ Zimmer Dachwohnung 7415 Domleschg",
         "https://www.comparis.ch/immobilien/marktplatz/details/show/37979712"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId manual-web-domleschg-7415-quattro-45; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card manual-web-domleschg-7415-quattro-45; evidence source manual-research-2026-12-05T13:07:00.000Z-position-143.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -2709,8 +2709,8 @@
         "RealAdvisor — Wohnungen mieten in Grüsch",
         "https://realadvisor.ch/de/mieten/gemeinde-grusch/wohnung"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId rental-c4230dde0c24ec16d5; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card rental-c4230dde0c24ec16d5; evidence source manual-research-2026-12-05T13:07:00.000Z-position-214.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -2723,8 +2723,8 @@
         "Homegate — Apartment in Grüsch, Rosmarigassa 16",
         "https://www.homegate.ch/rent/4003425861"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId manual-web-gruesch-rosmarigassa16-35; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card manual-web-gruesch-rosmarigassa16-35; evidence source manual-research-2026-12-05T13:07:00.000Z-position-215.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -2752,8 +2752,8 @@
         "Wohnungsheld — furnished 4½-room seasonal apartment, Grüsch",
         "https://wohnungsheld.ch/de/listings/609514f3-5f13-48aa-aa43-b9f8da10f468"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId manual-web-gruesch-flatfox-season-45; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card manual-web-gruesch-flatfox-season-45; evidence source manual-research-2026-12-05T13:07:00.000Z-position-217.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -2766,8 +2766,8 @@
         "ImmoScout24 — Zentral gelegene Wohnung im 2. OG, Landstrass 27",
         "https://www.immoscout24.ch/mieten/4003613619"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId manual-web-gruesch-landstrass27-45; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card manual-web-gruesch-landstrass27-45; evidence source manual-research-2026-12-05T13:07:00.000Z-position-218.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -2780,8 +2780,8 @@
         "Neubauprojekte.ch — 5.5 Zimmer-Wohnung, Rosmarigassa 16",
         "https://www.neubauprojekte.ch/listing/mieten/graubuenden/gruesch/5-5-zimmer-wohnung-8/"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId manual-web-gruesch-rosmarigassa16-55; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card manual-web-gruesch-rosmarigassa16-55; evidence source manual-research-2026-12-05T13:07:00.000Z-position-219.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -2831,8 +2831,8 @@
         "Chur Tourismus — Ferienstudio Alti Sagi",
         "https://shop.churtourismus.ch/CHUR/ukv/house/TDS00020011528973578?lang=de"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId manual-web-haldenstein-alti-sagi-studio; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card manual-web-haldenstein-alti-sagi-studio; evidence source manual-research-2026-12-05T13:07:00.000Z-position-222.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 2
     },
     {
@@ -2889,8 +2889,8 @@
         "Homegate — Attikawohnung mit grosser Dachterrasse, Stationsstrasse 12",
         "https://www.homegate.ch/mieten/4003622165"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId rental-d77599ad223171ee0d; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card rental-d77599ad223171ee0d; evidence source manual-research-2026-12-05T13:07:00.000Z-position-226.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -2932,8 +2932,8 @@
         "ImmoScout24 — 3.5-Zimmer-Dachwohnung, Oberdorf 6, Jenins",
         "https://www.immoscout24.ch/mieten/4003568955"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId rental-66356445c209ecab56; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card rental-66356445c209ecab56; evidence source manual-research-2026-12-05T13:07:00.000Z-position-229.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 3
     },
     {
@@ -2946,8 +2946,8 @@
         "Homegate — Mühleweg 4, Jenins (separate 4.5-room listing)",
         "https://www.homegate.ch/mieten/4003376560"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-8aa5a4fab49084d993; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-8aa5a4fab49084d993; evidence source manual-research-2026-12-05T13:07:00.000Z-position-230.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -2960,8 +2960,8 @@
         "RealAdvisor — Wohnungen mieten in Jenins",
         "https://realadvisor.ch/de/mieten/7307-jenins/wohnung"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-181aa11c71b9077a9a; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-181aa11c71b9077a9a; evidence source manual-research-2026-12-05T13:07:00.000Z-position-231.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -3124,8 +3124,8 @@
         "Switzerland Tourism — Laax holiday-apartment catalogue",
         "https://chalet.myswitzerland.com/ferienwohnung/laax"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-0a5326893c09d8a935; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-0a5326893c09d8a935; evidence source manual-research-2026-12-05T13:07:00.000Z-position-242.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -3419,8 +3419,8 @@
         "Switzerland Tourism — Laax holiday-apartment catalogue",
         "https://chalet.myswitzerland.com/ferienwohnung/laax"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-d2da40284748d741c5; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-d2da40284748d741c5; evidence source manual-research-2026-12-05T13:07:00.000Z-position-263.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -3481,8 +3481,8 @@
         "Switzerland Tourism — Laax holiday-apartment catalogue",
         "https://chalet.myswitzerland.com/ferienwohnung/laax"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-84b7411bd2e5e0b832; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-84b7411bd2e5e0b832; evidence source manual-research-2026-12-05T13:07:00.000Z-position-267.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -3508,8 +3508,8 @@
         "Immomax — Bahnhofstrasse 3, Landquart, 1.5-room apartment",
         "https://immomax.ch/de/listing/1-12-rooms-apartment-7302-landquart-798f283bed"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-694a06ad2f27000f51; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-694a06ad2f27000f51; evidence source manual-research-2026-12-05T13:07:00.000Z-position-269.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -3535,8 +3535,8 @@
         "Immomax — Bahnhofstrasse 3, Landquart, 1.5-room apartment (identity cross-check)",
         "https://immomax.ch/de/listing/1-12-rooms-apartment-7302-landquart-798f283bed"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId rental-137b64c4344ddc5fd0; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card rental-137b64c4344ddc5fd0; evidence source manual-research-2026-12-05T13:07:00.000Z-position-271.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -3607,8 +3607,8 @@
         "Immomax — 4.5-room apartment, Montalinstrasse 1, Landquart",
         "https://immomax.ch/en/listing/4-5-zimmerwohnung-an-zentraler-lage-in-landquart-e12c578488"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId supplied-20261203-b2-036; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-036; evidence source manual-research-2026-12-05T13:07:00.000Z-position-276.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -3621,8 +3621,8 @@
         "Newhome — Vilanstrasse 13, Landquart (address mismatch check)",
         "https://www.newhome.ch/en/renting/properties/apartment/apartment/city-landquart/4.5-room/detail/6233850"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId supplied-20261203-b2-035; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-035; evidence source manual-research-2026-12-05T13:07:00.000Z-position-277.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -3713,8 +3713,8 @@
         "Comparis — apartments for rent in Lenzerheide/Lai",
         "https://www.comparis.ch/immobilien/marktplatz/vaz-obervaz/lenzerheide-lai/wohnung/mieten"
       ],
-      "researchCoverage": "Manual public-web research checked for canonical propertyId other-077; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-077; evidence source manual-research-2026-12-05T13:07:00.000Z-position-284.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
     {
@@ -6059,8 +6059,8 @@
       "completedDate": "2026-12-05",
       "outcome": "Recheck resolves two identities: Ferienwohnung Viamalablick is at Compognaparkweg 5; Wohnung Kübler is a separate apartment at Roflaweg 7. No independent primary source corroborates Wohnung Urwyler or the Löserweg alias. Keep the identities separate; the multi-alias card still needs a unit-level split/review. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
       "contactsAdded": 0,
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-8b8472b3d29402c18c; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-8b8472b3d29402c18c; evidence source manual-research-2026-12-05T13:07:00.000Z-position-436.",
+      "canonicalRegistrySync": "APPLIED",
       "sourcesChecked": [
         "Graubünden Tourism — Ferienwohnung Viamalablick",
         "https://www.graubuenden.ch/de/beherbergung/ferienwohnung-viamalablick"
@@ -6123,8 +6123,8 @@
       "completedDate": "2026-12-05",
       "outcome": "Homegate/Immomax reconfirm a separate Montalinstrass 31 apartment: 4.5 rooms, 100 m², 3rd floor, CHF 2,250/month, three bedrooms, two bathrooms, balcony, garage, cellar and hobby room; replacement tenant from 01.03.2027. The private advertiser is anonymised. Nadia Kocher's +41 79 763 60 08 is explicitly the Galbutz 13 advertiser contact and is not supported for Montalinstrass 31; inherited contact association remains unresolved in the additive registry. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
       "contactsAdded": 0,
-      "researchCoverage": "Manual public-web research checked for canonical propertyId rental-fca2355695458b3295; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card rental-fca2355695458b3295; evidence source manual-research-2026-12-05T13:07:00.000Z-position-442.",
+      "canonicalRegistrySync": "APPLIED",
       "sourcesChecked": [
         "Immomax — Montalinstrass 31, Trimmis",
         "https://immomax.ch/de/listing/wohnung-in-trimmis-84c930217c"
@@ -6237,8 +6237,8 @@
       "completedDate": "2026-12-05",
       "outcome": "Official Graubünden Tourism and the property's own contact page confirm Casa Crap, Via Davos Crap 18, is a self-catering guesthouse/hostel: a newer wing with 4 double rooms, 2 single rooms and a 7-bed dormitory, plus a historic wing with 2 double rooms and 1 family room. Shared kitchens and bathrooms mean this is not evidence of four self-contained apartments. Public property contact: +41 78 678 76 33, info@casacraptrin.ch. Keep as a building/guesthouse record; unit count/type needs correction. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
       "contactsAdded": 0,
-      "researchCoverage": "Manual public-web research checked for canonical propertyId manual-web-trin-digg-casa-crap-holiday-complex; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card manual-web-trin-digg-casa-crap-holiday-complex; evidence source manual-research-2026-12-05T13:07:00.000Z-position-453.",
+      "canonicalRegistrySync": "APPLIED",
       "sourcesChecked": [
         "Graubünden Tourism — Casa Crap",
         "https://www.graubuenden.ch/en/lodging/casa-crap-0"
@@ -6281,8 +6281,8 @@
       "completedDate": "2026-12-05",
       "outcome": "Official Chur Tourismus detail resolves the primary listing as Alte Schreinerei Aegerta: one self-contained 3-room apartment at Aegerta 17, host Marianne Adank, public phone +41 81 302 45 75, website adankanhaenger.ch; weekly rates shown. This is not Ferienwohnung Bazar (Bächli 34), Hirt (Enderdorf 55), Jucker (Enderdorfstrasse 22) or Spinazmann (Spinezman 112). The inherited cross-property aliases/contacts still require canonical cleanup. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
       "contactsAdded": 0,
-      "researchCoverage": "Manual public-web research checked for canonical propertyId supplied-20261203-b1-030; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-030; evidence source manual-research-2026-12-05T13:07:00.000Z-position-457.",
+      "canonicalRegistrySync": "APPLIED",
       "sourcesChecked": [
         "Chur Tourismus — Tschiertschen accommodation directory",
         "https://shop.churtourismus.ch/Tschiertschen/ukv"
@@ -6395,8 +6395,8 @@
       "completedDate": "2026-12-05",
       "outcome": "Official Chur Tourismus confirms the Bächli 34 Ferienwohnung Bazar described on the other Bazar card: 4.5-room attic apartment, three bedrooms, hosts Kathrin & Silvio Brüesch, +41 81 373 13 03. This propertyId is preserved independently, but the exact same official listing and contact appear on position 460; probable duplicate card/one physical unit, not a second dwelling. No merge performed. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
       "contactsAdded": 0,
-      "researchCoverage": "Manual public-web research checked for canonical propertyId legacy-afa33c9007a9652ac8; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card legacy-afa33c9007a9652ac8; evidence source manual-research-2026-12-05T13:07:00.000Z-position-468.",
+      "canonicalRegistrySync": "APPLIED",
       "sourcesChecked": [
         "Chur Tourismus — Tschiertschen accommodation directory",
         "https://shop.churtourismus.ch/Tschiertschen/ukv"
@@ -6508,8 +6508,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "2015/16 Tschiertschen accommodation brochure identifies Mia Grundlehner / Peter as a 2-room, 44 m² apartment, 2–6 beds, map square D3; proprietor/contact postal address Blumenstrasse 13, 9430 St. Margrethen; published phone +41 71 744 72 34. No physical rental-unit street address/current official detail page found. The additional +41 81 250 69 86 currently attached to this card is the separate Miraval contact in the same brochure and should not be attributed to Mia. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-02b7b88022f397553f; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-02b7b88022f397553f; evidence source manual-research-2026-12-05T13:07:00.000Z-position-479.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Tschiertschen accommodation directory",
@@ -6532,8 +6532,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Official Chur Tourismus now documents Ferienhaus Montalin at Pajüel 5G as two separate self-contained apartments: lower UG unit 2.5 rooms/41 m², 4–6 beds; upper OG/DG unit 3.5 rooms/65 m², 6–8 beds. Host/direct rental contact Georg Wüest, georg.wuest@amantes.ch, +41 78 654 12 11. This card is the lower unit. Existing +49 177 7700113 is Michaela Miebach's Panoramablick-Galerie number, not Montalin; retain as a contact-conflict review item. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-4986067e7aeeec5a41; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-4986067e7aeeec5a41; evidence source manual-research-2026-12-05T13:07:00.000Z-position-481.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Ferienhaus Montalin",
@@ -6546,8 +6546,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Official Chur Tourismus documents the separate upper Montalin unit: 3.5 rooms, 65 m², 6–8 beds, OG/DG; lower unit is 2.5 rooms/41 m². Host/direct rental contact Georg Wüest, georg.wuest@amantes.ch, +41 78 654 12 11. This card is the upper unit. Existing +49 177 7700113 belongs to Panoramablick-Galerie, not Montalin; inherited contact list requires cleanup. Winter high season rents the whole chalet together. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-90dc1281935084777e; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-90dc1281935084777e; evidence source manual-research-2026-12-05T13:07:00.000Z-position-482.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Ferienhaus Montalin",
@@ -6580,8 +6580,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "2015/16 brochure identifies Ob der Mühle as a 5-room holiday house, 140 m², eight beds, map square G6; historical contact Michael Hiepler, Am Wolsbach 10, D-53229 Bonn, phone +49 228 48 11 11. No current official property page/address found. The additional +41 81 373 13 09 attached to this card belongs to the separate Pajüel / Lu Engi-Willi listing, not Ob der Mühle. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-2ee2161d2090499a71; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-2ee2161d2090499a71; evidence source manual-research-2026-12-05T13:07:00.000Z-position-485.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Tschiertschen accommodation directory",
@@ -6604,8 +6604,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "The current Chur Tourismus listing at Aegerta 17H is Panoramablick-Galerie: 5.5-room two-level apartment, suitable for up to eight, in a four-family house; hosts Herbert and Michaela Miebach, phone +49 177 7700113. The 2015/16 brochure's separate Panoramablick / Marija Engi entry is at old Ägerta 18A (map D3), 3.5 rooms/70 m², phone +41 81 373 13 64. The different old address suffix and unit description do not establish same dwelling. Current card mixes the two hosts and other unrelated phones; keep PARTIAL and do not transfer facts. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-fb6ef1ef968c0f3eed; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-fb6ef1ef968c0f3eed; evidence source manual-research-2026-12-05T13:07:00.000Z-position-487.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Tschiertschen accommodation directory",
@@ -6628,8 +6628,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Official Chur Tourismus confirms Haus Sunnegga is a three-family house with two holiday apartments; the published current host is Urs Weber-Scheffer at Tumabüelstrasse 18 (formerly Äegertli 68B), phone +41 79 352 69 01. The 2015/16 brochure lists two Sunnegga apartments (3 rooms and 4 rooms) under Urs Weber and historic phone +41 44 740 41 53. Existing +41 78 627 06 99 belongs to Peter Vinzens, not Sunnegga; unit-specific floor/area assignment and contact cleanup remain open. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-92922ce82041f126ab; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-92922ce82041f126ab; evidence source manual-research-2026-12-05T13:07:00.000Z-position-489.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Tschiertschen accommodation directory",
@@ -6642,8 +6642,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Same Haus Sunnegga property as the other card, but the brochure enumerates two distinct apartments (3-room and 4-room) in the building; Chur Tourismus confirms two apartments and current host Urs Weber-Scheffer, Tumabüelstrasse 18, +41 79 352 69 01. The current detail page exposes a 3-room, 75 m² apartment and identifies a second apartment, but does not unambiguously map all inherited area/phone data to this card. +41 78 627 06 99 belongs to Vinzens, not Sunnegga. No merge performed. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-16ee17aa4c521881e3; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-16ee17aa4c521881e3; evidence source manual-research-2026-12-05T13:07:00.000Z-position-490.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Tschiertschen accommodation directory",
@@ -6666,8 +6666,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Official municipal tourism and Switzerland Tourism pages identify The Alpina Mountain Resort at Tumabüelstrasse 30 as a hotel opened in 1897, with 27 rooms/suites, restaurants, bar and spa—not a standalone private holiday apartment. Public hotel contact is +41 81 868 80 88 and welcome@the-alpina.com; keep the card but flag its accommodation class as hotel/commercial, not a residential rental unit. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId legacy-fea95fe0fd1f084df9; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card legacy-fea95fe0fd1f084df9; evidence source manual-research-2026-12-05T13:07:00.000Z-position-492.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Municipality of Tschiertschen — The Alpina Mountain Resort",
@@ -6680,8 +6680,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Official Chur Tourismus listing confirms Ferienwohnung Tscheppa is one self-contained holiday apartment with two double bedrooms and one bunk-bed room, near the chairlift; host Antoinette Haldi, +41 79 465 51 34. The page publishes no street address. Historical brochure gives 4.5 rooms and an old contact phone +41 71 744 24 48; existing +41 31 961 03 89 belongs to Peter Vinzens, not Tscheppa. Keep contact conflict flagged. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-97c001c56929351e79; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-97c001c56929351e79; evidence source manual-research-2026-12-05T13:07:00.000Z-position-493.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Tschiertschen accommodation directory",
@@ -6694,8 +6694,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Official Chur Tourismus confirms Uf Aegerta is a 3-room self-contained apartment; the older address Aegerta 1E is retained in the tourism directory and host contact is Janine Gisler, +41 81 373 11 24. Inherited card contains unrelated numbers belonging to Walser, Panoramablick, Rufer and Sunnegga; these are not supported for Uf Aegerta. No phone transfer; exact address renumbering/current unit match should be cleaned up separately. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-dfdecee6299e2ba247; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-dfdecee6299e2ba247; evidence source manual-research-2026-12-05T13:07:00.000Z-position-494.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Ferienwohnung Uf Aegerta",
@@ -6708,8 +6708,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Official Chur Tourismus confirms Ferienwohnung Vinzens at Bächli 35A: 3-room apartment for four, two bedrooms with two single beds each; host Peter Vinzens, +41 78 627 06 99. Historical brochure also lists +41 31 961 03 89. Existing +41 79 400 49 75 belongs to Chalet Högger, not Vinzens; remove/resolve that inherited cross-link before treating the contact set as clean. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-dba6bac46345cfff8e; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-dba6bac46345cfff8e; evidence source manual-research-2026-12-05T13:07:00.000Z-position-495.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Chur Tourismus — Ferienwohnung Vinzens",
@@ -6732,8 +6732,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Rechecked the source PDF: this record is an excerpt from the 2019 Business Modell Tschiertschen report, not an individually identifiable dwelling. No property name, address, unit characteristics, owner or rental contact can be extracted. Retain as research context only; do not count as a verified property until a source passage identifies a specific unit. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-7f5f395f7c8f59eae2; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-7f5f395f7c8f59eae2; evidence source manual-research-2026-12-05T13:07:00.000Z-position-497.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Municipality of Tschiertschen — public accommodation sources",
@@ -6746,8 +6746,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "The 2019 Business Modell Tschiertschen report is aggregate market context: it estimates about 6,000 holiday-apartment overnight stays (85% winter) and a baseline of 24 holiday-apartment offers plus 3 Airbnb offers. It does not identify any individual dwelling, address, owner or contact. Preserve as a market-data record, not a property lead. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId rental-f207e7f2ac6136c212; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card rental-f207e7f2ac6136c212; evidence source manual-research-2026-12-05T13:07:00.000Z-position-498.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Municipality of Tschiertschen — public accommodation sources",
@@ -6760,8 +6760,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "The inherited Comparis candidate remains a 3.5-room, 78 m² rental at Cosenzstrasse 18, Untervaz, but no matching current unit-level listing/contact was independently corroborated. GWR-based building reference indicates the address is a multi-unit residential building (11 dwellings, building year 2020); that building-level count/area must not be assigned to this individual apartment. Exact unit, floor, landlord and rental period remain unverified. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId other-095; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-095; evidence source manual-research-2026-12-05T13:07:00.000Z-position-499.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Comparis — Untervaz rental listings",
@@ -6784,8 +6784,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "RealAdvisor's current Untervaz feed identifies an anonymised furnished 3.5-room, 87 m² sublet at CHF 2,000/month, but provides no street address, floor, advertiser name or property-specific contact. Cannot safely map it to another Untervaz address or an existing card; retain as an unresolved no-address candidate. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-dd272b63d302f96d55; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-dd272b63d302f96d55; evidence source manual-research-2026-12-05T13:07:00.000Z-position-501.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "RealAdvisor — Untervaz rental listings",
@@ -6798,8 +6798,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Homegate/Tutti/RealAdvisor identify a 4.5-room apartment at Cosenzstrasse 2, CHF 1,840/month, advertised by Samantha, sought subtenant from 31.10.2026/by agreement; balcony with Rhine Valley view, bright living area, bathtub plus separate shower, private washer/dryer. No floor, living area or public phone published. The same object reference/listing content appears under multiple listing IDs and the sibling propertyId; probable duplicate card, not a second unit. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-b6281dc10b4b6c1b6a; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-b6281dc10b4b6c1b6a; evidence source manual-research-2026-12-05T13:07:00.000Z-position-502.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Homegate — Cosenzstrasse 2, Untervaz",
@@ -6812,8 +6812,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Same source cluster as position 502: 4.5-room sublet at Cosenzstrasse 2 for CHF 1,840/month, advertiser Samantha, available from 31.10.2026/by agreement; balcony, Rhine Valley view, in-unit washer/dryer and separate bath/shower. Duplicate object reference 82911777 appears across multiple portal listing IDs and the other Cosenzstrasse 2 card. Preserve both propertyIds; no evidence of two separate dwellings or public phone. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-3fcbba919d34f32c4a; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-3fcbba919d34f32c4a; evidence source manual-research-2026-12-05T13:07:00.000Z-position-503.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Homegate — Cosenzstrasse 2, Untervaz",
@@ -6826,8 +6826,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Rechecked the cross-linked Untervaz records: Hintergasse 3 is the separate 3.5-room rental advertised by Milena Zingg; Quadergasse 26 is a different 4.5-room, 104 m² unit in the Rai residential quarter. This card's title/agency evidence points to Quadergasse 26 while its canonical address is Hintergasse 3. Address/title mismatch remains; do not transfer Quadergasse 26 facts to Hintergasse 3. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-8b1ee072757de9bb1b; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-8b1ee072757de9bb1b; evidence source manual-research-2026-12-05T13:07:00.000Z-position-504.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "RealAdvisor — Untervaz rental listings",
@@ -6850,8 +6850,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Newhome independently identifies the current Hintergasse 3 apartment as 3.5 rooms and names Milena Zingg as viewing/subletting contact. Quadergasse 26 is a separate 4.5-room/104 m² apartment with Conrad + Magnin as intermediary. This card currently carries Quadergasse 26 title/agency/104 m² data while its address is Hintergasse 3; the address/title/agency mismatch is confirmed and needs canonical cleanup. No transfer or merge performed. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId rental-2724a910d0320f8095; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card rental-2724a910d0320f8095; evidence source manual-research-2026-12-05T13:07:00.000Z-position-506.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "RealAdvisor — Hintergasse 3 / Quadergasse 26 cross-check",
@@ -6874,8 +6874,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "The existing Comparis candidate remains a 7.5-room, 166 m² apartment at Claraweg 10, Untervaz, with 2026 rental history. Exact floor, price/availability dates, advertiser, owner and direct contact were not corroborated from an accessible unit-level listing. Keep as an unverified candidate; do not infer details from neighbouring buildings. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId other-094; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-094; evidence source manual-research-2026-12-05T13:07:00.000Z-position-508.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Comparis — Untervaz rental listings",
@@ -6888,8 +6888,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Official Switzerland Tourism listing confirms Maiensäss Chlara above Untervaz: two-level self-catering mountain dwelling for up to four (best suited to two), one small upstairs bedroom plus sofa bed, shower/WC, kitchen/dining/living area, fireplace, solar electricity, rainwater and outdoor seating/parking. Published contact is Heidiland Tourism, +41 81 720 08 20 / info@heidiland.com—destination information/booking contact, not verified owner. Exact street address and legal owner not published; same named listing is also present under a second propertyId. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-f64aac3d99aaba0644; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-f64aac3d99aaba0644; evidence source manual-research-2026-12-05T13:07:00.000Z-position-509.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Switzerland Tourism — Maiensäss Chlara",
@@ -6902,8 +6902,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Same official Maiensäss Chlara listing as position 509: two-level mountain dwelling above Untervaz, one bedroom plus sofa bed, maximum four guests, kitchen, fireplace, shower/WC and solar/rainwater infrastructure. Heidiland Tourism contact +41 81 720 08 20 / info@heidiland.com is an intermediary. No evidence of a second separate Maiensäss Chlara unit; duplicate candidate retained without merging IDs. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId rental-eb8f026badac12353c; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card rental-eb8f026badac12353c; evidence source manual-research-2026-12-05T13:07:00.000Z-position-510.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Switzerland Tourism — Maiensäss Chlara",
@@ -6916,8 +6916,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "The direct host website for Wohnung Weber at Voa Selva 1 identifies a 2.5-room apartment for 4–5 guests, with fireplace, balcony, garage and shared ski/bike storage. Hosts Christoph and Gabi Weber; published mobile +41 79 755 85 07; contact postal address Rietstrasse 2, 9435 Heerbrugg. This conflicts with the inherited 1.5-room label; exact unit/card identity needs correction before completion. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId other-075; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-075; evidence source manual-research-2026-12-05T13:07:00.000Z-position-511.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Direct host website — Wohnung Weber, Voa Selva 1",
@@ -6950,8 +6950,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Switzerland Tourism's Valbella holiday-apartment catalogue still lists Appartement mit Bergblick, but the public catalogue result exposes no street address, room count, named host, direct phone or email. No exact unit-level detail page could be independently tied to this card; keep as a no-address candidate rather than infer from nearby Valbella apartments. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-a4f67171671c831da2; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-a4f67171671c831da2; evidence source manual-research-2026-12-05T13:07:00.000Z-position-514.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Switzerland Tourism — Valbella holiday-apartment catalogue",
@@ -7064,8 +7064,8 @@
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
       "outcome": "Switzerland Tourism lists Erholung mit Ausblick in das Tal von Lenzerheide in Valbella. Detail text describes a two-bedroom gallery apartment in a multi-family residence, first floor, one bathroom, south-facing balcony, two private parking spaces (one garage), max three adults and no pets. The listing exposes no exact street address or named direct host/contact; cannot uniquely geolocate this unit from the catalogue result. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Manual public-web research checked for canonical propertyId backup-0b35e26beb72be897f; staged in data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-0b35e26beb72be897f; evidence source manual-research-2026-12-05T13:07:00.000Z-position-525.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
         "Switzerland Tourism — Erholung mit Ausblick",
@@ -7103,8 +7103,8 @@
       "contactsAdded": 0
     }
   ],
-  "note": "All 7 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:07:00.000Z",
+  "note": "All 50 research outcomes were applied additively to canonical cards. 6 research outcomes are COMPLETE, 44 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T12:11:48.683Z",
   "lastRun": {
     "date": "2026-12-05T13:07:00.000Z",
     "requestedCount": 50,
@@ -7219,7 +7219,7 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl",
     "recheckedPositions": [
       436,
@@ -7275,18 +7275,23 @@
       277,
       284
     ],
-    "note": "Exactly 50 next not-yet-COMPLETE canonical cards selected by current registry order and propertyId; 20 previously untracked IDs and 30 PARTIAL IDs. Outcomes staged; integration pending."
+    "note": "All 50 research outcomes were applied additively to canonical cards. 6 research outcomes are COMPLETE, 44 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 50,
+    "integratedAt": "2026-12-05T12:11:48.683Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-next-50-12-525.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 50,
     "completeCount": 6,
     "partialCount": 44,
     "blockedCount": 0,
+    "evidenceAdded": 50,
+    "contactsAdded": 4,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T12:11:48.683Z"
   },
   "runHistory": [
     {
