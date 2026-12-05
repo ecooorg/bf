@@ -81,7 +81,7 @@ test('docs layout: only allowlisted prose and machine JSON under docs/', () => {
     'USER_VALUE_EVALUATION.md', 'SECURITY_AND_PRIVACY.md', 'OPERATIONS_AND_RELEASES.md', 'DOCUMENTATION_HIERARCHY.md',
     'DATA_AND_ARTIFACTS.md', 'DECISIONS.md', 'TEST_MAP.md', 'MODEL_REGISTRY.md', 'VIX-CONCEPT.md', 'EXPERIMENTS.md', 'BIFORGE Perestroika.md',
     'IMMOGR_MISSION_AND_METHOD.md', 'IMMOGR_PRODUCT_SPECIFICATION.md', 'IMMOGR_ARCHITECTURE.md', 'IMMOGR_SOURCE_REGISTRY.md', 'IMMOGR_DATA_MODEL.md',
-    'IMMOGR_QUALITY_STANDARD.md', 'IMMOGR_ACCEPTANCE_CRITERIA.md', 'IMMOGR_DECISIONS.md', 'IMMOGR_PROBE_READINESS.md', 'audit.md', 'audit301126.md', 'IMMOGR_KNOWLEDGE_EXTRACTION.md', 'IMMOGR_ROADMAP.md', 'IMMOGR_LOCAL_PAGE_FETCHER.md',
+    'IMMOGR_QUALITY_STANDARD.md', 'IMMOGR_ACCEPTANCE_CRITERIA.md', 'IMMOGR_DECISIONS.md', 'IMMOGR_PROBE_READINESS.md', 'AGENTS_IMMOGR.md', 'audit.md', 'audit301126.md', 'IMMOGR_KNOWLEDGE_EXTRACTION.md', 'IMMOGR_ROADMAP.md', 'IMMOGR_LOCAL_PAGE_FETCHER.md',
   ]);
   const names = readdirSync(docsDir);
   const nested = names.filter((n) => {
@@ -137,9 +137,9 @@ test('package.json has no no-op retired test:* scripts; DAG ids match real scrip
 
 test('documentation hierarchy and ImmoGR module invariants are explicit', () => {
   const agents = read('AGENTS.md');
-  const moduleAgents = read('src/AGENTS.md');
+  const moduleAgents = read('docs/AGENTS_IMMOGR.md');
   const hierarchy = read('docs/DOCUMENTATION_HIERARCHY.md');
-  assert.ok(existsSync(path.join(root, 'src/AGENTS.md')));
+  assert.ok(existsSync(path.join(root, 'docs/AGENTS_IMMOGR.md')));
   assert.match(agents, /exactly three user-facing agents/i);
   assert.match(agents, /ImmoGR is a product module/i);
   assert.match(hierarchy, /Canonical subject map/);
@@ -167,7 +167,7 @@ test('workflow preflight is read-only and never rewrites verification tests', ()
 
 test('direct-to-main product patch policy is binding', () => {
  const agents = read('AGENTS.md');
- const moduleAgents = read('src/AGENTS.md');
+ const moduleAgents = read('docs/AGENTS_IMMOGR.md');
  assert.match(agents, /Develop directly on GitHub `main`/);
  assert.match(agents, /do not create branches, forks, pull requests or draft PRs/i);
  assert.match(agents, /exactly one 0\.1 step/);
