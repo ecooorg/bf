@@ -34,6 +34,12 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
+      - name: Install OCR runtime when not present
+        run: |
+          if ! command -v pdftoppm >/dev/null 2>&1 || ! command -v tesseract >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-deu tesseract-ocr-fra tesseract-ocr-ita tesseract-ocr-eng
+          fi
       - name: Audit archived source-to-card contact coverage
         run: node --import tsx scripts/immogr-contact-audit.mjs
       - name: Probe five localities across five sources each, capture and extract
