@@ -2,6 +2,7 @@ import { createHash, randomUUID } from 'node:crypto';
 import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { getDocumentProxy, extractText, extractLinks } from 'unpdf';
+import { extractPrintedDocument } from './source-intelligence.ts';
 import { readManualUploadDocuments } from './manual-upload-index.ts';
 import { IMMOGR_LOCALITIES } from './localities.ts';
 import { preserveAllPropertyCards, isAggregateCatalogueRecord, hasNonResidentialBuildingContext, isBuildingLevelCandidate, normalizeReviewStrings, renderCanonicalPropertyCardsHtml } from './canonical-registry.ts';
@@ -363,13 +364,11 @@ async function fetchPublicLead(lead:Lead):Promise<{status:string;title:string;te
     }catch(error){throw new Error('JSON_METADATA_PARSE_FAILED:'+String((error as Error)?.message||error).slice(0,100));}
   }
   if(type.includes('pdf') || final.pathname.toLowerCase().endsWith('.pdf') || (bytes[0]===0x25&&bytes[1]===0x50&&bytes[2]===0x44&&bytes[3]===0x46)){
-    const pdf=await getDocumentProxy(bytes,{maxImageSize:16000000});
-    if(pdf.numPages>MAX_PDF_PAGES)throw new Error('PDF_PAGE_LIMIT');
-    const extracted=await extractText(pdf,{mergePages:true});
-    const text=String(extracted.text||'').replace(/\u0000/g,'').trim();
-    if(text.length<80)return {status:'manual_review',title:lead.title,text:'',contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),reason:'PDF_NO_SELECTABLE_TEXT_OCR_REQUIRED',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
-    const linkResult=await extractLinks(pdf).catch(()=>({links:[]} as any));
-    return {status:'captured_text',title:lead.title,text:text.slice(0,mayStoreArchiveOriginal(lead.rightsReview)?MAX_TEXT_CHARS:MAX_UNLICENSED_EXTRACT_CHARS),contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),discoveredLinks:(linkResult.links||[]).flat().filter((u:string)=>/^https:\/\//i.test(u)).map((url:string)=>({url,label:'PDF embedded link'})).slice(0,20),...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
+     const pdf=await getDocumentProxy(bytes,{maxImageSize:16000000});
+     const printed=await extractPrintedDocument(bytes,{mimeType:'application/pdf',language:'deu+fra+ita+eng',maxPages:MAX_PDF_PAGES});
+     if(pdf.numPages>MAX_PDF_PAGES)throw new Error('PDF_PAGE_LIMIT');
+     const text=String(printed.text||'').replace(/\u0000/g,'').trim();
+     if(text.length<80)return {status:'manual_review',title:lead.title,text:'',contentType:'application/pdf',pageCount:pdf.numPages,finalUrl:final.toString(),reason:'PDF_TEXT_AND_OCR_INSUFFICIENT',textExtractionMethod:printed.method,ocrLanguage:printed.language,ocrPages:printed.ocrPages||0,ocrNeedsReview:true,ocrError:printed.ocrError,...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:'pdf'}:{})};
   }
   if(!type.includes('html') && !type.startsWith('text/'))return {status:'metadata_only',title:lead.title,text:'',contentType:type||'unknown',finalUrl:final.toString(),reason:'NON_TEXT_SOURCE',...(mayStoreArchiveOriginal(lead.rightsReview)?{originalBase64:Buffer.from(bytes).toString('base64'),originalSha256:createHash('sha256').update(bytes).digest('hex'),originalSizeBytes:bytes.byteLength,originalExtension:type.includes('jpeg')||type.includes('jpg')?'jpg':type.includes('png')?'png':type.includes('tiff')?'tif':type.includes('webp')?'webp':type.includes('gif')?'gif':'bin'}:{})};
   const html=new TextDecoder().decode(bytes);
