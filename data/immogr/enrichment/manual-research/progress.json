@@ -2530,13 +2530,15 @@
       "address": "Via Lanezzi 9, 7017 Flims Dorf",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official page verified: Via Lanezzi 9, 3.5 rooms, two bedrooms, two bathrooms and underground parking.",
+      "outcome": "The official Flims Laax destination accommodation record confirms Casa Sigi at Via Lanezzi 9, 7017 Flims Dorf, as a 3.5-room apartment with 105 m² surface area, two bedrooms and two bathrooms. Exact name, address and room count match this card.",
       "sourcesChecked": [
         "Exact property detail page",
         "Official accommodation or listing page",
         "Public business/contact context where applicable"
       ],
-      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+      "researchCoverage": "Integrated into canonical card backup-12f2bfab61408eb96a; evidence source manual-research-2026-12-05T14:45:00.000Z-position-186.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 187,
@@ -3236,14 +3238,14 @@
       "propertyId": "backup-eff574b2d43651deec",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Pramalinis 10, 7307 Jenins. EGID 1214139, EGAID 102007421, EGRID CH910099897925, parcel 729. Building year not recorded, building footprint 223 m², floors 3, registered dwellings at entrance 5. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The official Heidiland accommodation page confirms Heidi Holiday at Pramalinis 10, 7307 Jenins, as a 5.5-room duplex attic apartment with 160 m², four bedrooms, two bathrooms and capacity for 1–8 guests. The page displays a current rate of CHF 250.00, but the captured page does not specify the charging period; the value is stored exactly as displayed without assuming per-night or per-stay pricing.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Integrated into canonical card backup-eff574b2d43651deec; evidence source manual-research-2026-12-05T13:20:00.000Z-position-234.",
+      "researchCoverage": "Integrated into canonical card backup-eff574b2d43651deec; evidence source manual-research-2026-12-05T14:45:00.000Z-position-234.",
       "address": "Pramalinis 10, 7307 Jenins",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
@@ -5500,14 +5502,14 @@
       "propertyId": "backup-e0c2b5da6b5444e2d4",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "The official Chur Tourism index confirms Liliane's Walserhaus at Inner Praden 30, Praden, a 6-room/120 m² house, and publishes +41 78 794 42 81 as the accommodation contact. This is a public host/listing route; ownership is not inferred.",
+      "outcome": "The exact Chur Tourismus page identifies Liliane's Walserhaus at Inner Praden 30, 7063 Praden as a 6.5-room holiday house, with four bedrooms across the upper floor and living/stube/kitchen on the ground floor. It describes the historic Walser house as year 1850 and names Liliane Krauss as host, phone +41 78 794 42 81. The canonical card currently says 6 rooms; retain that value and record 6.5 as a conflict rather than overwriting it.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-e0c2b5da6b5444e2d4; evidence source manual-research-2026-12-05-position-383.",
+      "researchCoverage": "Integrated into canonical card backup-e0c2b5da6b5444e2d4; evidence source manual-research-2026-12-05T14:45:00.000Z-position-383.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6876,8 +6878,8 @@
       "propertyId": "backup-92922ce82041f126ab",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Exact BFS/GWR level-A match for Tumabüelstrasse 18, 7064 Tschiertschen. EGID 1209222, EGAID 100752091, EGRID CH107868518616, parcel 70067. Building year not recorded, building footprint 100 m², floors 4, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
-      "researchCoverage": "Integrated into canonical card backup-92922ce82041f126ab; evidence source manual-research-2026-12-05T13:20:00.000Z-position-489.",
+      "outcome": "The current Chur Tourism page identifies Haus Sunnegga at Tumabüelstrasse 18 as containing two standard holiday apartments and lists seasonal tariffs of CHF 125/day in summer and CHF 150/day in winter. The canonical card is specifically 'Sunnegga — apartment 1', but the page does not distinguish the two units or allocate the tariff by unit. Do not transfer the house-level price or attributes to apartment 1; retain the unit-identity ambiguity. The page confirms Urs Weber-Scheffer as the current public host contact.",
+      "researchCoverage": "Integrated into canonical card backup-92922ce82041f126ab; evidence source manual-research-2026-12-05T14:45:00.000Z-position-489.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -6942,8 +6944,8 @@
       "propertyId": "backup-dfdecee6299e2ba247",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Exact BFS/GWR level-A match for Ägerta 18, 7064 Tschiertschen. EGID 1209214, EGAID 100752083, EGRID CH738678685123, parcel 70040. Building year not recorded, building footprint 109 m², floors 3, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
-      "researchCoverage": "Integrated into canonical card backup-dfdecee6299e2ba247; evidence source manual-research-2026-12-05T13:20:00.000Z-position-494.",
+      "outcome": "The current Chur Tourism page identifies a 3-room apartment at Haus Aegerta 1E, while its host/contact Janine Gisler is listed at Ägerta 18 with phone +41 81 373 11 24. The canonical card's address field currently contains Ägerta 18, which appears to be the host's address rather than the apartment address. Preserve the existing value and record Haus Aegerta 1E as an address conflict for manual correction. Published tariffs: from CHF 50/day in summer and CHF 105/day in winter; final cleaning CHF 100 and tourist tax extra.",
+      "researchCoverage": "Integrated into canonical card backup-dfdecee6299e2ba247; evidence source manual-research-2026-12-05T14:45:00.000Z-position-494.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -6956,8 +6958,8 @@
       "propertyId": "backup-dba6bac46345cfff8e",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Official Chur Tourismus confirms Ferienwohnung Vinzens at Bächli 35A: 3-room apartment for four, two bedrooms with two single beds each; host Peter Vinzens, +41 78 627 06 99. Historical brochure also lists +41 31 961 03 89. Existing +41 79 400 49 75 belongs to Chalet Högger, not Vinzens; remove/resolve that inherited cross-link before treating the contact set as clean. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Integrated into canonical card backup-dba6bac46345cfff8e; evidence source manual-research-2026-12-05T13:07:00.000Z-position-495.",
+      "outcome": "The current Chur Tourism page confirms Ferienwohnung Vinzens at Bächli 35A, 7064 Tschiertschen, as a 3-room holiday apartment for four people in a Walser house. It names Peter Vinzens as the private host and publishes +41 78 627 06 99, which is already in the card. Price is on request; no area or floor is published. This independently confirms the current host role and exact property address.",
+      "researchCoverage": "Integrated into canonical card backup-dba6bac46345cfff8e; evidence source manual-research-2026-12-05T14:45:00.000Z-position-495.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -7772,8 +7774,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Official Chur Tourismus, Flims Laax and Heidiland property pages used to fill exact accommodation areas, floor types, historic year, and published holiday tariffs. Host contact addresses are distinguished from accommodation addresses; multi-unit Sunnegga prices are not assigned to a single unit.",
-  "lastUpdatedAt": "2026-12-05T14:45:00.000Z",
+  "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:24:55.711Z",
   "lastRun": {
     "date": "2026-12-05T14:45:00.000Z",
     "requestedCount": 6,
@@ -7800,21 +7802,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-official-tourism-six-more.jsonl",
     "newPositions": [],
-    "note": "Official Chur Tourismus, Flims Laax and Heidiland property pages used to fill exact accommodation areas, floor types, historic year, and published holiday tariffs. Host contact addresses are distinguished from accommodation addresses; multi-unit Sunnegga prices are not assigned to a single unit."
+    "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 6,
+    "integratedAt": "2026-12-05T13:24:55.711Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-official-tourism-six-more.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 6,
     "completeCount": 0,
     "partialCount": 6,
     "blockedCount": 0,
+    "evidenceAdded": 6,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:24:55.711Z"
   },
   "runHistory": [
     {
