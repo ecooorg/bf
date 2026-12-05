@@ -2598,13 +2598,15 @@
       "propertyId": "backup-ae9cdcd5b4e6f395bc",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact property/listing detail page inspected; corroborated unit facts and provenance are attached to the canonical registry card. Public booking/listing intermediaries are not treated as owners.",
+      "outcome": "Booking.com lists a different named apartment, Edelweiss Ferienwohnung Stenna Bergblick, at Via Stenna 3 with two bedrooms and 732 ft² (about 68 m²). The canonical card is Ferienwohnung Stenna / Haus Muntogna, also at Via Stenna 3. The names differ and the building may contain multiple apartments; do not transfer the 68 m² area without a unit-level match.",
       "sourcesChecked": [
         "Exact-name/address search (German and English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Exact unit page inspected; source-backed facts added to registry."
+      "researchCoverage": "Integrated into canonical card backup-ae9cdcd5b4e6f395bc; evidence source manual-research-2026-12-05T13:45:00.000Z-position-191.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 192,
@@ -2612,13 +2614,15 @@
       "address": "Via Stenna 5, 7017 Flims",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official page verified: barrier-free two-room ground-floor apartment at Via Stenna 5; CHF 800 refundable deposit and dog policy recorded.",
+      "outcome": "The official Flims Laax accommodation page identifies Stenna Selva at Via Stenna 5 as a barrier-free 2-room ground-floor holiday apartment with 40 m² living area, terrace and one bedroom. This is an exact name/address/room-count match.",
       "sourcesChecked": [
         "Exact property detail page",
         "Official accommodation or listing page",
         "Public business/contact context where applicable"
       ],
-      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-012; evidence source manual-research-2026-12-05T13:45:00.000Z-position-192.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 193,
@@ -2626,13 +2630,15 @@
       "address": "Via Stenna 3, Haus Muntogna, 7017 Flims",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Official page verified: 3.5-room apartment, two bedrooms/four-person capacity, Via Stenna 3 Haus Muntogna.",
+      "outcome": "A separate Booking.com accommodation named Edelweiss Ferienwohnung Stenna Bergblick is listed at Via Stenna 3 with two bedrooms and 732 ft² (about 68 m²). This card is a named Haus Muntogna ski-in/ski-out apartment at the same address. No unit number or host evidence links the two names; no area or contacts are transferred.",
       "sourcesChecked": [
         "Exact property detail page",
         "Official accommodation or listing page",
         "Public business/contact context where applicable"
       ],
-      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+      "researchCoverage": "Integrated into canonical card backup-e75698aa88b0db77b2; evidence source manual-research-2026-12-05T13:45:00.000Z-position-193.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 194,
@@ -3309,14 +3315,16 @@
       "address": "Via Principala 10, 7031 Laax GR",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Furnished 3.5-room apartment, third floor, one bathroom, CHF 1,000/month; advertiser ADDISSA AG, named contact Mathias Bundi +41 79 221 31 03.",
+      "outcome": "Homegate independently reproduces the 3.5-room furnished apartment at Via Principala 10, Laax, CHF 1,000/month, 3rd floor, advertised by ADDISSA AG with Mathias Bundi as contact. The canonical card already has the matching price, floor, agency and phone; this adds independent cross-portal corroboration.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-014; evidence source manual-research-2026-12-05T13:45:00.000Z-position-239.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 240,
@@ -3324,14 +3332,16 @@
       "address": "Cuolm Liung 30, 7032 Laax Murschetg",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "4.5-room apartment, maximum six guests, Cuolm Liung 30, CHF 450 refundable deposit; communal wellness.",
+      "outcome": "The official Graubünden Tourism page confirms Alp Resort Ski In/Ski Out at Cuolm Liung 30, Laax Murschetg, a 4.5-room holiday apartment for six guests. It identifies Flims Laax Falera Management AG as the responsible destination-content provider. The card already has the booking intermediary contact; no area or owner attribution is published.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Exact property/listing page inspected; facts matched to the unit. Intermediaries are not represented as legal owners."
+      "researchCoverage": "Integrated into canonical card backup-3cea4088a8c7c5ed0b; evidence source manual-research-2026-12-05T13:45:00.000Z-position-240.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 241,
@@ -6140,16 +6150,16 @@
       "propertyId": "other-185",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact BFS/GWR level-A match for Aligstrasse 2, 7015 Tamins. EGID 1187718, EGAID 102127281, EGRID CH372778443363, parcel 783. Building year 1984, building footprint 333 m², floors 4, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact ImmoScout24 listing confirms a 6.5-room attic apartment at Aligstrasse 2, 7015 Tamins, CHF 1,860/month, 2nd floor, available by agreement. Public listing contact: Sandra Clénin Casanova, +41 79 672 94 31. The existing card already has the attic-floor label and asking rent; this adds a direct listing contact, not an ownership claim.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card other-185; evidence source manual-research-2026-12-05T13:20:00.000Z-position-424.",
+      "researchCoverage": "Integrated into canonical card other-185; evidence source manual-research-2026-12-05T13:45:00.000Z-position-424.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 425,
@@ -6240,10 +6250,10 @@
       "propertyId": "supplied-20261203-b1-026",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact BFS/GWR level-A match for Altdorfstrasse 31, 7430 Thusis. EGID 1182920, EGAID 100749541, EGRID CH289694357729, parcel 494. Building year 1900, building footprint 168 m², floors 4, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-026; evidence source manual-research-2026-12-05T13:20:00.000Z-position-431.",
+      "outcome": "The exact ImmoScout24 listing confirms 4.5 rooms at Altdorfstrasse 31, 7430 Thusis, CHF 2,190 gross/month (CHF 1,990 net + CHF 200 ancillary), 2nd floor, building year 1900, and advertiser Huber Immobilien. Listing says the building has three floors; the canonical GWR-derived buildingFloors value is four. Preserve that discrepancy as a conflict. Public contact is Marius Spiller, 081 651 08 80.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-026; evidence source manual-research-2026-12-05T13:45:00.000Z-position-431.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 432,
@@ -6270,8 +6280,8 @@
       "propertyId": "supplied-20261203-b1-027",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact BFS/GWR level-A match for Compognaparkweg 1, 7430 Thusis. EGID 1183116, EGAID 100750005, EGRID CH507735939470, parcel 204. Building year 1985, building footprint 452 m², floors 7, registered dwellings at entrance 36. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-027; evidence source manual-research-2026-12-05T13:20:00.000Z-position-434.",
+      "outcome": "The exact Newhome listing confirms the 5.5-room apartment at Compognaparkweg 1, CHF 2,300/month, 2nd floor, four bedrooms and two bathrooms. It names Blaesi Immobilien AG and Mariella Loser as listing contact. The canonical card already contains the agency and phone contacts; this adds the explicit floor detail.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-027; evidence source manual-research-2026-12-05T13:45:00.000Z-position-434.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -6334,8 +6344,8 @@
       "propertyId": "supplied-20261203-b2-039",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Official Graubünden property valuation identifies Cholplatzweg 22 as a 4.5-room apartment on the 1st floor (east) and records sole ownership. It does not establish a letting mandate or public owner contact; none added.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-039; evidence source manual-research-2026-12-05-position-440.",
+      "outcome": "An exact-address sale listing at Cholplatzweg 22 describes a 4.5-room, 109.5–110 m² apartment on the 1st floor, built 2012 and renovated 2025. The canonical card is a rental candidate at the same address and room count, but the listing is a sale offer and does not prove it is the same unit. Only the building year is added as a building-level attribute; dwelling area, floor, renovation and sale price are not transferred.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-039; evidence source manual-research-2026-12-05T13:45:00.000Z-position-440.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -7044,8 +7054,8 @@
       "propertyId": "backup-3fcbba919d34f32c4a",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Same source cluster as position 502: 4.5-room sublet at Cosenzstrasse 2 for CHF 1,840/month, advertiser Samantha, available from 31.10.2026/by agreement; balcony, Rhine Valley view, in-unit washer/dryer and separate bath/shower. Duplicate object reference 82911777 appears across multiple portal listing IDs and the other Cosenzstrasse 2 card. Preserve both propertyIds; no evidence of two separate dwellings or public phone. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Integrated into canonical card backup-3fcbba919d34f32c4a; evidence source manual-research-2026-12-05T13:07:00.000Z-position-503.",
+      "outcome": "The exact ImmoScout24 listing confirms a 4.5-room apartment at Cosenzstrasse 2, 7204 Untervaz, CHF 1,840/month, available from 31 October 2026 or by agreement. The room count and address match this card. No living area, floor or advertiser contact is disclosed on the accessible listing; current availability remains to be rechecked.",
+      "researchCoverage": "Integrated into canonical card backup-3fcbba919d34f32c4a; evidence source manual-research-2026-12-05T13:45:00.000Z-position-503.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -7148,8 +7158,8 @@
       "propertyId": "other-075",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The direct host website for Wohnung Weber at Voa Selva 1 identifies a 2.5-room apartment for 4–5 guests, with fireplace, balcony, garage and shared ski/bike storage. Hosts Christoph and Gabi Weber; published mobile +41 79 755 85 07; contact postal address Rietstrasse 2, 9435 Heerbrugg. This conflicts with the inherited 1.5-room label; exact unit/card identity needs correction before completion. Follow-up check on 2026-12-05: exact-name/address searches and relevant official tourism/listing or locality-index pages were reviewed; no stronger unit-level match was established. Existing facts and conflicting contacts are retained without transfer, merging or suppression.",
-      "researchCoverage": "Integrated into canonical card other-075; evidence source manual-research-2026-12-05T13:07:00.000Z-position-511.",
+      "outcome": "The official host website for Wohnung Weber Nr. 20 at Voa Selva 1 describes a 2.5-room apartment for 4–5 people, while this card is a 1.5-room candidate. It names Christoph and Gabi Weber and publishes +41 79 755 85 07. Because the room count differs, do not transfer the 2.5-room attributes or host contact to this 1.5-room card; retain the identity conflict for manual review.",
+      "researchCoverage": "Integrated into canonical card other-075; evidence source manual-research-2026-12-05T13:45:00.000Z-position-511.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0,
       "sourcesChecked": [
@@ -7756,8 +7766,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Follow-up using destination-owned accommodation catalogues, Swiss Tourism/Booking/Homegate/ImmoScout24/Newhome and property-provider pages. Exact unit facts are applied only where name/address/room-count align; same-address listings with different names or room counts are recorded as conflicts without transfer.",
-  "lastUpdatedAt": "2026-12-05T13:45:00.000Z",
+  "note": "All 11 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 11 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T13:19:15.344Z",
   "lastRun": {
     "date": "2026-12-05T13:45:00.000Z",
     "requestedCount": 11,
@@ -7794,21 +7804,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-11-more-cards.jsonl",
     "newPositions": [],
-    "note": "Follow-up using destination-owned accommodation catalogues, Swiss Tourism/Booking/Homegate/ImmoScout24/Newhome and property-provider pages. Exact unit facts are applied only where name/address/room-count align; same-address listings with different names or room counts are recorded as conflicts without transfer."
+    "note": "All 11 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 11 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 11,
+    "integratedAt": "2026-12-05T13:19:15.344Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-11-more-cards.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 11,
     "completeCount": 0,
     "partialCount": 11,
     "blockedCount": 0,
+    "evidenceAdded": 11,
+    "contactsAdded": 1,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T13:19:15.344Z"
   },
   "runHistory": [
     {
