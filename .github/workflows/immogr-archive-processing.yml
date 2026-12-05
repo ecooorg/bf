@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/immogr-archive-processing.yml'
+      - 'data/immogr/registry/properties.jsonl'
   workflow_dispatch:
   schedule:
     - cron: '4-54/10 * * * *' # separate ten-minute property-extraction cadence
@@ -20,6 +21,7 @@ concurrency:
 
 jobs:
   process:
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
