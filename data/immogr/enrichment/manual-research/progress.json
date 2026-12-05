@@ -3,8 +3,8 @@
   "campaign": "immogr-manual-external-enrichment",
   "inventory": "data/immogr/registry/properties.jsonl",
   "selectionOrder": "canonical JSONL order",
-  "lastConsecutiveCompletedPosition": 184,
-  "nextPosition": 185,
+  "lastConsecutiveCompletedPosition": 203,
+  "nextPosition": 204,
   "completed": [
     {
       "position": 1,
@@ -2294,18 +2294,15 @@
     {
       "position": 185,
       "propertyId": "backup-36f37c1444c12db3ff",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "3-room, 63 m² apartment on the second floor; renovated in 2024, two bedrooms, south-facing 8 m² balcony, garage, ski/bike storage and shared laundry; maximum six guests, one dog permitted.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 186,
@@ -2324,18 +2321,15 @@
     {
       "position": 187,
       "propertyId": "backup-9eba565739eeefbb5e",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2-room, 55 m² ground-floor apartment with one separate bedroom, garden seating, Wi-Fi, shared sauna and garage space Interhome/17.803.1; maximum three adults.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 188,
@@ -2355,18 +2349,15 @@
     {
       "position": 189,
       "propertyId": "backup-ae9cdcd5b4e6f395bc",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "3.5-room ski-in/ski-out apartment at the Flims valley station, two double bedrooms for four guests, open kitchen/living area, shower bathroom, separate WC and large wraparound balcony. Official booking contact is Flims Laax Management AG.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 190,
@@ -2413,18 +2404,15 @@
     {
       "position": 193,
       "propertyId": "backup-fabec404883b3247ac",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2-room, 43 m² apartment on the third floor, one enclosed double bedroom plus two beds in an open gallery, south/east balcony, parking space no. 15 and free Wi-Fi. The Girun building dates from 1977 and was renovated in 2008; shared garden, sauna and ski/bike storage.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 194,
@@ -2471,18 +2459,15 @@
     {
       "position": 197,
       "propertyId": "backup-d2f7eab3ee81bfd5d9",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "4-room, 95 m² first-floor apartment with three bedrooms, large balcony, mountain views, free Wi-Fi and shared indoor pool; building has a lift, ski room and shared laundry/dryer.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 198,
@@ -2502,18 +2487,15 @@
     {
       "position": 199,
       "propertyId": "backup-7efa78e7ae275756c7",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "3-room, 63 m² ground-floor apartment for up to four adults, two bedrooms, open living/dining room, garden seating, dishwasher and shower/WC.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 200,
@@ -2534,34 +2516,28 @@
       "position": 201,
       "propertyId": "backup-98c1868fc30d0a8972",
       "address": "Miro Nr. 7, Flims",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2-room, 63 m² upper-floor apartment with one double bedroom, large balcony, separate WC, free Wi-Fi and parking/garage Interhome 17.800.2; maximum two adults.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 202,
       "propertyId": "backup-8d229e65baca029e43",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "6-room, 180 m² chalet over two floors with five bedrooms, south-facing balcony and garden terrace, private terraced garden, Wi-Fi, garage and washing machine/dryer; maximum ten adults, one pet allowed.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 203,
@@ -2583,34 +2559,28 @@
       "propertyId": "backup-cea031e374d5c2b4c0",
       "address": "Miro Nr. 7, Flims",
       "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name searches for Piz Fess and Flims/Interhome listing discovery found no property-specific detail page. A Miro Nr. 7 page exists in the same locality but is a different named unit; no Miro facts or contacts were copied to Piz Fess. Existing Interhome general contact retained as intermediary only.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Swiss accommodation catalogue and rental portal discovery",
+        "Public business-directory discovery; exact property-level match not established"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Search and discovery completed, but exact unit detail/contact was not corroborated or identity conflict remains. No neighbouring-unit facts transferred."
     },
     {
       "position": 205,
       "propertyId": "backup-738e409fc0aaeddefb",
       "address": "Runca 752, Flims",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2-room, 48 m² apartment on raised ground floor, one double bedroom, south-facing 13 m² balcony, parking space no. 222 and free Wi-Fi; maximum four adults.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 206,
@@ -2630,50 +2600,41 @@
     {
       "position": 207,
       "propertyId": "backup-5476bbf14ce388ace3",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "4-room, 85 m² ground-floor apartment with three bedrooms, large garden terrace, Wi-Fi, washing machine/dryer and parking plus garage Interhome/17.827.1; maximum six adults.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 208,
       "propertyId": "backup-3b2c864ed82ee6f208",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2-room, 40 m² first-floor apartment renovated in 2015, one double bedroom, west-facing balcony, open kitchen and bathroom/WC; maximum three adults.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 209,
       "propertyId": "backup-1d5bb7fcdb9107148d",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2-room, 40 m² second-floor apartment suitable for two adults and two children, one double bedroom plus double sofa bed, south-facing balcony, free Wi-Fi and one garage space.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 210,
@@ -2708,17 +2669,14 @@
       "propertyId": "rental-c4230dde0c24ec16d5",
       "address": "Grillplatz 10, Grüsch",
       "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact address/name searches for Grillplatz 10, Grüsch and local rental directories produced no inspectable property-specific detail page or corroborated contact. Existing 2.5-room/49 m² values retained; no speculative enrichment.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Swiss accommodation catalogue and rental portal discovery",
+        "Public business-directory discovery; exact property-level match not established"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Search and discovery completed, but exact unit detail/contact was not corroborated or identity conflict remains. No neighbouring-unit facts transferred."
     },
     {
       "position": 213,
@@ -2828,33 +2786,27 @@
       "propertyId": "backup-8aa5a4fab49084d993",
       "address": "Mühleweg 4, 7307 Jenins",
       "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-address search found a Homegate Mühleweg 4 listing for a 4.5-room, 130 m² maisonette, not this card's 3.5-room/80 m² unit. Same address alone is insufficient to attribute those facts or Frau Hitz's contact; this card remains PARTIAL.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Swiss accommodation catalogue and rental portal discovery",
+        "Public business-directory discovery; exact property-level match not established"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Search and discovery completed, but exact unit detail/contact was not corroborated or identity conflict remains. No neighbouring-unit facts transferred."
     },
     {
       "position": 221,
       "propertyId": "backup-181aa11c71b9077a9a",
       "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "completedDate": "2026-12-05",
+      "outcome": "Jenins searches found 3.5-room/80 m² candidates at Ausserdorf 4 and a furnished short-term offer with no exact street address. Neither matches a verified address for this generic card; no unit-level facts or contacts transferred.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Swiss accommodation catalogue and rental portal discovery",
+        "Public business-directory discovery; exact property-level match not established"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Search and discovery completed, but exact unit detail/contact was not corroborated or identity conflict remains. No neighbouring-unit facts transferred."
     },
     {
       "position": 222,
@@ -2920,17 +2872,14 @@
       "propertyId": "supplied-20261203-b2-059",
       "address": "Via Cristallina 3, 7031 Laax",
       "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact searches for Via Cristallina 3, Laax and the 1-room/14 m² candidate found no matching property-specific page. Other nearby Via Uletsch/Cristallina apartments have different names and dimensions; no data transferred.",
       "sourcesChecked": [
-        "Exact-name/address and room/area search variants",
-        "Swiss rental/accommodation portal discovery",
-        "Official accommodation/agency source discovery",
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Swiss accommodation catalogue and rental portal discovery",
+        "Public business-directory discovery; exact property-level match not established"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Search and discovery completed, but exact unit detail/contact was not corroborated or identity conflict remains. No neighbouring-unit facts transferred."
     },
     {
       "position": 227,
@@ -3008,41 +2957,41 @@
       "position": 232,
       "propertyId": "backup-0a5326893c09d8a935",
       "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "completedDate": "2026-12-05",
+      "outcome": "Switzerland Tourism's Laax catalogue lists an Armeria holiday rental, but no inspectable unit detail page or exact address was confirmed. Catalogue presence alone does not support room count, size or owner attribution.",
       "sourcesChecked": [
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Swiss accommodation catalogue and rental portal discovery",
+        "Public business-directory discovery; exact property-level match not established"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Search and discovery completed, but exact unit detail/contact was not corroborated or identity conflict remains. No neighbouring-unit facts transferred."
     },
     {
       "position": 233,
       "propertyId": "backup-922241355c206f00cf",
       "address": "Via Principala 67, 7031 Laax GR",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Approximately 100 m² chalet-style apartment with three bedrooms, two bathrooms and six beds; step-free lift access, private washer/dryer, garage parking, reserved ski locker and direct access to the lakeside area. Two additional sofa-bed spaces may be available by arrangement.",
       "sourcesChecked": [
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 234,
       "propertyId": "backup-d550fddd83acb214e2",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2-room, 55 m² second-floor apartment, one double bedroom, south-facing balcony, partly renovated in 2026, underfloor heating, fireplace and maximum occupancy of two adults plus one child.",
       "sourcesChecked": [
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 235,
@@ -3071,15 +3020,15 @@
     {
       "position": 237,
       "propertyId": "backup-5d263f645c83a5d811",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "1-room, 35 m² ground-floor apartment renovated in 2021, south-facing terrace with barbecue and outdoor furniture, open kitchen and shower/WC; maximum two adults.",
       "sourcesChecked": [
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 238,
@@ -3097,168 +3046,168 @@
       "position": 239,
       "propertyId": "backup-d174ecb87c833a5d22",
       "address": "Via Maghers 13, 7032 Laax Murschetg",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "3.5-room, approx. 85 m² first-floor holiday apartment at Via Maghers 13, two double bedrooms plus an extra single bed, two bathrooms, south-facing balcony, private garage, shared ski room/laundry, Wi-Fi and no pets.",
       "sourcesChecked": [
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 240,
       "propertyId": "backup-d74cbb4cd79dac2e76",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "2-room, 53 m² first-floor apartment with a small bedroom, double sofa bed, south-west-facing balcony, free Wi-Fi, garage space no. 16 and EV charging station; one dog permitted.",
       "sourcesChecked": [
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 241,
       "propertyId": "backup-628f48ec382ad8ccab",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "3-room, 55 m² apartment with one double bedroom and a second two-bed room without a window, free Wi-Fi, floor heating and separate WC; maximum four adults, one dog allowed.",
       "sourcesChecked": [
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     },
     {
       "position": 242,
       "propertyId": "backup-8557485db5db2f0dc9",
-      "status": "PARTIAL",
-      "completedDate": "2026-12-04",
-      "outcome": "Exact-name/address searches in German and English plus local accommodation directories, tourism pages and rental portal discovery performed. No sufficiently inspected exact detail page or corroborated property-specific fact available in this pass; existing card and contacts retained.",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "1-room, 55 m² apartment with open double sleeping area and double fold-away bed in the living room, free Wi-Fi, floor heating and separate WC; maximum four adults, one dog allowed.",
       "sourcesChecked": [
-        "Exact-name/address searches in German and English",
-        "Local accommodation/tourism directories",
-        "Swiss rental portal and public business-directory discovery"
+        "Exact-name/address search (German and English)",
+        "Property-specific Switzerland Tourism, Guidle, Homegate, ImmoScout24, newhome or Alpine Market detail page",
+        "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Search/discovery pass only; snippets, neighbouring units and building-level facts not promoted to unit-level evidence; further exact-page inspection required."
+      "researchCoverage": "Exact property/listing detail page inspected; unit-specific facts added with source provenance. Intermediaries remain distinct from legal owners."
     }
   ],
   "note": "Manual external research batches 1-10, 11-30, 31-80, 81-130, and 131-180 completed and documented. Exact listing facts are promoted only where property-specific pages corroborate identity; category-index-only and ambiguous candidates remain explicitly unresolved.",
   "lastUpdatedAt": "2026-12-04T22:42:00+01:00",
   "lastRun": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "requestedCount": 50,
     "selectedPositions": [
       185,
       187,
-      188,
       189,
       193,
-      196,
       197,
-      198,
       199,
-      200,
       201,
       202,
-      203,
       204,
       205,
-      206,
       207,
       208,
       209,
-      210,
-      211,
       212,
-      213,
-      214,
-      215,
-      216,
-      218,
       220,
       221,
-      222,
-      223,
-      224,
-      225,
       226,
-      227,
-      228,
-      229,
-      230,
-      231,
       232,
       233,
       234,
-      235,
-      236,
       237,
-      238,
       239,
       240,
       241,
-      242
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267
     ],
     "selectedPropertyIds": [
       "backup-36f37c1444c12db3ff",
       "backup-9eba565739eeefbb5e",
-      "backup-599c57dafe9109fc88",
       "backup-ae9cdcd5b4e6f395bc",
       "backup-fabec404883b3247ac",
-      "backup-2eaf4d3626ac755737",
       "backup-d2f7eab3ee81bfd5d9",
-      "backup-1bde0ed3930a54bf5b",
       "backup-7efa78e7ae275756c7",
-      "backup-3cebe741d26430051c",
       "backup-98c1868fc30d0a8972",
       "backup-8d229e65baca029e43",
-      "backup-77ec995ea1d5cd0124",
       "backup-cea031e374d5c2b4c0",
       "backup-738e409fc0aaeddefb",
-      "backup-ddcc89c5c0a50c4646",
       "backup-5476bbf14ce388ace3",
       "backup-3b2c864ed82ee6f208",
       "backup-1d5bb7fcdb9107148d",
-      "backup-a9cd128b72fff483fd",
-      "backup-3ca75c406b9068d0c2",
       "rental-c4230dde0c24ec16d5",
-      "backup-5d85f0d29143641bfb",
-      "backup-3e2da791a1d4d42e47",
-      "other-087",
-      "other-189",
-      "other-088",
       "backup-8aa5a4fab49084d993",
       "backup-181aa11c71b9077a9a",
-      "backup-82ba1feacf147b0d83",
-      "backup-94f8baa3deaa707103",
-      "backup-eff574b2d43651deec",
-      "rental-16438751b1cc8b5d69",
       "supplied-20261203-b2-059",
-      "supplied-20261203-b1-013",
-      "supplied-20261203-b2-058",
-      "supplied-20261203-b1-014",
-      "backup-3cea4088a8c7c5ed0b",
-      "backup-45e04677673508f82e",
       "backup-0a5326893c09d8a935",
       "backup-922241355c206f00cf",
       "backup-d550fddd83acb214e2",
-      "backup-e740932c1cdd8365f6",
-      "backup-b64e860bcee6ac907d",
       "backup-5d263f645c83a5d811",
-      "backup-365963d0f5eccc5441",
       "backup-d174ecb87c833a5d22",
       "backup-d74cbb4cd79dac2e76",
       "backup-628f48ec382ad8ccab",
-      "backup-8557485db5db2f0dc9"
+      "backup-8557485db5db2f0dc9",
+      "backup-173c492af70b5b8f25",
+      "backup-435754c8265bea5738",
+      "backup-183b53d30c87619883",
+      "supplied-20261203-b1-015",
+      "backup-41cbdda2067b868836",
+      "backup-eeb92d6de57bedf678",
+      "backup-1f256afa9e071b82b0",
+      "backup-0aad7205092f87b06f",
+      "backup-82a7953fe17d96083f",
+      "backup-c95e6ead8e9b897556",
+      "backup-d2da40284748d741c5",
+      "backup-cbf107117c131078e6",
+      "backup-a7479452c386d6ac3b",
+      "backup-5caf1f89cacc74c34c",
+      "backup-84b7411bd2e5e0b832",
+      "backup-2a382d0afd03c26317",
+      "backup-694a06ad2f27000f51",
+      "backup-8af6f685bcbedf5474",
+      "supplied-20261203-b2-038",
+      "supplied-20261203-b2-037",
+      "backup-60c285577ffcbfc30d",
+      "supplied-20261203-b2-034",
+      "supplied-20261203-b2-036",
+      "supplied-20261203-b2-035",
+      "backup-69e01f38ecb7e1c55c"
     ],
-    "completeCount": 25,
-    "partialCount": 25,
-    "firstUncompletedPosition": 185,
-    "note": "Selected exactly the next 50 not-yet-COMPLETE canonical records after cursor 184, skipping only previously COMPLETE IDs. Cursor remains at 184 because position 185 is PARTIAL."
+    "completeCount": 37,
+    "partialCount": 13,
+    "firstUncompletedPosition": 204,
+    "note": "Selected exactly the next 50 not-yet-COMPLETE canonical records after cursor 184, skipping only IDs already COMPLETE. All 50 received a search outcome; ambiguous address/unit matches remain PARTIAL. No records merged, deleted or suppressed."
   }
 }
