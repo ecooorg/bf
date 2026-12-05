@@ -6,7 +6,7 @@ on:
       - '.github/workflows/immogr-archive-collector.yml'
   workflow_dispatch:
   schedule:
-    - cron: '1-56/5 * * * *' # five-minute source-collection cadence, offset from the hour
+    - cron: '1-59/5 * * * *' # five-minute source-collection cadence, offset from the hour
 
 permissions:
   contents: write
