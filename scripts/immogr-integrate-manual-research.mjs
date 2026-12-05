@@ -17,14 +17,11 @@ const writeAtomic = (path, content) => {
 };
 const progress = JSON.parse(readFileSync(progressPath, 'utf8'));
 const run = progress.lastRun || {};
-if (run.canonicalRegistrySync === 'APPLIED') {
-  console.log('No pending ImmoGR research batch; canonical registry is already synchronized.');
-  process.exit(0);
-}
+const alreadyApplied = run.canonicalRegistrySync === 'APPLIED';
 if (!run.stagedResearchFile || !run.selectedPropertyIds?.length) {
   throw new Error('Pending run has no stagedResearchFile or selectedPropertyIds; refusing implicit batch selection.');
 }
-if (run.canonicalRegistrySync !== 'PENDING') {
+if (!alreadyApplied && run.canonicalRegistrySync !== 'PENDING') {
   throw new Error('Research batch is not explicitly pending integration; state=' + String(run.canonicalRegistrySync));
 }
 const batchPath = join(root, run.stagedResearchFile);
@@ -50,6 +47,45 @@ if (beforeIds.some(id => !id) || new Set(beforeIds).size !== beforeIds.length) t
 const byId = new Map(properties.map(property => [property.propertyId, property]));
 const missing = rows.filter(row => !byId.has(row.propertyId)).map(row => row.propertyId);
 if (missing.length) throw new Error('Selected IDs are absent from the canonical registry: ' + missing.join(', '));
+
+if (alreadyApplied) {
+  let correctedContacts = 0;
+  for (const row of rows) {
+    const property = byId.get(row.propertyId);
+    const seen = new Map();
+    const normalizedContacts = [];
+    for (const contact of property.contacts || []) {
+      const original = String(contact.value || '');
+      const normalized = original.replace(/\\s*\\($/, '').trim();
+      if (normalized !== original) { contact.value = normalized; correctedContacts++; }
+      const key = String(contact.type || '') + ':' + normalized.replace(/\\s+/g, '');
+      const prior = seen.get(key);
+      if (prior) {
+        const sources = [...(prior.sources || []), ...(contact.sources || [])];
+        if (prior.source) sources.push(prior.source);
+        if (contact.source) sources.push(contact.source);
+        prior.sources = [...new Map(sources.filter(Boolean).map(source => [JSON.stringify(source), source])).values()];
+        correctedContacts++;
+      } else {
+        seen.set(key, contact);
+        normalizedContacts.push(contact);
+      }
+    }
+    property.contacts = normalizedContacts;
+  }
+  if (correctedContacts) {
+    const afterIds = properties.map(property => property.propertyId);
+    if (afterIds.length !== beforeIds.length || beforeIds.some(id => !afterIds.includes(id))) throw new Error('Contact repair changed the propertyId set.');
+    writeAtomic(registryPath, properties.map(property => JSON.stringify(property)).join('\\n') + '\\n');
+    progress.registrySync.contactsAdded = Math.max(0, Number(progress.registrySync.contactsAdded || 0) - correctedContacts);
+    progress.registrySync.correctedMalformedContacts = correctedContacts;
+    progress.registrySync.integratedAt = new Date().toISOString();
+    progress.lastUpdatedAt = progress.registrySync.integratedAt;
+    writeAtomic(progressPath, JSON.stringify(progress, null, 2) + '\\n');
+  }
+  console.log(JSON.stringify({ alreadyApplied: true, correctedMalformedContacts: correctedContacts, propertyIdSetPreserved: true }, null, 2));
+  process.exit(0);
+}
 
 let evidenceAdded = 0;
 let contactsAdded = 0;
