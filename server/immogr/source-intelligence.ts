@@ -81,7 +81,7 @@ export async function extractPrintedDocument(input: Uint8Array,{mimeType='applic
     const pages:string[]=[],ocrLayoutFallbackPages:number[]=[],ocrLayout:any[]=[];
     if(isRaster){
       const primary=await execFile('tesseract',[p,'stdout','-l',language,'--psm','3','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const parsed=parseTesseractTsv(primary.stdout);let page=clean(parsed.text),layout=parsed.layout;
-      if(page.length<80){try{const alternate=await execFile('tesseract',[p,'stdout','-l',language,'--psm','6','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const candidate=parseTesseractTsv(alternate.stdout);if(candidate.text.length>page.length){page=clean(candidate.text);layout=candidate.layout;ocrLayoutFallbackPages.push(1);}}catch{}}
+      if(page.length<80){try{const alternate=await execFile('tesseract',[p,'stdout','-l',language,'--psm','6','tsv'],{timeout:60000,maxBuffer:4*1024*1024});const candidate=parseTesseractTsv(alternate.stdout);if(candidate.text.length>page.length){page=clean(candidate.text);layout=candidate.layout;ocrLayoutFallbackPages.push(...[...new Set(candidate.layout.map((row:any)=>Number(row.page)||1))]);}}catch{}}
       pages.push(page);ocrLayout.push(...layout);
     }else{
       const prefix=join(dir,'page');await execFile('pdftoppm',['-f','1','-l',String(Math.min(pdf.numPages,maxPages)),'-r','250','-png',p,prefix],{timeout:120000,maxBuffer:1024*1024});
