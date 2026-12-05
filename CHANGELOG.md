@@ -1,3 +1,13 @@
+## 2026-12-05 — CI governance contract repair
+
+### Change record
+
+- Clarified the root agent-count and ImmoGR module wording to match the existing product boundary; no product behaviour changed.
+
+### Technical record
+
+- Addressed the documented `docs:integrity` marker mismatch and the two stale governance assertions reported by Core CI run 47504829358. The failing run had 16 checks PASS and 2 FAIL; post-fix verification is pending.
+
 ## 2026-12-05 — P133.15 — Continuous ImmoGR locality index and direct-main delivery
 
 ### Change record
