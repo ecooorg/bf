@@ -1,4 +1,4 @@
-> **Documentation entry point (2026-12-05):** Start with `AGENTS.md` for repository conduct, then use [`docs/DOCUMENTATION_HIERARCHY.md`](docs/DOCUMENTATION_HIERARCHY.md) to find the canonical product, module, architecture, testing, security and operations authority. For any ImmoGR task, also read `src/AGENTS.md` and `docs/IMMOGR_MISSION_AND_METHOD.md`. ImmoGR is a module, not a fourth BiForge agent.
+> **Documentation entry point (2026-12-05):** Start with `AGENTS.md` for repository conduct, then use [`docs/DOCUMENTATION_HIERARCHY.md`](docs/DOCUMENTATION_HIERARCHY.md) to find the canonical product, module, architecture, testing, security and operations authority. For any ImmoGR task, also read `docs/AGENTS_IMMOGR.md` and `docs/IMMOGR_MISSION_AND_METHOD.md`. ImmoGR is a module, not a fourth BiForge agent.
 
 # BiForge
 
