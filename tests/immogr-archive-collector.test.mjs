@@ -250,10 +250,10 @@ test('GitHub Actions independently schedules five-minute collection and ten-minu
  assert.match(script,/runArchiveCollectionCycle/);
  assert.doesNotMatch(script,/runArchiveScheduledCycle/);
  assert.match(workflow,/workflow_dispatch/);
- assert.match(workflow,/cron: '1-56\/5 \* \* \* \*'/);
+ assert.match(workflow,/cron: '1-59\/5 \* \* \* \*'/);
  assert.match(workflow,/queue: max/);
  assert.match(processor,/workflow_dispatch/);
- assert.match(processor,/cron: '4-54\/10 \* \* \* \*'/);
+ assert.match(processor,/cron: '4-59\/10 \* \* \* \*'/);
  assert.match(processor,/queue: max/);
  assert.match(server,/startKeepAlive\(\)/);
  assert.doesNotMatch(server,/onScheduledVisit/);
