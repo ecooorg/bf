@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 const root = process.cwd();
 const registryPath = join(root, 'data/immogr/registry/properties.jsonl');
 const progressPath = join(root, 'data/immogr/enrichment/manual-research/progress.json');
-const parseJsonl = (text, label) => text.split(/\\r?\\n/).filter(Boolean).map((line, index) => {
+const parseJsonl = (text, label) => text.split(/\r?\n/).filter(Boolean).map((line, index) => {
   try { return JSON.parse(line); }
   catch (error) { throw new Error(label + ' has invalid JSON on line ' + (index + 1) + ': ' + error.message); }
 });
@@ -73,13 +73,13 @@ for (const row of rows) {
   }
   property.contacts = Array.isArray(property.contacts) ? property.contacts : [];
   for (const raw of row.contactsAdded || []) {
-    const email = raw.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/i)?.[0];
-    const phone = raw.match(/\\+[\\d\\s().-]{7,}/)?.[0]?.trim().replace(/[.,;]+$/, '');
+    const email = raw.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i)?.[0];
+    const phone = raw.match(/\+[\d\s().-]{7,}/)?.[0]?.trim().replace(/[.,;]+$/, '');
     const type = email ? 'email' : phone ? 'phone' : null;
     const value = email || phone;
     if (!type || !value) continue;
-    if (property.contacts.some(contact => String(contact.value || '').replace(/\\s+/g, '') === value.replace(/\\s+/g, ''))) continue;
-    const name = raw.match(/\\(([^)]+)\\)/)?.[1] || null;
+    if (property.contacts.some(contact => String(contact.value || '').replace(/\s+/g, '') === value.replace(/\s+/g, ''))) continue;
+    const name = raw.match(/\(([^)]+)\)/)?.[1] || null;
     property.contacts.push({
       type, value, ...(name ? { name } : {}),
       role: 'public_contact_role_unverified',
@@ -102,7 +102,7 @@ const afterIds = properties.map(property => property.propertyId);
 if (afterIds.length !== beforeIds.length || new Set(afterIds).size !== new Set(beforeIds).size || beforeIds.some(id => !afterIds.includes(id))) {
   throw new Error('Refusing registry write: pre-write/post-write propertyId sets differ.');
 }
-const registryText = properties.map(property => JSON.stringify(property)).join('\\n') + '\\n';
+const registryText = properties.map(property => JSON.stringify(property)).join('\n') + '\n';
 parseJsonl(registryText, 'transformed canonical registry');
 for (const row of rows) {
   const entry = (progress.completed || []).find(item => item.position === row.position && item.propertyId === row.propertyId);
@@ -140,7 +140,7 @@ progress.registrySync = {
 };
 progress.note = run.note;
 progress.lastUpdatedAt = run.integratedAt;
-const progressText = JSON.stringify(progress, null, 2) + '\\n';
+const progressText = JSON.stringify(progress, null, 2) + '\n';
 JSON.parse(progressText);
 writeAtomic(registryPath, registryText);
 writeAtomic(progressPath, progressText);
