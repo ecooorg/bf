@@ -7772,52 +7772,49 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:23:02.849Z",
+  "note": "Official Chur Tourismus, Flims Laax and Heidiland property pages used to fill exact accommodation areas, floor types, historic year, and published holiday tariffs. Host contact addresses are distinguished from accommodation addresses; multi-unit Sunnegga prices are not assigned to a single unit.",
+  "lastUpdatedAt": "2026-12-05T14:45:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T14:30:00.000Z",
-    "requestedCount": 5,
+    "date": "2026-12-05T14:45:00.000Z",
+    "requestedCount": 6,
     "newResearchCount": 0,
-    "recheckedCount": 5,
+    "recheckedCount": 6,
     "selectedPositions": [
-      242,
-      263,
-      532,
-      534,
-      552
+      186,
+      234,
+      383,
+      494,
+      495,
+      489
     ],
     "selectedPropertyIds": [
-      "backup-0a5326893c09d8a935",
-      "backup-d2da40284748d741c5",
-      "backup-b488d183f2900b6ab1",
-      "backup-32b6be0377edfed574",
-      "supplied-20261203-b2-065"
+      "backup-12f2bfab61408eb96a",
+      "backup-eff574b2d43651deec",
+      "backup-e0c2b5da6b5444e2d4",
+      "backup-dfdecee6299e2ba247",
+      "backup-dba6bac46345cfff8e",
+      "backup-92922ce82041f126ab"
     ],
     "completeCount": 0,
-    "partialCount": 5,
+    "partialCount": 6,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-laax-valbella-zizers.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-official-tourism-six-more.jsonl",
     "newPositions": [],
-    "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 5,
-    "integratedAt": "2026-12-05T13:23:02.849Z"
+    "note": "Official Chur Tourismus, Flims Laax and Heidiland property pages used to fill exact accommodation areas, floor types, historic year, and published holiday tariffs. Host contact addresses are distinguished from accommodation addresses; multi-unit Sunnegga prices are not assigned to a single unit."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-laax-valbella-zizers.jsonl",
-    "integratedCount": 5,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-official-tourism-six-more.jsonl",
+    "integratedCount": 0,
     "completeCount": 0,
-    "partialCount": 5,
+    "partialCount": 6,
     "blockedCount": 0,
-    "evidenceAdded": 5,
-    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:23:02.849Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -8809,6 +8806,37 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-alternative-sources-laax-valbella-zizers.jsonl",
       "newPositions": [],
       "note": "Alternative-source research using Guidle, Houfy/Interhome and Comparis. Exact-name apartment data was applied where unique; generic Superior Alpine variants remain unresolved; GWR/Comparis building-year conflicts are preserved."
+    },
+    {
+      "date": "2026-12-05T14:45:00.000Z",
+      "requestedCount": 6,
+      "newResearchCount": 0,
+      "recheckedCount": 6,
+      "selectedPositions": [
+        186,
+        234,
+        383,
+        494,
+        495,
+        489
+      ],
+      "selectedPropertyIds": [
+        "backup-12f2bfab61408eb96a",
+        "backup-eff574b2d43651deec",
+        "backup-e0c2b5da6b5444e2d4",
+        "backup-dfdecee6299e2ba247",
+        "backup-dba6bac46345cfff8e",
+        "backup-92922ce82041f126ab"
+      ],
+      "completeCount": 0,
+      "partialCount": 6,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-official-tourism-six-more.jsonl",
+      "newPositions": [],
+      "note": "Official Chur Tourismus, Flims Laax and Heidiland property pages used to fill exact accommodation areas, floor types, historic year, and published holiday tariffs. Host contact addresses are distinguished from accommodation addresses; multi-unit Sunnegga prices are not assigned to a single unit."
     }
   ]
 }
