@@ -22157,19 +22157,6 @@
       "finalUrl": "https://archive.org/details/TheLifeOfPopePiusIX",
       "captureReason": null,
       "capturedAt": "2026-12-05T00:41:14.504Z"
-    },
-    {
-      "recordId": "src-4db98be009e41c50",
-      "sourceId": "src-4db98be009e41c50",
-      "locality": "st-peter",
-      "family": "internet_archive_discovery",
-      "title": "Graphic Violence",
-      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2FTheLifeOfPopePiusIX",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for St. Peter: The life of Pope Pius IX. and the great events in the history of the Church during his pontificate",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/TheLifeOfPopePiusIX"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -22198,7 +22185,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-05T00:41:14.504Z",
+  "lastCollectionAt": "2026-12-05T00:41:19.831Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
