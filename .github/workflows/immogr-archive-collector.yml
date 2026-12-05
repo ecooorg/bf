@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/immogr-archive-collector.yml'
+      - 'server/immogr/archive-collector.ts'
+      - 'server/immogr/source-intelligence.ts'
+      - 'tests/immogr-source-intelligence.test.mjs'
   workflow_dispatch:
   schedule:
     - cron: '1,6,11,16,21,26,31,36,41,46,51,56 * * * *' # five-minute source-collection cadence, offset from the hour
