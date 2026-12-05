@@ -7387,3 +7387,12 @@ This unified history records implementation facts and verification evidence only
 - Added born-digital PDF extraction with a Poppler/Tesseract OCR fallback and an observable six-stage source-to-archive pipeline contract.
 - Added focused regression tests and documented that scheduled collector wiring, runner OCR packages and full archive backfill remain pending verification.
 - Package patch advanced to 133.27; package-lock root metadata synchronized.
+
+
+## 2026-12-05 — P133.28 — Scheduled Common Crawl and Swiss catalogue fan-out
+
+- Integrated Common Crawl CDX discovery into the five-locality scheduled discovery fan-out. Captures are retrieved by bounded WARC byte range and parsed to the archived HTTP payload before normal HTML/PDF extraction; original source URLs are retained as provenance.
+- Integrated registered Swiss public catalogue search templates into scheduled discovery and require locality evidence on individual candidate links before queue admission.
+- Added per-family lead-yield and newly-admitted-lead metrics to discovery reports; updated regression coverage for the provider fan-out and WARC framing parser.
+- Verification: archive regression and archive self-test passed for commit `9cb152a0335d900ede80f820df49905098fe80f7`; Core CI was still running at documentation update time. Render deploy for the same commit was building. No scanned-PDF OCR backfill success or real-world Common Crawl yield is claimed yet.
+- Remaining: scanned-PDF backfill needs a scheduled runtime observation; newspaper/table OCR and six-stage top-level orchestration remain partial.
