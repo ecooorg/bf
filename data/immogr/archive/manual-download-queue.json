@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:40:34.959Z",
-  "totalManualReview": 292,
+  "generatedAt": "2026-12-05T01:40:39.502Z",
+  "totalManualReview": 293,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 57,
-  "manualActionRequiredCandidates": 199,
+  "manualActionRequiredCandidates": 200,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1405,6 +1405,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
       "attempts": 1,
       "lastAttemptAt": "2026-12-05T01:40:17.955Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "flims",
+      "title": "vorhergehendes Ereignis",
+      "url": "https://web.archive.org/de/portrait/geschichtefs/ortsgeschichte/welcome.php?action=showinfo&info_id=9071",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_404",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T01:40:39.502Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
