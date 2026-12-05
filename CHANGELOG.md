@@ -7373,3 +7373,10 @@ This unified history records implementation facts and verification evidence only
 ### Change record
 
 **Summary:** AGENTS.md, ROADMAP, TECHNICAL_REPORT, CHANGELOG remain single source of truth; append-only history. AGENTS.md, ROADMAP, TECHNICAL_REPORT, CHANGELOG remain single source of truth; append-only history.
+
+## 2026-12-05 — P133.27 — ImmoGR print-source intelligence foundations
+
+- Added bounded Wayback and Common Crawl historical discovery, registered Swiss archive catalogue retrieval, and locality/property-gated web-graph discovery primitives.
+- Added born-digital PDF extraction with a Poppler/Tesseract OCR fallback and an observable six-stage source-to-archive pipeline contract.
+- Added focused regression tests and documented that scheduled collector wiring, runner OCR packages and full archive backfill remain pending verification.
+- Package patch advanced to 133.27; package-lock root metadata synchronized.
