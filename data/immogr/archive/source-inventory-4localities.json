@@ -22809,6 +22809,32 @@
       "lastError": "fetch failed",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "failureClass": "transient"
+    },
+    {
+      "recordId": "src-2be5252b0bb158ab",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Johannes Brahms, VARIAZIONI SU UN TEMA DI HAYDN; OUVERTURE PER UNA FESTA ACCADEMICA; OUVERTURE TRAGICA - Wilhelm Furtwängler (1943), Willem Mengelberg (1930, 1942)",
+      "url": "https://archive.org/details/johannes-brahms-variations-on-a-theme-by-haydn-academic-festival-overture-tragic_202301",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
+    },
+    {
+      "recordId": "src-59f373dbd724d582",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Chur: Sect. 181. Theil von Baiern = Partie de la Baviere. Weimar, im Verlage des Geographischen Institut. (to accompany) Topographisch-militairische Charte von Teutschland : in 204 Sectionen ... 1807. = Carte topographique et militaire de L'Allemagne ... 1807-1813.",
+      "url": "https://archive.org/details/dr_sect-181-theil-von-baiern--partie-de-la-baviere-weimar-im-verlage-des-11803194",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -22852,8 +22878,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:27:58.525Z",
-      "leadsAdded": 90,
+      "lastProbedAt": "2026-12-05T02:02:19.200Z",
+      "leadsAdded": 92,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
@@ -22877,12 +22903,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:27:58.525Z"
+      "lastWaybackProbedAt": "2026-12-05T02:02:19.200Z"
     },
     {
       "locality": "araschgen",
@@ -22896,12 +22922,12 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:27:58.525Z",
+      "lastProbedAt": "2026-12-05T02:02:19.200Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastStatus": "provider_error",
       "lastProviderStatuses": {
-        "wayback": "error:fetch failed",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
@@ -22910,7 +22936,7 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:fetch failed"
+          "http_503"
         ],
         [
           "swisscollections",
@@ -22921,12 +22947,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:27:58.525Z"
+      "lastWaybackProbedAt": "2026-12-05T02:02:19.200Z"
     },
     {
       "locality": "bonaduz",
@@ -23296,11 +23322,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:27:58.525Z",
+      "lastProbedAt": "2026-12-05T02:02:19.200Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:fetch failed",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_results",
@@ -23310,7 +23336,7 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:fetch failed"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swisscollections",
@@ -23321,12 +23347,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:27:58.525Z"
+      "lastWaybackProbedAt": "2026-12-05T02:02:19.200Z"
     },
     {
       "locality": "praden",
@@ -23340,7 +23366,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:27:58.525Z",
+      "lastProbedAt": "2026-12-05T02:02:19.200Z",
       "leadsAdded": 21,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
@@ -23365,12 +23391,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 3,
+      "ePeriodicaNextPage": 1,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 2,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:27:58.525Z"
+      "lastWaybackProbedAt": "2026-12-05T02:02:19.200Z"
     },
     {
       "locality": "reichenau",
@@ -23660,11 +23686,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T01:27:58.525Z",
+      "lastProbedAt": "2026-12-05T02:02:19.200Z",
       "leadsAdded": 24,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "no_candidates",
         "e_periodica": "no_results",
         "swisscollections": "error:The operation was aborted due to timeout",
         "internet_archive": "no_local_matches",
@@ -23672,10 +23698,6 @@
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
         [
           "swisscollections",
           "error:The operation was aborted due to timeout"
@@ -23685,12 +23707,12 @@
           "archive_home_http_403"
         ]
       ],
-      "ePeriodicaNextPage": 1,
+      "ePeriodicaNextPage": 2,
       "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T01:27:58.525Z"
+      "lastWaybackProbedAt": "2026-12-05T02:02:19.200Z"
     },
     {
       "locality": "untervaz",
@@ -24649,8 +24671,8 @@
       "lastWaybackProbedAt": "2026-12-05T01:54:19.486Z"
     }
   ],
-  "discoveryCursorLocality": "valbella",
-  "lastDiscoveryAt": "2026-12-05T01:54:19.486Z",
+  "discoveryCursorLocality": "araschgen",
+  "lastDiscoveryAt": "2026-12-05T02:02:19.200Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
