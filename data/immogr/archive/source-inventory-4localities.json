@@ -22256,11 +22256,16 @@
       "title": "Wayback snapshot candidate for Flims: /de/portrait/geschichtefs/ortsgeschichte/welcome.php",
       "url": "https://web.archive.org/web/20200927233534id_/http://www.gemeindeflims.ch/de/portrait/geschichtefs/ortsgeschichte/welcome.php",
       "period": "Wayback CDX capture 2020",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.gemeindeflims.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T01:13:12.298Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -22289,7 +22294,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "flims",
-  "lastCollectionAt": "2026-12-05T01:12:47.595Z",
+  "lastCollectionAt": "2026-12-05T01:13:12.298Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
