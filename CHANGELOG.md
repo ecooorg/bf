@@ -10,7 +10,7 @@
 
 - Updated the shared HTML renderer, ImmoGR React view, compact HTML artifact and regression tests.
 - Updated root/module agent instructions, release operations and current decisions to reflect the Owner's standing delivery policy.
-- Product patch advanced from `133.14h` to `133.15`; package-lock metadata synchronized. The first CI run caught a test-only parser assumption about closing anchor tags; the parser was corrected in a follow-up test-only commit and the full rerun is pending.
+- Product patch advanced from `133.14h` to `133.15`; package-lock metadata synchronized. The first CI run caught a test-only parser assumption about closing anchor tags; the first parser correction exposed that splitting on `>` also consumes the closing tag's bracket; the assertion now extracts anchor text before parsing the numeric suffix, and the full rerun is pending.
 
 ## 2026-12-05 — P133.14h — Independent ImmoGR schedules and stable card snapshots
 
