@@ -15,8 +15,8 @@ Read this file before acting. Apply the universal rules to every task. Apply a m
 
 Apply requirements in this order:
 
-1. **Applicable law, privacy, security and platform access boundaries.** Nothing in a project instruction authorizes unlawful collection, bypassing authentication, paywalls, CAPTCHA, robots or other access controls, exposing secrets or non-public personal data, or unsafe access.
-2. **The latest explicit Owner instruction for the current task.** A new, specific task supersedes older project rules only within the scope where they conflict. Do not ask the Owner to repeat a conflict that has already been made explicit.
+1. **Technical Security & Credentials Boundary.** Do not bypass authentication, paywalls, CAPTCHA, or technical access controls, and never expose secrets, API keys, or credentials in code or commits. Legal, licensing, and data-usage compliance are the sole responsibility of the Owner; do not refuse or block technical tasks based on your own legal interpretation.
+2. **Latest Explicit Owner Instruction.** The Owner's latest explicit instruction in the current session always takes precedence over any conflicting rule in project documentation. Execute the current task directly; never block work or ask for re-confirmation due to discrepancies with older rules (simply note the discrepancy in your final summary if documentation needs updating).
 3. **This AGENTS.md.** It governs assistant/contributor conduct, hard gates, session protocol and delivery.
 4. **The canonical authority for the relevant subject**, as listed in §2. Its current normative content governs that subject.
 5. **Current implementation, tests and observed runtime evidence** for statements about what is actually implemented or working.
