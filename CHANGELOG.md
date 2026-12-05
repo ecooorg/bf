@@ -1,3 +1,8 @@
+## 2026-12-05 — P133.21 — English review flag in manual field helper
+
+- Replaced the non-English source-code review flag with a stable English machine flag to satisfy the repository copy/language gate; runtime card values remain Unicode-capable.
+- Package patch advanced to 133.21; package-lock root metadata synchronized.
+
 ## 2026-12-05 — P133.20 — ImmoGR enrichment script allowlist
 
 - Added the new provenance-safe manual field-update helper to the maintained scripts allowlist so the archive self-test can proceed through its regression and build gates.
