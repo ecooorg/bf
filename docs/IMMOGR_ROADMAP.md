@@ -1,4 +1,4 @@
-> **Current plan clarification (2026-12-05):** This is the sole active ImmoGR roadmap. It describes targets, not verified implementation. Preserve every saved `propertyId` and plausible residential lead; identity similarities are review annotations, not destructive merges or exclusions. See `src/AGENTS.md` §4.
+> **Current plan clarification (2026-12-05):** This is the sole active ImmoGR roadmap. It describes targets, not verified implementation. Preserve every saved `propertyId` and plausible residential lead; identity similarities are review annotations, not destructive merges or exclusions. See `docs/AGENTS_IMMOGR.md` §4.
 
 # ImmoGR — Product and Engineering Roadmap
 
