@@ -1222,7 +1222,10 @@ async function runArchivePropertyProcessingCycleUnlocked(requestedLocalityId?:st
     const removedSearchSources=rowsBefore.filter(sourceIsJunk).length;
     const expectedOwnerSources=manualDocs.filter((doc:any)=>doc.sourceFamily==='owner_supplied_public_exports').length;
     const currentOwnerFamily=(manifestBefore.sourceFamilies||[]).find((family:any)=>family.id==='owner_supplied_public_exports');
-    const existingFamilyIds=new Set((manifestBefore.sourceFamilies||[]).map((family:any)=>String(family.id)));const finalProperties=preserveAllPropertyCards([...byId.values()]);const needsManifestRefresh=manifestBefore.localityId!==locality.id||manifestBefore.localityName!==locality.name||!manifestBefore.researchPeriod||!Array.isArray(manifestBefore.sourceFamilies)||ARCHIVE_SOURCE_FAMILIES.some(([family])=>!existingFamilyIds.has(family))||Number(manifestBefore.totals?.sources??-1)!==rowsBefore.length-removedSearchSources+manualDocs.length||Number(manifestBefore.totals?.documents??-1)!==docs.length||Number(manifestBefore.totals?.propertyRecords??-1)!==finalProperties.length||Number(manifestBefore.processing?.manualDocuments??-1)!==manualDocs.length||Number(currentOwnerFamily?.sourceCount||0)!==expectedOwnerSources;
+    const existingFamilyIds=new Set((manifestBefore.sourceFamilies||[]).map((family:any)=>String(family.id)));const finalProperties=preserveAllPropertyCards([...byId.values()]);
+    const finalIds=new Set(finalProperties.map((row:any)=>String(row.propertyId)));
+    const missingStoredIds=properties.filter((row:any)=>!finalIds.has(String(row.propertyId))).map((row:any)=>String(row.propertyId));
+    if(missingStoredIds.length)throw new Error('IMMOGR_CARD_PRESERVATION_INVARIANT_VIOLATION: '+missingStoredIds.join(','));const needsManifestRefresh=manifestBefore.localityId!==locality.id||manifestBefore.localityName!==locality.name||!manifestBefore.researchPeriod||!Array.isArray(manifestBefore.sourceFamilies)||ARCHIVE_SOURCE_FAMILIES.some(([family])=>!existingFamilyIds.has(family))||Number(manifestBefore.totals?.sources??-1)!==rowsBefore.length-removedSearchSources+manualDocs.length||Number(manifestBefore.totals?.documents??-1)!==docs.length||Number(manifestBefore.totals?.propertyRecords??-1)!==finalProperties.length||Number(manifestBefore.processing?.manualDocuments??-1)!==manualDocs.length||Number(currentOwnerFamily?.sourceCount||0)!==expectedOwnerSources;
     if(added||updated||deduplicated||removedDocs.length||removedSearchSources||needsManifestRefresh||extractionStateChanged){
       const rows=rowsBefore.map((row:any)=>manualReviewSourceIds.has(String(row.sourceId||''))?{...row,status:'manual_review',manualReviewReason:'EPERIODICA_FULLTEXT_OR_OCR_REQUIRED'}:row);
       for(const row of inventory.records||[])if(manualReviewSourceIds.has(String(row.sourceId||''))){row.fullCaptureStatus='manual_review';row.manualReviewReason='EPERIODICA_FULLTEXT_OR_OCR_REQUIRED';}
@@ -1448,6 +1451,9 @@ async function refreshCanonicalRegistry(entries:any[],updates:Record<string,any>
  addExcluded(buildingLevelRows,'Whole multi-unit building-level candidate; no specific dwelling unit is identified for rent.');
  // Absolute card preservation: exclusion classifications are audit annotations only; never remove a card from the runtime registry.
  const canonical=preserveAllPropertyCards(allRows);
+ const existingCanonicalIds=new Set(canonical.map((row:any)=>String(row.propertyId)));
+ const missingCanonicalIds=existingCanonical.filter((row:any)=>!existingCanonicalIds.has(String(row.propertyId))).map((row:any)=>String(row.propertyId));
+ if(missingCanonicalIds.length)throw new Error('IMMOGR_CARD_PRESERVATION_INVARIANT_VIOLATION: '+missingCanonicalIds.join(','));
  updates[registryPath]=jsonl(canonical);
  updates[excludedPath]=jsonl([...excludedMap.values()].map(normalizeReviewStrings));
  updates['data/immogr-properties-compact.html']=renderCanonicalPropertyCardsHtml(canonical);
