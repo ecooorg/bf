@@ -1,3 +1,10 @@
+## 2026-12-05 — ImmoGR manual research — remaining NEW cards (positions 529–558)
+
+- Researched all 30 cards whose status was NEW at run start; existing PARTIAL cards were excluded and not rechecked or modified.
+- Outcome: 24 COMPLETE, 6 PARTIAL, 0 BLOCKED. Research covered 11 Valbella holiday-apartment/house candidates and 19 Zizers rental-history candidates. Public accommodation contacts and listing/agency contacts were captured only where the property-specific source supported the link; no legal owner was inferred from a host or intermediary contact.
+- Kept same-address/different-unit and same-listing/different-propertyId records separate. Conflicting floor/area/build-year fields and unresolved address/contact links remain explicit.
+- Batch staged for the serialized canonical registry integration workflow. All 558 canonical propertyIds are preserved in the pre-integration baseline; the consecutive cursor remains at position 11 because earlier PARTIAL records are intentionally untouched.
+
 ## 2026-12-05 — P133.18 — CI allowlist correction
 
 - Added the canonical manual-research integrator to the maintained scripts allowlist so the ImmoGR archive self-test can proceed beyond script-integrity validation.
