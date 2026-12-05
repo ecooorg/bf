@@ -22138,45 +22138,6 @@
       "finalUrl": "https://archive.org/details/die-reblaus-hans-moser-bruno-seidler-winkler-wiener-schrammelorchester",
       "captureReason": null,
       "capturedAt": "2026-12-05T00:00:56.083Z"
-    },
-    {
-      "recordId": "src-2022c3734d697288",
-      "locality": "says",
-      "family": "wayback_discovery",
-      "title": "Wayback snapshot candidate for Says: /alte-sennerei-obersays",
-      "url": "https://web.archive.org/web/20240302154636id_/https://www.trimmis.ch/alte-sennerei-obersays",
-      "period": "Wayback CDX capture 2024",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "Official municipal domain www.trimmis.ch",
-      "sourceType": "public_archive_snapshot"
-    },
-    {
-      "recordId": "src-30b6e94c487a6159",
-      "locality": "says",
-      "family": "wayback_discovery",
-      "title": "Wayback snapshot candidate for Says: /gewerbe/augstburger-sayser-bier",
-      "url": "https://web.archive.org/web/20240302173245id_/https://www.trimmis.ch/gewerbe/augstburger-sayser-bier",
-      "period": "Wayback CDX capture 2024",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "Official municipal domain www.trimmis.ch",
-      "sourceType": "public_archive_snapshot"
-    },
-    {
-      "recordId": "src-cddd6dce9a068b7d",
-      "locality": "says",
-      "family": "wayback_discovery",
-      "title": "Wayback snapshot candidate for Says: /index.php/gewerbe/augstburger-sayser-bier",
-      "url": "https://web.archive.org/web/20250207052909id_/https://www.trimmis.ch/index.php/gewerbe/augstburger-sayser-bier",
-      "period": "Wayback CDX capture 2025",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "Official municipal domain www.trimmis.ch",
-      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
