@@ -7149,7 +7149,7 @@
       "propertyId": "backup-b488d183f2900b6ab1",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Interhome's Valbella catalogue independently identifies the named holiday house Haus Tschuetta and describes a 112 m² whole-house rental for up to eight people, with four bedrooms. The accessible catalogue result does not establish a property-specific street address or a named property contact, and an exact official host detail page was not recovered. Keep the named holiday-home candidate; do not infer an address or transfer a contact from another Valbella property.",
+      "outcome": "Follow-up search confirms the named holiday house Haus Tschuetta in Interhome's Valbella catalogue. The accessible catalogue context describes a 112 m² whole-house rental for up to eight guests with four bedrooms. No property-specific detail page, exact street address, named host or direct contact was exposed. Do not infer an address from the locality or neighbouring Valbella records; retain PARTIAL.",
       "sourcesChecked": [
         "Interhome — Haus Tschuetta, Valbella holiday-home catalogue",
         "https://www.interhome.ch/schweiz/mittelbuenden/valbella/"
@@ -7177,7 +7177,7 @@
       "propertyId": "backup-32b6be0377edfed574",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Interhome's Valbella catalogue identifies Ferienwohnung Im Park 2 as a holiday apartment of approximately 58 m² for up to six guests, with one bedroom. The accessible catalogue does not expose the exact street address, property-specific host/manager name or public contact route. The existing card address Im Park 2 is consistent with the name, but no additional address or contact is inferred.",
+      "outcome": "The exact-name Guidle page confirms Im Park 2 is a 2.5-room holiday apartment. It describes a double bedroom with bunk bed, two additional single beds in the living room, a fully equipped kitchen and family amenities; seasonal 2026/27 nightly prices are published. The accessible page does not expose a street number or named direct host/contact. Preserve the existing locality/address label and keep PARTIAL pending property-specific address/contact verification.",
       "sourcesChecked": [
         "Interhome — Ferienwohnung Im Park 2, Valbella",
         "https://www.interhome.ch/schweiz/mittelbuenden/valbella/"
@@ -7289,7 +7289,7 @@
       "propertyId": "supplied-20261203-b2-061",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The card describes a 2.5-room unit at Bildgasse 2, 7205 Zizers. Exact-address follow-up found two separate 3.5-room offers at the same building (ground floor, CHF 2,050/70 m²; and second-floor attic, CHF 2,600), but no property-specific 2.5-room listing. The Auwiesen contact belongs to the other 3.5-room listings and is not linked to this 2.5-room card. Do not transfer their rent, floor, area or contacts; retain this distinct propertyId as unresolved.",
+      "outcome": "Exact-address follow-up found two separate 3.5-room offers at Bildgasse 2: a ground-floor 70 m² apartment at CHF 2,050 gross/month and a second-floor attic apartment at CHF 2,600 gross/month. Neither matches this card's 2.5-room unit. No 2.5-room property-specific detail page was found; the Auwiesen contacts and rents belong to the separate 3.5-room offers and are not transferred. Keep this distinct propertyId PARTIAL.",
       "sourcesChecked": [
         "RealAdvisor — Zizers rental listings; Bildgasse 2 cross-check",
         "https://realadvisor.ch/de/mieten/7205-zizers/wohnung"
@@ -7359,7 +7359,7 @@
       "propertyId": "backup-59487d36373e2173d3",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The locality listing indexes a furnished 3.5-room, 121 m² loft in 7205 Zizers offered by UMS AG, with CHF 2,625/month shown on one aggregator and CHF 3,500/month on another captured result. Exact street address and property-specific detail page were not recovered, so the two prices cannot be reconciled and the listing cannot be linked to a specific physical unit. UMS AG is an intermediary contact already present on the card, not an owner attribution. Keep PARTIAL and do not infer an address.",
+      "outcome": "The Zizers locality index continues to show a furnished 3.5-room, approximately 121 m² loft offered by UMS AG. Captured secondary results disagree on rent (CHF 2,625 versus CHF 3,500/month). No exact street address or property-specific detail page was recovered, so the unit and price cannot be independently resolved. UMS AG remains an intermediary/agency contact, not an owner attribution. Do not infer an address; keep PARTIAL.",
       "sourcesChecked": [
         "RealAdvisor — furnished 3.5-room loft candidate, Zizers",
         "https://realadvisor.ch/de/mieten/7205-zizers/wohnung"
@@ -7429,7 +7429,7 @@
       "propertyId": "supplied-20261203-b2-065",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The Comparis record identifies a 4-room, 82 m² apartment at Friedaustrasse 5, 7205 Zizers, with building year 1958 and renovation 2018 in the captured listing. A current secondary aggregator result describes a similar 4-room/82 m² offer at CHF 1,395/month, but an accessible property-specific detail page and advertiser could not be corroborated. The public directory entry for Daniele Pola at the same street address does not establish any rental, management or ownership role; the existing phone is not attributed to the apartment. Keep PARTIAL.",
+      "outcome": "The Comparis property record identifies a 4-room, 82 m² apartment at Friedaustrasse 5, 7205 Zizers, built 1958 and renovated 2018. A secondary current result suggests CHF 1,395/month, but no accessible property-specific detail or advertiser was corroborated. A local.ch directory entry for Daniele Pola at the same street address is an address association only and establishes no rental, management or ownership role; do not transfer the existing phone. Keep PARTIAL.",
       "sourcesChecked": [
         "Comparis — 4-room apartment candidate, Friedaustrasse 5",
         "https://www.comparis.ch/immobilien/marktplatz/details/show/36946005"
@@ -7457,7 +7457,7 @@
       "propertyId": "supplied-20261203-b2-064",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The exact Comparis property record remains the only corroborated source for the Rangsstrasse 31, 7205 Zizers, 4.5-room candidate. Follow-up exact-address searches found a separate current offer at Rangsstrasse 29 and another at Rangsstrasse 33, but neither matches this address and neither supplies details for no. 31. Do not transfer their rent, floor, area, advertiser or contact. Keep the distinct Rangsstrasse 31 candidate PARTIAL.",
+      "outcome": "The exact Comparis record remains the only corroborated source for the 4.5-room candidate at Rangsstrasse 31, 7205 Zizers. Follow-up address searches found separate offers at Rangsstrasse 29 and 33, neither of which supplies facts for no. 31. A local.ch entry for residents at Rangsstrasse 31 (+41 81 330 77 60) does not establish any rental or property-management role, so no contact is transferred. Floor, area, current rent and advertiser remain unverified; keep PARTIAL.",
       "sourcesChecked": [
         "Comparis — 4.5-room apartment candidate, Rangsstrasse 31",
         "https://www.comparis.ch/immobilien/marktplatz/details/show/35266728"
@@ -7523,8 +7523,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Rechecked all six PARTIAL cards not covered by earlier follow-up batches (positions 532, 534, 542, 547, 552, 554). Source-backed details were added where available; unresolved identity/address/contact conflicts remain PARTIAL. No property IDs merged or suppressed.",
-  "lastUpdatedAt": "2026-12-05",
+  "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-05T12:44:11.926Z",
   "lastRun": {
     "date": "2026-12-05",
     "requestedCount": 6,
@@ -7551,21 +7551,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554.jsonl",
     "newPositions": [],
-    "note": "Rechecked all six PARTIAL cards not covered by earlier follow-up batches (positions 532, 534, 542, 547, 552, 554). Source-backed details were added where available; unresolved identity/address/contact conflicts remain PARTIAL. No property IDs merged or suppressed."
+    "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 6,
+    "integratedAt": "2026-12-05T12:44:11.926Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-recheck-partial-532-554.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 6,
     "completeCount": 0,
     "partialCount": 6,
     "blockedCount": 0,
+    "evidenceAdded": 0,
+    "contactsAdded": 0,
     "propertyCountBefore": 558,
     "propertyCountAfter": 558,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-05T12:44:11.926Z"
   },
   "runHistory": [
     {
