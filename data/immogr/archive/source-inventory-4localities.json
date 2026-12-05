@@ -23336,15 +23336,17 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T02:47:05.022Z",
+      "lastProbedAt": "2026-12-05T16:47:13.923Z",
       "leadsAdded": 42,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
         "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "swiss_newspapers": "archive_home_http_403"
+        "swiss_newspapers": "archive_home_http_403",
+        "common_crawl": "provider_error",
+        "swiss_archive_catalogue": "provider_error"
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
@@ -23355,14 +23357,31 @@
         [
           "swiss_newspapers",
           "archive_home_http_403"
+        ],
+        [
+          "common_crawl",
+          "provider_error"
+        ],
+        [
+          "swiss_archive_catalogue",
+          "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T02:47:05.022Z"
+      "lastWaybackProbedAt": "2026-12-05T16:47:13.923Z",
+      "leadYieldByProvider": {
+        "wayback": 0,
+        "e_periodica": 0,
+        "swisscollections": 0,
+        "internet_archive": 0,
+        "swiss_newspapers": 0,
+        "common_crawl": 0,
+        "swiss_archive_catalogue": 0
+      }
     },
     {
       "locality": "maladers",
@@ -23376,15 +23395,17 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T02:47:05.022Z",
+      "lastProbedAt": "2026-12-05T16:47:13.923Z",
       "leadsAdded": 26,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
         "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403"
+        "swiss_newspapers": "archive_home_http_403",
+        "common_crawl": "provider_error",
+        "swiss_archive_catalogue": "provider_error"
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
@@ -23395,14 +23416,31 @@
         [
           "swiss_newspapers",
           "archive_home_http_403"
+        ],
+        [
+          "common_crawl",
+          "provider_error"
+        ],
+        [
+          "swiss_archive_catalogue",
+          "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T02:47:05.022Z"
+      "lastWaybackProbedAt": "2026-12-05T16:47:13.923Z",
+      "leadYieldByProvider": {
+        "wayback": 0,
+        "e_periodica": 0,
+        "swisscollections": 0,
+        "internet_archive": 0,
+        "swiss_newspapers": 0,
+        "common_crawl": 0,
+        "swiss_archive_catalogue": 0
+      }
     },
     {
       "locality": "malix",
@@ -23416,33 +23454,52 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T02:47:05.022Z",
+      "lastProbedAt": "2026-12-05T16:47:13.923Z",
       "leadsAdded": 26,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403"
+        "swiss_newspapers": "archive_home_http_403",
+        "common_crawl": "provider_error",
+        "swiss_archive_catalogue": "provider_error"
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
+        ],
+        [
+          "common_crawl",
+          "provider_error"
+        ],
+        [
+          "swiss_archive_catalogue",
+          "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T02:47:05.022Z"
+      "lastWaybackProbedAt": "2026-12-05T16:47:13.923Z",
+      "leadYieldByProvider": {
+        "wayback": 0,
+        "e_periodica": 0,
+        "swisscollections": 0,
+        "internet_archive": 0,
+        "swiss_newspapers": 0,
+        "common_crawl": 0,
+        "swiss_archive_catalogue": 0
+      }
     },
     {
       "locality": "passugg",
@@ -23536,15 +23593,17 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T02:47:05.022Z",
+      "lastProbedAt": "2026-12-05T16:47:13.923Z",
       "leadsAdded": 52,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
         "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "swiss_newspapers": "archive_home_http_403"
+        "swiss_newspapers": "archive_home_http_403",
+        "common_crawl": "provider_error",
+        "swiss_archive_catalogue": "provider_error"
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
@@ -23555,14 +23614,31 @@
         [
           "swiss_newspapers",
           "archive_home_http_403"
+        ],
+        [
+          "common_crawl",
+          "provider_error"
+        ],
+        [
+          "swiss_archive_catalogue",
+          "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T02:47:05.022Z"
+      "lastWaybackProbedAt": "2026-12-05T16:47:13.923Z",
+      "leadYieldByProvider": {
+        "wayback": 0,
+        "e_periodica": 0,
+        "swisscollections": 0,
+        "internet_archive": 0,
+        "swiss_newspapers": 0,
+        "common_crawl": 0,
+        "swiss_archive_catalogue": 0
+      }
     },
     {
       "locality": "rhazuns",
@@ -23576,15 +23652,17 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T03:22:16.199Z",
+      "lastProbedAt": "2026-12-05T16:47:13.923Z",
       "leadsAdded": 29,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers",
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
-        "swiss_newspapers": "archive_home_http_403"
+        "swiss_newspapers": "archive_home_http_403",
+        "common_crawl": "provider_error",
+        "swiss_archive_catalogue": "provider_error"
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
@@ -23595,14 +23673,31 @@
         [
           "swiss_newspapers",
           "archive_home_http_403"
+        ],
+        [
+          "common_crawl",
+          "provider_error"
+        ],
+        [
+          "swiss_archive_catalogue",
+          "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T03:22:16.199Z"
+      "lastWaybackProbedAt": "2026-12-05T16:47:13.923Z",
+      "leadYieldByProvider": {
+        "wayback": 0,
+        "e_periodica": 0,
+        "swisscollections": 0,
+        "internet_archive": 0,
+        "swiss_newspapers": 0,
+        "common_crawl": 0,
+        "swiss_archive_catalogue": 0
+      }
     },
     {
       "locality": "tamins",
@@ -24845,8 +24940,8 @@
       "lastWaybackProbedAt": "2026-12-05T02:32:22.816Z"
     }
   ],
-  "discoveryCursorLocality": "igis",
-  "lastDiscoveryAt": "2026-12-05T15:26:54.286Z",
+  "discoveryCursorLocality": "rhazuns",
+  "lastDiscoveryAt": "2026-12-05T16:47:13.923Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
