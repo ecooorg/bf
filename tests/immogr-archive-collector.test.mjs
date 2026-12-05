@@ -1006,16 +1006,16 @@ test('rental portal extraction keeps the selected locality and rejects portal UI
 });
 
 
-test('rental portal duplicates merge evidence when titles differ only by room/area formatting',()=>{
+test('same-address rental portal candidates retain separate card IDs and evidence',()=>{
  const base={localityId:'bonaduz',unitType:'apartment',address:'Dorfstrasse 34, 7402 Bonaduz',rooms:1.5,areaSqm:31,
   extraction:{sourceFamily:'rental_portals',method:'scheduled_archive_catalogue_parser'},rentalEpisodes:[],contacts:[],roles:[],aliases:[]};
  const merged=dedupeRentalPortalPropertyRecords([
   {...base,propertyId:'portal-a',displayName:'1.5 Zimmer — Wohnung TOP A301 Dorfstrasse 34, 7402 Bonaduz',evidence:[{sourceId:'s1',url:'https://a.example/listing',quote:'1.5 Zimmer • 31 m² • Wohnung'}]},
   {...base,propertyId:'portal-b',displayName:'1.5 Zimmer · 31 m² — Wohnung TOP A301 mieten Dorfstrasse 34, 7402 Bonaduz',evidence:[{sourceId:'s2',url:'https://b.example/listing',quote:'1.5 Zimmer • 31 m² • Wohnung'}]}
  ]);
- assert.equal(merged.length,1);
- assert.equal(merged[0].propertyId,'portal-a');
- assert.equal(merged[0].evidence.length,2);
+ assert.equal(merged.length,2);
+ assert.deepEqual(merged.map(row=>row.propertyId).sort(),['portal-a','portal-b']);
+ assert.equal(merged.every(row=>row.evidence.length===1),true);
 });
 test('generic locality search-result headings are not property cards',()=>{
  for(const displayName of ['Jenins (7307)','Jenins (7307) - 3 Wohnungen zur Miete','Wohnung — 7214 Grüsch']){
