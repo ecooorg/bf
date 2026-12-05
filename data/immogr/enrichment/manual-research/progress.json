@@ -2670,12 +2670,11 @@
       "address": "Grillplatz 10, Grüsch",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "2 rooms, 49 m², one double bedroom, balcony, Wi-Fi, washer, parking; Interhome/17.801.1; street/unit address not published.",
+      "outcome": "Guidle exact-name page reconfirms 2 rooms/49 m², one double bedroom, balcony, Wi-Fi, washer and parking under Interhome code 17.801.1; no street/unit address or property-specific public contact found. Identity and letting party remain unresolved.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Guidle exact property detail",
+        "Swiss rental portal exact-name search",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card backup-a9cd128b72fff483fd; evidence source manual-research-2026-12-05-position-212.",
       "canonicalRegistrySync": "APPLIED",
@@ -2790,12 +2789,11 @@
       "address": "Mühleweg 4, 7307 Jenins",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "3.5 rooms, 52 m² penthouse, CHF 1,400 gross, wood stove, own laundry; advertiser anonymous.",
+      "outcome": "Newhome exact listing confirms Postgass 3, 3.5 rooms/52 m², second-floor duplex, CHF 1,400 gross (1,320 + 80), built 1900/renovated 2026; advertiser requests contact form and remains anonymous.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Newhome exact property detail",
+        "Exact address search",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card backup-3e2da791a1d4d42e47; evidence source manual-research-2026-12-05-position-220.",
       "canonicalRegistrySync": "APPLIED",
@@ -2806,12 +2804,11 @@
       "propertyId": "rental-ef7e0ed54e85fbbe5e",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Same exact listing as separate ID; 3.5 rooms, 52 m², CHF 1,400 gross; possible same-unit relation, IDs preserved.",
+      "outcome": "Same Newhome listing as the separately retained Postgass 3 card: 3.5 rooms/52 m², CHF 1,400 gross; possible same-unit relationship annotated, but this distinct propertyId is preserved. Advertiser anonymous.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Newhome exact property detail",
+        "Separate canonical ID cross-check",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card rental-ef7e0ed54e85fbbe5e; evidence source manual-research-2026-12-05-position-221.",
       "canonicalRegistrySync": "APPLIED",
@@ -2965,14 +2962,13 @@
     {
       "position": 232,
       "propertyId": "backup-82ba1feacf147b0d83",
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "4.5 rooms, 130 m² duplex; CHF 2,280 gross (1,980 + 300), built 1973, renovated 2023; Frau Hitz +41 78 880 05 99. Conflicts with card attributes.",
+      "outcome": "Homegate exact listing verifies Mühleweg 4, Jenins: 4.5 rooms/130 m² maisonette, CHF 2,280 gross (1,980 + 300), built 1973, renovated 2023, immediately available; named advertiser Frau Hitz, +41 78 880 05 99. Card's conflicting 3.5-room/80 m² attributes remain preserved for unit-level review.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Homegate exact property detail",
+        "Exact address search",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card backup-82ba1feacf147b0d83; evidence source manual-research-2026-12-05-position-232.",
       "canonicalRegistrySync": "APPLIED",
@@ -3242,12 +3238,11 @@
       "position": 253,
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Via Cristallina 1; 2.5 rooms, 68 m², third floor left, unit 16.",
+      "outcome": "Exact-name searches for Cristallina Mountain Home / Melina in Laax found the tourism listing for Flat 16 at Via Cristallina 1 (2.5 rooms/68 m²) but no evidence linking that unit to this Melina card; no facts transferred.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Switzerland Tourism exact-name page",
+        "Exact-name/address search",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card backup-173c492af70b5b8f25; evidence source manual-research-2026-12-05-position-253.",
       "canonicalRegistrySync": "APPLIED",
@@ -3282,14 +3277,13 @@
     {
       "propertyId": "supplied-20261203-b1-015",
       "position": 256,
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Via Uletsch 8, Laax; capacity 4, one bedroom, balcony, parking, shared pool/sauna; candidate match only.",
+      "outcome": "Homegate exact listing for Via Uletsch 8 confirms furnished 2.5-room/42 m² apartment in Ferienresidenz Happy Rancho; public advertiser Hans Günthard, +41 79 299 43 05. Contact remains listing-advertiser/intermediary, not an owner attribution.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Homegate exact property detail",
+        "Exact address search",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card supplied-20261203-b1-015; evidence source manual-research-2026-12-05-position-256.",
       "canonicalRegistrySync": "APPLIED",
@@ -3298,14 +3292,13 @@
     {
       "propertyId": "backup-41cbdda2067b868836",
       "position": 257,
-      "status": "PARTIAL",
+      "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Public booking contact reservation@flf.ch, +41 81 927 77 11; intermediary address Via Prada 7.",
+      "outcome": "Graubünden Tourism listing confirms Laret 6/1 holiday apartment and routes booking/contact through Flims Laax Falera Management AG: +41 81 927 77 11 and reservation@flimslaax.com; intermediary only, not property owner.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Graubünden Tourism exact property detail",
+        "Official regional contact page",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card backup-41cbdda2067b868836; evidence source manual-research-2026-12-05-position-257.",
       "canonicalRegistrySync": "APPLIED",
@@ -3329,12 +3322,11 @@
       "position": 259,
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "Exact-name/address searches for Melina / Mountain View Val Mulin 8 in Laax did not return a corroborated property-specific page. Nearby Val Mulin units were not transferred.",
+      "outcome": "Exact-name and address searches for Melina / Mountain View Val Mulin 8 found nearby accommodation records but no corroborated property-specific Melina detail page or direct contact; no neighbouring-unit facts transferred.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Switzerland Tourism exact-name page",
+        "Exact-name/address search",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card backup-1f256afa9e071b82b0; evidence source manual-research-2026-12-05-position-259.",
       "canonicalRegistrySync": "APPLIED",
@@ -3410,12 +3402,11 @@
       "position": 265,
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "2 rooms, 58 m²; shared parking/laundry; no direct contact.",
+      "outcome": "Follow-up exact-name/locality searches and rental-portal checks did not yield a corroborated property-specific detail page or new attributable contact; existing 2-room/58 m² facts retained without inference.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Relevant Swiss rental portal search",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card backup-a7479452c386d6ac3b; evidence source manual-research-2026-12-05-position-265.",
       "canonicalRegistrySync": "APPLIED",
@@ -3426,12 +3417,11 @@
       "position": 266,
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "2 rooms, 50 m²; shared parking/laundry; no direct contact.",
+      "outcome": "Follow-up exact-name/locality searches and rental-portal checks did not yield a corroborated property-specific detail page or new attributable contact; existing 2-room/50 m² facts retained without inference.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Relevant Swiss rental portal search",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card backup-5caf1f89cacc74c34c; evidence source manual-research-2026-12-05-position-266.",
       "canonicalRegistrySync": "APPLIED",
@@ -3520,12 +3510,11 @@
       "propertyId": "supplied-20261203-b2-037",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "2.5 rooms, 95 m², CHF 1,950/month, first seen 11 Jul 2026, now expired; advertiser Conrad + Magnin AG, original ad link unavailable.",
+      "outcome": "Follow-up search for the historical 2.5-room/95 m² offer and Conrad + Magnin AG did not recover the original property detail URL or a property-linked public contact; expired-offer evidence remains historical only.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "RealAdvisor locality index",
+        "Exact-name/advertiser search",
+        "Public contact/role review"
       ],
       "researchCoverage": "Integrated into canonical card supplied-20261203-b2-037; evidence source manual-research-2026-12-05-position-273.",
       "canonicalRegistrySync": "APPLIED",
@@ -3796,12 +3785,11 @@
       "propertyId": "backup-18e26c90e43012ce3b",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "3.5 rooms, Fadail 1; haus-montana@bluewin.ch, +41 77 466 93 60.",
+      "outcome": "Follow-up searches confirm public Haus Montana routing contact (haus-montana@bluewin.ch; +41 77 466 93 60), but the source does not establish legal ownership or a current management mandate for the Fadail 1 unit.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Exact-name/address search",
+        "Official/public contact review",
+        "Role attribution check"
       ],
       "researchCoverage": "Integrated into canonical card backup-18e26c90e43012ce3b; evidence source manual-research-2026-12-05-position-294.",
       "canonicalRegistrySync": "APPLIED",
@@ -3851,12 +3839,11 @@
       "propertyId": "backup-597c56d9938187ab28",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "2.5 rooms, Fadail 3; same public Haus Montana contact. Conflicting old Studio 406 address retained as alias.",
+      "outcome": "Follow-up searches confirm the same Haus Montana public contact for Fadail 3; the historic Studio 406 address conflict remains unresolved and is preserved as an alias rather than overwritten.",
       "sourcesChecked": [
-        "Exact-name/address search (German/English)",
-        "Relevant Swiss rental portals",
-        "Official/regional accommodation and tourism sources where applicable",
-        "Public contact and intermediary-role review"
+        "Exact-name/address search",
+        "Official/public contact review",
+        "Address-conflict review"
       ],
       "researchCoverage": "Integrated into canonical card backup-597c56d9938187ab28; evidence source manual-research-2026-12-05-position-298.",
       "canonicalRegistrySync": "APPLIED",
@@ -4531,10 +4518,491 @@
       "researchCoverage": "Integrated into canonical card backup-5e0c9d980ea095de01; evidence source manual-research-2026-12-05-position-341.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
+    },
+    {
+      "position": 342,
+      "propertyId": "backup-1f690415e2ab66ab5d",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Lookmove and RealAdvisor exact-address results verify the furnished ground-floor 2.5-room/59 m² apartment at Dorfstrasse 4, Malix; listing states CHF 1,650–1,670 gross/month, garden seating, parking and availability. Lookmove names advertiser Eva Hürlimann; no public direct phone/email exposed.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 343,
+      "propertyId": "backup-570e1ff81527d78ae5",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Graubünden Tourism page identifies Bergesrueh as a holiday apartment at Prasantjanerweg 2, 7074 Malix and publishes g.pfosi@hotmail.com and +41 79 698 58 58. Contact is a public host route, not proof of legal ownership.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 344,
+      "propertyId": "backup-13f4972f3b8e93e81b",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Graubünden Tourism page resolves Bergsicht Malix to Cartschinsweg 51, 7074 Malix; 4.5-room holiday apartment for up to seven, south-facing balcony, garage parking; public route info@belmontimmo.ch / +41 81 255 30 90. Role is intermediary/booking contact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 345,
+      "propertyId": "rental-27d16d98bd56a45f19",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Same official Bergsicht Malix page and same apartment facts/contact as the adjacent distinct canonical record; possible same-unit relationship noted, but this propertyId remains separate and intact.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 346,
+      "propertyId": "backup-15a5cd4b241d270bd3",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Graubünden Tourism page identifies Freude am Berg as a 4.5-room chalet at Brambrüeschstrasse 30, 7074 Malix and publishes B.Augustinus@almavastgoed.nl and +31 252 431050; public host contact only.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 347,
+      "propertyId": "manual-web-mastrils-2022-25-67",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact searches for the historical 2022 2.5-room/67 m² attic listing in 7303 Mastrils found no independent property detail page or attributable contact; source remains a locality-level archive reference.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 348,
+      "propertyId": "manual-web-mastrils-noaddress-25",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact immomax listing confirms a modern 2.5-room/60 m² second-floor apartment in Mastrils with balcony and parking; street address and named advertiser are not published on the accessible detail page. No address inferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 349,
+      "propertyId": "manual-web-mastrils-2022-ragazerstrasse5-3r",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Current portal indexes show Ragazerstrasse 5, 7303 Mastrils as a 20 m² room/flatshare offer, CHF 550/month, rather than a corroborated self-contained three-room dwelling; historical 2022 whole-apartment identity remains unresolved.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 350,
+      "propertyId": "other-188",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact searches for Töbeli 8, 7303 Mastrils and 3.5 rooms/80 m² did not find a matching property-specific page; nearby Töbeli 1 is a distinct 3.5-room/76 m² unit and was not transferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 351,
+      "propertyId": "manual-web-mastrils-tobeli1-35",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Homegate exact listing verifies Töbeli 1, 7303 Mastrils: 3.5 rooms/76 m², CHF 1,600/month, two bedrooms, pellet stove, equipped kitchen, storage and outdoor parking; public advertiser shown as Song, no phone/email exposed.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 352,
+      "propertyId": "manual-web-mastrils-2022-45-91",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name searches for the historical 4.5-room/91 m² terrace apartment in 7303 Mastrils found no independent unit detail or public contact beyond the archived locality page; identity/address unresolved.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 353,
+      "propertyId": "manual-web-mastrils-2022-holiday-60",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Historical 60 m² self-catering holiday apartment in 7303 Mastrils remains supported only by the archived locality reference; exact property page, address and host contact were not corroborated in targeted searches.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 354,
+      "propertyId": "supplied-20261203-b1-022",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "ImmoScout24 exact listing verifies Mülistrasse 2A, 7076 Parpan: 1.5 rooms/25 m², ground floor, CHF 1,200 gross (1,100 + 100), renovated 2026, available 01.12.2026; no named advertiser or public contact exposed in accessible result.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 355,
+      "propertyId": "backup-7b179a05e3c3b62bf0",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Graubünden Tourism page identifies Auf den Böden Haus B as a 2.5-room apartment in a multi-family building and publishes Bödenweg 5, 7076 Parpan, riccarda_schmid@hotmail.com and +41 79 543 53 78. Public host contact only.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 356,
+      "propertyId": "backup-059134ff83d5cd09ba",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Bellavista Mountain Retreats page confirms Bellavista 4 is a renovated 3.5-room/60 m² ground-floor apartment with two bedrooms, private terrace and garden access; Graubünden Tourism resolves address to Schlössligasse 5, 7076 Parpan and publishes ferien@bosshard-fewo.ch / +41 81 356 29 92.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 357,
+      "propertyId": "backup-5437d7489cbdb5340a",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Bellavista Mountain Retreats page confirms Bellavista 6 is a 4.5-room/80 m² upper-floor apartment with three bedrooms and balcony; its distinct Bellavista 6 identity is preserved. The public page did not expose a separate direct phone/email.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 358,
+      "propertyId": "backup-410923aa13b2a54e1f",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name searches for Domo Faber (296 Gu) in Parpan did not reveal a corroborated property-specific page, street address or public contact; no similarly named Triangel unit was substituted.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 359,
+      "propertyId": "backup-354160ad1cf374715d",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name searches for Haus Sunneschy Whg. 202 in Parpan did not establish a property-specific page or public contact; nearby building/unit records remain unlinked.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 360,
+      "propertyId": "backup-9bf3eecdf4a35e6af8",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Im Stützli Seifermann did not yield a source page with a defensible address/contact; existing historical catalogue candidate retained without inferred details.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 361,
+      "propertyId": "backup-211681b5adeae1572c",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Graubünden Tourism page verifies Stüva Curuna as a large 3.5-room apartment at Hauptstrasse 34, 7076 Parpan; public contact info@stueva-curuna.ch and +41 79 319 01 03. Contact is host/booking route, not ownership evidence.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 362,
+      "propertyId": "backup-c403f8f27ec9c1dc9a",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel A Freund did not surface a property-specific page with independently verifiable address or contact; no contact from other Triangel units transferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 363,
+      "propertyId": "backup-6876c0a065a5e42247",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel A Leppin returned a third-party Triangel D listing, not evidence for this A Leppin unit; no cross-unit details or contacts transferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 364,
+      "propertyId": "backup-8c4e795d4cf439b7ed",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel A Mall returned a Triangel D listing, not evidence for this A Mall unit; no cross-unit details or contacts transferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 365,
+      "propertyId": "backup-d911c2009ee8fbb642",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel A Mohr did not corroborate the existing Haus Sunneschy address association; no Triangel D or Sunneschy contact was assigned to this propertyId.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 366,
+      "propertyId": "backup-0c814df3c64952dcda",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel B Rezia did not verify a unit-specific page or the Bellavista 4 address association; distinct card retained and no contact transferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 367,
+      "propertyId": "backup-bb4c2f0a82bbdeae95",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Graubünden Tourism page identifies Triangel C Horbach as a 1.5-room flat at Oberbergstrasse 17, 7076 Parpan and publishes info@belmontimmo.ch / +41 81 255 30 90. Contact is a booking intermediary; not ownership evidence.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 368,
+      "propertyId": "backup-192dc2a8e8702d4f1e",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel C Kiefer did not produce an accessible property-specific page or verified unit/contact details; no details from Triangel C Horbach transferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 369,
+      "propertyId": "backup-b3d72dd773f9bca9e8",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel C Rautenberg did not corroborate a unit-specific detail page; shared Triangel D listing is not evidence for this separate unit.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 370,
+      "propertyId": "backup-7798990e6e9c2f4294",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel C Ronida did not produce an accessible property-specific page or verified unit/contact details; no details from other C units transferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 371,
+      "propertyId": "backup-156aad977f60713d26",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel D Grossenberger did not verify a property-specific detail page or contact; the D Sieben page was not treated as evidence for this distinct unit.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 372,
+      "propertyId": "backup-618593709ce21ca890",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel D Paijmans did not verify a property-specific detail page or contact; no shared-building contact attributed to this unit.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 373,
+      "propertyId": "backup-27ff114c27320a5f43",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel D Petersen did not verify a property-specific detail page or contact; no shared-building contact attributed to this unit.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 374,
+      "propertyId": "backup-149c4344d3871fc438",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel D Sieben found only a third-party portal reference without accessible owner/manager attribution or unit-level public contact; unresolved.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 375,
+      "propertyId": "backup-4ccb49b1b5297b95a4",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name search for Triangel Raber did not establish that the existing Bellavista 6 address association belongs to this unit; no Bellavista contact or details transferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 376,
+      "propertyId": "backup-3a5c472bac1c4660a5",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-05",
+      "outcome": "Official Turrabuel site confirms the holiday-apartment operator publishes info@turrabuel.ch as a public contact route; the page does not establish the legal owner of the specific Turrabuel property card.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 377,
+      "propertyId": "backup-f653ba5859b6b13d69",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Exact-name searches for von Capeller in Parpan did not yield a property-specific page, address or public contact; no unrelated Parpan host details transferred.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
+    },
+    {
+      "position": 378,
+      "propertyId": "rental-4c282fe2cf49094646",
+      "status": "PARTIAL",
+      "completedDate": "2026-12-05",
+      "outcome": "Searches for Ferienwohnung Steinbachhaus / Steinbach 1, Praden found only the Chur Tourism regional accommodation index; no accessible property-specific page or attributable public contact was corroborated.",
+      "sourcesChecked": [
+        "Exact-name/address search (German/English)",
+        "Relevant Swiss rental portals",
+        "Official/regional accommodation and tourism sources where applicable",
+        "Public contact and intermediary-role review"
+      ]
     }
   ],
-  "note": "All 50 research outcomes were applied additively to canonical cards. 37 research outcomes are COMPLETE, 13 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T10:14:49.059Z",
+  "note": "Follow-up batch: 50 next unresolved canonical cards (13 previously PARTIAL items rechecked plus positions 342–378). All 50 outcomes are staged for atomic canonical integration; 17 COMPLETE, 33 PARTIAL. Cursor remains at 211 because unresolved items remain.",
+  "lastUpdatedAt": "2026-12-05T10:28:11.257Z",
   "lastRun": {
     "date": "2026-12-05",
     "requestedCount": 50,
@@ -4552,43 +5020,43 @@
       273,
       294,
       298,
-      305,
-      306,
-      307,
-      308,
-      309,
-      310,
-      311,
-      312,
-      313,
-      314,
-      315,
-      316,
-      317,
-      318,
-      319,
-      320,
-      321,
-      322,
-      323,
-      324,
-      325,
-      326,
-      327,
-      328,
-      329,
-      330,
-      331,
-      332,
-      333,
-      334,
-      335,
-      336,
-      337,
-      338,
-      339,
-      340,
-      341
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374,
+      375,
+      376,
+      377,
+      378
     ],
     "selectedPropertyIds": [
       "backup-a9cd128b72fff483fd",
@@ -4604,54 +5072,52 @@
       "supplied-20261203-b2-037",
       "backup-18e26c90e43012ce3b",
       "backup-597c56d9938187ab28",
-      "backup-fb21184411b32ed6b4",
-      "backup-304768017034fa7094",
-      "backup-51758d11e16666abfd",
-      "backup-16afe15ba036651bb5",
-      "backup-7673ae81374e1ee200",
-      "backup-518438d71e8c0df3d6",
-      "backup-ff346874dd05e624a5",
-      "backup-a424d93407aad7e19b",
-      "backup-66502f9dccbcd278f8",
-      "backup-f31c2ae3ea46a27ed4",
-      "backup-6b6f2480fce71a6c11",
-      "backup-6afeba0dc6ff52cdc5",
-      "supplied-20261203-b1-018",
-      "other-080",
-      "supplied-20261203-b1-019",
-      "supplied-20261203-b1-020",
-      "other-079",
-      "supplied-20261203-b1-021",
-      "backup-3c5f32d23f90a6630c",
-      "backup-a38daa0351c831747d",
-      "backup-44a62af659613ddaaa",
-      "rental-76d99da83b22f2156f",
-      "backup-d5cc5fa9367ae6ade9",
-      "rental-f4366628edcbbfd827",
-      "manual-web-maladers-winkel14-house-25",
-      "backup-f27b70522386cb1289",
-      "other-081",
-      "other-082",
-      "backup-68e88efdea27bc6381",
-      "backup-86f4d02cefb0e2c56b",
-      "backup-4ff2284f91031c963b",
-      "backup-782dac3f4e36e67a88",
-      "backup-693553c56c3418e93c",
-      "backup-d5ab0ed7b409f2139b",
-      "backup-5e92afe13732bb1311",
-      "supplied-20261203-b1-009",
-      "backup-5e0c9d980ea095de01"
+      "backup-1f690415e2ab66ab5d",
+      "backup-570e1ff81527d78ae5",
+      "backup-13f4972f3b8e93e81b",
+      "rental-27d16d98bd56a45f19",
+      "backup-15a5cd4b241d270bd3",
+      "manual-web-mastrils-2022-25-67",
+      "manual-web-mastrils-noaddress-25",
+      "manual-web-mastrils-2022-ragazerstrasse5-3r",
+      "other-188",
+      "manual-web-mastrils-tobeli1-35",
+      "manual-web-mastrils-2022-45-91",
+      "manual-web-mastrils-2022-holiday-60",
+      "supplied-20261203-b1-022",
+      "backup-7b179a05e3c3b62bf0",
+      "backup-059134ff83d5cd09ba",
+      "backup-5437d7489cbdb5340a",
+      "backup-410923aa13b2a54e1f",
+      "backup-354160ad1cf374715d",
+      "backup-9bf3eecdf4a35e6af8",
+      "backup-211681b5adeae1572c",
+      "backup-c403f8f27ec9c1dc9a",
+      "backup-6876c0a065a5e42247",
+      "backup-8c4e795d4cf439b7ed",
+      "backup-d911c2009ee8fbb642",
+      "backup-0c814df3c64952dcda",
+      "backup-bb4c2f0a82bbdeae95",
+      "backup-192dc2a8e8702d4f1e",
+      "backup-b3d72dd773f9bca9e8",
+      "backup-7798990e6e9c2f4294",
+      "backup-156aad977f60713d26",
+      "backup-618593709ce21ca890",
+      "backup-27ff114c27320a5f43",
+      "backup-149c4344d3871fc438",
+      "backup-4ccb49b1b5297b95a4",
+      "backup-3a5c472bac1c4660a5",
+      "backup-f653ba5859b6b13d69",
+      "rental-4c282fe2cf49094646"
     ],
-    "completeCount": 37,
-    "partialCount": 13,
+    "completeCount": 17,
+    "partialCount": 33,
     "blockedCount": 0,
     "firstUncompletedPosition": 212,
-    "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-next-50.jsonl",
-    "note": "All 50 research outcomes were applied additively to canonical cards. 37 research outcomes are COMPLETE, 13 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 50,
-    "integratedAt": "2026-12-05T10:11:54.923Z"
+    "status": "PENDING",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-followup-next-50.jsonl",
+    "note": "Follow-up batch: 50 next unresolved canonical cards (13 previously PARTIAL items rechecked plus positions 342–378). All 50 outcomes are staged for atomic canonical integration; 17 COMPLETE, 33 PARTIAL. Cursor remains at 211 because unresolved items remain."
   },
   "registrySync": {
     "status": "APPLIED",
