@@ -5,7 +5,7 @@ import { mkdtemp, readdir, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
-import { gunzipSync } from 'node:zlib';
+import { gunzipSync, inflateSync, brotliDecompressSync } from 'node:zlib';
 import { execFile as execFileCallback } from 'node:child_process';
 import { getDocumentProxy, extractText } from 'unpdf';
 
@@ -38,8 +38,11 @@ export function parseCommonCrawlWarcPayload(bytes: Uint8Array) {
   if (second < 0) throw Error('WARC_HTTP_HEADER_INVALID');
   const httpHeaders = raw.slice(first + 4, second);
   const contentType = httpHeaders.match(/^content-type:\s*([^\r\n]+)/im)?.[1] || 'application/octet-stream';
-  const body = record.subarray(second + 4);
+  const contentEncoding = (httpHeaders.match(/^content-encoding:\s*([^\r\n]+)/im)?.[1] || '').trim().toLowerCase();
+  let body = record.subarray(second + 4);
   if (!body.length) throw Error('WARC_PAYLOAD_EMPTY');
+  try { if (contentEncoding === 'gzip' || contentEncoding === 'x-gzip') body = gunzipSync(body,{maxOutputLength:MAX_BYTES}); else if (contentEncoding === 'deflate') body = inflateSync(body,{maxOutputLength:MAX_BYTES}); else if (contentEncoding === 'br') body = brotliDecompressSync(body,{maxOutputLength:MAX_BYTES}); } catch { throw Error('WARC_HTTP_BODY_DECOMPRESSION_FAILED'); }
+  if(body.length>MAX_BYTES)throw Error('WARC_PAYLOAD_TOO_LARGE');
   return { bytes: body, contentType, sha256: hash(body) };
 }
 
