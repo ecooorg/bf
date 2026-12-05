@@ -119,6 +119,18 @@
       "lastCheckedAt": "2026-12-03T08:05:28.046Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-5ed81b310655c728",
+      "localityId": "flasch",
+      "name": "Wayback snapshot candidate for Fläsch: /aktuelles/mid/435/details/4649/title/amtliche-publikationen",
+      "canonicalUrl": "https://web.archive.org/web/20220124114230id_/https://www.flaesch.ch/aktuelles/mid/435/details/4649/title/amtliche-publikationen",
+      "canonicalDomain": "web.archive.org",
+      "sourceFamily": "wayback_discovery",
+      "firstSeenAt": "2026-12-05T01:11:16.022Z",
+      "lastCheckedAt": "2026-12-05T01:11:16.022Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

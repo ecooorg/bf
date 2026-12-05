@@ -22165,11 +22165,17 @@
       "title": "Wayback snapshot candidate for Fläsch: /aktuelles/mid/435/details/4649/title/amtliche-publikationen",
       "url": "https://web.archive.org/web/20220124114230id_/https://www.flaesch.ch/aktuelles/mid/435/details/4649/title/amtliche-publikationen",
       "period": "Wayback CDX capture 2022",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.flaesch.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "sourceId": "src-5ed81b310655c728",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-05T01:11:16.022Z",
+      "finalUrl": "https://web.archive.org/web/20220124114230id_/https://www.flaesch.ch/aktuelles/mid/435/details/4649/title/amtliche-publikationen",
+      "captureReason": null,
+      "capturedAt": "2026-12-05T01:11:16.022Z"
     },
     {
       "recordId": "src-b5bf06b4b10e5812",
@@ -22262,8 +22268,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-05T00:41:19.831Z",
+  "collectionCursorLocality": "flasch",
+  "lastCollectionAt": "2026-12-05T01:11:16.022Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
