@@ -426,6 +426,52 @@ export function canonicalizeResidentialProperties(input: CanonicalProperty[]): C
   }
   return result.sort((a,b) => a.localityId.localeCompare(b.localityId) || a.displayName.localeCompare(b.displayName, 'de-CH'));
 }
+/**
+ * Non-destructive registry writer. Existing property IDs are immutable inventory
+ * members: this function never applies admission filters or cross-ID deduplication.
+ * New evidence is unioned only when the exact same propertyId is encountered.
+ */
+export function preserveAllPropertyCards(input: CanonicalProperty[]): CanonicalProperty[] {
+  const byId = new Map<string, CanonicalProperty>();
+  for (const raw of Array.isArray(input) ? input : []) {
+    if (!raw || typeof raw.propertyId !== 'string' || !raw.propertyId || !raw.localityId || !raw.displayName || !Array.isArray(raw.evidence)) continue;
+    const id = String(raw.propertyId);
+    const prior = byId.get(id);
+    if (!prior) {
+      byId.set(id, {
+        ...raw,
+        evidence: [...raw.evidence],
+        contacts: [...(raw.contacts || [])],
+        roles: [...(raw.roles || [])],
+        aliases: [...(raw.aliases || [])],
+        rentalEpisodes: [...(raw.rentalEpisodes || [])],
+        reviewFlags: [...(raw.reviewFlags || [])]
+      });
+      continue;
+    }
+    const union = <T>(a: T[] = [], b: T[] = []) => {
+      const seen = new Set(a.map(value => JSON.stringify(value)));
+      return [...a, ...b.filter(value => { const key = JSON.stringify(value); if (seen.has(key)) return false; seen.add(key); return true; })];
+    };
+    byId.set(id, {
+      ...prior,
+      ...Object.fromEntries(Object.entries(raw).filter(([key, value]) =>
+        !['evidence','contacts','roles','aliases','rentalEpisodes','reviewFlags'].includes(key) &&
+        (prior[key] === null || prior[key] === undefined || prior[key] === '') && value !== null && value !== undefined && value !== ''
+      )),
+      evidence: union(prior.evidence || [], raw.evidence || []),
+      contacts: union(prior.contacts || [], raw.contacts || []),
+      roles: union(prior.roles || [], raw.roles || []),
+      aliases: union(prior.aliases || [], raw.aliases || []),
+      rentalEpisodes: union(prior.rentalEpisodes || [], raw.rentalEpisodes || []),
+      reviewFlags: union(prior.reviewFlags || [], raw.reviewFlags || [])
+    } as CanonicalProperty);
+  }
+  return [...byId.values()].sort((a,b) =>
+    a.localityId.localeCompare(b.localityId) || a.displayName.localeCompare(b.displayName, 'de-CH')
+  );
+}
+
 function completeCanonicalPropertyShape(properties: CanonicalProperty[]): string[] {
   const fields = [...new Set(properties.flatMap(property => Object.keys(property)))].sort();
   const defaults = new Map<string, unknown>();
@@ -813,7 +859,8 @@ export async function buildCanonicalRegistryFromCheckout(root = process.cwd()) {
   });
   const eligibleExisting = existingCanonical.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isBuildingLevelCandidate(row) && !isRejected(row));
   const eligibleStaged = staged.filter(row => !isAggregateCatalogueRecord(row) && !hasNonResidentialBuildingContext(row) && !isBuildingLevelCandidate(row) && !isRejected(row));
-  const properties = canonicalizeResidentialProperties([...eligibleExisting, ...eligibleStaged]);
+  // Absolute preservation: no admission filter or cross-ID merge may remove a saved card.
+  const properties = preserveAllPropertyCards([...existingCanonical, ...staged]);
   // Do not infer owner/landlord from phrases such as "ownership unverified".
   // Use a named role from the card where available; otherwise keep the contact unclassified.
   for (const property of properties) {
