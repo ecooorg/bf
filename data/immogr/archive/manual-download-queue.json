@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:16:20.492Z",
-  "totalManualReview": 280,
+  "generatedAt": "2026-12-05T01:16:45.160Z",
+  "totalManualReview": 281,
   "manualDownloadCandidates": 1,
   "manualAccessCheckCandidates": 54,
-  "manualActionRequiredCandidates": 187,
+  "manualActionRequiredCandidates": 188,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2042,6 +2042,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-05T01:16:20.492Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "malans",
+      "title": "Wayback snapshot candidate for Malans: /de/portrait/geschichtefs/welcome.php/printversion.pdf",
+      "url": "https://web.archive.org/web/20220319175736id_/https://www.malans.ch/de/portrait/geschichtefs/welcome.php/printversion.pdf?print=pdf",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-05T01:16:45.160Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
