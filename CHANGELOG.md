@@ -1,3 +1,8 @@
+## 2026-12-05 — P133.20 — ImmoGR enrichment script allowlist
+
+- Added the new provenance-safe manual field-update helper to the maintained scripts allowlist so the archive self-test can proceed through its regression and build gates.
+- Package patch advanced to 133.20; package-lock root metadata synchronized.
+
 ## 2026-12-05 — P133.19 — Official GWR field enrichment
 
 - Extended the manual-research integration contract to apply provenance-backed field updates only when canonical fields are empty; conflicting populated values are retained and recorded for review.
