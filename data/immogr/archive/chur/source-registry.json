@@ -3047,6 +3047,18 @@
       "lastCheckedAt": "2026-12-04T23:16:20.609Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-c1087a32989fcf0f",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Die Reblaus - Hans Moser & Bruno Seidler-Winkler Wiener Schrammelorchester",
+      "canonicalUrl": "https://archive.org/details/die-reblaus-hans-moser-bruno-seidler-winkler-wiener-schrammelorchester",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-05T00:00:56.083Z",
+      "lastCheckedAt": "2026-12-05T00:00:56.083Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
