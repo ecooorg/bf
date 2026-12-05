@@ -36,3 +36,38 @@ jobs:
           IMMOGR_GITHUB_TOKEN: ${{ github.token }}
           IMMOGR_GITHUB_REPOSITORY: ${{ github.repository }}
         run: node --import tsx scripts/immogr-archive-collect.mjs
+      - name: Regenerate and verify compact HTML from the latest canonical registry
+        run: |
+          git remote set-url origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4; do
+            echo "Compact HTML synchronization attempt ${attempt}/4"
+            git fetch origin main
+            git reset --hard origin/main
+            npm run immogr:export-cards
+            node --input-type=module <<'NODE'
+            import { readFileSync } from "node:fs";
+            const rows = readFileSync("data/immogr/registry/properties.jsonl", "utf8").split(/\r?\n/).filter(Boolean);
+            const html = readFileSync("data/immogr-properties-compact.html", "utf8");
+            const cards = html.split('<article class="card"').slice(1).map(part => part.split("</article>")[0]);
+            if (cards.length !== rows.length) throw new Error("Compact HTML card count differs from canonical registry");
+            const ids = rows.map(line => JSON.parse(line).propertyId);
+            for (const id of ids) if (!html.includes('id="property-' + id + '"')) throw new Error("Compact HTML is missing canonical card " + id);
+            if ((html.match(/id="locality-/g) || []).length !== 45) throw new Error("Compact HTML must contain all 45 locality sections");
+            console.log("Verified " + rows.length + " canonical cards across 45 localities.");
+            NODE
+            git add data/immogr-properties-compact.html
+            if git diff --cached --quiet; then
+              echo "Compact HTML is already synchronized."
+              exit 0
+            fi
+            git commit -m "[skip render] [skip ci] ImmoGR: synchronize compact HTML from canonical registry"
+            if git push origin HEAD:main; then
+              echo "Compact HTML synchronized and committed to main."
+              exit 0
+            fi
+            echo "main advanced during export; retrying from the latest canonical registry."
+          done
+          echo "Could not synchronize compact HTML after four fast-forward attempts."
+          exit 1
