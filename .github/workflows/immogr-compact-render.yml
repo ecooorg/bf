@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'data/immogr/registry/properties.jsonl'
+      - 'data/immogr/enrichment/manual-research/**'
+      - 'scripts/immogr-integrate-manual-research.mjs'
       - 'scripts/immogr-property-card-export.mjs'
       - 'server/immogr/canonical-registry.ts'
       - 'src/immogr/property-display-model.ts'
@@ -40,6 +42,8 @@ jobs:
           cache-dependency-path: package-lock.json
       - name: Install locked dependencies
         run: npm ci --no-audit --no-fund
+      - name: Integrate pending manual research into canonical property cards
+        run: node scripts/immogr-integrate-manual-research.mjs
       - name: Render HTML exclusively from the canonical registry and verify the derived view
         run: |
           npm run immogr:export-cards
@@ -63,13 +67,14 @@ jobs:
         run: |
           git fetch origin main
           git rebase origin/main
+          node scripts/immogr-integrate-manual-research.mjs
           npm run immogr:export-cards
           node --input-type=module -e 'import { readFileSync } from "node:fs"; const rows=readFileSync("data/immogr/registry/properties.jsonl","utf8").split(/\r?\n/).filter(Boolean); const html=readFileSync("data/immogr-properties-compact.html","utf8"); const cards=(html.match(/<article class="card"/g)||[]).length; if(cards!==rows.length) throw new Error("Compact HTML count "+cards+" does not match canonical registry count "+rows.length);'
-      - name: Commit the single derived HTML representation
+      - name: Commit the integrated canonical registry, progress ledger and derived HTML atomically
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/immogr-properties-compact.html
+          git add data/immogr/registry/properties.jsonl data/immogr/enrichment/manual-research/progress.json data/immogr-properties-compact.html
           if git diff --cached --quiet; then
             echo "Compact HTML is already up to date."
             exit 0

@@ -1,3 +1,17 @@
+## 2026-12-05 — P133.16 — Atomic ImmoGR manual research integration
+
+### Change record
+
+- Added a fail-closed integration step for staged ImmoGR manual research batches. Research findings and public contacts are now applied to canonical cards before the compact HTML export; PARTIAL records remain unresolved and block the completion cursor.
+- Extended the serialized compact-render workflow to process staged batches, regenerate the HTML from the canonical registry, verify the inventory, and commit registry, progress and HTML together.
+- Large canonical files are written by a Git checkout in GitHub Actions, not the size-limited GitHub Contents API.
+
+### Technical record
+
+- Added an idempotent integration script with source provenance, contact deduplication, exact propertyId matching and pre/post identity-set checks.
+- Updated ImmoGR module instructions with the mandatory staging → integration → export → verification contract.
+- Package patch advanced from 133.15 to 133.16; package-lock root identity metadata synchronized.
+
 ## 2026-12-05 — CI governance contract repair
 
 ### Change record

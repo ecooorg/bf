@@ -116,3 +116,23 @@ This runbook applies only when the Owner explicitly requests research/enrichment
 - Show property facts and evidenced property-specific links; never substitute locality/category feeds, agency home pages or contact pages for an object detail URL.
 - For discovery output, put the property-card count first and present numbered cards before methodology commentary. Separate counts for propertyIds, source records, offers, owner-role attribution, direct contacts, intermediary contacts, unresolved candidates and pending source/page work.
 - Do not force a “Next actions” block at the end of every response. State concrete remaining gaps only when they materially affect the requested outcome.
+
+
+## 11. Large canonical registry writes and atomic enrichment completion (mandatory)
+
+The canonical registry is larger than the reliable payload limit of GitHub's Contents API. **Never use the Contents API `create_file` or `update_file` actions to write `data/immogr/registry/properties.jsonl` or other multi-megabyte generated artifacts.** Do not stop after staging research results because a large-file write failed.
+
+### Standard manual-enrichment delivery
+
+1. Research exactly the requested N existing canonical cards and save one dated JSONL batch under `data/immogr/enrichment/manual-research/`.
+2. Update `progress.json` with the exact selected IDs, counts, staged file path and `canonicalRegistrySync: "PENDING"`. Do not mark the batch integrated or advance the cursor.
+3. Commit the small batch/progress changes to `main`. The serialized `.github/workflows/immogr-compact-render.yml` workflow automatically detects the pending batch and applies it.
+4. The workflow's integration script additively writes source-backed evidence and public contacts to exact matching IDs, deduplicates contacts, preserves conflicts, and leaves PARTIAL/BLOCKED statuses intact. It verifies JSONL validity, exact batch coverage, uniqueness and the full pre-write/post-write `propertyId` set.
+5. The same workflow runs `npm run immogr:export-cards` from the updated canonical registry, verifies the compact HTML card count and presentation, runs ImmoGR archive tests and typecheck, then commits `properties.jsonl`, `progress.json` and `immogr-properties-compact.html` together.
+6. Completion is reported only after the workflow commit is visible on `main` and Render deploys that commit. If the workflow fails, the batch remains pending; inspect its logs and fix/re-run the workflow. Never claim that staged JSONL equals integrated cards.
+
+### Large-file write fallback
+
+When a direct Git write is unavoidable, use a real repository checkout and ordinary Git object/commit/push operations, or the Git Data API Blob → Tree → Commit → fast-forward ref sequence. For Git Data API writes, base the tree on the latest `main`, use the exact current head as parent, and update the ref with an expected-SHA lease. If `main` moved, reload and reapply; never force-push. A single logical enrichment delivery must include the canonical registry, compact HTML and progress ledger in one verified commit.
+
+The compact-render workflow is the normal large-file writer. It is serialized with other ImmoGR archive writers and re-runs integration after rebasing on the latest `main`. The integration script is idempotent, so retries cannot duplicate evidence or contacts.
