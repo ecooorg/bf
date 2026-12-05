@@ -158,6 +158,7 @@ test('Provider-free Core CI and scoped ImmoGR archive regression run on main pus
       assert.match(source, /data\/immogr-properties-compact\.html/);
       assert.match(source, /git fetch origin main/);
       assert.match(source, /Compact HTML card count differs from canonical registry/);
+      assert.match(source, /\n          NODE\n/);
       const collectorRoutes = readFileSync(path.join(root, 'server/immogr/index.ts'), 'utf8');
       assert.ok(collectorRoutes.includes('dispatchArchiveScheduledWorkflow'));
       const server = readFileSync(path.join(root, 'server.ts'), 'utf8');
