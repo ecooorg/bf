@@ -22140,19 +22140,6 @@
       "capturedAt": "2026-12-05T00:00:56.083Z"
     },
     {
-      "recordId": "src-fa00b0a63fe56554",
-      "sourceId": "src-fa00b0a63fe56554",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Graphic Violence",
-      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2Fdie-reblaus-hans-moser-bruno-seidler-winkler-wiener-schrammelorchester",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Die Reblaus - Hans Moser & Bruno Seidler-Winkler Wiener Schrammelorchester",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/die-reblaus-hans-moser-bruno-seidler-winkler-wiener-schrammelorchester"
-    },
-    {
       "recordId": "src-087492c0bf648f89",
       "sourceId": "src-087492c0bf648f89",
       "locality": "chur",
@@ -22205,7 +22192,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-05T00:00:56.083Z",
+  "lastCollectionAt": "2026-12-05T00:01:02.037Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
