@@ -61,10 +61,10 @@
       "propertyId": "other-083",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Canonical evidence is a Comparis locality/category page, not a property-detail URL. Searched S1/S2/S3/S6/S9/S11 for \"Am Pl. 1\" / \"Am Platz 1\" Bonaduz and variants; no exact listing with named advertiser or public phone/email recovered in this bounded pass. No municipal Baugesuch or project page linked the unit to a published contact. COMPLETE with no new phone/email after checklist (exact evidence re-opened; no named party to resolve; three+ non-portal families searched; archive/search negative for contact).",
-      "researchCoverage": "Integrated into canonical card other-083; evidence source manual-research-2026-12-06-position-6.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "outcome": "The public Gewerbeverein Bonaduz directory lists Graubündner Kantonalbank, Geschäftsstelle Bonaduz, at the exact address Am Platz 1 and publishes 081 650 20 00. Retained as an address candidate only; no residential-unit or management link is established.",
+      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 7,
@@ -81,10 +81,10 @@
       "propertyId": "other-085",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact listing for Sculmserstrasse 1 (4.5 rooms, 134 m²) names Monika Degiacomi as advertiser. Register-derived company history identifies redhome GmbH as a real-estate management/letting company historically registered at this address, but its registered office moved to Vignel 17 in 2024 and no public phone/email was found for the company in the checked sources. The current mandate is unconfirmed; no company or personal contact was added.",
-      "researchCoverage": "Integrated into canonical card other-085; evidence source manual-research-2026-12-06-position-8.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "outcome": "SwissYP lists redcom AG at the exact address Sculmserstrasse 1 and publishes +41 81 641 16 41. redhome GmbH's historic registered office at this address is not a current mandate; only redcom's public number is retained as an address candidate.",
+      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 9,
@@ -98,10 +98,10 @@
       "propertyId": "other-180",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address search surfaced a TCM practice at Versamerstrasse 8 with a published business phone, and a local business directory also lists another practice at that address. Neither source links the business to the residential apartment record (4.5 rooms, 98 m²); this may be a different unit/use within the building. No business contact was attached to the apartment. Property-specific public phone/email not found in this bounded pass.",
-      "researchCoverage": "Integrated into canonical card other-180; evidence source manual-research-2026-12-06-position-10.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "outcome": "TCM Degiacomi's official contact page publishes +41 79 352 38 08 and info@tcm-degiacomi.ch at the exact address Versamerstrasse 8; local.ch corroborates both. Both retained as address candidates only; no link to the apartment or its management is established.",
+      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 2
     },
     {
       "position": 11,
@@ -478,14 +478,14 @@
       "address": "Kasernenstrasse 25, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Reopened the exact Flatfox listing (CHF 1,105); it is no longer available and exposes no named advertiser or direct phone/email. Cross-checked Comparis and other Chur portal indexes plus exact-address variants. The accessible evidence supports only the former Flatfox contact route; no direct contact details were found.",
+      "outcome": "Coop Pronto's official store page publishes +41 81 252 18 09 at the exact address Kasernenstrasse 25; local.ch corroborates the branch and number. Retained as an address candidate only; no residential letting/management link is established.",
       "sourcesChecked": [
         "Flatfox exact detail 86258981",
         "Comparis Chur rental index"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-001; evidence source manual-research-2026-12-06-position-36.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 37,
@@ -540,14 +540,14 @@
       "address": "Masanserstrasse 45, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Rechecked the exact Masanserstrasse 45 candidate against the Comparis listing, exact-address variants and the official BFS/GWR building match. The public GWR record identifies a multi-dwelling building but provides no owner or contact details; no named letting party was recovered from the checked portals or directories. No phone/email found and no address-based business contact was attached.",
+      "outcome": "local.ch lists Rudolf Steiner Spielgruppe KINDERREIGEN and publishes +41 79 128 27 84 at the exact address Masanserstrasse 45. Retained as an address candidate only; no link to the apartment or its management is established.",
       "sourcesChecked": [
         "Comparis Chur listing index",
         "German/English exact-address and room/area searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-100; evidence source manual-research-2026-12-06-position-40.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 41,
@@ -7864,65 +7864,52 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 10 research outcomes were applied additively to canonical cards. 10 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T17:56:15.986Z",
+  "note": "Five-card retroactive exact-address pass. Added six publicly sourced phone/email fields across five exact street-address matches. Every contact is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. No unit, ownership or management relationship is inferred.",
+  "lastUpdatedAt": "2026-12-06T18:20:00.000Z",
   "lastRun": {
     "date": "2026-12-06",
-    "requestedCount": 10,
+    "requestedCount": 5,
     "newResearchCount": 0,
-    "recheckedCount": 10,
+    "recheckedCount": 5,
     "selectedPositions": [
-      19,
-      33,
+      6,
+      8,
+      10,
       36,
-      37,
-      40,
-      41,
-      42,
-      44,
-      48,
-      49
+      40
     ],
     "selectedPropertyIds": [
-      "backup-41749438767c0926c8",
-      "supplied-20261203-b2-016",
+      "other-083",
+      "other-085",
+      "other-180",
       "supplied-20261203-b2-001",
-      "other-105",
-      "other-100",
-      "other-098",
-      "supplied-20261203-b2-002",
-      "other-099",
-      "other-110",
-      "other-108"
+      "other-100"
     ],
-    "completeCount": 10,
+    "completeCount": 5,
     "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-chur-cazis-pass-3.jsonl",
-    "contactsAdded": 11,
-    "targetMissingPhoneEmailCountAtStart": 186,
-    "targetMissingPhoneEmailCountRemainingAfterBatch": 182,
-    "note": "All 10 research outcomes were applied additively to canonical cards. 10 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 10,
-    "integratedAt": "2026-12-06T17:56:15.986Z"
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl",
+    "contactsAdded": 6,
+    "targetMissingPhoneEmailCountAtStart": 182,
+    "targetMissingPhoneEmailCountRemainingAfterBatch": 177,
+    "note": "Five-card retroactive exact-address pass. Added six publicly sourced phone/email fields across five exact street-address matches. Every contact is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. No unit, ownership or management relationship is inferred."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-chur-cazis-pass-3.jsonl",
-    "integratedCount": 10,
-    "completeCount": 10,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl",
+    "integratedCount": 0,
+    "completeCount": 5,
     "partialCount": 0,
     "blockedCount": 0,
-    "evidenceAdded": 9,
-    "contactsAdded": 10,
+    "evidenceAdded": 0,
+    "contactsAdded": 0,
     "contactsEnriched": 0,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T17:56:15.986Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9349,6 +9336,37 @@
       "targetMissingPhoneEmailCountAtStart": 186,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 182,
       "note": "Ten-card Chur/Cazis deep-search pass. Added 11 publicly sourced phone/email candidates across four exact-address matches; every candidate is low-confidence, requires_confirmation and explicitly labelled Requires clarification. Six other cards had no defensible public phone/email; no unrelated nearby contacts were attached."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 5,
+      "newResearchCount": 0,
+      "recheckedCount": 5,
+      "selectedPositions": [
+        6,
+        8,
+        10,
+        36,
+        40
+      ],
+      "selectedPropertyIds": [
+        "other-083",
+        "other-085",
+        "other-180",
+        "supplied-20261203-b2-001",
+        "other-100"
+      ],
+      "completeCount": 5,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl",
+      "contactsAdded": 6,
+      "targetMissingPhoneEmailCountAtStart": 182,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 177,
+      "note": "Five-card retroactive exact-address pass. Added six publicly sourced phone/email fields across five exact street-address matches. Every contact is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. No unit, ownership or management relationship is inferred."
     }
   ],
   "contactResearchHistory": [
@@ -9579,6 +9597,37 @@
       "targetMissingPhoneEmailCountAtStart": 186,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 182,
       "note": "Ten-card Chur/Cazis deep-search pass. Added 11 publicly sourced phone/email candidates across four exact-address matches; every candidate is low-confidence, requires_confirmation and explicitly labelled Requires clarification. Six other cards had no defensible public phone/email; no unrelated nearby contacts were attached."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 5,
+      "newResearchCount": 0,
+      "recheckedCount": 5,
+      "selectedPositions": [
+        6,
+        8,
+        10,
+        36,
+        40
+      ],
+      "selectedPropertyIds": [
+        "other-083",
+        "other-085",
+        "other-180",
+        "supplied-20261203-b2-001",
+        "other-100"
+      ],
+      "completeCount": 5,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl",
+      "contactsAdded": 6,
+      "targetMissingPhoneEmailCountAtStart": 182,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 177,
+      "note": "Five-card retroactive exact-address pass. Added six publicly sourced phone/email fields across five exact street-address matches. Every contact is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. No unit, ownership or management relationship is inferred."
     }
   ]
 }
