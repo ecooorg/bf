@@ -41,8 +41,8 @@ test('ImmoGR all-locality screen exposes settings, apply and reset controls', ()
   assert.match(ui, /data-testid="immogr-locality-select-all"/);
   assert.match(ui, /data-testid="immogr-locality-clear-all"/);
   assert.match(ui, /Choose any number of localities/);
-  assert.match(ui, /selectedLocalities\\.length===1/);
-  assert.match(ui, /selectedLocalities\\.includes/);
+  assert.match(ui, /selectedLocalities\.length===1/);
+  assert.match(ui, /selectedLocalities\.includes/);
   assert.doesNotMatch(ui, /data-testid="immogr-locality-dropdown"/);
   assert.match(ui, /data-testid="immogr-save-html"/);
   assert.match(ui, /⚙ Settings/);
