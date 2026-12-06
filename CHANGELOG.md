@@ -1,3 +1,10 @@
+## 2026-12-06 — P133.32 — ImmoGR room-range filters and CI test repair
+
+- Replaced the discrete room-count selector with inclusive minimum/maximum fields, matching the price and area controls. Inputs accept half-room increments (0.5), so a 3–5 range includes 3, 3.5, 4, 4.5 and 5 rooms.
+- Updated the canonical presentation filter to apply numeric room bounds without rounding and added regression cases for inclusive boundaries, half-room values and one-sided ranges.
+- Repaired two obsolete UI contract assertions that still required the retired “Select a locality” prompt; they now assert the Settings/filter controls.
+- Package patch advanced to 133.32; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.31 — ImmoGR presentation filters
 
 - Replaced the all-localities empty-state search prompt with a Settings control and an accessible filter dialog for room count, CHF price range and dwelling-area range.
