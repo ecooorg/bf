@@ -57,7 +57,8 @@ test('ImmoGR all-locality screen exposes settings, apply and reset controls', ()
   assert.match(ui, /data-testid="immogr-filter-min-rooms"/);
   assert.match(ui, /data-testid="immogr-filter-max-rooms"/);
   assert.match(ui, /step="0\.5"/);
-  assert.match(ui, /data-testid="immogr-filter-apply"/);\n  assert.match(ui, />Apply filters<\/button>/);
+  assert.match(ui, /data-testid="immogr-filter-apply"/);
+  assert.match(ui, />Apply filters<\/button>/);
   assert.match(ui, />Reset filters<\/button>/);
   assert.match(ui, /filterPropertyCards\(cards,activeFilters\)/);
   assert.match(ui, /for\(const card of allFilteredCards\)/);
