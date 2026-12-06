@@ -1,3 +1,11 @@
+## 2026-12-06 — P133.31 — ImmoGR presentation filters
+
+- Replaced the all-localities empty-state search prompt with a Settings control and an accessible filter dialog for room count, CHF price range and dwelling-area range.
+- Applied filters to the in-memory presentation projection while preserving the canonical registry and all property IDs; locality grouping and displayed locality counts now reflect the filtered result set.
+- Unknown values remain visible without a filter and are excluded only when the corresponding numeric criterion is active. Reported/building area is not treated as dwelling area.
+- Added regression tests for individual and combined filters, formatted CHF prices, unknown values, area semantics and screen controls.
+- Package patch advanced to 133.31; package-lock root identity metadata synchronized.
+
 ## 2026-12-05 — P133.30 — Fix scanned-PDF OCR input type
 
 - Fixed PDF.js input normalization: the OCR pipeline now passes a plain `Uint8Array` rather than Node `Buffer`, as required by `unpdf`. This restores processing of image-only scanned PDFs instead of failing before Poppler/Tesseract fallback.
