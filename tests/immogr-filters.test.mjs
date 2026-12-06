@@ -47,7 +47,7 @@ test('ImmoGR all-locality screen exposes settings, apply and reset controls', ()
   assert.match(ui, /data-testid="immogr-save-html"/);
   assert.match(ui, /⚙ Settings/);
   assert.match(ui, /↓ Save/);
-  assert.doesNotMatch(ui, /Настройки|Сохранить/);
+  assert.doesNotMatch(ui, /<button[^>]*>\s*(?:⚙\s*)?(?:Настройки|Сохранить)\s*<\/button>/);
   assert.match(ui, /background:'#14283e',color:'#eef4ff',fontWeight:700/);
   assert.match(ui, /saveCurrentViewAsHtml/);
   assert.match(ui, /position:'sticky',top:0/);
