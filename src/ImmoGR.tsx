@@ -153,12 +153,13 @@ export default function ImmoGR() {
   finally { if(sequence===requestSequence.current)setBusy(false); }
  }
  const allCards=report?.localityId==='all'?report.cards||[]:[];
- const filteredCards=filterPropertyCards(allCards,activeFilters);
- const cards=filteredCards.filter(card=>selected==='all'||card.localityId===selected);
+ const cards=allCards.filter(card=>selected==='all'||card.localityId===selected);
+ const filteredCards=filterPropertyCards(cards,activeFilters);
+ const allFilteredCards=filterPropertyCards(allCards,activeFilters);
  const localityCounts=new Map<string,number>(SORTED_LOCALITIES.map(([id])=>[id,0]));
- for(const card of filteredCards){const id=card.localityId||String(card.id||'').split(':')[0];if(localityCounts.has(id))localityCounts.set(id,(localityCounts.get(id)||0)+1);}
+ for(const card of allFilteredCards){const id=card.localityId||String(card.id||'').split(':')[0];if(localityCounts.has(id))localityCounts.set(id,(localityCounts.get(id)||0)+1);}
  const sections=(selected==='all'?SORTED_LOCALITIES:SORTED_LOCALITIES.filter(([id])=>id===selected)).map(([id,name])=>({
-  id,name,cards:cards.filter(card=>(card.localityId||selected)===id).sort((a,b)=>a.title.localeCompare(b.title,'de-CH'))
+  id,name,cards:filteredCards.filter(card=>(card.localityId||selected)===id).sort((a,b)=>a.title.localeCompare(b.title,'de-CH'))
  }));
  return <main data-testid="immogr-root" style={{maxWidth:1180,margin:'0 auto',padding:'16px',fontFamily:'system-ui,sans-serif',fontSize:14,lineHeight:1.5}}>
   <style>{'.immogr-toc-list{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:2px}.immogr-toc-list a,.immogr-toc-list a:visited{color:#0000ee;text-decoration:underline;white-space:nowrap}.immogr-toc-list a:hover{text-decoration:none}.immogr-toc-list a:not(:last-child)::after{content:\',\';color:#202124}a,a:visited{color:#0000ee}.immogr-card{color:#000}.immogr-card strong{color:#188038}.immogr-card .immogr-missing{color:#d93025}.immogr-card summary{color:#0000ee;cursor:pointer;text-decoration:underline}.immogr-card-list{display:grid;grid-template-columns:minmax(0,760px);gap:12px;align-items:start}'}</style>
@@ -192,14 +193,14 @@ export default function ImmoGR() {
   <nav data-testid="immogr-locality-toc" aria-label="Оглавление по населённым пунктам" style={{background:'#fff',border:'1px solid #d6dce3',borderRadius:10,padding:12,marginBottom:20}}>
    <h2 style={{fontSize:18,margin:'0 0 10px'}}>Оглавление</h2>
    <div className="immogr-toc-list">
-    <a href="#immogr-property-cards" onClick={event=>{if(selected!=='all'){event.preventDefault();setSelected('all');}}}>All-{filteredCards.length}</a>
+    <a href="#immogr-property-cards" onClick={event=>{if(selected!=='all'){event.preventDefault();setSelected('all');}}}>All-{allFilteredCards.length}</a>
     {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'&&selected!==id){event.preventDefault();setSelected(id);}}}>{name}-{localityCounts.get(id)||0}</a>)}
    </div>
   </nav>
   <section id="immogr-property-cards" aria-label="Property cards" aria-live="polite">
-   {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Loading previously saved cards…</p>}
-   {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">{Object.values(activeFilters).some(value=>value!=null)?'По заданным фильтрам объектов не найдено. Откройте «Настройки» и измените условия.':selected==='all'?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for this locality yet.'}</p>}
-   {cards.length>0&&sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:26}}>
+   {loadingSaved&&filteredCards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Loading previously saved cards…</p>}
+   {!loadingSaved&&!error&&filteredCards.length===0&&<p data-testid="immogr-empty-archive">{Object.values(activeFilters).some(value=>value!=null)?'По заданным фильтрам объектов не найдено. Откройте «Настройки» и измените условия.':selected==='all'?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for this locality yet.'}</p>}
+   {filteredCards.length>0&&sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:26}}>
     <h2 style={{fontSize:21,borderBottom:'2px solid #d8e0e7',paddingBottom:6,margin:'0 0 10px'}}>{section.name} <span style={{fontSize:14,fontWeight:400,color:'#65717d'}}>({section.cards.length})</span></h2>
     {section.cards.length>0?<div className="immogr-card-list" data-testid="immogr-candidate-cards">
      {section.cards.map(card=><PropertyCard key={card.id} card={card}/>)}
