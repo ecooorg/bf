@@ -7850,52 +7850,44 @@
     }
   ],
   "note": "All 4 research outcomes were applied additively to canonical cards. 4 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T17:48:06.215Z",
+  "lastUpdatedAt": "2026-12-06T17:50:09.326Z",
   "lastRun": {
     "date": "2026-12-06",
-    "requestedCount": 4,
+    "requestedCount": 5,
     "newResearchCount": 0,
-    "recheckedCount": 4,
+    "recheckedCount": 5,
     "selectedPositions": [
-      88,
-      147,
-      223,
-      227
+      6,
+      15,
+      16,
+      17,
+      22
     ],
     "selectedPropertyIds": [
-      "other-074",
-      "other-072",
-      "other-087",
-      "other-088"
+      "other-083",
+      "backup-2bf810cb1e9dcc06f8",
+      "backup-8a6bd84bdc94850658",
+      "other-089",
+      "other-093"
     ],
-    "completeCount": 4,
-    "partialCount": 0,
+    "completeCount": 3,
+    "partialCount": 2,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
-    "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
-    "contactsAdded": 5,
-    "targetContactlessCountAtStart": 176,
-    "targetContactlessCountRemainingAfterBatch": 172,
-    "note": "All 4 research outcomes were applied additively to canonical cards. 4 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 4,
-    "integratedAt": "2026-12-06T17:48:06.215Z"
+    "status": "PARTIAL",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-2-verified.jsonl",
+    "contactsAdded": 2,
+    "targetMissingPhoneEmailCountAtStart": 187,
+    "targetMissingPhoneEmailCountRemainingAfterBatch": 186,
+    "note": "Deep public contact pass on five remaining cards. Added official Rickys AG phone and email for the exact Cavendel 21 listing as intermediary contacts. Three outcomes are COMPLETE; two remain PARTIAL because advertiser/developer identity or official contact-page checks remain unresolved."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
-    "integratedCount": 4,
-    "completeCount": 4,
-    "partialCount": 0,
-    "blockedCount": 0,
-    "evidenceAdded": 0,
-    "contactsAdded": 0,
-    "contactsEnriched": 0,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-2-verified.jsonl",
+    "integratedCount": 0,
     "propertyCountBefore": 563,
-    "propertyCountAfter": 563,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T17:48:06.215Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9250,6 +9242,37 @@
       "targetMissingPhoneEmailCountRemainingAfterBatch": 187,
       "contactsAdded": 2,
       "note": "Initial five-card deep contact-discovery pass. One exact listing-to-agency employee match yielded a public work phone and email; four other cards were reviewed without attaching unverified contact data."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 5,
+      "newResearchCount": 0,
+      "recheckedCount": 5,
+      "selectedPositions": [
+        6,
+        15,
+        16,
+        17,
+        22
+      ],
+      "selectedPropertyIds": [
+        "other-083",
+        "backup-2bf810cb1e9dcc06f8",
+        "backup-8a6bd84bdc94850658",
+        "other-089",
+        "other-093"
+      ],
+      "completeCount": 3,
+      "partialCount": 2,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-2-verified.jsonl",
+      "contactsAdded": 2,
+      "targetMissingPhoneEmailCountAtStart": 187,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 186,
+      "note": "Deep public contact pass on five remaining cards. Added official Rickys AG phone and email for the exact Cavendel 21 listing as intermediary contacts. Three outcomes are COMPLETE; two remain PARTIAL because advertiser/developer identity or official contact-page checks remain unresolved."
     }
   ],
   "contactResearchHistory": [
@@ -9408,6 +9431,37 @@
       "targetMissingPhoneEmailCountRemainingAfterBatch": 187,
       "contactsAdded": 2,
       "note": "Initial five-card deep contact-discovery pass. One exact listing-to-agency employee match yielded a public work phone and email; four other cards were reviewed without attaching unverified contact data."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 5,
+      "newResearchCount": 0,
+      "recheckedCount": 5,
+      "selectedPositions": [
+        6,
+        15,
+        16,
+        17,
+        22
+      ],
+      "selectedPropertyIds": [
+        "other-083",
+        "backup-2bf810cb1e9dcc06f8",
+        "backup-8a6bd84bdc94850658",
+        "other-089",
+        "other-093"
+      ],
+      "completeCount": 3,
+      "partialCount": 2,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-2-verified.jsonl",
+      "contactsAdded": 2,
+      "targetMissingPhoneEmailCountAtStart": 187,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 186,
+      "note": "Deep public contact pass on five remaining cards. Added official Rickys AG phone and email for the exact Cavendel 21 listing as intermediary contacts. Three outcomes are COMPLETE; two remain PARTIAL because advertiser/developer identity or official contact-page checks remain unresolved."
     }
   ]
 }

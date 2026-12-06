@@ -1,3 +1,14 @@
+## 2026-12-06 — P133.52 — Add verified agency contact for Cavendel 21
+
+### Change record
+- Added the official Rickys AG business telephone and email to the existing Cavendel 21 card, where the exact rental listing identifies Rickys AG as advertiser. Both fields are explicitly classified as agency/intermediary contacts, not owner contacts.
+- Recorded a five-card deep-search pass: three COMPLETE outcomes and two PARTIAL outcomes with unresolved official-source checks. No property cards or existing card information were removed.
+
+### Technical record
+- CHANGE: staged `contact-discovery-2026-12-06-batch-2-verified.jsonl` and set the progress ledger to PENDING for serialized canonical integration. The original Trovas page was inaccessible; the exact property-to-agency link was cross-checked against an independent listing and the agency's official contact page.
+- CHANGE: package patch advanced to 133.52; only the four root package identity fields in package-lock.json were synchronized.
+- NOT_RUN: post-commit core-ci, archive workflow and Render deployment; release gates remain to be checked against the resulting commit.
+
 ## 2026-12-06 — P133.51 — Integrate verified public contacts for four ImmoGR cards
 
 ### Change record
