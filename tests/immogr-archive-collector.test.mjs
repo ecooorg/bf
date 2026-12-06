@@ -275,7 +275,7 @@ test('ImmoGR screen loads one all-localities registry snapshot per app mount and
  assert.match(ui,/\},\[\]\);/);
  assert.match(ui,/REGISTRY_SNAPSHOT_KEY/);
  assert.match(ui,/sessionStorage\.setItem/);
- assert.match(ui,/const cards=allCards\.filter\(card=>selected==='all'\|\|card\.localityId===selected\)/);
+ assert.match(ui,/const cards=allCards\.filter\(card=>selectedLocalities\.includes/);
  assert.doesNotMatch(ui,/fetch\(endpoint/);
 });
 
