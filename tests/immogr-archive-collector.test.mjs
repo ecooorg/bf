@@ -1241,7 +1241,7 @@ test('ImmoGR app groups locality links into one continuous wrapping index with l
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.ok(ui.includes('data-testid="immogr-locality-toc"'));
  assert.ok(ui.includes('immogr-toc-list'));
- assert.ok(ui.includes('All-{allCards.length}'));
+ assert.ok(ui.includes('All-{allFilteredCards.length}'));
  assert.ok(ui.includes('name}-{localityCounts.get(id)||0}'));
  assert.ok(ui.includes('flex-wrap:wrap'));
  assert.ok(ui.includes('flex-wrap:wrap'));
