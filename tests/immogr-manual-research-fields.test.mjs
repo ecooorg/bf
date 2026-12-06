@@ -105,3 +105,17 @@ test('manual contact recheck upgrades an existing public number with a verified 
   assert.equal(existing.confidence, 'high');
   assert.ok(existing.sources.some(source => source.url === 'https://example.ch/property'));
 });
+
+
+test('manual contact normalizer accepts a public listing route without treating the advertiser as an owner', () => {
+  const route = normalizeManualContact({
+    type: 'website', value: 'https://example.ch/listing/123', name: 'Amanda Ribeiro',
+    role: 'listing_contact_route', directness: 'public_listing_contact',
+    confidence: 'high', reviewStatus: 'requires_confirmation',
+    source: { url: 'https://example.ch/listing/123', title: 'Exact property listing' }
+  });
+  assert.equal(route.type, 'website');
+  assert.equal(route.role, 'listing_contact_route');
+  assert.equal(route.directness, 'public_listing_contact');
+  assert.equal(route.name, 'Amanda Ribeiro');
+});

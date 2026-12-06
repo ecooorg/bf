@@ -80,7 +80,7 @@ export function applyManualFieldUpdates(property, row) {
 }
 
 
-const CONTACT_ROLES = new Set(['owner_landlord', 'host', 'property_manager', 'agency', 'platform', 'tourism_office', 'public_contact_role_unverified']);
+const CONTACT_ROLES = new Set(['owner_landlord', 'host', 'property_manager', 'agency', 'platform', 'tourism_office', 'listing_contact_route', 'private_subletting_advertiser', 'viewing_contact', 'public_contact_role_unverified']);
 const CONTACT_DIRECTNESS = new Set(['direct_owner_contact', 'direct_host_contact', 'intermediary_contact', 'public_contact_unclassified', 'public_listing_contact', 'regional_routing_contact']);
 
 export function normalizeManualContact(raw, row = {}) {

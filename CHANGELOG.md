@@ -2,7 +2,7 @@
 
 ### Change record
 - High-probability property characteristics now appear in the visible card with confidence, an explicit confirmation warning and source links; provisional values are no longer buried only in Additional details.
-- Added exact-property public host contacts for two previously researched cards: Liliane's Walserhaus (phone and email) and Ferienwohnung Uf Aegerta (phone). Agency, host, owner and manager roles remain distinct; no legal ownership is inferred.
+- Added exact-property public host contacts for Liliane's Walserhaus (phone and email) and Ferienwohnung Uf Aegerta (phone), plus the verified agency phone/email for Nocasa Partner AG on the Quattro project in Rodels. Added 12 public listing-contact routes to cards that previously had no contact fields. Agency, host, listing advertiser, subletting advertiser, owner and manager roles remain distinct; no legal ownership is inferred.
 
 ### Technical record
 - Updated the shared React/compact-HTML display model, ImmoGR card rendering, manual contact normalizer, integration workflow and focused regression tests; preserved canonical property IDs and existing field values.

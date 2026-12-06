@@ -7824,34 +7824,52 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T15:17:21.162Z",
+  "note": "Targeted contact-gap pass across 13 canonical cards: 12 verified public listing routes and one direct agency phone/email for Nocasa Partner AG. Advertisers and the agency are not promoted to owner/property manager without evidence.",
+  "lastUpdatedAt": "2026-12-06T15:35:00.000Z",
   "lastRun": {
     "date": "2026-12-06",
-    "requestedCount": 2,
+    "requestedCount": 13,
     "newResearchCount": 0,
-    "recheckedCount": 2,
+    "recheckedCount": 13,
     "selectedPositions": [
-      383,
-      494
+      2,
+      21,
+      22,
+      37,
+      87,
+      120,
+      125,
+      220,
+      221,
+      336,
+      342,
+      430,
+      564
     ],
     "selectedPropertyIds": [
-      "backup-e0c2b5da6b5444e2d4",
-      "backup-dfdecee6299e2ba247"
+      "backup-fb13bab89fe0b2ba85",
+      "other-090",
+      "other-093",
+      "other-105",
+      "supplied-20261203-b1-008",
+      "backup-7c370f44ba1bf5f0da",
+      "backup-f350fcb08af94fe132",
+      "backup-3e2da791a1d4d42e47",
+      "rental-ef7e0ed54e85fbbe5e",
+      "backup-782dac3f4e36e67a88",
+      "backup-1f690415e2ab66ab5d",
+      "supplied-20261203-b1-024",
+      "manual-discovery-rodels-domleschgerstrasse61-20261205"
     ],
-    "completeCount": 2,
+    "completeCount": 13,
     "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-two-hosts.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-listing-routes-and-nocasa.jsonl",
     "newPositions": [],
-    "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 2,
-    "integratedAt": "2026-12-06T15:13:41.891Z",
-    "contactsAdded": 0,
-    "contactsEnriched": 2
+    "note": "Targeted contact-gap pass across 13 canonical cards: 12 verified public listing routes and one direct agency phone/email for Nocasa Partner AG. Advertisers and the agency are not promoted to owner/property manager without evidence."
   },
   "registrySync": {
     "status": "APPLIED",
@@ -9223,6 +9241,33 @@
       "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
       "integratedCount": 5,
       "integratedAt": "2026-12-05T13:45:18.571Z"
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 2,
+      "newResearchCount": 0,
+      "recheckedCount": 2,
+      "selectedPositions": [
+        383,
+        494
+      ],
+      "selectedPropertyIds": [
+        "backup-e0c2b5da6b5444e2d4",
+        "backup-dfdecee6299e2ba247"
+      ],
+      "completeCount": 2,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "APPLIED",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-two-hosts.jsonl",
+      "newPositions": [],
+      "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+      "integratedCount": 2,
+      "integratedAt": "2026-12-06T15:13:41.891Z",
+      "contactsAdded": 0,
+      "contactsEnriched": 2
     }
   ]
 }
