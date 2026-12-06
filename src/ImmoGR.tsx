@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { PROPERTY_CARD_DISPLAY_LIMITS, compactDisplayText, compactPropertyCharacteristics, toPropertyDisplayModel, type PropertyCardInput } from './immogr/property-display-model';
+import { PROPERTY_CARD_DISPLAY_LIMITS, compactDisplayText, compactPropertyCharacteristics, filterPropertyCards, toPropertyDisplayModel, type PropertyCardFilters, type PropertyCardInput } from './immogr/property-display-model';
 type ArchiveCard = PropertyCardInput & {
   supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt?: string; sourceFamily?: string; pageCount?: number; sha256?: string }>;
   id: string; localityId?: string; url: string; host: string; sourceId: string; excerpt: string;
@@ -106,6 +106,9 @@ const SORTED_LOCALITIES=[...LOCALITIES].sort((a,b)=>a[1].localeCompare(b[1],'de-
 const REGISTRY_SNAPSHOT_KEY='immogr.canonical-registry-snapshot.v1';
 export default function ImmoGR() {
  const [selected,setSelected]=useState('all'),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
+ const [filtersOpen,setFiltersOpen]=useState(false);
+ const [filterDraft,setFilterDraft]=useState({rooms:'',minPrice:'',maxPrice:'',minArea:'',maxArea:''});
+ const [activeFilters,setActiveFilters]=useState<PropertyCardFilters>({});
  const [report,setReport]=useState<ArchiveReport|null>(null),[error,setError]=useState('');
  const [processingReport,setProcessingReport]=useState<Record<string,any>|null>(null);
  const requestSequence=useRef(0);
@@ -150,9 +153,10 @@ export default function ImmoGR() {
   finally { if(sequence===requestSequence.current)setBusy(false); }
  }
  const allCards=report?.localityId==='all'?report.cards||[]:[];
- const cards=allCards.filter(card=>selected==='all'||card.localityId===selected);
+ const filteredCards=filterPropertyCards(allCards,activeFilters);
+ const cards=filteredCards.filter(card=>selected==='all'||card.localityId===selected);
  const localityCounts=new Map<string,number>(SORTED_LOCALITIES.map(([id])=>[id,0]));
- for(const card of allCards){const id=card.localityId||String(card.id||'').split(':')[0];if(localityCounts.has(id))localityCounts.set(id,(localityCounts.get(id)||0)+1);}
+ for(const card of filteredCards){const id=card.localityId||String(card.id||'').split(':')[0];if(localityCounts.has(id))localityCounts.set(id,(localityCounts.get(id)||0)+1);}
  const sections=(selected==='all'?SORTED_LOCALITIES:SORTED_LOCALITIES.filter(([id])=>id===selected)).map(([id,name])=>({
   id,name,cards:cards.filter(card=>(card.localityId||selected)===id).sort((a,b)=>a.title.localeCompare(b.title,'de-CH'))
  }));
@@ -160,8 +164,26 @@ export default function ImmoGR() {
   <style>{'.immogr-toc-list{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:2px}.immogr-toc-list a,.immogr-toc-list a:visited{color:#0000ee;text-decoration:underline;white-space:nowrap}.immogr-toc-list a:hover{text-decoration:none}.immogr-toc-list a:not(:last-child)::after{content:\',\';color:#202124}a,a:visited{color:#0000ee}.immogr-card{color:#000}.immogr-card strong{color:#188038}.immogr-card .immogr-missing{color:#d93025}.immogr-card summary{color:#0000ee;cursor:pointer;text-decoration:underline}.immogr-card-list{display:grid;grid-template-columns:minmax(0,760px);gap:12px;align-items:start}'}</style>
   <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
    <label data-testid="immogr-locality-select" style={{flex:'1 1 190px',minHeight:48,display:'flex',alignItems:'center',gap:8,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}><span>Show cards:</span><select aria-label="Show cards" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>setSelected(e.target.value)} style={{flex:1,minWidth:0,minHeight:46,appearance:'none',border:0,outline:0,background:'transparent',color:'#eef4ff',font:'inherit',cursor:'pointer'}}><option value="all" style={{background:'#14283e',color:'#eef4ff'}}>All 45 localities</option>{LOCALITIES.map(([id,name])=><option key={id} value={id} style={{background:'#14283e',color:'#eef4ff'}}>{name}</option>)}</select><span aria-hidden="true">▾</span></label>
-   <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy||selected==='all'} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Processing archive…':selected==='all'?'Select a locality to start a new search':'New search'}</button>
+   {selected==='all' ? <button type="button" data-testid="immogr-filter-settings" aria-expanded={filtersOpen} onClick={()=>setFiltersOpen(value=>!value)} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:'#267db8',color:'white',fontWeight:750,cursor:'pointer'}}>⚙ Настройки{Object.values(activeFilters).some(value=>value!=null)?' · активны':''}</button> : <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Processing archive…':'New search'}</button>}
   </section>
+  {filtersOpen&&<div role="dialog" aria-modal="true" aria-label="Настройки фильтрации" data-testid="immogr-filter-dialog" style={{position:'fixed',inset:0,zIndex:1000,background:'rgba(8,20,34,.58)',display:'flex',alignItems:'center',justifyContent:'center',padding:16}}>
+   <section style={{width:'min(100%,460px)',maxHeight:'90vh',overflowY:'auto',background:'#fff',color:'#17212b',borderRadius:14,padding:20,boxShadow:'0 18px 60px rgba(0,0,0,.28)'}}>
+    <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',gap:12,marginBottom:14}}><h2 style={{fontSize:20,margin:0}}>Настройки фильтрации</h2><button type="button" aria-label="Закрыть" onClick={()=>setFiltersOpen(false)} style={{border:0,background:'transparent',fontSize:24,cursor:'pointer',color:'#405264'}}>×</button></div>
+    <label style={{display:'grid',gap:6,marginBottom:16,fontWeight:650}}>Количество комнат<select data-testid="immogr-filter-rooms" value={filterDraft.rooms} onChange={event=>setFilterDraft(value=>({...value,rooms:event.target.value}))} style={{minHeight:42,padding:'8px 10px',border:'1px solid #bdc8d2',borderRadius:8,background:'#fff',color:'#17212b'}}><option value="">Любое количество</option><option value="1">1 комната</option><option value="2">2 комнаты</option><option value="3">3 комнаты</option><option value="4">4 комнаты</option><option value="5+">5 и более</option></select></label>
+    <fieldset style={{border:0,padding:0,margin:'0 0 16px'}}><legend style={{fontWeight:700,marginBottom:8}}>Цена, CHF</legend><div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:10}}>
+     <label style={{display:'grid',gap:5}}>От<input aria-label="Минимальная цена" data-testid="immogr-filter-min-price" type="number" min="0" step="100" inputMode="numeric" placeholder="Без минимума" value={filterDraft.minPrice} onChange={event=>setFilterDraft(value=>({...value,minPrice:event.target.value}))} style={{minWidth:0,minHeight:42,padding:'8px 10px',border:'1px solid #bdc8d2',borderRadius:8}}/></label>
+     <label style={{display:'grid',gap:5}}>До<input aria-label="Максимальная цена" data-testid="immogr-filter-max-price" type="number" min="0" step="100" inputMode="numeric" placeholder="Без максимума" value={filterDraft.maxPrice} onChange={event=>setFilterDraft(value=>({...value,maxPrice:event.target.value}))} style={{minWidth:0,minHeight:42,padding:'8px 10px',border:'1px solid #bdc8d2',borderRadius:8}}/></label>
+    </div></fieldset>
+    <fieldset style={{border:0,padding:0,margin:'0 0 18px'}}><legend style={{fontWeight:700,marginBottom:8}}>Площадь, м²</legend><div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:10}}>
+     <label style={{display:'grid',gap:5}}>От<input aria-label="Минимальная площадь" data-testid="immogr-filter-min-area" type="number" min="0" step="5" inputMode="decimal" placeholder="Без минимума" value={filterDraft.minArea} onChange={event=>setFilterDraft(value=>({...value,minArea:event.target.value}))} style={{minWidth:0,minHeight:42,padding:'8px 10px',border:'1px solid #bdc8d2',borderRadius:8}}/></label>
+     <label style={{display:'grid',gap:5}}>До<input aria-label="Максимальная площадь" data-testid="immogr-filter-max-area" type="number" min="0" step="5" inputMode="decimal" placeholder="Без максимума" value={filterDraft.maxArea} onChange={event=>setFilterDraft(value=>({...value,maxArea:event.target.value}))} style={{minWidth:0,minHeight:42,padding:'8px 10px',border:'1px solid #bdc8d2',borderRadius:8}}/></label>
+    </div></fieldset>
+    <div style={{display:'flex',justifyContent:'space-between',gap:10,flexWrap:'wrap'}}>
+     <button type="button" onClick={()=>{const empty={rooms:'',minPrice:'',maxPrice:'',minArea:'',maxArea:''};setFilterDraft(empty);setActiveFilters({});setFiltersOpen(false);}} style={{minHeight:42,padding:'8px 14px',border:'1px solid #aebbc7',borderRadius:8,background:'#fff',color:'#263747',fontWeight:650,cursor:'pointer'}}>Сбросить</button>
+     <button type="button" data-testid="immogr-filter-apply" onClick={()=>{const numberOrNull=(value:string)=>value.trim()===''?null:Number(value);setActiveFilters({rooms:filterDraft.rooms===''?null:filterDraft.rooms==='5+'?'5+':Number(filterDraft.rooms),minPrice:numberOrNull(filterDraft.minPrice),maxPrice:numberOrNull(filterDraft.maxPrice),minArea:numberOrNull(filterDraft.minArea),maxArea:numberOrNull(filterDraft.maxArea)});setFiltersOpen(false);}} style={{minHeight:42,minWidth:110,padding:'8px 18px',border:0,borderRadius:8,background:'#267db8',color:'#fff',fontWeight:750,cursor:'pointer'}}>ОК</button>
+    </div>
+   </section>
+  </div>}
   {processingReport&&<p role="status" data-testid="immogr-processing-result" style={{padding:10,marginBottom:12,borderRadius:8,background:'#17334a',color:'#d9edff'}}>
    {processingReport.status==='waiting'?'The archive is busy; waiting for the background process and retrying…':'Sources checked: discovered '+Number(processingReport.sourceCollection?.discovery?.leadsAdded||0)+', captured documents '+Number(processingReport.sourceCollection?.captured||0)+', processed documents '+Number(processingReport.byLocality?.[selected]?.documents||0)+', candidates '+Number(processingReport.byLocality?.[selected]?.candidates||0)+', new cards '+Number(processingReport.byLocality?.[selected]?.newCards||0)+', enriched cards '+Number(processingReport.byLocality?.[selected]?.updatedCards||0)+'.'}
    {processingReport.status==='idle'?' No new cards found.':''}
@@ -176,7 +198,7 @@ export default function ImmoGR() {
   </nav>
   <section id="immogr-property-cards" aria-label="Property cards" aria-live="polite">
    {loadingSaved&&cards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Loading previously saved cards…</p>}
-   {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">{selected==='all'?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for this locality yet.'}</p>}
+   {!loadingSaved&&!error&&cards.length===0&&<p data-testid="immogr-empty-archive">{Object.values(activeFilters).some(value=>value!=null)?'По заданным фильтрам объектов не найдено. Откройте «Настройки» и измените условия.':selected==='all'?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for this locality yet.'}</p>}
    {cards.length>0&&sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:26}}>
     <h2 style={{fontSize:21,borderBottom:'2px solid #d8e0e7',paddingBottom:6,margin:'0 0 10px'}}>{section.name} <span style={{fontSize:14,fontWeight:400,color:'#65717d'}}>({section.cards.length})</span></h2>
     {section.cards.length>0?<div className="immogr-card-list" data-testid="immogr-candidate-cards">
