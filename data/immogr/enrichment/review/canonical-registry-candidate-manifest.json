@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06",
+  "sourceCommit": "830167cde30b643c5f1ab7d58c1f8d3c91981eb1",
+  "sourceRegistry": "data/immogr/registry/properties.jsonl",
+  "gwrReview": "data/immogr/enrichment/review/gwr-property-candidates.jsonl",
+  "candidateOverlay": "data/immogr/enrichment/review/canonical-registry-candidate-overlay.jsonl",
+  "report": "data/immogr/reports/canonical-registry-candidate-comparison.md",
+  "baseCardCount": 563,
+  "baseUniquePropertyIds": 563,
+  "overlayCardCount": 82,
+  "changedCards": 82,
+  "officialGwrCoverage": {
+    "before": 181,
+    "after": 82
+  },
+  "filledBuildingFields": {
+    "buildingYear": 19,
+    "buildingAreaSqm": 30,
+    "buildingFloors": 30
+  },
+  "unitAttribution": "NOT_ESTABLISHED; dwelling-level facts not copied",
+  "productionApplied": false
+}
