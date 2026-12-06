@@ -1,3 +1,11 @@
+## 2026-12-06 — P133.35 — ImmoGR multi-locality card selection
+
+- Replaced the single-locality dropdown behind “Show cards” with an accessible checkbox picker covering all 45 configured localities.
+- Users can select any combination, select all, or clear the selection; the card view and locality sections immediately reflect the chosen set.
+- Kept archive processing scoped to one locality at a time; “New search” is shown only when exactly one locality is selected.
+- Added regression assertions for the multi-select picker and selection projection.
+- Package patch advanced to 133.35; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.34 — ImmoGR toolbar button styling and English labels
 
 - Restyled the Settings and Save buttons to match the Show cards control: dark navy background, white text, matching border, radius and typography.
