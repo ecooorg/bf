@@ -21,10 +21,10 @@
       "propertyId": "backup-fb13bab89fe0b2ba85",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "The exact Homegate listing identifies Luis Krättli as the contact for Dorfstrasse 15, Bonaduz. The portal provides a contact route but no public email or telephone. A similarly named local trade-business telephone was not attached because it could not be tied to this property contact. The listing's room count differs from the canonical card; no characteristics are overwritten.",
+      "outcome": "Reopened the original Flatfox listing for the exact Dorfstrasse 15 property (2.5 rooms, 50 m²). The page confirms the listing and its platform route but publishes no named advertiser phone/email in accessible text. The existing canonical role for Luis Krättli remains the best named lead; no unrelated same-name business contact was attached.",
       "researchCoverage": "Integrated into canonical card backup-fb13bab89fe0b2ba85; evidence source manual-research-2026-12-06-position-2.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 1
+      "contactsAdded": 0
     },
     {
       "position": 3,
@@ -78,8 +78,8 @@
       "propertyId": "other-085",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Sculmserstrasse 1, 7402 Bonaduz. EGID 191123637, EGAID 101884839, EGRID CH757133772786, parcel 402. Building year 2016-01, building footprint 348 m², floors 5, registered dwellings at entrance 14. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
-      "researchCoverage": "Integrated into canonical card other-085; evidence source manual-research-2026-12-05T13:20:00.000Z-position-8.",
+      "outcome": "Exact listing for Sculmserstrasse 1 (4.5 rooms, 134 m²) names Monika Degiacomi as advertiser. Register-derived company history identifies redhome GmbH as a real-estate management/letting company historically registered at this address, but its registered office moved to Vignel 17 in 2024 and no public phone/email was found for the company in the checked sources. The current mandate is unconfirmed; no company or personal contact was added.",
+      "researchCoverage": "Integrated into canonical card other-085; evidence source manual-research-2026-12-06-position-8.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -95,8 +95,8 @@
       "propertyId": "other-180",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Versamerstrasse 8, 7402 Bonaduz. EGID 3122612, EGAID 101133865, EGRID CH567733279887, parcel 2264. Building year 1997, building footprint 313 m², floors 5, registered dwellings at entrance 14. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
-      "researchCoverage": "Integrated into canonical card other-180; evidence source manual-research-2026-12-05T13:20:00.000Z-position-10.",
+      "outcome": "Exact-address search surfaced a TCM practice at Versamerstrasse 8 with a published business phone, and a local business directory also lists another practice at that address. Neither source links the business to the residential apartment record (4.5 rooms, 98 m²); this may be a different unit/use within the building. No business contact was attached to the apartment. Property-specific public phone/email not found in this bounded pass.",
+      "researchCoverage": "Integrated into canonical card other-180; evidence source manual-research-2026-12-06-position-10.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -239,7 +239,7 @@
       "address": "Bahnhofstrasse 14C, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "The exact listing names Claudia Bundi as advertiser for Bahnhofstrasse 14C. The public page exposes the portal contact route but no direct phone/email; advertiser status does not prove ownership or a management mandate.",
+      "outcome": "The exact apartment listing names Claudia Bundi as advertiser, but the accessible page does not expose a public phone/email. Nocasa Partner AG publishes a public Chur office phone/email and appears on a separate parking-space listing at the same building address; no source establishes an apartment management mandate, so the Nocasa contact was not attached. Existing advertiser and portal-route evidence remains unchanged.",
       "sourcesChecked": [
         "Lookmove exact property page",
         "Comparis Cazis listing detail",
@@ -247,7 +247,7 @@
       ],
       "researchCoverage": "Integrated into canonical card other-090; evidence source manual-research-2026-12-06-position-21.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 1
+      "contactsAdded": 0
     },
     {
       "position": 22,
@@ -371,15 +371,15 @@
       "address": "Welschdörfli 9, Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Welschdörfli 9, 7000 Chur. EGID 1739215, EGAID 100944182, EGRID CH767786688019, parcel 2498. Building year 1895, building footprint 137 m², floors 5, registered dwellings at entrance 5. One dwelling matches the existing room count; unit facts can be populated. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact ImmoScout24 listing for Welschdörfli 9 names Auwiesen Immobilien AG and Nadja Schellenberg. The official Auwiesen team page identifies Nadja Schellenberg as Sachbearbeiterin Bewirtschaftung Wohnen and publishes her business phone and email. Added both professional contact fields as an agency/intermediary route; this does not establish ownership.",
       "sourcesChecked": [
         "ImmoScout24 exact listing 4003348600",
         "Comparis Chur listing index",
         "German/English exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-018; evidence source manual-research-2026-12-05T13:20:00.000Z-position-30.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-018; evidence source manual-research-2026-12-06-position-30.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 31,
@@ -7849,8 +7849,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "Initial five-card deep contact-discovery pass. One exact listing-to-agency employee match yielded a public work phone and email; four other cards were reviewed without attaching unverified contact data.",
-  "lastUpdatedAt": "2026-12-06T16:33:01.073Z",
+  "note": "All 5 research outcomes were applied additively to canonical cards. 5 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T16:33:20.248Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 5,
@@ -7875,28 +7875,30 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-1.jsonl",
     "newPositions": [],
     "targetMissingPhoneEmailCountAtStart": 188,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 187,
     "contactsAdded": 2,
-    "note": "Initial five-card deep contact-discovery pass. One exact listing-to-agency employee match yielded a public work phone and email; four other cards were reviewed without attaching unverified contact data."
+    "note": "All 5 research outcomes were applied additively to canonical cards. 5 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 5,
+    "integratedAt": "2026-12-06T16:33:20.248Z"
   },
   "registrySync": {
     "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
-    "integratedCount": 4,
-    "completeCount": 4,
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-1.jsonl",
+    "integratedCount": 5,
+    "completeCount": 5,
     "partialCount": 0,
     "blockedCount": 0,
-    "evidenceAdded": 4,
-    "contactsAdded": 5,
+    "evidenceAdded": 3,
+    "contactsAdded": 2,
     "contactsEnriched": 0,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
     "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T15:44:19.803Z"
+    "integratedAt": "2026-12-06T16:33:20.248Z"
   },
   "runHistory": [
     {
