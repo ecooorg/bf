@@ -30,7 +30,7 @@ test('ImmoGR filters only known dwelling area and does not mistake reported/buil
 
 test('combined filters intersect and unknown values are excluded only while that field is filtered', () => {
   assert.deepEqual(filterPropertyCards(cards, { minRooms: 4, maxRooms: 4.5, minPrice: 2000, minArea: 100 }).map(card => card.id), ['b']);
-  assert.deepEqual(filterPropertyCards(cards, {}).map(card => card.id), ['a', 'b', 'c', 'd']);
+  assert.deepEqual(filterPropertyCards(cards, {}).map(card => card.id), ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h']);
 });
 
 test('ImmoGR all-locality screen exposes settings, apply and reset controls', () => {
