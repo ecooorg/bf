@@ -1,3 +1,9 @@
+## 2026-12-06 — P133.48 — Use literal assertion for non-visible website contacts
+
+### Technical record
+- Replaced an over-escaped regular expression with a literal string assertion against the visible contact paragraph.
+- Package patch advanced to 133.48; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.47 — Scope contact visibility assertion to the contact field
 
 ### Technical record

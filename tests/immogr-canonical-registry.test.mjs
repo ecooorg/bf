@@ -643,7 +643,7 @@ test('provisional characteristics are kept in Additional details while phone and
  assert.match(primary,/href="mailto:office@example\.test"/);
  const contactStart=primary.indexOf('<p><strong>Контактная информация:');
  const contactLine=primary.slice(contactStart,primary.indexOf('</p>',contactStart));
- assert.doesNotMatch(contactLine,/agency\\.example\\/contact/);
+ assert.equal(contactLine.includes('agency.example/contact'),false);
  assert.match(additional,/agency\.example\/contact/);
  assert.match(primary,/предварительно/);
 });
