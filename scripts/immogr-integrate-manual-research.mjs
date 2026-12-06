@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { readFileSync, writeFileSync, renameSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { applyManualFieldUpdates } from './immogr-manual-research-fields.mjs';
+import { applyManualFieldUpdates, normalizeManualContact } from './immogr-manual-research-fields.mjs';
 
 const root = process.cwd();
 const registryPath = join(root, 'data/immogr/registry/properties.jsonl');
@@ -111,22 +111,14 @@ for (const row of rows) {
   applyManualFieldUpdates(property, row);
   property.contacts = Array.isArray(property.contacts) ? property.contacts : [];
   for (const raw of row.contactsAdded || []) {
-    const email = raw.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i)?.[0];
-    const phone = raw.match(/\+[\d\s().-]{7,}/)?.[0]?.trim().replace(/[.,;]+$/, '').replace(/\s*\($/, '').trim();
-    const type = email ? 'email' : phone ? 'phone' : null;
-    const value = email || phone;
-    if (!type || !value) continue;
-    if (property.contacts.some(contact => String(contact.value || '').replace(/\s+/g, '') === value.replace(/\s+/g, ''))) continue;
-    const name = raw.match(/\(([^)]+)\)/)?.[1] || null;
-    property.contacts.push({
-      type, value, ...(name ? { name } : {}),
-      role: 'public_contact_role_unverified',
-      directness: 'public_listing_contact',
-      source: { url: row.sourceUrl || null, title: row.sourceTitle || 'Manual public-web research' },
-      confidence: 'medium',
-      reviewStatus: 'requires_confirmation',
-      sources: [{ url: row.sourceUrl || null, title: row.sourceTitle || 'Manual public-web research' }]
-    });
+    const contact = normalizeManualContact(raw, row);
+    if (!contact) continue;
+    const normalizedValue = String(contact.value || '').replace(/\\s+/g, '').toLowerCase();
+    if (property.contacts.some(existing =>
+      String(existing.type || '').toLowerCase() === contact.type &&
+      String(existing.value || '').replace(/\\s+/g, '').toLowerCase() === normalizedValue
+    )) continue;
+    property.contacts.push(contact);
     contactsAdded++;
   }
   if (row.researchStatus === 'PARTIAL' || row.researchStatus === 'BLOCKED') {

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { applyManualFieldUpdates } from '../scripts/immogr-manual-research-fields.mjs';
+import { applyManualFieldUpdates, normalizeManualContact } from '../scripts/immogr-manual-research-fields.mjs';
 
 test('manual field updates fill empty values and retain per-field provenance', () => {
   const property = { propertyId: 'p-1', areaSqm: null, priceText: 'Not recorded', lastRenovationYear: null, roles: [], reviewFlags: [] };
@@ -66,4 +66,22 @@ test('placeholder strings such as Not recorded are treated as empty values', () 
   });
   assert.equal(result.applied, 1);
   assert.equal(property.priceText, 'CHF 900/month');
+});
+
+
+test('manual contact integration preserves explicit host role, directness and per-contact source provenance', () => {
+  const contact = normalizeManualContact({
+    type: 'email', value: 'host@example.ch', name: 'Liliane Krauss', role: 'host',
+    directness: 'direct_host_contact', confidence: 'high', reviewStatus: 'requires_confirmation',
+    source: { url: 'https://example.ch/property', title: 'Exact property page' },
+    note: 'Named host on the exact property page.'
+  }, { sourceUrl: 'https://fallback.example.ch', sourceTitle: 'Fallback source' });
+  assert.equal(contact.type, 'email');
+  assert.equal(contact.value, 'host@example.ch');
+  assert.equal(contact.role, 'host');
+  assert.equal(contact.directness, 'direct_host_contact');
+  assert.equal(contact.confidence, 'high');
+  assert.equal(contact.source.url, 'https://example.ch/property');
+  assert.equal(contact.sources[0].title, 'Exact property page');
+  assert.equal(normalizeManualContact({ type: 'phone', value: '123', role: 'host' }), null);
 });

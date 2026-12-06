@@ -7824,38 +7824,30 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-05T13:45:18.571Z",
+  "note": "Targeted contact-gap recheck of two previously researched cards. Adds only exact-property public host contacts; no owner or manager role is inferred and the consecutive research cursor is unchanged.",
+  "lastUpdatedAt": "2026-12-06T15:05:00.000Z",
   "lastRun": {
-    "date": "2026-12-05T18:15:00.000Z",
-    "requestedCount": 5,
+    "date": "2026-12-06",
+    "requestedCount": 2,
     "newResearchCount": 0,
-    "recheckedCount": 5,
+    "recheckedCount": 2,
     "selectedPositions": [
-      323,
-      343,
-      344,
-      345,
-      346
+      383,
+      494
     ],
     "selectedPropertyIds": [
-      "backup-3c5f32d23f90a6630c",
-      "backup-570e1ff81527d78ae5",
-      "backup-13f4972f3b8e93e81b",
-      "rental-27d16d98bd56a45f19",
-      "backup-15a5cd4b241d270bd3"
+      "backup-e0c2b5da6b5444e2d4",
+      "backup-dfdecee6299e2ba247"
     ],
-    "completeCount": 0,
-    "partialCount": 5,
+    "completeCount": 2,
+    "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
-    "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
+    "status": "COMPLETE",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-two-hosts.jsonl",
     "newPositions": [],
-    "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 5,
-    "integratedAt": "2026-12-05T13:45:18.571Z"
+    "note": "Targeted contact-gap recheck of two previously researched cards. Adds only exact-property public host contacts; no owner or manager role is inferred and the consecutive research cursor is unchanged."
   },
   "registrySync": {
     "status": "APPLIED",
@@ -9192,6 +9184,39 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
       "newPositions": [],
       "note": "Official Heidiland/BnB and Graubünden Tourism pages added exact addresses, room counts, area and public contact verification for CASA CASPARIS, Bergesrueh, Bergsicht Malix and Freude am Berg. The two Bergsicht canonical IDs remain separate."
+    }
+  ],
+  "contactResearchHistory": [
+    {
+      "date": "2026-12-05T18:15:00.000Z",
+      "requestedCount": 5,
+      "newResearchCount": 0,
+      "recheckedCount": 5,
+      "selectedPositions": [
+        323,
+        343,
+        344,
+        345,
+        346
+      ],
+      "selectedPropertyIds": [
+        "backup-3c5f32d23f90a6630c",
+        "backup-570e1ff81527d78ae5",
+        "backup-13f4972f3b8e93e81b",
+        "rental-27d16d98bd56a45f19",
+        "backup-15a5cd4b241d270bd3"
+      ],
+      "completeCount": 0,
+      "partialCount": 5,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "APPLIED",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
+      "newPositions": [],
+      "note": "All 5 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 5 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+      "integratedCount": 5,
+      "integratedAt": "2026-12-05T13:45:18.571Z"
     }
   ]
 }

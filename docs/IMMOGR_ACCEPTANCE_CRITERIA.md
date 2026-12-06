@@ -85,7 +85,9 @@
 - [ ] The locality index appears before any explanatory copy, has four desktop columns, is alphabetically sorted and shows counts for all 45 target localities, including zero counts.
 - [ ] Cards are grouped by locality and alphabetically sorted within each locality.
 - [ ] Every card uses the same visible field order: address, room count, price, Google Maps link, contact information and short description; no additional title or duplicate locality field appears.
-- [ ] All supplementary information and provenance are hidden in a collapsed “Additional details” section.
+- [ ] Non-primary supplementary information and provenance are hidden in a collapsed “Additional details” section.
+- [ ] High-probability characteristics marked `requires_confirmation` appear immediately in the visible card, separate from confirmed characteristics, with confidence, explicit confirmation warning and source link when available.
+- [ ] Provisional room count and dwelling area are visibly marked as preliminary when their field-level evidence requires confirmation.
 - [ ] Every card has the same primary field structure even when values are missing or source metadata varies.
 - [ ] Application screen and compact HTML export use the same presentation contract.
 - [ ] All links and disclosure summaries use standard blue link styling.

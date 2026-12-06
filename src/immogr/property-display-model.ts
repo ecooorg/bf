@@ -28,7 +28,7 @@ export type PropertyCardInput = {
   excerpt?: string | null;
   description?: string | null;
   status?: string | null;
-  evidence?: Array<{ sourceId?: string; documentId?: string; url?: string; title?: string; entry?: string | null; quote?: string | null; page?: number | null; confidence?: string | null; retrievedAt?: string | null; publishedAt?: string | null }>;
+  evidence?: Array<{ sourceId?: string; documentId?: string; url?: string; title?: string; entry?: string | null; quote?: string | null; page?: number | null; confidence?: string | null; retrievedAt?: string | null; publishedAt?: string | null; sourceType?: string; feature?: string }>;
   rentalEpisodes?: Array<{ from?: string | null; to?: string | null; format?: string | null }>;
   roles?: Array<{ name?: string | null; role: string; confidence?: string | null; contactAddress?: string | null }>;
   contacts?: Array<{ type: string; value: string; role?: string | null; directness?: string | null; source?: { url?: string; title?: string }; sources?: Array<{ url?: string; title?: string }> }>;
@@ -47,6 +47,9 @@ export type PropertyDisplayModel = {
   rooms: number | null;
   propertyType: string | null;
   characteristics: string[];
+  provisionalCharacteristics: Array<{ label: string; value: string; confidence: string; sourceUrl: string | null; note: string | null }>;
+  roomsRequiresConfirmation: boolean;
+  areaRequiresConfirmation: boolean;
   price: string | null;
   ownerOrLandlord: string[];
   ownerPostalAddresses: Array<{ name: string; address: string }>;
@@ -249,18 +252,56 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
       directness: clean(item.directness) || 'unknown'
     });
   }
+  const fieldEvidence = card.fieldEvidence && typeof card.fieldEvidence === 'object' ? card.fieldEvidence : {};
+  const isProvisional = (field: string) => fieldEvidence[field]?.reviewStatus === 'requires_confirmation';
+  const provisionalLabels: Record<string, string> = {
+    rooms: 'Количество комнат', areaSqm: 'Площадь квартиры', buildingYear: 'Год постройки здания',
+    buildingAreaSqm: 'Площадь здания (не площадь квартиры)', buildingFloors: 'Этажей в здании',
+    dwellingFloorText: 'Предполагаемый этаж квартиры', dwellingStatusText: 'Статус квартиры в GWR',
+    buildingCategoryText: 'Категория здания', buildingClassText: 'Класс здания',
+    lastRenovationYear: 'Год последнего ремонта'
+  };
+  const provisionalCharacteristics: Array<{ label: string; value: string; confidence: string; sourceUrl: string | null; note: string | null }> = [];
+  for (const [field, label] of Object.entries(provisionalLabels)) {
+    const evidence = fieldEvidence[field];
+    const rawValue = (card as any)[field];
+    if (evidence?.reviewStatus !== 'requires_confirmation' || rawValue == null || rawValue === '') continue;
+    provisionalCharacteristics.push({
+      label, value: String(rawValue), confidence: clean(evidence.confidence) || 'unassessed',
+      sourceUrl: clean(evidence.source?.url) || clean(evidence.url), note: clean(evidence.note)
+    });
+  }
+  const gwrAttribution = card.officialGwr?.dwellingAttribution;
+  if (gwrAttribution?.reviewStatus === 'requires_confirmation') {
+    const ewid = card.officialGwr?.identity?.EWID || card.officialGwr?.dwelling?.identity?.EWID;
+    provisionalCharacteristics.push({
+      label: 'Предполагаемая идентификация квартиры GWR',
+      value: ewid ? 'EWID ' + String(ewid) : 'Кандидат квартиры в реестре GWR',
+      confidence: clean(gwrAttribution.confidence) || 'unassessed',
+      sourceUrl: clean(card.officialGwr?.source?.sourceUrl) || clean(card.officialGwr?.dwelling?.source?.sourceUrl),
+      note: clean(gwrAttribution.note) || 'Предварительное сопоставление; требуется подтверждение.'
+    });
+  }
+  const featureSummary = clean(card.backupCharacteristics)?.match(/Possible features \(requires confirmation\):\s*([^.;]+)\.?/i);
+  if (featureSummary) {
+    const featureEvidence = (card.evidence || []).find(item => item.sourceType === 'valuation_feature_lead' && item.url);
+    provisionalCharacteristics.push({
+      label: 'Возможные удобства', value: featureSummary[1].trim(), confidence: 'unassessed',
+      sourceUrl: clean(featureEvidence?.url), note: 'Ключевые слова найдены в описании источника; наличие удобства требует проверки.'
+    });
+  }
   const characteristics = [...new Set([
-    card.rooms != null ? String(card.rooms) + ' rooms' : null,
-    card.areaSqm != null ? String(card.areaSqm) + ' m²' : null,
+    card.rooms != null && !isProvisional('rooms') ? String(card.rooms) + ' rooms' : null,
+    card.areaSqm != null && !isProvisional('areaSqm') ? String(card.areaSqm) + ' m²' : null,
     card.areaSqmReported != null ? 'Reported area: ' + String(card.areaSqmReported) + ' m² (not confirmed as dwelling area)' : null,
     clean(card.bedsText),
-    card.buildingYear != null ? 'Building year: ' + String(card.buildingYear) : null,
-    card.buildingAreaSqm != null ? 'Building area: ' + String(card.buildingAreaSqm) + ' m² (not dwelling area)' : null,
-    card.buildingFloors != null ? 'Building floors: ' + String(card.buildingFloors) : null,
-    clean(card.buildingCategoryText) ? 'Building category: ' + String(card.buildingCategoryText) : null,
-    clean(card.buildingClassText) ? 'Building class: ' + String(card.buildingClassText) : null,
-    clean(card.dwellingFloorText) ? 'Dwelling floor: ' + String(card.dwellingFloorText) : null,
-    clean(card.dwellingStatusText) ? 'Dwelling register status: ' + String(card.dwellingStatusText) : null
+    card.buildingYear != null && !isProvisional('buildingYear') ? 'Building year: ' + String(card.buildingYear) : null,
+    card.buildingAreaSqm != null && !isProvisional('buildingAreaSqm') ? 'Building area: ' + String(card.buildingAreaSqm) + ' m² (not dwelling area)' : null,
+    card.buildingFloors != null && !isProvisional('buildingFloors') ? 'Building floors: ' + String(card.buildingFloors) : null,
+    clean(card.buildingCategoryText) && !isProvisional('buildingCategoryText') ? 'Building category: ' + String(card.buildingCategoryText) : null,
+    clean(card.buildingClassText) && !isProvisional('buildingClassText') ? 'Building class: ' + String(card.buildingClassText) : null,
+    clean(card.dwellingFloorText) && !isProvisional('dwellingFloorText') ? 'Dwelling floor: ' + String(card.dwellingFloorText) : null,
+    clean(card.dwellingStatusText) && !isProvisional('dwellingStatusText') ? 'Dwelling register status: ' + String(card.dwellingStatusText) : null
   ].filter((value): value is string => Boolean(value)))];
   const rentalHistory = [...new Set((card.rentalEpisodes || []).map(item => {
     const period = [clean(item.from), clean(item.to)].filter(Boolean).join('–');
@@ -290,6 +331,9 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     rooms: card.rooms == null || !Number.isFinite(Number(card.rooms)) ? null : Number(card.rooms),
     propertyType: clean(card.buildingTypeLabel) || clean(card.unitType),
     characteristics,
+    provisionalCharacteristics,
+    roomsRequiresConfirmation: isProvisional('rooms'),
+    areaRequiresConfirmation: isProvisional('areaSqm'),
     price,
     ownerOrLandlord,
     ownerPostalAddresses,
@@ -324,6 +368,9 @@ export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string 
     '- **Property type and characteristics:** ' + (model.characteristics.length
       ? listText(model.characteristics, limits.characteristicItems, item => compactDisplayText(item, limits.characteristicText), ' · ')
       : 'Not recorded'),
+    '- **Provisional characteristics (require confirmation):** ' + (model.provisionalCharacteristics.length
+      ? listText(model.provisionalCharacteristics, 8, item => item.label + ': ' + item.value + ' (' + item.confidence + ')')
+      : 'None recorded'),
     '- **Owner / landlord:** ' + (model.ownerOrLandlord.length
       ? listText(model.ownerOrLandlord, limits.ownerNames, item => compactDisplayText(item, limits.partyName))
       : 'Not recorded'),
@@ -401,7 +448,12 @@ export function renderPropertyCardsHtml(
     const mapUrl = model.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' +
       encodeURIComponent([model.address, model.locality].filter(Boolean).join(', ') || model.title));
     const missing = (value: string) => '<span class="missing-value">' + htmlEscape(value) + '</span>';
-    const contacts = model.contacts.length ? model.contacts.map(htmlContact).join(' · ') : missing('Не указаны');
+    const contacts = model.contacts.length ? model.contacts.map(item => htmlContact(item) + (item.role !== 'unspecified' ? ' (' + htmlEscape(item.role) + ')' : '')).join(' · ') : missing('Не указаны');
+    const provisional = model.provisionalCharacteristics.length
+      ? '<div class="provisional" data-testid="immogr-provisional-characteristics"><strong>Предположительные характеристики — требуют подтверждения:</strong><ul>' +
+        model.provisionalCharacteristics.map(item => '<li><strong>' + htmlEscape(item.label) + ':</strong> ' + htmlEscape(item.value) +
+          ' · уверенность: ' + htmlEscape(item.confidence) + (item.sourceUrl ? ' · ' + htmlLink(item.sourceUrl, 'Источник') : '') +
+          (item.note ? '<br><small>' + htmlEscape(item.note) + '</small>' : '') + '</li>').join('') + '</ul></div>' : '';
     const title = '';
     const characteristicText = compactPropertyCharacteristics(model);
     const characteristics = '<p><strong>Тип и характеристики:</strong> ' + (characteristicText ? htmlEscape(characteristicText) : missing('Не указаны')) + '</p>';
@@ -437,8 +489,8 @@ export function renderPropertyCardsHtml(
       htmlEscape([model.title, model.locality, model.address, model.description, ...model.contacts.map(item => item.value)].join(' ').toLocaleLowerCase('de-CH')) + '">' +
       title +
       '<p><strong>Адрес:</strong> ' + (model.address ? htmlEscape(model.address) : missing('Не указан')) + '</p>' +
-      characteristics + propertyPage +
-      '<p><strong>Количество комнат:</strong> ' + (model.rooms == null ? missing('Не указано') : htmlEscape(model.rooms)) + '</p>' +
+      characteristics + provisional + propertyPage +
+      '<p><strong>Количество комнат:</strong> ' + (model.rooms == null ? missing('Не указано') : htmlEscape(model.rooms) + (model.roomsRequiresConfirmation ? ' (предварительно)' : '')) + '</p>' +
       '<p><strong>Цена:</strong> ' + (model.price ? htmlEscape(model.price) : missing('Не указана')) + '</p>' +
       '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Открыть карту') + '</p>' +
       '<p><strong>Контактная информация:</strong> ' + contacts + '</p>' +
@@ -464,7 +516,7 @@ export function renderPropertyCardsHtml(
     '.locality{scroll-margin-top:12px;margin:0 0 26px}.locality h2{font-size:21px;margin:0 0 10px;padding-bottom:6px;border-bottom:2px solid #d8e0e7}.locality h2 span{font-size:14px;color:#5b6774;font-weight:400}' +
     '.card{max-width:760px;background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px 14px;margin:0 0 12px;overflow-wrap:anywhere;box-shadow:0 1px 3px #0000000b}' +
     '.card h3{font-size:17px;margin:0 0 8px}.card p{margin:5px 0}.card details{margin-top:8px;border-top:1px solid #e4e8ec;padding-top:7px} .card summary{color:#0000ee;cursor:pointer;text-decoration:underline}.card{color:#000}' +
-    '.extra{padding-top:8px}.extra-block{margin:8px 0}.extra ul{margin:4px 0;padding-left:20px}.extra li{margin:4px 0}blockquote{margin:4px 0;padding-left:9px;border-left:2px solid #d8e0e7;color:#000;font-size:12px}' +
+    '.extra{padding-top:8px}.extra-block{margin:8px 0}.extra ul{margin:4px 0;padding-left:20px}.extra li{margin:4px 0}.provisional{margin:7px 0;padding:8px 10px;border-left:3px solid #c58b25;background:#fff8e6;border-radius:4px}.provisional ul{margin:4px 0;padding-left:20px}.provisional li{margin:4px 0}.provisional small{color:#4d5660}blockquote{margin:4px 0;padding-left:9px;border-left:2px solid #d8e0e7;color:#000;font-size:12px}' +
     '.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;background:#f6f7f8;padding:8px;border-radius:6px;font-size:11px} .empty{color:#000}' +
     '@media(max-width:480px){.wrap{padding:10px}}' +
     '</style></head><body><main class="wrap"><nav class="toc" aria-label="Оглавление"><h1>Оглавление</h1><div class="toc-list">' + toc + '</div></nav><div id="property-cards">' +

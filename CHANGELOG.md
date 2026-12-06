@@ -1,3 +1,13 @@
+## 2026-12-06 — P133.42 — Surface provisional characteristics and fill direct-host contact gaps
+
+### Change record
+- High-probability property characteristics now appear in the visible card with confidence, an explicit confirmation warning and source links; provisional values are no longer buried only in Additional details.
+- Added exact-property public host contacts for two previously researched cards: Liliane's Walserhaus (phone and email) and Ferienwohnung Uf Aegerta (phone). Agency, host, owner and manager roles remain distinct; no legal ownership is inferred.
+
+### Technical record
+- Updated the shared React/compact-HTML display model, ImmoGR card rendering, manual contact normalizer, integration workflow and focused regression tests; preserved canonical property IDs and existing field values.
+- Contact evidence is staged additively for the existing manual-research integration workflow. CI, compact HTML regeneration and Render deployment are pending verification after commit.
+
 ## 2026-12-06 — P133.41a — Integrate provisional ImmoGR valuation evidence
 
 - Added a deterministic, idempotent integration path for the 563-card valuation candidate. High-confidence building facts, uniquely matched GWR dwelling candidates and source-quoted amenity leads are added with explicit `requires_confirmation` status; populated values and all property IDs are preserved.

@@ -75,11 +75,12 @@ function PropertyCard({card}:{card:ArchiveCard}) {
  return <article className="immogr-card" data-testid="immogr-property-card" style={{border:'1px solid #d9e0e7',borderRadius:10,background:'#fff',color:'#000',padding:'12px 14px',minWidth:0,width:'100%',maxWidth:760,boxShadow:'0 1px 3px rgba(0,0,0,.04)',overflowWrap:'anywhere'}}>
   <p style={rowStyle}><strong>Адрес:</strong> {model.address||<Missing>Не указан</Missing>}</p>
   <p style={rowStyle}><strong>Тип и характеристики:</strong> {compactPropertyCharacteristics(model)||<Missing>Не указаны</Missing>}</p>
+  {model.provisionalCharacteristics.length>0&&<div data-testid="immogr-provisional-characteristics" style={{margin:'7px 0',padding:'8px 10px',borderLeft:'3px solid #c58b25',background:'#fff8e6',borderRadius:4}}><strong>Предположительные характеристики — требуют подтверждения:</strong><ul style={{margin:'4px 0',paddingLeft:20}}>{model.provisionalCharacteristics.map((item,index)=><li key={item.label+index} style={{margin:'4px 0'}}><strong>{item.label}:</strong> {item.value} · уверенность: {item.confidence}{item.sourceUrl?<span> · <a href={item.sourceUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>Источник</a></span>:null}{item.note?<div style={{fontSize:12,color:'#4d5660'}}>{compactDisplayText(item.note,180)}</div>:null}</li>)}</ul></div>}
   <p style={rowStyle}><strong>Страница объекта:</strong> {model.propertyUrl?<a href={model.propertyUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>{model.propertyUrlTitle||'Открыть страницу объекта'}</a>:<Missing>Прямая ссылка не найдена</Missing>}</p>
-  <p style={rowStyle}><strong>Количество комнат:</strong> {model.rooms==null?<Missing>Не указано</Missing>:model.rooms}</p>
+  <p style={rowStyle}><strong>Количество комнат:</strong> {model.rooms==null?<Missing>Не указано</Missing>:<>{model.rooms}{model.roomsRequiresConfirmation?' (предварительно)':''}</>}</p>
   <p style={rowStyle}><strong>Цена:</strong> {model.price||<Missing>Не указана</Missing>}</p>
   <p style={rowStyle}><strong>Google Maps:</strong> <a href={mapUrl} target="_blank" rel="noopener noreferrer" style={{color:'#0000ee'}}>Открыть карту</a></p>
-  <p style={rowStyle}><strong>Контактная информация:</strong> {contacts.length?contacts.map((item,index)=><span key={item.type+item.value}>{index?' · ':''}{renderContact(item)}</span>):<Missing>Не указаны</Missing>}</p>
+  <p style={rowStyle}><strong>Контактная информация:</strong> {contacts.length?contacts.map((item,index)=><span key={item.type+item.value}>{index?' · ':''}{renderContact(item)}{item.role!=='unspecified'?' ('+item.role+')':''}</span>):<Missing>Не указаны</Missing>}</p>
   <p style={{...rowStyle,marginBottom:8}}><strong>Описание:</strong> {model.description||<Missing>Описание не указано</Missing>}</p>
   <details data-testid="immogr-additional-details" style={{marginTop:8,borderTop:'1px solid #e4e8ec',paddingTop:7}}>
    <summary>Дополнительно</summary>

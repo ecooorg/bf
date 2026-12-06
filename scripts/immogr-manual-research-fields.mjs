@@ -78,3 +78,60 @@ export function applyManualFieldUpdates(property, row) {
 
   return { applied, conflicts };
 }
+
+
+const CONTACT_ROLES = new Set(['owner_landlord', 'host', 'property_manager', 'agency', 'platform', 'tourism_office', 'public_contact_role_unverified']);
+const CONTACT_DIRECTNESS = new Set(['direct_owner_contact', 'direct_host_contact', 'intermediary_contact', 'public_contact_unclassified', 'public_listing_contact', 'regional_routing_contact']);
+
+export function normalizeManualContact(raw, row = {}) {
+  const fallbackSource = { url: row.sourceUrl ?? null, title: row.sourceTitle ?? 'Manual public-web research' };
+  let type = '';
+  let value = '';
+  let name = null;
+  let role = 'public_contact_role_unverified';
+  let directness = 'public_contact_unclassified';
+  let confidence = 'medium';
+  let reviewStatus = 'requires_confirmation';
+  let source = fallbackSource;
+  let note = null;
+
+  if (typeof raw === 'string') {
+    const email = raw.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/i)?.[0];
+    const phone = raw.match(/\\+[\\d\\s().-]{7,}/)?.[0]?.trim().replace(/[.,;]+$/, '').trim();
+    type = email ? 'email' : phone ? 'phone' : '';
+    value = email || phone || '';
+    name = raw.match(/\\(([^)]+)\\)/)?.[1] || null;
+  } else if (raw && typeof raw === 'object' && !Array.isArray(raw)) {
+    type = String(raw.type || '').toLowerCase().trim();
+    value = String(raw.value || '').trim();
+    name = typeof raw.name === 'string' ? raw.name.trim() || null : null;
+    role = CONTACT_ROLES.has(String(raw.role || '')) ? String(raw.role) : 'public_contact_role_unverified';
+    directness = CONTACT_DIRECTNESS.has(String(raw.directness || '')) ? String(raw.directness) : 'public_contact_unclassified';
+    confidence = ['high', 'medium', 'low', 'unassessed'].includes(String(raw.confidence || '')) ? String(raw.confidence) : 'medium';
+    reviewStatus = String(raw.reviewStatus || 'requires_confirmation');
+    source = raw.source && typeof raw.source === 'object' ? {
+      url: typeof raw.source.url === 'string' ? raw.source.url : null,
+      title: typeof raw.source.title === 'string' ? raw.source.title : 'Manual public-web research'
+    } : fallbackSource;
+    note = typeof raw.note === 'string' ? raw.note : null;
+  }
+
+  if (!value) return null;
+  if (type === 'email') {
+    if (!/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$/i.test(value)) return null;
+    value = value.toLowerCase();
+  } else if (type === 'phone') {
+    if ((value.match(/\\d/g) || []).length < 7) return null;
+  } else if (type === 'website') {
+    try {
+      const url = new URL(value);
+      if (!/^https?:$/.test(url.protocol)) return null;
+    } catch { return null; }
+  } else return null;
+
+  return {
+    type, value, ...(name ? { name } : {}), role, directness, source, confidence, reviewStatus,
+    ...(note ? { note } : {}),
+    sources: [source]
+  };
+}

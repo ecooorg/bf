@@ -5,7 +5,7 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { buildCanonicalRegistryFromCheckout, canonicalizeResidentialProperties, canonicalizeResidentialPropertyCandidates, preserveAllPropertyCards, isAggregateCatalogueRecord, isBuildingLevelCandidate, hasNoCriticalPropertyFields, legacyCardsToResidentialProperties, propertyCardsArchiveMarkdownToResidentialProperties } from '../server/immogr/canonical-registry.ts';
-import { PROPERTY_CARD_DISPLAY_LIMITS, compactPropertyCharacteristics, googleMapsUrlFromSwissGrid, renderPropertyCardMarkdown, swissGridToWgs84, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
+import { PROPERTY_CARD_DISPLAY_LIMITS, compactPropertyCharacteristics, googleMapsUrlFromSwissGrid, renderPropertyCardMarkdown, renderPropertyCardsHtml, swissGridToWgs84, toPropertyDisplayModel } from '../src/immogr/property-display-model.ts';
 import { IMMOGR_LOCALITIES } from '../server/immogr/localities.ts';
 
 const property = (id, overrides = {}) => ({
@@ -602,4 +602,31 @@ test('valuation candidate enriches only high-probability fields and keeps every 
  assert.equal(result.stats.existingDwellingMatchesMarkedForReview,1);
  assert.ok(b.fieldConflicts.some(item=>item.field==='buildingYear'&&item.proposedValue==='1950'));
  assert.deepEqual(result.properties.map(item=>item.propertyId),['valuation-a','valuation-b']);
+});
+
+
+test('high-probability characteristics are visible with confidence and source instead of being hidden in additional details', () => {
+ const card = {
+  id:'provisional-card',title:'Wohnung Stationsstrasse 12',locality:'Igis',rooms:3,areaSqm:75,
+  buildingYear:'1980',buildingAreaSqm:220,buildingFloors:'4',dwellingFloorText:'1. OG (GWR code 3101)',
+  backupCharacteristics:'apartment; Possible features (requires confirmation): balcony, parking.',
+  fieldEvidence:{
+   rooms:{confidence:'high',reviewStatus:'requires_confirmation',note:'Unique exact rooms + area match.'},
+   areaSqm:{confidence:'high',reviewStatus:'requires_confirmation',note:'Unique exact rooms + area match.'},
+   buildingYear:{confidence:'high',reviewStatus:'requires_confirmation',source:{url:'https://example.test/gwr'},note:'Building-level year.'},
+   buildingAreaSqm:{confidence:'high',reviewStatus:'requires_confirmation',note:'Building footprint, not dwelling area.'},
+   dwellingFloorText:{confidence:'high',reviewStatus:'requires_confirmation',note:'Provisional dwelling attribution.'}
+  },
+  evidence:[{sourceType:'valuation_feature_lead',feature:'balcony',url:'https://example.test/feature',title:'Property listing'}]
+ };
+ const model=toPropertyDisplayModel(card);
+ assert.equal(model.roomsRequiresConfirmation,true);
+ assert.equal(model.areaRequiresConfirmation,true);
+ assert.ok(model.provisionalCharacteristics.some(item=>item.label==='Год постройки здания'&&item.value==='1980'));
+ assert.ok(model.provisionalCharacteristics.some(item=>item.label==='Возможные удобства'&&item.value==='balcony, parking'));
+ assert.ok(!model.characteristics.some(item=>item.includes('Building year')));
+ const html=renderPropertyCardsHtml([card],[{id:'igis',name:'Igis'}]);
+ assert.match(html,/Предположительные характеристики — требуют подтверждения/);
+ assert.match(html,/example\.test\/gwr/);
+ assert.match(html,/предварительно/);
 });
