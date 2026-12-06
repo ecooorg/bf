@@ -113,10 +113,10 @@ for (const row of rows) {
   for (const raw of row.contactsAdded || []) {
     const contact = normalizeManualContact(raw, row);
     if (!contact) continue;
-    const normalizedValue = String(contact.value || '').replace(/\\s+/g, '').toLowerCase();
+    const normalizedValue = String(contact.value || '').replace(/\s+/g, '').toLowerCase();
     if (property.contacts.some(existing =>
       String(existing.type || '').toLowerCase() === contact.type &&
-      String(existing.value || '').replace(/\\s+/g, '').toLowerCase() === normalizedValue
+      String(existing.value || '').replace(/\s+/g, '').toLowerCase() === normalizedValue
     )) continue;
     property.contacts.push(contact);
     contactsAdded++;

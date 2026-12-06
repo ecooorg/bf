@@ -96,11 +96,11 @@ export function normalizeManualContact(raw, row = {}) {
   let note = null;
 
   if (typeof raw === 'string') {
-    const email = raw.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}/i)?.[0];
-    const phone = raw.match(/\\+[\\d\\s().-]{7,}/)?.[0]?.trim().replace(/[.,;]+$/, '').trim();
+    const email = raw.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i)?.[0];
+    const phone = raw.match(/\+[\d\s().-]{7,}/)?.[0]?.trim().replace(/[.,;]+$/, '').trim();
     type = email ? 'email' : phone ? 'phone' : '';
     value = email || phone || '';
-    name = raw.match(/\\(([^)]+)\\)/)?.[1] || null;
+    name = raw.match(/\(([^)]+)\)/)?.[1] || null;
   } else if (raw && typeof raw === 'object' && !Array.isArray(raw)) {
     type = String(raw.type || '').toLowerCase().trim();
     value = String(raw.value || '').trim();
@@ -118,10 +118,10 @@ export function normalizeManualContact(raw, row = {}) {
 
   if (!value) return null;
   if (type === 'email') {
-    if (!/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}$/i.test(value)) return null;
+    if (!/^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(value)) return null;
     value = value.toLowerCase();
   } else if (type === 'phone') {
-    if ((value.match(/\\d/g) || []).length < 7) return null;
+    if ((value.match(/\d/g) || []).length < 7) return null;
   } else if (type === 'website') {
     try {
       const url = new URL(value);
