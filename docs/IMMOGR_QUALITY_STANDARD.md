@@ -65,6 +65,12 @@ Keep Property identity separate from RentalOffer, SourceRecord, Person/Organisat
 
 This rule supersedes earlier address/room/area merge language and any aggregate-to-exclusion workflow in this document.
 
+## 6.1 Provisional field enrichment
+
+When the Owner explicitly authorizes enrichment from a prepared candidate, a field may be populated when the combined evidence makes the attribution highly probable even if it is not certain. Every such value must retain field-level source provenance, confidence and `reviewStatus: requires_confirmation`; the card must visibly identify the value as requiring confirmation. Existing populated values are never replaced by weaker evidence; conflicting proposals are retained in `fieldConflicts`.
+
+Keep building, dwelling and parcel measurements separate. An exact GWR building-entrance match may populate building year, building footprint and building floors, but never apartment living area or apartment floor. A GWR dwelling EWID may be provisionally attached only when exactly one candidate at the exact matched entrance agrees with both the canonical room count and dwelling living area. That provisional attribution remains `requires_confirmation`; every other EWID candidate remains unassigned review evidence. Amenity quotations may be surfaced as possible characteristics with source links and a confirmation flag, but never as confirmed amenities based only on keyword presence.
+
 ## 7. Reporting
 Report separate counts for unique properties, source entries, rental episodes, owners/landlords attributed, direct contacts, intermediary-only contacts, no contacts, unresolved candidates, commercial exclusions, duplicates, and pending source/page work. URL counts are never property counts.
 

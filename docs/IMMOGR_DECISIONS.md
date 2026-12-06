@@ -1,4 +1,4 @@
-> **Document control (2026-12-05):** This file records active ImmoGR Owner decisions. D-IMMOGR-052 is the current non-destructive identity directive and supersedes older conflicting merge/exclusion decisions. See `docs/AGENTS_IMMOGR.md` §4.
+> **Document control (2026-12-06):** This file records active ImmoGR Owner decisions. D-IMMOGR-052 is the current non-destructive identity directive; D-IMMOGR-055 governs Owner-authorized provisional valuation enrichment.
 
 > ImmoFinder was permanently retired on 2026-11-27. ImmoGR is the sole active property-search product. This document is part of the current ImmoGR authority set.
 
@@ -108,3 +108,14 @@ This temporary branch/PR rule is superseded by D-IMMOGR-054. Retained as histori
 ## D-IMMOGR-054 — Direct-to-main ImmoGR delivery and version discipline (2026-12-05)
 
 **Latest explicit Owner instruction.** ImmoGR development changes are committed directly to GitHub `main`; do not create branches, forks, pull requests or draft PRs. Ordinary Render Auto-Deploy caused by these commits is accepted. Every ImmoGR product-code change increments `package.json` `patch` by one 0.1 step, synchronizes `package-lock.json`, and adds a CHANGELOG entry in the same commit. Existing archive collector/processor workflows retain their separately authorized data-write contracts. Destructive data operations and infrastructure/security changes still require explicit authorization.
+
+
+## D-IMMOGR-055 — Provisional valuation enrichment with explicit uncertainty (2026-12-06)
+
+**Latest Owner instruction.** Maximize useful information in the canonical property cards by promoting highly probable, source-supported candidate facts even when attribution is not certain. Do not require 100% certainty where the combined evidence is strong; mark every provisional value `requires_confirmation` and preserve field-level provenance. Never replace an existing populated value with weaker evidence; retain conflicting proposals for review.
+
+1. Apply official GWR building facts only to the exact matched building entrance. Building footprint is not dwelling living area and parcel area is separate.
+2. Provisionally attach a dwelling EWID only when exactly one candidate at the exact matched entrance matches both the canonical room count and living area. Store the EWID, rooms, area, floor code and dwelling year with high confidence plus `requires_confirmation`; do not promote ambiguous candidates.
+3. Preserve all other GWR dwelling candidates, including EWID, rooms, area and floor code, in review metadata without assigning them to the apartment.
+4. Surface quoted amenity leads as possible characteristics with their original source links/quotes and `requires_confirmation`, not as confirmed features.
+5. Preserve every original `propertyId` and canonical ordering. Distinct IDs remain distinct cards.

@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { enrichCanonicalRegistry } from '../scripts/immogr-integrate-valuation-candidate.mjs';
 import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
@@ -562,4 +563,37 @@ test('GWR building area and annual price-per-square-metre are never exposed as d
  assert.equal(rows.find(row=>row.propertyId==='area-building').areaSqmReported,281);
  assert.equal(rows.find(row=>row.propertyId==='area-rate').areaSqm,null);
  assert.equal(rows.find(row=>row.propertyId==='area-rate').areaSqmReported,285);
+});
+
+test('valuation candidate enriches only high-probability fields and keeps every provisional value reviewable', () => {
+ const baseA=property('valuation-a',{rooms:2,areaSqm:50,buildingYear:null,buildingAreaSqm:null,buildingFloors:null,officialGwr:null,dwellingFloorText:null,backupCharacteristics:'apartment'});
+ const baseB=property('valuation-b',{rooms:3,areaSqm:70,buildingYear:'1900',buildingAreaSqm:120,buildingFloors:2,officialGwr:{identity:{EGID:'2'},dwelling:null}});
+ const candidateA={
+  propertyId:'valuation-a',
+  officialGwr:{identity:{EGID:'1',EGAID:'11'},building:{yearOfConstruction:'1980',areaM2:'220',floors:'4'},dwelling:null,dwellingCount:3,source:{sourceUrl:'https://www.gwr.admin.ch/de/data/supply/public_content.html',retrievedAt:'2026-12-06T00:00:00Z'}},
+  valuationResearch:{schemaVersion:1,unitAttribution:{uniqueRoomsAreaSignal:true,candidates:[{EGID:'1',EGAID:'11',EWID:'2',rooms:'2',areaSqm:'50',floorCode:'3101',dwellingYear:'1980'}]},valuationFields:{buildingYear:{value:'1980',status:'building_level_only'},buildingFootprintSqm:{value:220,status:'building_level_only'},buildingFloors:{value:'4',status:'building_level_only'}},featureLeads:[{feature:'balcony',status:'textual_lead_requires_review',evidence:[{sourceId:'source-1',url:'https://example.test/apartment',title:'Exact listing',matchedText:['balcony'],quote:'The apartment has a balcony.'}]}]}
+ };
+ const candidateB={
+  propertyId:'valuation-b',
+  valuationResearch:{schemaVersion:1,unitAttribution:{uniqueRoomsAreaSignal:false,candidates:[{EGID:'2',EGAID:'22',EWID:'1',rooms:'3',areaSqm:'70',floorCode:'3100',dwellingYear:'1900'},{EGID:'2',EGAID:'22',EWID:'2',rooms:'3',areaSqm:'70',floorCode:'3101',dwellingYear:'1900'}]},valuationFields:{buildingYear:{value:'1950',status:'building_level_only'},buildingFootprintSqm:{value:180,status:'building_level_only'},buildingFloors:{value:3,status:'building_level_only'}},featureLeads:[]}
+ };
+ const manifest={recordCount:2,generatedAt:'2026-12-06',sourceCommit:'candidate-sha',metrics:{uniqueRoomsAreaSignalCards:1,featureLeadCards:1,featureLeadMentions:1}};
+ const result=enrichCanonicalRegistry([baseA,baseB],[candidateA,candidateB],manifest,{now:'2026-12-06T15:00:00.000Z',expectedCount:2});
+ const a=result.properties[0], b=result.properties[1];
+ assert.equal(a.buildingYear,'1980');
+ assert.equal(a.buildingAreaSqm,220);
+ assert.equal(a.buildingFloors,'4');
+ assert.equal(a.officialGwr.dwelling.identity.EWID,'2');
+ assert.equal(a.dwellingFloorText,'1. OG (GWR code 3101)');
+ assert.equal(a.officialGwr.dwellingAttribution.reviewStatus,'requires_confirmation');
+ assert.ok(a.reviewFlags.includes('gwr_dwelling_attribution_requires_confirmation'));
+ assert.ok(a.backupCharacteristics.includes('балкон'));
+ assert.ok(a.reviewFlags.includes('feature_leads_require_confirmation'));
+ assert.equal(a.evidence.filter(item=>item.sourceType==='valuation_feature_lead').length,1);
+ assert.equal(b.buildingYear,'1900');
+ assert.equal(b.buildingAreaSqm,120);
+ assert.equal(b.buildingFloors,2);
+ assert.equal(b.officialGwr.dwelling,null);
+ assert.ok(b.fieldConflicts.some(item=>item.field==='buildingYear'&&item.proposedValue==='1950'));
+ assert.deepEqual(result.properties.map(item=>item.propertyId),['valuation-a','valuation-b']);
 });

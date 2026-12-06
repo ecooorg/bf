@@ -1,3 +1,9 @@
+## 2026-12-06 — P133.41a — Integrate provisional ImmoGR valuation evidence
+
+- Added a deterministic, idempotent integration path for the 563-card valuation candidate. High-confidence building facts, uniquely matched GWR dwelling candidates and source-quoted amenity leads are added with explicit `requires_confirmation` status; populated values and all property IDs are preserved.
+- The compact-render workflow now integrates the candidate, regenerates canonical HTML and deploys the resulting data commit through Render Auto-Deploy.
+- Technical record: regression coverage added to the existing ImmoGR canonical-registry suite. CI, workflow execution and deployment remain subject to verification.
+
 ## 2026-12-06 — P133.41 — Register property valuation methodology in docs integrity allowlist
 
 - Added the new ImmoGR property-level valuation enrichment methodology to the canonical maintained-documents allowlist so Core CI validates it instead of rejecting it as an unregistered docs file.
