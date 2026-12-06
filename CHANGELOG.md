@@ -1,3 +1,10 @@
+## 2026-12-06 — P133.34 — ImmoGR toolbar button styling and English labels
+
+- Restyled the Settings and Save buttons to match the Show cards control: dark navy background, white text, matching border, radius and typography.
+- Changed the button labels to English (“Settings” and “Save”); the active-filter indicator is now “active”.
+- Added regression assertions for the English labels and shared navy/white styling.
+- Package patch advanced to 133.34; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.33 — ImmoGR sticky toolbar and HTML snapshot export
 
 - Added a persistent sticky top toolbar with a third “Save” action alongside the locality selector and Settings/New search action.
