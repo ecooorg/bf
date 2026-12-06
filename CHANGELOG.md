@@ -1,3 +1,14 @@
+## 2026-12-06 — P133.51 — Integrate verified public contacts for four ImmoGR cards
+
+### Change record
+- Added source-backed public contact findings for four existing canonical cards: a direct holiday-host phone/email for Ferienwohnung Grasch 14; a property-manager phone for Gadenzweg 17; an official Chur-branch email for the named advertiser of Ziegelgut 17; and the public Homegate route for Schulstrasse 7 where no phone/email is exposed.
+- Kept intermediary roles distinct from ownership and preserved all existing property identities and card information.
+
+### Technical record
+- CHANGE: staged contact batch `contact-batch-2026-12-06-empty-contact-pass-2.jsonl` selected for serialized additive integration; `progress.json` set to PENDING. The compact-render workflow performs canonical registry integration and propertyId-set validation.
+- CHANGE: package patch advanced to 133.51; only the four root package identity fields in package-lock.json were synchronized.
+- NOT_RUN: post-commit core-ci and Render deployment for this change; these are release gates and must be checked against the resulting commit.
+
 ## 2026-12-06 — P133.49a — Non-portal source ladder for deep contact discovery
 
 ### Change record

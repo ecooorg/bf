@@ -7850,55 +7850,42 @@
     }
   ],
   "note": "All 5 research outcomes were applied additively to canonical cards. 5 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T16:33:20.248Z",
+  "lastUpdatedAt": "2026-12-06T17:47:16.837Z",
   "lastRun": {
     "date": "2026-12-06",
-    "requestedCount": 5,
+    "requestedCount": 4,
     "newResearchCount": 0,
-    "recheckedCount": 5,
+    "recheckedCount": 4,
     "selectedPositions": [
-      2,
-      8,
-      10,
-      21,
-      30
+      88,
+      147,
+      223,
+      227
     ],
     "selectedPropertyIds": [
-      "backup-fb13bab89fe0b2ba85",
-      "other-085",
-      "other-180",
-      "other-090",
-      "supplied-20261203-b2-018"
+      "other-074",
+      "other-072",
+      "other-087",
+      "other-088"
     ],
-    "completeCount": 5,
+    "completeCount": 4,
     "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-1.jsonl",
-    "newPositions": [],
-    "targetMissingPhoneEmailCountAtStart": 188,
-    "targetMissingPhoneEmailCountRemainingAfterBatch": 187,
-    "contactsAdded": 2,
-    "note": "All 5 research outcomes were applied additively to canonical cards. 5 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 5,
-    "integratedAt": "2026-12-06T16:33:20.248Z"
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
+    "contactsAdded": 5,
+    "targetContactlessCountAtStart": 176,
+    "targetContactlessCountRemainingAfterBatch": 172,
+    "note": "Second bounded public-web contact pass: direct holiday host channels for Grasch 14, direct landlord contact route for Schulstrasse 7, and Privera contacts for Gadenzweg 17 and Ziegelgut 17."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-1.jsonl",
-    "integratedCount": 5,
-    "completeCount": 5,
-    "partialCount": 0,
-    "blockedCount": 0,
-    "evidenceAdded": 3,
-    "contactsAdded": 2,
-    "contactsEnriched": 0,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
+    "integratedCount": 0,
     "propertyCountBefore": 563,
-    "propertyCountAfter": 563,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T16:33:20.248Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
