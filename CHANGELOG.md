@@ -1,3 +1,10 @@
+## 2026-12-06 — P133.37 — English ImmoGR button labels and CI repair
+
+- Translated all ImmoGR button captions and close-button accessible labels to English, including Reset filters and Apply filters.
+- Repaired malformed literal newline escapes in the archive collector test that caused TypeScript TS1127/TS1434 failures before tests could run.
+- Strengthened UI regression assertions for English button labels and the multi-locality picker.
+- Package patch advanced to 133.37; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.36 — ImmoGR regression test alignment
 
 - Updated legacy locality-selection contracts to assert the 45-locality checkbox picker and multi-selection projection rather than the retired single-locality dropdown.
