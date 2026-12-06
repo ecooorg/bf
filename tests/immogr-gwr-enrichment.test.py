@@ -54,5 +54,46 @@ class GwrEnrichmentTests(unittest.TestCase):
         self.assertIn("placeName", xml)
 
 
+    def test_parse_exact_swiss_property_address(self):
+        parsed = module.parse_property_address("Via Crusch 5, 7402 Bonaduz")
+        self.assertEqual(parsed, {"street": "Via Crusch", "houseNumber": "5",
+                                  "postcode": "7402", "locality": "Bonaduz"})
+
+    def test_property_review_keeps_all_ids_and_does_not_attribute_unit(self):
+        properties = [
+            {"propertyId": "p-1", "localityId": "chur",
+             "displayName": "Flat", "address": "Via Centrale 7, 7000 Chur",
+             "rooms": 3.5, "areaSqm": 85},
+            {"propertyId": "p-2", "localityId": "chur",
+             "displayName": "Unknown address", "address": None},
+        ]
+        gwr_rows = module.records_from_response(
+            ET.fromstring(SAMPLE), "chur", "Chur", "2026-12-03T00:00:00Z")
+        rows, summary = module.build_property_review_rows(
+            properties, gwr_rows, "2026-12-06T00:00:00Z")
+        self.assertEqual([x["propertyId"] for x in rows], ["p-1", "p-2"])
+        self.assertEqual(rows[0]["matchStatus"],
+                         "EXACT_BUILDING_ENTRANCE_MATCH_DWELLING_DATA_AVAILABLE")
+        self.assertEqual(rows[0]["unitAttribution"], "NOT_ESTABLISHED")
+        self.assertEqual(rows[1]["matchStatus"], "ADDRESS_NOT_PARSEABLE")
+        self.assertEqual(summary["totalProperties"], 2)
+        self.assertEqual(summary["exactBuildingEntranceMatches"], 1)
+
+    def test_multiple_dwellings_remain_candidates_not_unit_matches(self):
+        properties = [{"propertyId": "p-3", "localityId": "chur",
+                       "address": "Via Centrale 7, 7000 Chur"}]
+        xml = SAMPLE.replace(
+            "</dwellingList>",
+            "<dwellingItem><EWID>2</EWID><dwelling><noOfHabitableRooms>2.5</noOfHabitableRooms></dwelling></dwellingItem></dwellingList>")
+        gwr_rows = module.records_from_response(
+            ET.fromstring(xml), "chur", "Chur", "2026-12-06T00:00:00Z")
+        rows, _ = module.build_property_review_rows(
+            properties, gwr_rows, "2026-12-06T00:00:00Z")
+        self.assertEqual(rows[0]["candidateCount"], 2)
+        self.assertEqual(rows[0]["matchStatus"],
+                         "EXACT_BUILDING_ENTRANCE_MATCH_MULTIPLE_DWELLING_CANDIDATES")
+        self.assertEqual(rows[0]["unitAttribution"], "NOT_ESTABLISHED")
+
+
 if __name__ == "__main__":
     unittest.main()

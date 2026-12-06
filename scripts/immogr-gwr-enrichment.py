@@ -11,7 +11,9 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import sys
+import unicodedata
 import time
 import urllib.error
 import urllib.request
@@ -24,6 +26,8 @@ INDEX = ROOT / "data/immogr/archive/locality-index.json"
 OUT_DIR = ROOT / "data/immogr/enrichment/official"
 OUT_JSONL_GZ = OUT_DIR / "gwr-units.jsonl.gz"
 OUT_MANIFEST = OUT_DIR / "manifest.json"
+REGISTRY = ROOT / "data/immogr/registry/properties.jsonl"
+OUT_REVIEW = ROOT / "data/immogr/enrichment/review/gwr-property-candidates.jsonl"
 ENDPOINT = "https://madd.bfs.admin.ch/eCH-0206"
 SOURCE_PAGE = "https://www.gwr.admin.ch/de/data/supply/public_content.html"
 SOURCE_DATA = "https://madd.bfs.admin.ch/eCH-0206"
@@ -213,6 +217,124 @@ def records_from_response(root: ET.Element, locality_id: str, locality_name: str
     return records
 
 
+
+ADDRESS_PATTERN = re.compile(
+    r"^\s*(?P<street>.+?)\s+(?P<number>\d+[A-Za-z]?(?:\s*[/\-]\s*\d+[A-Za-z]?)?)"
+    r"\s*,?\s*(?P<postcode>\d{4})\s+(?P<locality>.+?)\s*$"
+)
+
+
+def normalize_address_part(value: object) -> str:
+    text = unicodedata.normalize("NFKC", str(value or "")).casefold()
+    text = "".join(ch for ch in unicodedata.normalize("NFKD", text)
+                   if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9]", "", text)
+
+
+def parse_property_address(value: object) -> dict | None:
+    if isinstance(value, dict):
+        street = value.get("street") or value.get("streetName")
+        number = value.get("houseNumber") or value.get("number")
+        postcode = value.get("postcode") or value.get("postalCode")
+        locality = value.get("locality")
+    elif isinstance(value, str):
+        match = ADDRESS_PATTERN.match(value)
+        if not match:
+            return None
+        street, number, postcode, locality = (
+            match.group("street"), match.group("number"),
+            match.group("postcode"), match.group("locality"))
+    else:
+        return None
+    if not all((street, number, postcode)):
+        return None
+    return {"street": str(street).strip(), "houseNumber": str(number).strip(),
+            "postcode": str(postcode).strip(), "locality": str(locality or "").strip()}
+
+
+def address_key(locality_id: str, address: dict | None) -> tuple | None:
+    if not address:
+        return None
+    parts = (locality_id, address.get("postcode"), address.get("street"),
+             address.get("houseNumber"))
+    if not all(parts):
+        return None
+    return (str(locality_id), normalize_address_part(parts[1]),
+            normalize_address_part(parts[2]), normalize_address_part(parts[3]))
+
+
+def build_property_review_rows(properties: list[dict], gwr_records: list[dict],
+                               retrieved_at: str) -> tuple[list[dict], dict]:
+    """Build a separate, non-canonical exact-address GWR candidate file."""
+    gwr_by_address: dict[tuple, list[dict]] = {}
+    for record in gwr_records:
+        address = record.get("address")
+        key = address_key(record.get("localityId", ""),
+                          address if isinstance(address, dict) else None)
+        if key:
+            gwr_by_address.setdefault(key, []).append(record)
+    output = []
+    counts = {"totalProperties": len(properties), "addressParseable": 0,
+              "exactBuildingEntranceMatches": 0, "multipleDwellingCandidateAddresses": 0,
+              "buildingOnlyMatches": 0, "noExactAddressMatch": 0, "addressNotParseable": 0}
+    for prop in properties:
+        parsed = parse_property_address(prop.get("address"))
+        key = address_key(str(prop.get("localityId") or ""), parsed)
+        candidates = gwr_by_address.get(key, []) if key else []
+        if parsed:
+            counts["addressParseable"] += 1
+        if not parsed:
+            status = "ADDRESS_NOT_PARSEABLE"
+            counts["addressNotParseable"] += 1
+        elif not candidates:
+            status = "NO_EXACT_GWR_ADDRESS_MATCH"
+            counts["noExactAddressMatch"] += 1
+        else:
+            counts["exactBuildingEntranceMatches"] += 1
+            has_dwelling = any(x.get("recordType") == "gwr_dwelling" for x in candidates)
+            if has_dwelling and len(candidates) > 1:
+                status = "EXACT_BUILDING_ENTRANCE_MATCH_MULTIPLE_DWELLING_CANDIDATES"
+                counts["multipleDwellingCandidateAddresses"] += 1
+            elif has_dwelling:
+                status = "EXACT_BUILDING_ENTRANCE_MATCH_DWELLING_DATA_AVAILABLE"
+            else:
+                status = "EXACT_BUILDING_ENTRANCE_MATCH_BUILDING_ONLY"
+                counts["buildingOnlyMatches"] += 1
+        output.append({
+            "schemaVersion": 1, "recordType": "property_gwr_review",
+            "propertyId": prop.get("propertyId"), "localityId": prop.get("localityId"),
+            "displayName": prop.get("displayName"), "registryAddress": prop.get("address"),
+            "registryRooms": prop.get("rooms"), "registryAreaSqm": prop.get("areaSqm"),
+            "parsedAddress": parsed, "matchStatus": status,
+            "unitAttribution": "NOT_ESTABLISHED", "candidateCount": len(candidates),
+            "candidates": candidates, "existingOfficialGwr": prop.get("officialGwr"),
+            "retrievedAt": retrieved_at,
+            "source": {"publisher": "Swiss Federal Statistical Office (BFS)",
+                       "dataset": "Federal Register of Buildings and Dwellings (GWR), public access level A",
+                       "sourceUrl": SOURCE_PAGE, "apiUrl": SOURCE_DATA,
+                       "matchingMethod": "Exact localityId, postcode, normalized street name and house number"},
+            "reviewNote": (
+                "Building/address match is not proof of an individual dwelling match or ownership. "
+                "All candidate dwelling rows are retained; no canonical property field is changed."
+                if candidates else
+                "No exact address match in this GWR snapshot. This is not evidence that the property or building is absent."
+            ),
+        })
+    return output, counts
+
+
+def write_property_review(properties: list[dict], gwr_records: list[dict],
+                          retrieved_at: str) -> dict:
+    rows, counts = build_property_review_rows(properties, gwr_records, retrieved_at)
+    OUT_REVIEW.parent.mkdir(parents=True, exist_ok=True)
+    with OUT_REVIEW.open("w", encoding="utf-8", newline="\n") as stream:
+        for row in rows:
+            stream.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
+    counts["file"] = str(OUT_REVIEW.relative_to(ROOT))
+    counts["unitAttribution"] = "NOT_ESTABLISHED for every row"
+    return counts
+
+
 def main() -> int:
     index = json.loads(INDEX.read_text(encoding="utf-8"))
     targets = index.get("targets", [])
@@ -280,6 +402,8 @@ def main() -> int:
         "localities": locality_stats,
         "errors": errors,
     }
+    properties = [json.loads(line) for line in REGISTRY.read_text(encoding="utf-8").splitlines() if line.strip()]
+    manifest["propertyReview"] = write_property_review(properties, ordered, retrieved_at)
     OUT_MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"TOTAL public records: {len(ordered)}; compressed bytes: {compressed_bytes}; errors: {len(errors)}; sha256: {digest}")
     if os.environ.get("GITHUB_STEP_SUMMARY"):

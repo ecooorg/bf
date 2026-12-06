@@ -34,3 +34,7 @@ Only public GWR access level A is requested. The BFS requires attribution (publi
 GitHub Actions workflow: `.github/workflows/immogr-gwr-enrichment.yml`.
 
 The workflow can be run manually or refreshes monthly. It writes the compact snapshot to GitHub `main`. The action summary reports records per locality, empty results and errors. Empty results are explicitly not treated as proof of absence.
+
+## Separate property review output
+
+The GWR workflow also writes `review/gwr-property-candidates.jsonl`: exactly one review row for every current canonical `propertyId`, in canonical order. It joins the public snapshot only on exact locality, postcode, street and house number. Candidate dwelling rows and their building/entrance identifiers are preserved as review evidence; the output never writes to the canonical registry, never attributes an individual unit or owner, and labels unmatched/incomplete addresses without treating them as proof of absence. This file is a separate comparison dataset and must be reviewed before any later integration.

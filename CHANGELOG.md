@@ -1,3 +1,10 @@
+## 2026-12-06 — P133.39 — Separate GWR property review dataset
+
+- Added a non-canonical GWR review export with one row for every saved ImmoGR propertyId. Exact building-entrance matches retain all candidate dwelling records; unmatched and unparseable addresses remain explicit, and no dwelling or ownership attribution is inferred.
+- Extended the scheduled/manual GWR workflow to regenerate the separate review file from the refreshed official level-A snapshot. The canonical properties registry is read-only and is not modified by this workflow.
+- Added parser and regression tests for exact address matching, preservation of every property ID, and multi-dwelling ambiguity. Full 563-card output and live workflow result remain pending the GitHub Actions run.
+- Package patch advanced to 133.39; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.38 — Multi-locality archive regression assertion
 
 - Updated the remaining archive self-test that still expected the retired single-locality filter expression.
