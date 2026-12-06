@@ -61,9 +61,9 @@
       "propertyId": "other-083",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "The public Gewerbeverein Bonaduz directory lists Graubündner Kantonalbank, Geschäftsstelle Bonaduz, at the exact address Am Platz 1 and publishes 081 650 20 00. Retained as an address candidate only; no residential-unit or management link is established.",
-      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "outcome": "Rechecked the exact address variant Am Pl. 1 / Am Platz 1, 7402 Bonaduz. The public Gewerbeverein Bonaduz member directory lists Graubündner Kantonalbank, Geschäftsstelle Bonaduz, at Am Platz 1 and publishes its branch telephone 081 650 20 00. Retained the public business telephone only as an exact-address candidate. The directory does not establish any relationship between the bank branch and the residential apartment or a letting/management role. Searched S1 and S9; the bank's own branch contact page was not independently recovered in this bounded pass. No ownership or management inference.",
+      "researchCoverage": "Integrated into canonical card other-083; evidence source manual-research-2026-12-06-position-6.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -81,9 +81,9 @@
       "propertyId": "other-085",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "SwissYP lists redcom AG at the exact address Sculmserstrasse 1 and publishes +41 81 641 16 41. redhome GmbH's historic registered office at this address is not a current mandate; only redcom's public number is retained as an address candidate.",
-      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "outcome": "Rechecked Sculmserstrasse 1, 7402 Bonaduz. The public SwissYP business directory lists redcom AG at this exact street number and publishes +41 81 641 16 41. Separately, register-derived history shows redhome GmbH was historically registered at this address with a property-management/letting purpose, but its registered office moved in 2024 and no current public phone/email for redhome GmbH was established. Added only the redcom AG telephone as an exact-address candidate; no relationship between redcom AG and the residential unit or its management is established. Searched S4 and S9; no current redhome contact recovered.",
+      "researchCoverage": "Integrated into canonical card other-085; evidence source manual-research-2026-12-06-position-8.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -98,9 +98,9 @@
       "propertyId": "other-180",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "TCM Degiacomi's official contact page publishes +41 79 352 38 08 and info@tcm-degiacomi.ch at the exact address Versamerstrasse 8; local.ch corroborates both. Both retained as address candidates only; no link to the apartment or its management is established.",
-      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "outcome": "Rechecked the exact address Versamerstrasse 8, 7402 Bonaduz. TCM Degiacomi's own contact page publishes Marlis Degiacomi's professional practice telephone 079 352 38 08 and info@tcm-degiacomi.ch at that exact address; local.ch independently corroborates both values and the address. This is a professional practice in the same building, but no link to the residential apartment (4.5 rooms, 98 m²), its landlord or its management is established. Added both published values only as low-confidence exact-address candidates. Searched S1 and S9; no property-specific mandate found.",
+      "researchCoverage": "Integrated into canonical card other-180; evidence source manual-research-2026-12-06-position-10.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 2
     },
     {
@@ -478,13 +478,13 @@
       "address": "Kasernenstrasse 25, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Coop Pronto's official store page publishes +41 81 252 18 09 at the exact address Kasernenstrasse 25; local.ch corroborates the branch and number. Retained as an address candidate only; no residential letting/management link is established.",
+      "outcome": "Rechecked the exact address Kasernenstrasse 25, 7000 Chur. Coop Pronto's official store page lists its shop and filling station at this exact address and publishes 081 252 18 09; local.ch independently corroborates the same branch and number. This is a commercial branch at the same street address, not evidence of a residential letting or management role. Retained the branch telephone only as an exact-address candidate. Searched S1 and S9; no public email for this branch was found.",
       "sourcesChecked": [
         "Flatfox exact detail 86258981",
         "Comparis Chur rental index"
       ],
-      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-001; evidence source manual-research-2026-12-06-position-36.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -540,13 +540,13 @@
       "address": "Masanserstrasse 45, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "local.ch lists Rudolf Steiner Spielgruppe KINDERREIGEN and publishes +41 79 128 27 84 at the exact address Masanserstrasse 45. Retained as an address candidate only; no link to the apartment or its management is established.",
+      "outcome": "Rechecked the exact address Masanserstrasse 45, 7000 Chur. local.ch publishes the professional contact telephone 079 128 27 84 for Rudolf Steiner Spielgruppe KINDERREIGEN at this exact address. The public listing identifies a playgroup, not a landlord or property manager; no link to the residential apartment candidate or a letting role is established. Retained the published telephone only as an exact-address candidate. Searched S9 and exact-address variants; no public email found.",
       "sourcesChecked": [
         "Comparis Chur listing index",
         "German/English exact-address and room/area searches"
       ],
-      "researchCoverage": "Exact-address candidate contacts staged for additive integration; source batch data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-100; evidence source manual-research-2026-12-06-position-40.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -7864,8 +7864,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "Five-card retroactive exact-address pass. Added six publicly sourced phone/email fields across five exact street-address matches. Every contact is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. No unit, ownership or management relationship is inferred.",
-  "lastUpdatedAt": "2026-12-06T18:20:00.000Z",
+  "note": "All 5 research outcomes were applied additively to canonical cards. 5 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T18:22:28.919Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 5,
@@ -7890,26 +7890,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl",
     "contactsAdded": 6,
     "targetMissingPhoneEmailCountAtStart": 182,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 177,
-    "note": "Five-card retroactive exact-address pass. Added six publicly sourced phone/email fields across five exact street-address matches. Every contact is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. No unit, ownership or management relationship is inferred."
+    "note": "All 5 research outcomes were applied additively to canonical cards. 5 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 5,
+    "integratedAt": "2026-12-06T18:22:28.919Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 5,
     "completeCount": 5,
     "partialCount": 0,
     "blockedCount": 0,
     "evidenceAdded": 0,
-    "contactsAdded": 0,
+    "contactsAdded": 6,
     "contactsEnriched": 0,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-06T18:22:28.919Z"
   },
   "runHistory": [
     {
