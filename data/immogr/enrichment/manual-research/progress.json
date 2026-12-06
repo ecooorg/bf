@@ -222,12 +222,15 @@
       "address": "4.5 Zimmer / 115 m², 7408 Cazis (no street address)",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "No defensible street address or direct contact established. A separate 4.5-room/115 m² listing exists at Bahnhofstrasse 14C, but the no-address card could not be tied to that unit; no address was transferred.",
+      "outcome": "The canonical card has no street address. Rechecked RealAdvisor and cross-searched Comparis, ImmoStreet, Homegate and ImmoScout24. A separate 4.5-room/115 m² listing at Bahnhofstrasse 14C names Claudia Bundi, but no source ties that unit to this no-address card. No defensible phone/email can be attached; the separate listing's contact is not transferred.",
       "sourcesChecked": [
         "Comparis Cazis listing index",
         "Lookmove exact Bahnhofstrasse 14C page",
         "ImmoScout24/Homegate Cazis searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card backup-41749438767c0926c8; evidence source manual-research-2026-12-06-position-19.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 20,
@@ -428,13 +431,13 @@
       "address": "Bühlweg 13, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Bühlweg 13, 7000 Chur. EGID 400017574, EGAID 101716752, EGRID CH738677682063, parcel 6611. Building year 2008, building footprint 189 m², floors 3, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked the exact Bühlweg 13 candidate against Comparis, Homegate, ImmoScout24, exact-address web results and the official BFS/GWR building record. No exact active apartment listing with a named advertiser or property-manager contact was recovered. GWR is building-level and publishes no owner or private contact. No phone/email found after this bounded portal, directory and official-register pass.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate Chur rental index",
         "German/French exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-016; evidence source manual-research-2026-12-05T13:20:00.000Z-position-33.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-016; evidence source manual-research-2026-12-06-position-33.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -475,11 +478,14 @@
       "address": "Kasernenstrasse 25, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Flatfox listing confirms 2.5 rooms at Kasernenstrasse 25, CHF 1,105; page says property is no longer available. No named contact or public direct phone/email.",
+      "outcome": "Reopened the exact Flatfox listing (CHF 1,105); it is no longer available and exposes no named advertiser or direct phone/email. Cross-checked Comparis and other Chur portal indexes plus exact-address variants. The accessible evidence supports only the former Flatfox contact route; no direct contact details were found.",
       "sourcesChecked": [
         "Flatfox exact detail 86258981",
         "Comparis Chur rental index"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-001; evidence source manual-research-2026-12-06-position-36.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 37,
@@ -487,7 +493,7 @@
       "address": "Kreuzgasse 87, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "The exact listing at Kreuzgasse 87 is published by Flatfox.ch and explicitly directs enquiries to the Flatfox contact form. No individual owner/manager or direct phone/email is exposed.",
+      "outcome": "The exact Kreuzgasse 87 listing names Flatfox.ch as advertiser and routes enquiries through the Flatfox contact form. Rechecked the exact ImmoScout24 and Comparis records and the platform contact route. No public direct phone/email or separately named owner/manager is exposed; the existing platform route remains the only defensible contact channel.",
       "sourcesChecked": [
         "ImmoScout24 exact detail 4003551743",
         "Flatfox contact route",
@@ -495,7 +501,7 @@
       ],
       "researchCoverage": "Integrated into canonical card other-105; evidence source manual-research-2026-12-06-position-37.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 1
+      "contactsAdded": 0
     },
     {
       "position": 38,
@@ -534,12 +540,12 @@
       "address": "Masanserstrasse 45, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Masanserstrasse 45, 7000 Chur. EGID 1738938, EGAID 100941448, EGRID CH738677688201, parcel 2739. Building year 1640-12, building footprint 322 m², floors 4, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked the exact Masanserstrasse 45 candidate against the Comparis listing, exact-address variants and the official BFS/GWR building match. The public GWR record identifies a multi-dwelling building but provides no owner or contact details; no named letting party was recovered from the checked portals or directories. No phone/email found and no address-based business contact was attached.",
       "sourcesChecked": [
         "Comparis Chur listing index",
         "German/English exact-address and room/area searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-100; evidence source manual-research-2026-12-05T13:20:00.000Z-position-40.",
+      "researchCoverage": "Integrated into canonical card other-100; evidence source manual-research-2026-12-06-position-40.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -549,14 +555,14 @@
       "address": "Ob. Gasse 5, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Obere Gasse 5, 7000 Chur. EGID 1738437, EGAID 100955629, EGRID CH176877848624, parcel 2976. Building year not recorded, building footprint 227 m², floors 5, registered dwellings at entrance 8. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Altstadt Chur lists LAKI MI at Obere Gasse 5 and publishes a business phone and email. The official LAKI MI e-shop currently displays Obere Gasse 9, so the address conflict is explicitly retained for clarification. Added the public directory contact only as a low-confidence exact-address candidate, not as an owner, tenant or property-manager contact.",
       "sourcesChecked": [
         "3DFlats Chur feed",
         "Comparis/Homegate exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-098; evidence source manual-research-2026-12-05T13:20:00.000Z-position-41.",
+      "researchCoverage": "Integrated into canonical card other-098; evidence source manual-research-2026-12-06-position-41.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 42,
@@ -564,15 +570,15 @@
       "address": "Sägenstrasse 28, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Sägenstrasse 28, 7000 Chur. EGID 160011313, EGAID 101474820, EGRID CH998677876883, parcel 1701. Building year 2008, building footprint 321 m², floors 6, registered dwellings at entrance 17. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "A 2017 Wincasa rental plan for Sägenstrasse 22–32 names Wincasa AG as property manager for the building. The official Wincasa imprint publishes the current general company phone and email. Added those details only as low-confidence exact-address candidates; the current management mandate for this card is not confirmed.",
       "sourcesChecked": [
         "Wincasa property plan PDF",
         "Wincasa official contact page",
         "local.ch address directory"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-002; evidence source manual-research-2026-12-05T13:20:00.000Z-position-42.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-002; evidence source manual-research-2026-12-06-position-42.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 43,
@@ -596,12 +602,12 @@
       "address": "Weststrasse 21, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Weststrasse 21, 7000 Chur. EGID 1739267, EGAID 100945531, EGRID CH446886771183, parcel (5814). Building year 1978-12, building footprint 453 m², floors 3, registered dwellings at entrance 16. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked Weststrasse 21 through Comparis, exact-address searches across major rental portals and the official BFS/GWR building record. GWR confirms a multi-dwelling building but publishes no owner/manager contact; no exact listing with a named advertiser or public phone/email was recovered. No unverified address-based contact was attached.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-099; evidence source manual-research-2026-12-05T13:20:00.000Z-position-44.",
+      "researchCoverage": "Integrated into canonical card other-099; evidence source manual-research-2026-12-06-position-44.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 0
     },
@@ -658,14 +664,14 @@
       "address": "Bodmerstrasse 28, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Bodmerstrasse 28, 7000 Chur. EGID 1739055, EGAID 100941514, EGRID CH827782866812, parcel 2754. Building year 1969, building footprint 439 m², floors 4, registered dwellings at entrance 23. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact-address Homegate/Flatfox listing at Bodmerstrasse 28 names Goldinger Immobilien AG and property manager Rigon Hyseni, with public business phone/email. That listing is for a 4.5-room/88 m² unit, while the canonical card is 3.5 rooms/67 m². Retained the published professional contacts only as low-confidence exact-address candidates with explicit unit-mismatch clarification; no management mandate for this specific apartment is inferred.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-110; evidence source manual-research-2026-12-05T13:20:00.000Z-position-48.",
+      "researchCoverage": "Integrated into canonical card other-110; evidence source manual-research-2026-12-06-position-48.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 49,
@@ -673,15 +679,15 @@
       "address": "Engadinstrasse 8, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "ImmoScout24's indexed listing result identifies a 3.5-room apartment at Engadinstrasse 8, Chur, with 79 m² living area and CHF 1,820/month. A separate mirror reproduces approximately 80 m² but calls it 3 rooms, so the 79 m² value is recorded as a medium-confidence listing attribute and remains reviewable. The official GWR building year already stored on this card is 1942; Comparis' listing metadata says 1944. Preserve the GWR value and record the 1944 discrepancy rather than overwriting it.",
+      "outcome": "The official Kinesiologie KESSLER page publishes a business phone and email at Engadinstrasse 8. Public directories also list an alternative KESSLER business line at the same address and OSTSCHWEIZ Immobilien Allrounder Services at the same address with a public phone; the latter is described as a cleaning/concierge business. Retained these only as low-confidence exact-address candidates, not as property-management contacts.",
       "sourcesChecked": [
         "Comparis exact detail candidate 37637611",
         "ImmoScout24 Chur rental index",
         "German/French exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-108; evidence source manual-research-2026-12-05T13:35:00.000Z-position-49.",
+      "researchCoverage": "Integrated into canonical card other-108; evidence source manual-research-2026-12-06-position-49.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 4
     },
     {
       "position": 50,
@@ -7858,8 +7864,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 5 research outcomes were applied additively to canonical cards. 3 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T17:55:21.231Z",
+  "note": "All 10 research outcomes were applied additively to canonical cards. 10 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T17:56:15.986Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 10,
@@ -7894,19 +7900,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-chur-cazis-pass-3.jsonl",
     "contactsAdded": 11,
     "targetMissingPhoneEmailCountAtStart": 186,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 182,
-    "note": "Ten-card Chur/Cazis deep-search pass. Added 11 publicly sourced phone/email candidates across four exact-address matches; every candidate is low-confidence, requires_confirmation and explicitly labelled Requires clarification. Six other cards had no defensible public phone/email; no unrelated nearby contacts were attached."
+    "note": "All 10 research outcomes were applied additively to canonical cards. 10 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 10,
+    "integratedAt": "2026-12-06T17:56:15.986Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-chur-cazis-pass-3.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 10,
+    "completeCount": 10,
+    "partialCount": 0,
+    "blockedCount": 0,
+    "evidenceAdded": 9,
+    "contactsAdded": 10,
+    "contactsEnriched": 0,
     "propertyCountBefore": 563,
-    "propertyIdSetPreserved": null
+    "propertyCountAfter": 563,
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-06T17:56:15.986Z"
   },
   "runHistory": [
     {
