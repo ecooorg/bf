@@ -1,3 +1,10 @@
+## 2026-12-06 — P133.40 — Full property valuation research candidate (non-canonical)
+
+- Created a complete 563-card review candidate with dwelling/building/parcel scope, GWR dwelling-candidate review, valuation-field coverage and evidence-quoted amenity leads.
+- Carried forward the prior 82-card building-level overlay. Preserved all property IDs and order; no dwelling EWID or ownership attribution was promoted.
+- Added property-level valuation methodology and candidate coverage report. The canonical properties registry remains unchanged.
+- Package patch advanced to 133.40; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.39 — Separate GWR property review dataset
 
 - Added a non-canonical GWR review export with one row for every saved ImmoGR propertyId. Exact building-entrance matches retain all candidate dwelling records; unmatched and unparseable addresses remain explicit, and no dwelling or ownership attribution is inferred.
