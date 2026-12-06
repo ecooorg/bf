@@ -23043,11 +23043,30 @@
       "title": "Internet Archive record for Chur: Cities of the classical world : an atlas and gazetteer of 120 centres of ancient civilization",
       "url": "https://archive.org/details/citiesofclassica0000mcev",
       "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-646a0f4f27f8ef8f",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-06T09:54:39.816Z",
+      "finalUrl": "https://archive.org/details/citiesofclassica0000mcev",
+      "captureReason": null,
+      "capturedAt": "2026-12-06T09:54:39.816Z"
+    },
+    {
+      "recordId": "src-ed3df91e914ad9c8",
+      "sourceId": "src-ed3df91e914ad9c8",
+      "locality": "chur",
+      "family": "internet_archive_discovery",
+      "title": "Graphic Violence",
+      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2Fcitiesofclassica0000mcev",
+      "period": "Discovered as a linked public archive/document from Internet Archive record for Chur: Cities of the classical world : an atlas and gazetteer of 120 centres of ancient civilization",
       "discoveryStatus": "metadata_lead",
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "discoveredFrom": "https://archive.org/details/citiesofclassica0000mcev"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -23075,8 +23094,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "tschiertschen",
-  "lastCollectionAt": "2026-12-06T02:00:54.379Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-06T09:54:39.816Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {

@@ -3059,6 +3059,18 @@
       "lastCheckedAt": "2026-12-05T00:00:56.083Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-646a0f4f27f8ef8f",
+      "localityId": "chur",
+      "name": "Internet Archive record for Chur: Cities of the classical world : an atlas and gazetteer of 120 centres of ancient civilization",
+      "canonicalUrl": "https://archive.org/details/citiesofclassica0000mcev",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-06T09:54:39.816Z",
+      "lastCheckedAt": "2026-12-06T09:54:39.816Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

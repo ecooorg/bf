@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T09:54:30.687Z",
+  "generatedAt": "2026-12-06T09:54:39.816Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -732,9 +732,9 @@
     },
     "chur": {
       "queue": {
-        "total": 308,
+        "total": 309,
         "pending": 1,
-        "captured": 254,
+        "captured": 255,
         "metadata_only": 8,
         "manual_review": 45,
         "error": 0,
@@ -824,12 +824,12 @@
         },
         "internet_archive_discovery": {
           "pending": 1,
-          "captured": 61,
+          "captured": 62,
           "metadata_only": 0,
           "manual_review": 1,
           "error": 0,
           "other": 0,
-          "total": 63
+          "total": 64
         },
         "openalex_discovery": {
           "pending": 0,
@@ -895,7 +895,7 @@
           "total": 6
         }
       },
-      "documents": 240,
+      "documents": 241,
       "manualDocuments": 0,
       "propertyCandidates": 53,
       "yearCoverage": {
