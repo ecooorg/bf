@@ -567,7 +567,7 @@ test('GWR building area and annual price-per-square-metre are never exposed as d
 
 test('valuation candidate enriches only high-probability fields and keeps every provisional value reviewable', () => {
  const baseA=property('valuation-a',{rooms:2,areaSqm:50,buildingYear:null,buildingAreaSqm:null,buildingFloors:null,officialGwr:null,dwellingFloorText:null,backupCharacteristics:'apartment'});
- const baseB=property('valuation-b',{rooms:3,areaSqm:70,buildingYear:'1900',buildingAreaSqm:120,buildingFloors:2,officialGwr:{identity:{EGID:'2'},dwelling:null}});
+ const baseB=property('valuation-b',{rooms:3,areaSqm:70,buildingYear:'1900',buildingAreaSqm:120,buildingFloors:2,officialGwr:{identity:{EGID:'2'},dwelling:null},dwellingFloorText:null,backupCharacteristics:null});
  const candidateA={
   propertyId:'valuation-a',
   officialGwr:{identity:{EGID:'1',EGAID:'11'},building:{yearOfConstruction:'1980',areaM2:'220',floors:'4'},dwelling:null,dwellingCount:3,source:{sourceUrl:'https://www.gwr.admin.ch/de/data/supply/public_content.html',retrievedAt:'2026-12-06T00:00:00Z'}},

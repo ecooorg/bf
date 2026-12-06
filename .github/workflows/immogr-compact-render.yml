@@ -9,6 +9,7 @@ on:
       - 'data/immogr/discovery/**'
       - 'scripts/immogr-integrate-manual-research.mjs'
       - 'scripts/immogr-integrate-valuation-candidate.mjs'
+      - 'tests/immogr-canonical-registry.test.mjs'
       - 'scripts/immogr-integrate-discovery-batch.mjs'
       - 'scripts/immogr-property-card-export.mjs'
       - 'server/immogr/canonical-registry.ts'
