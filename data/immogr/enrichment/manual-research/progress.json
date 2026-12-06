@@ -903,8 +903,8 @@
         "Comparis exact detail 37045486",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-112; evidence source manual-research-2026-12-06-position-63.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 2
     },
     {
@@ -980,8 +980,8 @@
         "Comparis Chur 4–4.5-room index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-012; evidence source manual-research-2026-12-06-position-68.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 2
     },
     {
@@ -1012,8 +1012,8 @@
         "ImmoStreet Rheinquartier results",
         "exact address search"
       ],
-      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-014; evidence source manual-research-2026-12-06-position-70.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 3
     },
     {
@@ -1118,8 +1118,8 @@
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-033; evidence source manual-research-2026-12-06-position-77.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 4
     },
     {
@@ -1133,8 +1133,8 @@
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-005; evidence source manual-research-2026-12-06-position-78.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 7
     },
     {
@@ -1164,8 +1164,8 @@
         "Comparis Chur rental index",
         "exact room/area/address cross-check"
       ],
-      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-022; evidence source manual-research-2026-12-06-position-80.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 4
     },
     {
@@ -7864,8 +7864,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "Six-card retroactive exact-address pass. Added 22 publicly sourced phone/email values from business and directory records. Every value is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. Several public directory records explicitly indicate no advertising; no outreach was made. Historical 2007 contact at Alexanderstrasse 28 is marked stale-risk because current 2025 documents list the company at Alexanderstrasse 38. One malformed phonebook number was excluded.",
-  "lastUpdatedAt": "2026-12-06T18:26:00.000Z",
+  "note": "All 6 research outcomes were applied additively to canonical cards. 6 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T18:25:41.245Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 6,
@@ -7892,26 +7892,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl",
     "contactsAdded": 22,
     "targetMissingPhoneEmailCountAtStart": 177,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 171,
-    "note": "Six-card retroactive exact-address pass. Added 22 publicly sourced phone/email values from business and directory records. Every value is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. Several public directory records explicitly indicate no advertising; no outreach was made. Historical 2007 contact at Alexanderstrasse 28 is marked stale-risk because current 2025 documents list the company at Alexanderstrasse 38. One malformed phonebook number was excluded."
+    "note": "All 6 research outcomes were applied additively to canonical cards. 6 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 6,
+    "integratedAt": "2026-12-06T18:25:41.245Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 6,
     "completeCount": 6,
     "partialCount": 0,
     "blockedCount": 0,
-    "evidenceAdded": 0,
-    "contactsAdded": 0,
+    "evidenceAdded": 6,
+    "contactsAdded": 22,
     "contactsEnriched": 0,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
-    "propertyIdSetPreserved": null
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-06T18:25:41.245Z"
   },
   "runHistory": [
     {
