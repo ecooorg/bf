@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { readFileSync, writeFileSync, renameSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { applyManualFieldUpdates, normalizeManualContact } from './immogr-manual-research-fields.mjs';
+import { applyManualFieldUpdates, mergeManualContact, normalizeManualContact } from './immogr-manual-research-fields.mjs';
 
 const root = process.cwd();
 const registryPath = join(root, 'data/immogr/registry/properties.jsonl');
@@ -90,6 +90,7 @@ if (alreadyApplied) {
 
 let evidenceAdded = 0;
 let contactsAdded = 0;
+let contactsEnriched = 0;
 for (const row of rows) {
   const property = byId.get(row.propertyId);
   const sourceId = 'manual-research-' + String(run.date || 'undated') + '-position-' + row.position;
@@ -113,11 +114,22 @@ for (const row of rows) {
   for (const raw of row.contactsAdded || []) {
     const contact = normalizeManualContact(raw, row);
     if (!contact) continue;
-    const normalizedValue = String(contact.value || '').replace(/\s+/g, '').toLowerCase();
-    if (property.contacts.some(existing =>
+    const normalizeValue = (type, value) => {
+      const compact = String(value || '').replace(/\s+/g, '').toLowerCase();
+      if (type !== 'phone') return compact;
+      return compact.replace(/\D/g, '').replace(/^410/, '41');
+    };
+    const candidateKey = normalizeValue(contact.type, contact.value);
+    const matches = property.contacts.filter(existing =>
       String(existing.type || '').toLowerCase() === contact.type &&
-      String(existing.value || '').replace(/\s+/g, '').toLowerCase() === normalizedValue
-    )) continue;
+      normalizeValue(contact.type, existing.value) === candidateKey
+    );
+    if (matches.length) {
+      let enriched = false;
+      for (const existing of matches) enriched = mergeManualContact(existing, contact) || enriched;
+      if (enriched) contactsEnriched++;
+      continue;
+    }
     property.contacts.push(contact);
     contactsAdded++;
   }
@@ -163,6 +175,7 @@ progress.registrySync = {
   blockedCount: blocked,
   evidenceAdded,
   contactsAdded,
+  contactsEnriched,
   propertyCountBefore: beforeIds.length,
   propertyCountAfter: afterIds.length,
   propertyIdSetPreserved: true,
@@ -180,6 +193,7 @@ console.log(JSON.stringify({
   statusCounts,
   evidenceAdded,
   contactsAdded,
+  contactsEnriched,
   registryRecords: properties.length,
   propertyIdSetPreserved: true,
   cursor: progress.lastConsecutiveCompletedPosition,

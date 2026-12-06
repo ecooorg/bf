@@ -135,3 +135,28 @@ export function normalizeManualContact(raw, row = {}) {
     sources: [source]
   };
 }
+
+
+export function mergeManualContact(existing, candidate) {
+  if (!existing || !candidate) return false;
+  let changed = false;
+  const unknownRoles = new Set(['', 'unspecified', 'unknown', 'public_contact_role_unverified']);
+  const unknownDirectness = new Set(['', 'unknown', 'public_contact_role_unverified', 'public_contact_unclassified']);
+  if (candidate.name && !existing.name) { existing.name = candidate.name; changed = true; }
+  if (candidate.role && !unknownRoles.has(String(candidate.role)) && unknownRoles.has(String(existing.role || ''))) {
+    existing.role = candidate.role; changed = true;
+  }
+  if (candidate.directness && !unknownDirectness.has(String(candidate.directness)) && unknownDirectness.has(String(existing.directness || ''))) {
+    existing.directness = candidate.directness; changed = true;
+  }
+  const confidenceRank = { unassessed: 0, low: 1, medium: 2, high: 3, confirmed: 4, verified: 5 };
+  if ((confidenceRank[candidate.confidence] ?? 0) > (confidenceRank[existing.confidence] ?? 0)) {
+    existing.confidence = candidate.confidence; changed = true;
+  }
+  if (!existing.note && candidate.note) { existing.note = candidate.note; changed = true; }
+  if (!existing.source && candidate.source) { existing.source = candidate.source; changed = true; }
+  const sources = [...(existing.sources || []), ...(existing.source ? [existing.source] : []), ...(candidate.sources || []), ...(candidate.source ? [candidate.source] : [])];
+  const unique = [...new Map(sources.filter(Boolean).map(item => [String(item.url || '') + '|' + String(item.title || ''), item])).values()];
+  if (JSON.stringify(existing.sources || []) !== JSON.stringify(unique)) { existing.sources = unique; changed = true; }
+  return changed;
+}

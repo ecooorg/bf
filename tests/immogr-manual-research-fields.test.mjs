@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { applyManualFieldUpdates, normalizeManualContact } from '../scripts/immogr-manual-research-fields.mjs';
+import { applyManualFieldUpdates, mergeManualContact, normalizeManualContact } from '../scripts/immogr-manual-research-fields.mjs';
 
 test('manual field updates fill empty values and retain per-field provenance', () => {
   const property = { propertyId: 'p-1', areaSqm: null, priceText: 'Not recorded', lastRenovationYear: null, roles: [], reviewFlags: [] };
@@ -84,4 +84,24 @@ test('manual contact integration preserves explicit host role, directness and pe
   assert.equal(contact.source.url, 'https://example.ch/property');
   assert.equal(contact.sources[0].title, 'Exact property page');
   assert.equal(normalizeManualContact({ type: 'phone', value: '123', role: 'host' }), null);
+});
+
+
+test('manual contact recheck upgrades an existing public number with a verified host role and adds source provenance', () => {
+  const existing = {
+    type: 'phone', value: '+41 (0)78 794 42 81', role: 'public_contact_role_unverified',
+    directness: 'public_contact_role_unverified', confidence: 'unassessed',
+    source: { url: 'https://example.ch/directory', title: 'Old directory' },
+    sources: [{ url: 'https://example.ch/directory', title: 'Old directory' }]
+  };
+  const candidate = normalizeManualContact({
+    type: 'phone', value: '+41 78 794 42 81', name: 'Liliane Krauss', role: 'host',
+    directness: 'direct_host_contact', confidence: 'high',
+    source: { url: 'https://example.ch/property', title: 'Exact property page' }
+  });
+  assert.equal(mergeManualContact(existing, candidate), true);
+  assert.equal(existing.role, 'host');
+  assert.equal(existing.directness, 'direct_host_contact');
+  assert.equal(existing.confidence, 'high');
+  assert.ok(existing.sources.some(source => source.url === 'https://example.ch/property'));
 });

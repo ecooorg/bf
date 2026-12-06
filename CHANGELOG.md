@@ -6,7 +6,7 @@
 
 ### Technical record
 - Updated the shared React/compact-HTML display model, ImmoGR card rendering, manual contact normalizer, integration workflow and focused regression tests; preserved canonical property IDs and existing field values.
-- Contact evidence is staged additively for the existing manual-research integration workflow. CI caught an over-escaped contact-validation regex; the correction is included before the canonical contact batch is applied. Compact HTML regeneration and Render deployment remain under verification.
+- Contact evidence is integrated additively; existing phone records are upgraded with exact-property host role and source provenance when stronger evidence is found, without deleting historical source records. CI caught and corrected an over-escaped contact-validation regex. Compact HTML regeneration and Render deployment are under verification.
 
 ## 2026-12-06 — P133.41a — Integrate provisional ImmoGR valuation evidence
 
