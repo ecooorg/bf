@@ -32,7 +32,8 @@ test('ImmoGR button searches only the canonical residential registry', async () 
   const allDocuments = archives.flatMap(row => row.documents);
 
   assert.ok(ui.includes("fetch('/api/immogr/search-all'"));
-  assert.ok(ui.includes('Select a locality'));
+  assert.ok(ui.includes('immogr-filter-settings'));
+  assert.ok(ui.includes('Настройки'));
   assert.ok(ui.includes('New search'));
   assert.ok(ui.includes('immogr-candidate-cards'));
   for (const label of ['Адрес:', 'Количество комнат:', 'Цена:', 'Описание:', 'Дополнительно', 'Источники:']) assert.ok(ui.includes(label));
