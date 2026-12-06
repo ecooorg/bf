@@ -68,6 +68,7 @@ export function enrichCanonicalRegistry(properties, candidateRows, candidateMani
     buildingYearFieldsAdded: 0,
     buildingFootprintFieldsAdded: 0,
     buildingFloorsFieldsAdded: 0,
+    uniqueRoomsAreaSignalCards: 0,
     provisionalGwrDwellingAttributions: 0,
     amenityLeadCards: 0,
     amenityLeadMentions: 0,
@@ -159,6 +160,7 @@ export function enrichCanonicalRegistry(properties, candidateRows, candidateMani
 
     const unit = research.unitAttribution || {};
     const gwrCandidates = Array.isArray(unit.candidates) ? unit.candidates : [];
+    if (unit.uniqueRoomsAreaSignal === true) stats.uniqueRoomsAreaSignalCards++;
     const matching = gwrCandidates.filter(row =>
       numberValue(row.rooms) === numberValue(property.rooms) &&
       numberValue(row.areaSqm) === numberValue(property.areaSqm)
@@ -167,7 +169,8 @@ export function enrichCanonicalRegistry(properties, candidateRows, candidateMani
       const row = matching[0];
       const old = property.officialGwr && typeof property.officialGwr === 'object' ? property.officialGwr : {};
       const oldEgid = old.identity?.EGID;
-      if ((!oldEgid || String(oldEgid) === String(row.EGID)) && isEmpty(old.dwelling)) {
+      const oldDwellingEmpty = isEmpty(old.dwelling) || (old.dwelling && typeof old.dwelling === 'object' && !Array.isArray(old.dwelling) && Object.keys(old.dwelling).length === 0);
+      if ((!oldEgid || String(oldEgid) === String(row.EGID)) && oldDwellingEmpty) {
         const source = candidateGwr?.source || { sourceUrl: SOURCE_URL, dataset: 'Federal Register of Buildings and Dwellings (GWR), public access level A' };
         const identity = {
           ...(old.identity || {}),
@@ -274,7 +277,7 @@ export function enrichCanonicalRegistry(properties, candidateRows, candidateMani
 
   const afterIds = properties.map(row => row.propertyId);
   if (afterIds.length !== beforeIds.length || afterIds.some((id, index) => id !== beforeIds[index])) fail('Refusing canonical write: propertyId order/set changed.');
-  if (stats.provisionalGwrDwellingAttributions !== Number(candidateManifest.metrics.uniqueRoomsAreaSignalCards)) fail('Provisional GWR attribution count differs from candidate manifest metrics.');
+  if (stats.uniqueRoomsAreaSignalCards !== Number(candidateManifest.metrics.uniqueRoomsAreaSignalCards)) fail('Unique GWR room+area signal count differs from candidate manifest metrics.');
   if (stats.amenityLeadCards !== Number(candidateManifest.metrics.featureLeadCards) ||
       stats.amenityLeadMentions !== Number(candidateManifest.metrics.featureLeadMentions)) fail('Amenity lead counts differ from candidate manifest metrics.');
   return { properties, stats };
