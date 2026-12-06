@@ -1,3 +1,9 @@
+## 2026-12-06 — P133.36 — ImmoGR regression test alignment
+
+- Updated legacy locality-selection contracts to assert the 45-locality checkbox picker and multi-selection projection rather than the retired single-locality dropdown.
+- Scoped the English-label regression check to toolbar button labels so Russian filter-dialog copy remains valid.
+- Package patch advanced to 133.36; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.35 — ImmoGR multi-locality card selection
 
 - Replaced the single-locality dropdown behind “Show cards” with an accessible checkbox picker covering all 45 configured localities.
