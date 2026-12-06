@@ -56,6 +56,82 @@ Never attach a phone/email because a person/business is merely located at the sa
 ### F. Historical and non-obvious sources
 Check prior portal versions, agency PDFs, brochures, price lists, house rules, owner/host sites, municipal/tourism accommodation directories, local association publications, Wayback/public archives and public PDF metadata/contact blocks. OCR scanned material with page-level provenance. Historical contacts must be labelled historical and not represented as current without corroboration.
 
+### G. Source-ladder principle: portals are leads, not the destination
+
+Property portals (Homegate, ImmoScout24, Comparis, Newhome, Flatfox, RealAdvisor, Lookmove and similar) usually hide the advertiser's phone/email behind a contact form. Treat them as **identity and lead sources** (exact listing text, named advertiser, object reference, dates). The public contact is normally published somewhere else: on the advertiser's own site, in a registry, in a municipal or tourism publication, in a project/developer site, in a PDF or in an archived page. A card must not be closed as "no public contact" after portal-only searching.
+
+Work in this order and stop climbing only when a source-backed phone/email is captured or the checklist in §3.L is satisfied:
+
+1. **Identity first.** Establish *who* publishes, builds, manages or hosts the object (advertiser, agency, developer/Bauherrschaft, property manager, host, cooperative, institutional owner, municipality). Contact retrieval comes after identity.
+2. **Own-channel contact.** Find the identity's own official website, imprint/Impressum, team page, project page or public business profile and read the contact value there.
+3. **Neutral publications.** Municipal, cantonal, tourism and association publications that name the party and publish a business contact.
+4. **Document and archive layer.** PDFs, brochures, archived portal/agency pages and web-archive captures.
+5. **Directory layer.** Public business directories and registries (identity cross-check and business phone/website).
+
+### H. Non-portal source families
+
+Use every family that is plausible for the card. Each family has a short code for recording in findings (see §3.L).
+
+| Code | Family | What it can give | Notes |
+|---|---|---|---|
+| S1 | Advertiser's / agency's own website | Contact page, Impressum, team page, own "Objekte / Vermietung / Aktuelle Angebote" page, own copy of the listing with a named contact person | Resolve the advertiser name from the portal, then find the official domain by searching `"<exact name>" <locality> Kontakt Impressum`. Prefer this family above all others. |
+| S2 | Developer / project / builder sites | Dedicated "Vermietung" pages of new-build projects (Überbauung, Quartierbebauung), contractor/architect references, rental office phone | Search project name, street, development name, Baugenossenschaft, Generalunternehmer, Architekt. A project page links units to a letting contact; keep unit-level and building-level links distinct. |
+| S3 | Municipal sources | Gemeinde websites: Amtsblatt/Mitteilungsblatt, Baugesuche and Bauausschreibungen (Bauherrschaft, Grundeigentümer, Architekt), Gemeinde-owned housing, housing-market pages, local bulletin "zu vermieten" notices, Gemeindeversammlung papers | Publications are public by design. Use the named party as an identity lead, then resolve its business contact via S1/S9. Never contact the municipality. |
+| S4 | Cantonal and federal registers | Kantonsamtsblatt, SHAB, Zefix/cantonal commercial register, UID register, public building-permit notices | Identity, UID, seat, status and dated management changes; rarely phone/email. |
+| S5 | Tourism and accommodation directories | Regional tourism office accommodation lists, holiday-flat directories, guest-tax/Beherbergungsverzeichnisse, hosts' own booking pages, local "Ferienwohnung" sites | Best for hosts and holiday lets. A host's own published business contact on the property's page is a direct-host route. |
+| S6 | Secondary and regional classifieds | anibis, tutti, ricardo, regional newspaper classifieds and online notice boards, municipality or Dorfladen notice-board pages, WG/room sites, expat and student housing sites | Smaller sites often publish the phone number that big portals hide. Match the exact listing text/address, not just the area. |
+| S7 | Professional and trade associations | Member directories of landlord, property-management, trustee/fiduciary, architect and builder associations (for example regional HEV, SVIT, SIA/BSA, Treuhand associations) | Identity and official business contact for a known firm; does not prove a mandate. |
+| S8 | Institutional and non-profit owners | Housing cooperatives, pension funds, insurers, foundations, parishes/Kirchgemeinden, Bürgergemeinden, corporations, alpine/agricultural co-operatives | Their sites often list properties, caretakers (Hauswart) and a management office with a published phone. |
+| S9 | Public business directories and map data | local.ch, search.ch, company-information aggregators, official business profile pages, OpenStreetMap `contact:*` tags | Discovery and cross-check only; confirm identity and property relationship on a primary source. Record advertising-restriction markers. Absence from a directory proves nothing. |
+| S10 | Public documents | House rules, rent price lists, application/registration forms, brochures, tender documents, municipal PDFs, annual reports, minutes that name a manager or caretaker | Search quoted address + `filetype:pdf` style phrasing and distinctive text. Use page-level provenance and OCR where needed. |
+| S11 | Web archives and past versions | Wayback/public archive captures of the listing, the agency site and older contact pages; Common Crawl captures where the project's existing adapters apply | Older captures may show the contact that the current page hides. Label contacts from archives as historical until corroborated. |
+| S12 | Local news and community publications | Regional newspapers, village newsletters, club/association pages, project announcements that name the Bauherr, developer or manager | Identity lead; resolve through S1/S4/S9. Do not treat a name in an article as a mandate. |
+| S13 | Business social/profile pages | Official business pages of the identified firm or host (about/contact section) | Business pages only. Do not use private individual profiles, personal pages, or non-public groups. |
+
+### I. Query playbook (templates, not an allowlist)
+
+Run queries in German first, then French, Italian and local-language variants where the locality warrants it. Quote exact strings. Vary one element at a time.
+
+- Distinctive-text query: a unique quoted sentence from the listing, searched without portal names. Copy-pasted descriptions often appear on the agency, owner or tourism site.
+- Advertiser resolution: `"<advertiser>" <locality> Kontakt`, `"<advertiser>" Impressum`, `"<advertiser>" Vermietung <street>`.
+- Own-site listing: the listing title or object type plus street/locality plus the advertiser's domain once known.
+- Project-level: `<street> <number> Neubau Vermietung`, `<project name> Vermietung`, `Überbauung <locality> <developer>`.
+- Municipal: `<locality> Baugesuch <street> <number>`, `<locality> Bauausschreibung <street>`, `<locality> Mitteilungsblatt zu vermieten`.
+- Tourism: `<locality> Ferienwohnung <street>`, `<locality> Gastgeber Verzeichnis`, `<exact host or house name>`.
+- Document: `"<street> <number>" <locality> Hausordnung`, `"<street> <number>" Mietzinsliste`, `"<street> <number>" Verwaltung`.
+- Archive: look for the listing ID or URL in archive captures; check older versions of the agency's contact page.
+- Entity from address: `"<street> <number>" <postcode> <locality>` combined with `AG`, `GmbH`, `Immobilien`, `Treuhand`, `Verwaltung`, `Stiftung`, `Genossenschaft`.
+
+Practical tool note: page-opening tools may open only URLs that already appeared in search results or were supplied by the Owner. To open an official site, first make a search whose results include that domain (name + locality + `Kontakt`/`Impressum`), then open the returned link. Use the more thorough search mode when a standard search is thin or off-target.
+
+### J. Building-level and project-level amortisation
+
+Cards in the same building or development typically share a manager or letting office. Research the building/project once, record the finding with provenance, and attach to each card only what that card's own evidence supports. A building-level contact without unit-level linkage remains a building-level lead (see §4) and is never merged into another `propertyId`. Preserve every `propertyId`; do not infer that distinct IDs are the same dwelling.
+
+### K. Safe-use limits for non-standard sources
+
+These limits apply to all families in §3.H.
+
+- Public business and professional contact details only. Do not use leaked or breached data, data-broker profiles, reverse-phone lookups on private persons, personal social-media accounts, private groups, or any source behind authentication, paywall or CAPTCHA.
+- A private individual's phone number is retained only when that person published it themselves in an offer for this property or accommodation, on a page about this property. A directory entry for a private person at the same address is an address candidate, not a contact.
+- Do not guess email patterns, construct phone numbers, combine fragments from different sources into a contact, or promote an unverified aggregator copy over the primary page.
+- Record advertising-restriction markers or opt-out notes shown by a directory. No calls, messages, forms, viewing requests or other outreach. Reading public pages is the only permitted interaction.
+- Do not store a value that appears only in a search snippet. Open the source page; snippets are leads.
+
+### L. Minimum checklist for a no-new-contact result
+
+A card may be recorded `COMPLETE` with no new phone/email only when the bounded searches below were actually performed and the finding lists them by code:
+
+1. Exact listing/evidence re-opened (and the original source, not only an aggregator copy, where reachable).
+2. Named advertiser/agency/manager/host resolved to an official website and its Kontakt/Impressum/team page opened, or the resolution failed for a stated reason.
+3. At least **three** non-portal families from §3.H (S1–S13) searched, with at least one of S1/S2/S3 included where the card has a named party or a new-build project.
+4. Archive check (S11) for removed listings, or a stated reason it was not possible.
+5. Access limits and unopened leads stated in the finding.
+
+If step 2 or 3 cannot be completed because of a tool or access limit, record `PARTIAL` (useful lead, unresolved material check) rather than `COMPLETE`. Never close a card on portal-only searching.
+
+Write the searched families into the `finding` text, for example: `Searched S1, S2, S3, S11; S9 directory check negative; official site not reachable in this session.` No schema change is needed for this convention.
+
 ## 4. Attribution and confidence
 
 | Category | Meaning |
@@ -67,6 +143,11 @@ Check prior portal versions, agency PDFs, brochures, price lists, house rules, o
 | Named advertiser | Exact listing names advertiser but no public phone/email is exposed |
 | Platform route | Exact listing has a contact mechanism but no public phone/email |
 | Address candidate | Directory entry at same address without a proven property role; review only |
+| Developer / Bauherr route | A project or building-permit source names the developer, owner or builder of the exact building and publishes a business contact; unit-level mandate not proven |
+| Municipal / tourism route | A municipal or tourism-office publication lists the exact accommodation or municipally managed housing and publishes a business route |
+| Institutional owner route | Cooperative, foundation, pension fund, parish or similar owner's own page lists the exact building/unit and its management contact |
+| Building-level lead | Exact street number and locality match, but unit-level linkage is not proven |
+| Historical contact | Contact seen only in an archived or superseded source; keep labelled historical |
 
 Confidence applies to the particular claim, not the whole relationship:
 - **HIGH:** exact listing + official source publishing the named advertiser/agency contact, or explicit property-specific owner/host page.
@@ -95,6 +176,12 @@ Current integration supports contact types `phone`, `email`, `website`; role/dir
 
 A no-new-contact result is COMPLETE only when the bounded searches were actually performed and recorded. PARTIAL means a useful lead exists but a material check is unresolved/blocked; BLOCKED means identity/access prevents meaningful research. Report separately: cards researched; new phones/emails; direct owner/host; intermediary contacts; named advertisers without phone/email; platform routes; address candidates; no-public-contact outcomes. Recalculate the remaining set from canonical contacts after integration; never use `contacts.length`.
 
+Additional accounting for non-portal research (convention, no schema change):
+- Report, per batch, which source families (S1–S13) produced each new phone/email, and which families were searched without result. This yield data decides which families to prioritise next; it is operational information, not a completeness claim.
+- Report separately: contacts found on the advertiser's own site (S1), project/developer sites (S2), municipal or tourism publications (S3/S5), documents (S10), archives (S11), and directories (S9).
+- Report cards left `PARTIAL` because an official site could not be opened or a material family was not searched, so they can be re-run in an environment with broader page access.
+- Use a two-pass approach for large campaigns: a bounded first pass (identity resolution, S1, S2, S3, S11) over all target cards in canonical order, then a deep pass over cards whose first pass yielded a named party, project or lead. Record the pass in the run note. The first pass does not close a card without the §3.L checklist.
+
 ## 7. Initial campaign findings (2026-12-06)
 
 The first bounded pass covered five cards in canonical order. It found two new professional contact fields for one exact listing: Auwiesen employee Nadja Schellenberg's published work telephone and email, corroborated by the exact Welschdörfli 9 listing. Four other reviewed cards did not yield a safely attributable public phone/email. Exact advertiser names and portal routes remain useful but are not phone/email discoveries.
@@ -112,3 +199,21 @@ The Versamerstrasse 8 search surfaced a public TCM practice at the same address;
 - Swiss Competition Commission — https://www.weko.admin.ch/
 
 These are starting points, not an exhaustive provider allowlist. Prefer the official source for each specific field.
+
+## 9. Methodology revision (2026-12-06) — non-portal source ladder
+
+Observed in the first manual passes: exact portal listings were reopened, but Homegate, ImmoScout24, Comparis, Flatfox, Newhome and similar portals publish the advertiser's name at most and keep phone/email behind a contact form; some listing pages were already removed. Cards were therefore left with a named advertiser or platform route but no phone/email.
+
+Changes introduced by this revision (additive; no earlier rule removed):
+- §3.G–§3.L: portals are identity/lead sources; a source ladder moves from identity to the advertiser's own site, then neutral publications, documents/archives and directories.
+- §3.H: thirteen non-portal source families (own sites, developer/project pages, municipal and cantonal publications, tourism directories, secondary classifieds, associations, institutional owners, directories/map data, public documents, web archives, local news, business profile pages) with record codes.
+- §3.I: query templates and a note on how to reach an official website when the page-opening tool only accepts URLs already seen in results.
+- §3.J: building/project-level research amortised across cards without merging any `propertyId`.
+- §3.K: safe-use limits for non-standard sources.
+- §3.L: a minimum checklist before a card may be closed with no new contact; portal-only searching can no longer yield `COMPLETE`.
+- §4: extra attribution categories (developer/Bauherr, municipal/tourism, institutional owner, building-level lead, historical contact).
+- §6: family-level yield accounting and a two-pass campaign approach.
+
+Known limits and possible future code work (not part of this documentation change):
+- The manual-research row schema has no dedicated field for searched source families; the convention in §3.L records them in `finding`. A structured field would need a separate, approved integration-script change.
+- The integration allowlist supports contact types `phone`, `email`, `website`; a developer/project letting page would be stored as `website` until a richer type is approved.
