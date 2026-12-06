@@ -4,6 +4,8 @@
 
 ## 1. Objective and target definition
 
+A **missing phone/email** card has neither a public phone number nor a public email address, even if it already has a listing URL or named advertiser.
+
 Find the most useful publicly published route to a relevant party for each existing card lacking a public telephone number and email address. A route may lead to an owner/landlord, host, property manager, letting agency, named advertiser or listing platform. The objective is a defensible contact path, not an unsupported ownership claim.
 
 - Inventory: `data/immogr/registry/properties.jsonl`.
