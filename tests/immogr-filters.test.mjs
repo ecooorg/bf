@@ -34,7 +34,7 @@ test('ImmoGR all-locality screen exposes settings, apply and reset controls', ()
   assert.match(ui, /data-testid="immogr-filter-dialog"/);
   assert.match(ui, /data-testid="immogr-filter-apply"/);
   assert.match(ui, /Сбросить/);
-  assert.match(ui, /filterPropertyCards\(allCards,activeFilters\)/);
+  assert.match(ui, /filterPropertyCards\\(cards,activeFilters\\)/);
   assert.match(ui, /for\(const card of filteredCards\)/);
   assert.doesNotMatch(ui, /Select a locality to start a new search/);
 });
