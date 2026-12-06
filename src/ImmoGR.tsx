@@ -105,7 +105,7 @@ function PropertyCard({card}:{card:ArchiveCard}) {
 const SORTED_LOCALITIES=[...LOCALITIES].sort((a,b)=>a[1].localeCompare(b[1],'de-CH'));
 const REGISTRY_SNAPSHOT_KEY='immogr.canonical-registry-snapshot.v1';
 export default function ImmoGR() {
- const [selected,setSelected]=useState('all'),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
+ const [selectedLocalities,setSelectedLocalities]=useState<string[]>(()=>LOCALITIES.map(([id])=>id)),[localityPickerOpen,setLocalityPickerOpen]=useState(false),[busy,setBusy]=useState(false),[loadingSaved,setLoadingSaved]=useState(false);
  const [filtersOpen,setFiltersOpen]=useState(false);
  const [filterDraft,setFilterDraft]=useState({minRooms:'',maxRooms:'',minPrice:'',maxPrice:'',minArea:'',maxArea:''});
  const [activeFilters,setActiveFilters]=useState<PropertyCardFilters>({});
@@ -153,7 +153,7 @@ export default function ImmoGR() {
   document.body.appendChild(link);link.click();link.remove();window.setTimeout(()=>URL.revokeObjectURL(url),30000);
  }
  async function runSearch() {
-  const localityId=selected,sequence=++requestSequence.current;
+  const localityId=selectedLocalities.length===1?selectedLocalities[0]:null;if(!localityId)return;const sequence=++requestSequence.current;
   setBusy(true);setLoadingSaved(false);setError('');setProcessingReport(null);
   try {
    let processing:any=null;
@@ -177,21 +177,33 @@ export default function ImmoGR() {
   finally { if(sequence===requestSequence.current)setBusy(false); }
  }
  const allCards=report?.localityId==='all'?report.cards||[]:[];
- const cards=allCards.filter(card=>selected==='all'||card.localityId===selected);
+ const selectedLocalityId=selectedLocalities.length===1?selectedLocalities[0]:null;
+ const cards=allCards.filter(card=>selectedLocalities.includes(card.localityId||String(card.id||'').split(':')[0]));
  const filteredCards=filterPropertyCards(cards,activeFilters);
  const allFilteredCards=filterPropertyCards(allCards,activeFilters);
  const localityCounts=new Map<string,number>(SORTED_LOCALITIES.map(([id])=>[id,0]));
  for(const card of allFilteredCards){const id=card.localityId||String(card.id||'').split(':')[0];if(localityCounts.has(id))localityCounts.set(id,(localityCounts.get(id)||0)+1);}
- const sections=(selected==='all'?SORTED_LOCALITIES:SORTED_LOCALITIES.filter(([id])=>id===selected)).map(([id,name])=>({
-  id,name,cards:filteredCards.filter(card=>(card.localityId||selected)===id).sort((a,b)=>a.title.localeCompare(b.title,'de-CH'))
+ const sections=SORTED_LOCALITIES.filter(([id])=>selectedLocalities.includes(id)).map(([id,name])=>({
+  id,name,cards:filteredCards.filter(card=>(card.localityId||String(card.id||'').split(':')[0])===id).sort((a,b)=>a.title.localeCompare(b.title,'de-CH'))
  }));
  return <main data-testid="immogr-root" style={{maxWidth:1180,margin:'0 auto',padding:'16px',fontFamily:'system-ui,sans-serif',fontSize:14,lineHeight:1.5}}>
   <style>{'.immogr-toc-list{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:2px}.immogr-toc-list a,.immogr-toc-list a:visited{color:#0000ee;text-decoration:underline;white-space:nowrap}.immogr-toc-list a:hover{text-decoration:none}.immogr-toc-list a:not(:last-child)::after{content:\',\';color:#202124}a,a:visited{color:#0000ee}.immogr-card{color:#000}.immogr-card strong{color:#188038}.immogr-card .immogr-missing{color:#d93025}.immogr-card summary{color:#0000ee;cursor:pointer;text-decoration:underline}.immogr-card-list{display:grid;grid-template-columns:minmax(0,760px);gap:12px;align-items:start}'}</style>
   <section data-testid="immogr-search" style={{position:'sticky',top:0,zIndex:50,display:'flex',flexWrap:'wrap',gap:8,marginBottom:12,padding:'8px 0',background:'#fff',borderBottom:'1px solid #d8e0e8'}}>
-   <label data-testid="immogr-locality-select" style={{flex:'1 1 190px',minHeight:48,display:'flex',alignItems:'center',gap:8,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}><span>Show cards:</span><select aria-label="Show cards" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>setSelected(e.target.value)} style={{flex:1,minWidth:0,minHeight:46,appearance:'none',border:0,outline:0,background:'transparent',color:'#eef4ff',font:'inherit',cursor:'pointer'}}><option value="all" style={{background:'#14283e',color:'#eef4ff'}}>All 45 localities</option>{LOCALITIES.map(([id,name])=><option key={id} value={id} style={{background:'#14283e',color:'#eef4ff'}}>{name}</option>)}</select><span aria-hidden="true">▾</span></label>
-   {selected==='all' ? <button type="button" data-testid="immogr-filter-settings" aria-expanded={filtersOpen} onClick={()=>setFiltersOpen(value=>!value)} style={{flex:'1 1 190px',minHeight:48,padding:'0 14px',border:'1px solid #52708e',borderRadius:9,background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}>⚙ Settings{Object.values(activeFilters).some(value=>value!=null)?' · active':''}</button> : <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Processing archive…':'New search'}</button>}
+   <button type="button" data-testid="immogr-locality-select" aria-label="Show cards" aria-expanded={localityPickerOpen} onClick={()=>setLocalityPickerOpen(value=>!value)} style={{flex:'1 1 190px',minHeight:48,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer',textAlign:'left'}}>Show cards · {selectedLocalities.length}/45 <span aria-hidden="true" style={{float:'right'}}>▾</span></button>
+   {selectedLocalityId ? <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Processing archive…':'New search'}</button> : <button type="button" data-testid="immogr-filter-settings" aria-expanded={filtersOpen} onClick={()=>setFiltersOpen(value=>!value)} style={{flex:'1 1 190px',minHeight:48,padding:'0 14px',border:'1px solid #52708e',borderRadius:9,background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}>⚙ Settings{Object.values(activeFilters).some(value=>value!=null)?' · active':''}</button>}
    <button type="button" data-testid="immogr-save-html" onClick={saveCurrentViewAsHtml} style={{flex:'1 1 140px',minHeight:48,padding:'0 14px',border:'1px solid #52708e',borderRadius:9,background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}>↓ Save</button>
   </section>
+  {localityPickerOpen&&<div role="dialog" aria-modal="true" aria-label="Show cards by locality" data-testid="immogr-locality-picker" style={{position:'fixed',inset:0,zIndex:1000,background:'rgba(8,20,34,.58)',display:'flex',alignItems:'center',justifyContent:'center',padding:16}}>
+   <section style={{width:'min(100%,520px)',maxHeight:'90vh',overflowY:'auto',background:'#fff',color:'#17212b',borderRadius:14,padding:20,boxShadow:'0 18px 60px rgba(0,0,0,.28)'}}>
+    <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',gap:12,marginBottom:12}}><h2 style={{fontSize:20,margin:0}}>Show cards</h2><button type="button" aria-label="Close locality selection" onClick={()=>setLocalityPickerOpen(false)} style={{border:0,background:'transparent',fontSize:24,cursor:'pointer',color:'#405264'}}>×</button></div>
+    <div style={{display:'flex',gap:10,flexWrap:'wrap',marginBottom:12}}><button type="button" data-testid="immogr-locality-select-all" onClick={()=>setSelectedLocalities(LOCALITIES.map(([id])=>id))} style={{border:'1px solid #aebbc7',borderRadius:8,padding:'7px 12px',background:'#fff',color:'#263747',cursor:'pointer'}}>Select all</button><button type="button" data-testid="immogr-locality-clear-all" onClick={()=>setSelectedLocalities([])} style={{border:'1px solid #aebbc7',borderRadius:8,padding:'7px 12px',background:'#fff',color:'#263747',cursor:'pointer'}}>Clear all</button><span role="status" style={{alignSelf:'center',color:'#526273'}}>{selectedLocalities.length} of 45 selected</span></div>
+    <fieldset style={{border:0,padding:0,margin:0,display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(190px,1fr))',gap:8}}>
+     <legend style={{fontWeight:700,marginBottom:8}}>Choose any number of localities</legend>
+     {SORTED_LOCALITIES.map(([id,name])=><label key={id} style={{display:'flex',alignItems:'center',gap:9,padding:'7px 9px',border:'1px solid #e0e6ec',borderRadius:8,cursor:'pointer'}}><input type="checkbox" data-testid="immogr-locality-checkbox" checked={selectedLocalities.includes(id)} onChange={event=>setSelectedLocalities(current=>event.target.checked?[...current,id]:current.filter(value=>value!==id))} style={{width:18,height:18,accentColor:'#14283e'}}/><span>{name}</span></label>)}
+    </fieldset>
+    <div style={{display:'flex',justifyContent:'flex-end',marginTop:16}}><button type="button" data-testid="immogr-locality-apply" onClick={()=>setLocalityPickerOpen(false)} style={{minHeight:42,minWidth:110,padding:'8px 18px',border:0,borderRadius:8,background:'#14283e',color:'#eef4ff',fontWeight:750,cursor:'pointer'}}>Done</button></div>
+   </section>
+  </div>}
   {filtersOpen&&<div role="dialog" aria-modal="true" aria-label="Настройки фильтрации" data-testid="immogr-filter-dialog" style={{position:'fixed',inset:0,zIndex:1000,background:'rgba(8,20,34,.58)',display:'flex',alignItems:'center',justifyContent:'center',padding:16}}>
    <section style={{width:'min(100%,460px)',maxHeight:'90vh',overflowY:'auto',background:'#fff',color:'#17212b',borderRadius:14,padding:20,boxShadow:'0 18px 60px rgba(0,0,0,.28)'}}>
     <div style={{display:'flex',justifyContent:'space-between',alignItems:'center',gap:12,marginBottom:14}}><h2 style={{fontSize:20,margin:0}}>Настройки фильтрации</h2><button type="button" aria-label="Закрыть" onClick={()=>setFiltersOpen(false)} style={{border:0,background:'transparent',fontSize:24,cursor:'pointer',color:'#405264'}}>×</button></div>
@@ -214,20 +226,20 @@ export default function ImmoGR() {
    </section>
   </div>}
   {processingReport&&<p role="status" data-testid="immogr-processing-result" style={{padding:10,marginBottom:12,borderRadius:8,background:'#17334a',color:'#d9edff'}}>
-   {processingReport.status==='waiting'?'The archive is busy; waiting for the background process and retrying…':'Sources checked: discovered '+Number(processingReport.sourceCollection?.discovery?.leadsAdded||0)+', captured documents '+Number(processingReport.sourceCollection?.captured||0)+', processed documents '+Number(processingReport.byLocality?.[selected]?.documents||0)+', candidates '+Number(processingReport.byLocality?.[selected]?.candidates||0)+', new cards '+Number(processingReport.byLocality?.[selected]?.newCards||0)+', enriched cards '+Number(processingReport.byLocality?.[selected]?.updatedCards||0)+'.'}
+   {processingReport.status==='waiting'?'The archive is busy; waiting for the background process and retrying…':'Sources checked: discovered '+Number(processingReport.sourceCollection?.discovery?.leadsAdded||0)+', captured documents '+Number(processingReport.sourceCollection?.captured||0)+', processed documents '+Number(processingReport.byLocality?.[selectedLocalityId||'']?.documents||0)+', candidates '+Number(processingReport.byLocality?.[selectedLocalityId||'']?.candidates||0)+', new cards '+Number(processingReport.byLocality?.[selectedLocalityId||'']?.newCards||0)+', enriched cards '+Number(processingReport.byLocality?.[selectedLocalityId||'']?.updatedCards||0)+'.'}
    {processingReport.status==='idle'?' No new cards found.':''}
   </p>}
   {error&&<div role="alert" style={{padding:10,marginBottom:12,borderRadius:8,background:'#38271f',border:'1px solid #79523c',color:'#ffd0bd'}}>{error}</div>}
   <nav data-testid="immogr-locality-toc" aria-label="Оглавление по населённым пунктам" style={{background:'#fff',border:'1px solid #d6dce3',borderRadius:10,padding:12,marginBottom:20}}>
    <h2 style={{fontSize:18,margin:'0 0 10px'}}>Оглавление</h2>
    <div className="immogr-toc-list">
-    <a href="#immogr-property-cards" onClick={event=>{if(selected!=='all'){event.preventDefault();setSelected('all');}}}>All-{allFilteredCards.length}</a>
-    {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'&&selected!==id){event.preventDefault();setSelected(id);}}}>{name}-{localityCounts.get(id)||0}</a>)}
+    <a href="#immogr-property-cards" onClick={event=>{if(selectedLocalities.length!==45){event.preventDefault();setSelectedLocalities(LOCALITIES.map(([id])=>id));}}}>All-{allFilteredCards.length}</a>
+    {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(!selectedLocalities.includes(id)){event.preventDefault();setSelectedLocalities([id]);}}}>{name}-{localityCounts.get(id)||0}</a>)}
    </div>
   </nav>
   <section id="immogr-property-cards" aria-label="Property cards" aria-live="polite">
    {loadingSaved&&filteredCards.length===0&&<p role="status" data-testid="immogr-saved-cards-loading">Loading previously saved cards…</p>}
-   {!loadingSaved&&!error&&filteredCards.length===0&&<p data-testid="immogr-empty-archive">{Object.values(activeFilters).some(value=>value!=null)?'По заданным фильтрам объектов не найдено. Откройте «Настройки» и измените условия.':selected==='all'?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for this locality yet.'}</p>}
+   {!loadingSaved&&!error&&filteredCards.length===0&&<p data-testid="immogr-empty-archive">{Object.values(activeFilters).some(value=>value!=null)?'По заданным фильтрам объектов не найдено. Откройте «Настройки» и измените условия.':selectedLocalities.length===0?'Select at least one locality using “Show cards”.':selectedLocalities.length===45?'No saved cards are available in the 45 locality archives yet.':'No saved cards are available for the selected localities yet.'}</p>}
    {filteredCards.length>0&&sections.map(section=><section key={section.id} id={'locality-'+section.id} data-testid="immogr-locality-section" style={{scrollMarginTop:12,marginBottom:26}}>
     <h2 style={{fontSize:21,borderBottom:'2px solid #d8e0e7',paddingBottom:6,margin:'0 0 10px'}}>{section.name} <span style={{fontSize:14,fontWeight:400,color:'#65717d'}}>({section.cards.length})</span></h2>
     {section.cards.length>0?<div className="immogr-card-list" data-testid="immogr-candidate-cards">
