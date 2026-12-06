@@ -7864,7 +7864,7 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 6 research outcomes were applied additively to canonical cards. 6 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "note": "Six-card expanded address/building pass. Added 17 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete.",
   "lastUpdatedAt": "2026-12-06T18:25:41.245Z",
   "lastRun": {
     "date": "2026-12-06",
@@ -7872,49 +7872,44 @@
     "newResearchCount": 0,
     "recheckedCount": 6,
     "selectedPositions": [
-      63,
-      68,
-      70,
-      77,
-      78,
-      80
+      21,
+      44,
+      60,
+      71,
+      72,
+      79
     ],
     "selectedPropertyIds": [
-      "other-112",
-      "supplied-20261203-b2-012",
-      "supplied-20261203-b2-014",
-      "supplied-20261203-b2-033",
-      "supplied-20261203-b2-005",
-      "supplied-20261203-b2-022"
+      "other-090",
+      "other-099",
+      "supplied-20261203-b2-032",
+      "supplied-20261203-b2-013",
+      "other-107",
+      "supplied-20261203-b2-028"
     ],
-    "completeCount": 6,
-    "partialCount": 0,
+    "completeCount": 0,
+    "partialCount": 6,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
-    "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl",
-    "contactsAdded": 22,
-    "targetMissingPhoneEmailCountAtStart": 177,
-    "targetMissingPhoneEmailCountRemainingAfterBatch": 171,
-    "note": "All 6 research outcomes were applied additively to canonical cards. 6 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 6,
-    "integratedAt": "2026-12-06T18:25:41.245Z"
+    "status": "PARTIAL",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
+    "contactsAdded": 17,
+    "targetMissingPhoneEmailCountAtStart": 171,
+    "targetMissingPhoneEmailCountRemainingAfterBatch": 166,
+    "note": "Six-card expanded address/building pass. Added 17 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl",
-    "integratedCount": 6,
-    "completeCount": 6,
-    "partialCount": 0,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
+    "integratedCount": 0,
+    "completeCount": 0,
+    "partialCount": 6,
     "blockedCount": 0,
-    "evidenceAdded": 6,
-    "contactsAdded": 22,
-    "contactsEnriched": 0,
+    "contactsAdded": 17,
     "propertyCountBefore": 563,
-    "propertyCountAfter": 563,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T18:25:41.245Z"
+    "propertyCountAfter": null,
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9405,6 +9400,39 @@
       "targetMissingPhoneEmailCountAtStart": 177,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 171,
       "note": "Six-card retroactive exact-address pass. Added 22 publicly sourced phone/email values from business and directory records. Every value is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. Several public directory records explicitly indicate no advertising; no outreach was made. Historical 2007 contact at Alexanderstrasse 28 is marked stale-risk because current 2025 documents list the company at Alexanderstrasse 38. One malformed phonebook number was excluded."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 6,
+      "newResearchCount": 0,
+      "recheckedCount": 6,
+      "selectedPositions": [
+        21,
+        44,
+        60,
+        71,
+        72,
+        79
+      ],
+      "selectedPropertyIds": [
+        "other-090",
+        "other-099",
+        "supplied-20261203-b2-032",
+        "supplied-20261203-b2-013",
+        "other-107",
+        "supplied-20261203-b2-028"
+      ],
+      "completeCount": 0,
+      "partialCount": 6,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
+      "contactsAdded": 17,
+      "targetMissingPhoneEmailCountAtStart": 171,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 166,
+      "note": "Six-card expanded address/building pass. Added 17 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
     }
   ],
   "contactResearchHistory": [
@@ -9699,6 +9727,39 @@
       "targetMissingPhoneEmailCountAtStart": 177,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 171,
       "note": "Six-card retroactive exact-address pass. Added 22 publicly sourced phone/email values from business and directory records. Every value is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. Several public directory records explicitly indicate no advertising; no outreach was made. Historical 2007 contact at Alexanderstrasse 28 is marked stale-risk because current 2025 documents list the company at Alexanderstrasse 38. One malformed phonebook number was excluded."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 6,
+      "newResearchCount": 0,
+      "recheckedCount": 6,
+      "selectedPositions": [
+        21,
+        44,
+        60,
+        71,
+        72,
+        79
+      ],
+      "selectedPropertyIds": [
+        "other-090",
+        "other-099",
+        "supplied-20261203-b2-032",
+        "supplied-20261203-b2-013",
+        "other-107",
+        "supplied-20261203-b2-028"
+      ],
+      "completeCount": 0,
+      "partialCount": 6,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
+      "contactsAdded": 17,
+      "targetMissingPhoneEmailCountAtStart": 171,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 166,
+      "note": "Six-card expanded address/building pass. Added 17 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
     }
   ]
 }
