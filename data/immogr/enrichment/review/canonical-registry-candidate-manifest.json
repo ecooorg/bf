@@ -10,11 +10,32 @@
   "baseUniquePropertyIds": 563,
   "overlayCardCount": 82,
   "changedCards": 82,
-  "officialGwrCoverage": {
-    "before": 181,
-    "after": 82
+  "metricsBefore": {
+    "cards": 563,
+    "uniqueIds": 563,
+    "officialGwr": 181,
+    "buildingYear": 172,
+    "buildingAreaSqm": 244,
+    "buildingFloors": 253,
+    "evidence": 1901,
+    "rentalEpisodes": 373,
+    "contacts": 789,
+    "roles": 478
   },
-  "filledBuildingFields": {
+  "metricsAfter": {
+    "cards": 563,
+    "uniqueIds": 563,
+    "officialGwr": 263,
+    "buildingYear": 191,
+    "buildingAreaSqm": 274,
+    "buildingFloors": 283,
+    "evidence": 1901,
+    "rentalEpisodes": 373,
+    "contacts": 789,
+    "roles": 478
+  },
+  "additions": {
+    "officialGwr": 82,
     "buildingYear": 19,
     "buildingAreaSqm": 30,
     "buildingFloors": 30
