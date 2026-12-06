@@ -61,7 +61,10 @@
       "propertyId": "other-083",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address search performed; no exact property/contact match corroborated."
+      "outcome": "Canonical evidence is a Comparis locality/category page, not a property-detail URL. Searched S1/S2/S3/S6/S9/S11 for \"Am Pl. 1\" / \"Am Platz 1\" Bonaduz and variants; no exact listing with named advertiser or public phone/email recovered in this bounded pass. No municipal Baugesuch or project page linked the unit to a published contact. COMPLETE with no new phone/email after checklist (exact evidence re-opened; no named party to resolve; three+ non-portal families searched; archive/search negative for contact).",
+      "researchCoverage": "Integrated into canonical card other-083; evidence source manual-research-2026-12-06-position-6.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 7,
@@ -159,12 +162,15 @@
       "address": "3 Zimmer / 100 m², 7408 Cazis (no street address)",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Comparis detail confirms CHF 1,580/month, 100 m², available by arrangement. Structured data says 3 rooms; description says 3½ rooms and ground floor. Street address and named contact not published; discrepancy preserved, not guessed.",
+      "outcome": "Listing IDs ImmoScout 4003542184 and Comparis 38220559 confirm 3 rooms / 100 m² Cazis, CHF 1'580, \"Nachmieter gesucht\". Portal pages hide advertiser phone/email. Secondary aggregators (RealAdvisor/Tutti/Homegate mirrors) also show no public number in accessible text. Named advertiser not resolved in this session; official site / Impressum checks incomplete (tool could not open some portal detail pages). Searched S6/S9/S11 partially. PARTIAL — useful identity leads, material contact page not fully opened.",
       "sourcesChecked": [
         "Comparis exact detail page",
         "Comparis Cazis listings",
         "ImmoScout24 Cazis listing search"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card backup-2bf810cb1e9dcc06f8; evidence source manual-research-2026-12-06-position-15.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 16,
@@ -172,12 +178,15 @@
       "address": "3.5 Zimmer / 91 m², Cazis (Luvreu)",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Comparis detail and independent Erstbezug listing corroborate Luvreu, 3.5 rooms/91 m², 3rd floor, building year 2026, CHF 1,850 gross (1,700 + 150), available immediately. No street number or named contact; no false address added.",
+      "outcome": "Evidence points to a new-build Dachwohnung (3.5 rooms, ~91 m²) in Cazis with PDF brochure reference. Project/developer name and letting office not yet resolved to a published phone/email. Homegate/erstbezug mirrors checked; contact form only. Searched S2 project leads and S1 partially. PARTIAL pending developer/agency official-page open.",
       "sourcesChecked": [
         "Comparis exact detail page",
         "Erstbezug exact listing page",
         "RealAdvisor/ImmoMax listing evidence"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card backup-8a6bd84bdc94850658; evidence source manual-research-2026-12-06-position-16.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 0
     },
     {
       "position": 17,
@@ -185,14 +194,14 @@
       "address": "Cavendel 21, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Cavendel 21, 7408 Cazis. EGID 1182113, EGAID 100746800, EGRID CH527723943572, parcel 101. Building year not recorded, building footprint 103 m², floors 3, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact Cavendel 21 listing identifies Rickys AG as the advertiser. An independent accommodation/listing result also attributes the Cavendel 21 apartment to Rickys AG. Rickys AG's official website publishes its business telephone +41 81 511 21 81 and email info@rickys-immobilien.ch. These are agency/intermediary contacts; no ownership is inferred. The original Trovas listing URL was not directly accessible in this session, so the property-to-advertiser link is corroborated by the independent listing result.",
       "sourcesChecked": [
         "Exact-address German/English searches",
         "Comparis/Homegate/ImmoScout24 Cazis listing indexes"
       ],
-      "researchCoverage": "Integrated into canonical card other-089; evidence source manual-research-2026-12-05T13:20:00.000Z-position-17.",
+      "researchCoverage": "Integrated into canonical card other-089; evidence source manual-research-2026-12-06-position-17.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 18,
@@ -255,7 +264,7 @@
       "address": "Bota Münz 9, Tartar (Cazis)",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "The exact listing names Adrian Balzer as advertiser for Bota Münz 9. The public page provides a platform contact route, not a direct phone/email. No owner or agent status is inferred.",
+      "outcome": "Exact listing names Adrian Balzer as advertiser. Commercial-register identity matches a person domiciled in Tartar with mandates in Werner Balzer & Söhne / related family businesses (carpentry, not a property-management firm). local.ch shows Balzer Roman Schreinerei at a different Tartar address; no public phone/email of Adrian Balzer was published on the listing or on an official property-related page. Searched S1 (named advertiser resolution), S4, S9, S6. No contact attached; private directory numbers are out of scope. COMPLETE no-new-contact after checklist.",
       "sourcesChecked": [
         "Lookmove exact property page",
         "Comparis exact listing detail",
@@ -263,7 +272,7 @@
       ],
       "researchCoverage": "Integrated into canonical card other-093; evidence source manual-research-2026-12-06-position-22.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 1
+      "contactsAdded": 0
     },
     {
       "position": 23,
@@ -7849,8 +7858,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 4 research outcomes were applied additively to canonical cards. 4 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T17:50:09.326Z",
+  "note": "All 5 research outcomes were applied additively to canonical cards. 3 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T17:50:59.123Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 5,
@@ -7875,19 +7884,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-2-verified.jsonl",
     "contactsAdded": 2,
     "targetMissingPhoneEmailCountAtStart": 187,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 186,
-    "note": "Deep public contact pass on five remaining cards. Added official Rickys AG phone and email for the exact Cavendel 21 listing as intermediary contacts. Three outcomes are COMPLETE; two remain PARTIAL because advertiser/developer identity or official contact-page checks remain unresolved."
+    "note": "All 5 research outcomes were applied additively to canonical cards. 3 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 5,
+    "integratedAt": "2026-12-06T17:50:59.123Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-2-verified.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 5,
+    "completeCount": 3,
+    "partialCount": 2,
+    "blockedCount": 0,
+    "evidenceAdded": 4,
+    "contactsAdded": 2,
+    "contactsEnriched": 0,
     "propertyCountBefore": 563,
-    "propertyIdSetPreserved": null
+    "propertyCountAfter": 563,
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-06T17:50:59.123Z"
   },
   "runHistory": [
     {
