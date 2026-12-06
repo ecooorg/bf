@@ -5552,16 +5552,16 @@
       "propertyId": "backup-e0c2b5da6b5444e2d4",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "The exact Chur Tourismus page identifies Liliane's Walserhaus at Inner Praden 30, 7063 Praden as a 6.5-room holiday house, with four bedrooms across the upper floor and living/stube/kitchen on the ground floor. It describes the historic Walser house as year 1850 and names Liliane Krauss as host, phone +41 78 794 42 81. The canonical card currently says 6 rooms; retain that value and record 6.5 as a conflict rather than overwriting it.",
+      "outcome": "The exact Chur Tourismus property page names Frau Liliane Krauss and publishes +41 78 794 42 81 for Liliane's Walserhaus at Inner Praden 30, 7063 Praden. An independent property listing for the same Valserhaus in Inner-Praden publishes the same host name and phone plus liliane.krauss@gmail.com. The source labels the property privately owned, but does not establish that Liliane Krauss is the legal owner; retain her role as host, not owner.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-e0c2b5da6b5444e2d4; evidence source manual-research-2026-12-05T14:45:00.000Z-position-383.",
+      "researchCoverage": "Integrated into canonical card backup-e0c2b5da6b5444e2d4; evidence source manual-research-2026-12-06-position-383.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 384,
@@ -6994,10 +6994,10 @@
       "propertyId": "backup-dfdecee6299e2ba247",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The current Chur Tourism page identifies a 3-room apartment at Haus Aegerta 1E, while its host/contact Janine Gisler is listed at Ägerta 18 with phone +41 81 373 11 24. The canonical card's address field currently contains Ägerta 18, which appears to be the host's address rather than the apartment address. Preserve the existing value and record Haus Aegerta 1E as an address conflict for manual correction. Published tariffs: from CHF 50/day in summer and CHF 105/day in winter; final cleaning CHF 100 and tourist tax extra.",
-      "researchCoverage": "Integrated into canonical card backup-dfdecee6299e2ba247; evidence source manual-research-2026-12-05T14:45:00.000Z-position-494.",
+      "outcome": "The exact Chur Tourismus page for Ferienwohnung Uf Aegerta names Janine Gisler as the host/contact and publishes +41 81 373 11 24. The page gives Haus Aegerta 1E as the apartment location but Ägerta 18 as the host contact address; preserve the existing address and its previously recorded conflict. No legal ownership or property-management mandate is stated, so classify Janine Gisler only as host.",
+      "researchCoverage": "Integrated into canonical card backup-dfdecee6299e2ba247; evidence source manual-research-2026-12-06-position-494.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0,
+      "contactsAdded": 1,
       "sourcesChecked": [
         "Chur Tourismus — Ferienwohnung Uf Aegerta",
         "https://shop.churtourismus.ch/Tschiertschen/ukv/house/TDS00020012431349479"
@@ -7824,8 +7824,8 @@
       "canonicalRegistrySync": "APPLIED"
     }
   ],
-  "note": "Targeted contact-gap recheck of two previously researched cards. Adds only exact-property public host contacts; no owner or manager role is inferred and the consecutive research cursor is unchanged.",
-  "lastUpdatedAt": "2026-12-06T15:05:00.000Z",
+  "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T15:13:41.891Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 2,
@@ -7844,24 +7844,26 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-two-hosts.jsonl",
     "newPositions": [],
-    "note": "Targeted contact-gap recheck of two previously researched cards. Adds only exact-property public host contacts; no owner or manager role is inferred and the consecutive research cursor is unchanged."
+    "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 2,
+    "integratedAt": "2026-12-06T15:13:41.891Z"
   },
   "registrySync": {
     "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
-    "integratedCount": 5,
-    "completeCount": 0,
-    "partialCount": 5,
+    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-two-hosts.jsonl",
+    "integratedCount": 2,
+    "completeCount": 2,
+    "partialCount": 0,
     "blockedCount": 0,
-    "evidenceAdded": 5,
-    "contactsAdded": 0,
-    "propertyCountBefore": 558,
-    "propertyCountAfter": 558,
+    "evidenceAdded": 2,
+    "contactsAdded": 1,
+    "propertyCountBefore": 563,
+    "propertyCountAfter": 563,
     "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-05T13:45:18.571Z"
+    "integratedAt": "2026-12-06T15:13:41.891Z"
   },
   "runHistory": [
     {
