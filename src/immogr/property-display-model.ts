@@ -473,7 +473,8 @@ export function renderPropertyCardsHtml(
 
 
 export type PropertyCardFilters = {
-  rooms?: number | '5+' | null;
+  minRooms?: number | null;
+  maxRooms?: number | null;
   minPrice?: number | null;
   maxPrice?: number | null;
   minArea?: number | null;
@@ -511,10 +512,10 @@ export function filterPropertyCards<T extends PropertyCardInput>(
   const has = (value: number | null | undefined): value is number =>
     value != null && Number.isFinite(value);
   return cards.filter(card => {
-    if (filters.rooms != null) {
+    if (has(filters.minRooms) || has(filters.maxRooms)) {
       const rooms = filterNumber(card.rooms);
-      if (rooms == null) return false;
-      if (filters.rooms === '5+' ? rooms < 5 : rooms !== filters.rooms) return false;
+      if (rooms == null || (has(filters.minRooms) && rooms < filters.minRooms) ||
+        (has(filters.maxRooms) && rooms > filters.maxRooms)) return false;
     }
     if (has(filters.minPrice) || has(filters.maxPrice)) {
       const price = filterNumber(card.askingRentCHF) ?? filterNumber(card.priceText);
