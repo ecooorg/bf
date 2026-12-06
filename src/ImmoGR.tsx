@@ -128,6 +128,30 @@ export default function ImmoGR() {
    .finally(()=>{if(active&&sequence===requestSequence.current)setLoadingSaved(false);});
   return ()=>{active=false;};
  },[]);
+ function saveCurrentViewAsHtml() {
+  const source=document.querySelector<HTMLElement>('[data-testid="immogr-root"]');
+  if(!source)return;
+  const clone=source.cloneNode(true) as HTMLElement;
+  const sourceNodes=[source,...Array.from(source.querySelectorAll<HTMLElement>('*'))];
+  const cloneNodes=[clone,...Array.from(clone.querySelectorAll<HTMLElement>('*'))];
+  sourceNodes.forEach((node,index)=>{
+   const copy=cloneNodes[index];if(!copy)return;
+   const computed=window.getComputedStyle(node);
+   for(let property=0;property<computed.length;property++){const name=computed.item(property);copy.style.setProperty(name,computed.getPropertyValue(name),computed.getPropertyPriority(name));}
+   if(node instanceof HTMLInputElement&&copy instanceof HTMLInputElement)copy.value=node.value;
+   if(node instanceof HTMLTextAreaElement&&copy instanceof HTMLTextAreaElement)copy.value=node.value;
+   if(node instanceof HTMLSelectElement&&copy instanceof HTMLSelectElement)copy.value=node.value;
+   if(node instanceof HTMLDetailsElement&&copy instanceof HTMLDetailsElement)copy.open=node.open;
+  });
+  clone.querySelectorAll('[data-testid="immogr-save-html"]').forEach(button=>button.remove());
+  const styles:string[]=[];
+  for(const sheet of Array.from(document.styleSheets)){try{styles.push(Array.from(sheet.cssRules).map(rule=>rule.cssText).join('\n'));}catch{/* Computed styles are embedded inline below. */}}
+  const html='<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ImmoGR — Saved view</title><style>'+styles.join('\n')+'\n</style></head><body style="margin:0">'+clone.outerHTML+'</body></html>';
+  const blob=new Blob([html],{type:'text/html;charset=utf-8'});
+  const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;
+  link.download='immogr-view-'+new Date().toISOString().replace(/[:.]/g,'-')+'.html';
+  document.body.appendChild(link);link.click();link.remove();window.setTimeout(()=>URL.revokeObjectURL(url),30000);
+ }
  async function runSearch() {
   const localityId=selected,sequence=++requestSequence.current;
   setBusy(true);setLoadingSaved(false);setError('');setProcessingReport(null);
@@ -163,9 +187,10 @@ export default function ImmoGR() {
  }));
  return <main data-testid="immogr-root" style={{maxWidth:1180,margin:'0 auto',padding:'16px',fontFamily:'system-ui,sans-serif',fontSize:14,lineHeight:1.5}}>
   <style>{'.immogr-toc-list{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px;row-gap:2px}.immogr-toc-list a,.immogr-toc-list a:visited{color:#0000ee;text-decoration:underline;white-space:nowrap}.immogr-toc-list a:hover{text-decoration:none}.immogr-toc-list a:not(:last-child)::after{content:\',\';color:#202124}a,a:visited{color:#0000ee}.immogr-card{color:#000}.immogr-card strong{color:#188038}.immogr-card .immogr-missing{color:#d93025}.immogr-card summary{color:#0000ee;cursor:pointer;text-decoration:underline}.immogr-card-list{display:grid;grid-template-columns:minmax(0,760px);gap:12px;align-items:start}'}</style>
-  <section data-testid="immogr-search" style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:12}}>
+  <section data-testid="immogr-search" style={{position:'sticky',top:0,zIndex:50,display:'flex',flexWrap:'wrap',gap:8,marginBottom:12,padding:'8px 0',background:'#fff',borderBottom:'1px solid #d8e0e8'}}>
    <label data-testid="immogr-locality-select" style={{flex:'1 1 190px',minHeight:48,display:'flex',alignItems:'center',gap:8,padding:'0 14px',borderRadius:9,border:'1px solid #52708e',background:'#14283e',color:'#eef4ff',fontWeight:700,cursor:'pointer'}}><span>Show cards:</span><select aria-label="Show cards" data-testid="immogr-locality-dropdown" value={selected} onChange={e=>setSelected(e.target.value)} style={{flex:1,minWidth:0,minHeight:46,appearance:'none',border:0,outline:0,background:'transparent',color:'#eef4ff',font:'inherit',cursor:'pointer'}}><option value="all" style={{background:'#14283e',color:'#eef4ff'}}>All 45 localities</option>{LOCALITIES.map(([id,name])=><option key={id} value={id} style={{background:'#14283e',color:'#eef4ff'}}>{name}</option>)}</select><span aria-hidden="true">▾</span></label>
    {selected==='all' ? <button type="button" data-testid="immogr-filter-settings" aria-expanded={filtersOpen} onClick={()=>setFiltersOpen(value=>!value)} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:'#267db8',color:'white',fontWeight:750,cursor:'pointer'}}>⚙ Настройки{Object.values(activeFilters).some(value=>value!=null)?' · активны':''}</button> : <button type="button" data-testid="immogr-source-first-search" onClick={()=>void runSearch()} disabled={busy} style={{flex:'1 1 190px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:busy?'#526b83':'#267db8',color:'white',fontWeight:750,cursor:busy?'wait':'pointer'}}>{busy?'Processing archive…':'New search'}</button>}
+   <button type="button" data-testid="immogr-save-html" onClick={saveCurrentViewAsHtml} style={{flex:'1 1 140px',minHeight:48,padding:'10px 14px',border:0,borderRadius:9,background:'#188038',color:'white',fontWeight:750,cursor:'pointer'}}>↓ Сохранить</button>
   </section>
   {filtersOpen&&<div role="dialog" aria-modal="true" aria-label="Настройки фильтрации" data-testid="immogr-filter-dialog" style={{position:'fixed',inset:0,zIndex:1000,background:'rgba(8,20,34,.58)',display:'flex',alignItems:'center',justifyContent:'center',padding:16}}>
    <section style={{width:'min(100%,460px)',maxHeight:'90vh',overflowY:'auto',background:'#fff',color:'#17212b',borderRadius:14,padding:20,boxShadow:'0 18px 60px rgba(0,0,0,.28)'}}>
