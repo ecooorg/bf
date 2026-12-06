@@ -47,7 +47,7 @@ test('ImmoGR all-locality screen exposes settings, apply and reset controls', ()
   assert.match(ui, /data-testid="immogr-save-html"/);
   assert.match(ui, /⚙ Settings/);
   assert.match(ui, /↓ Save/);
-  assert.doesNotMatch(ui, /<button[^>]*>\s*(?:⚙\s*)?(?:Настройки|Сохранить)\s*<\/button>/);
+  assert.doesNotMatch(ui, /<button[^>]*>[^<]*(?:Настройки|Сохранить|Сбросить|ОК)[^<]*<\/button>/);
   assert.match(ui, /background:'#14283e',color:'#eef4ff',fontWeight:700/);
   assert.match(ui, /saveCurrentViewAsHtml/);
   assert.match(ui, /position:'sticky',top:0/);
@@ -57,8 +57,8 @@ test('ImmoGR all-locality screen exposes settings, apply and reset controls', ()
   assert.match(ui, /data-testid="immogr-filter-min-rooms"/);
   assert.match(ui, /data-testid="immogr-filter-max-rooms"/);
   assert.match(ui, /step="0\.5"/);
-  assert.match(ui, /data-testid="immogr-filter-apply"/);
-  assert.match(ui, /Сбросить/);
+  assert.match(ui, /data-testid="immogr-filter-apply"/);\n  assert.match(ui, />Apply filters<\/button>/);
+  assert.match(ui, />Reset filters<\/button>/);
   assert.match(ui, /filterPropertyCards\(cards,activeFilters\)/);
   assert.match(ui, /for\(const card of allFilteredCards\)/);
   assert.doesNotMatch(ui, /Select a locality to start a new search/);
