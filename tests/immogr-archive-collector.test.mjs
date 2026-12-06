@@ -117,9 +117,9 @@ test('ImmoGR loads cards exclusively from the canonical registry before manual s
  assert.match(ui,/useEffect\(\(\)=>/);
  assert.match(ui,/REGISTRY_SNAPSHOT_KEY/);
  assert.match(ui,/sessionStorage\.getItem/);
- assert.match(ui,/const cards=allCards\.filter\(card=>selected==='all'\|\|card\.localityId===selected\)/);
+ assert.match(ui,/const cards=allCards\.filter\(card=>selectedLocalities\.includes/);
  assert.match(ui,/fetch\('\/api\/immogr\/search-all'/);
- assert.match(ui,/data-testid="immogr-locality-dropdown" value=\{selected\} onChange=\{e=>setSelected\(e\.target\.value\)\}/);
+ assert.match(ui,/data-testid="immogr-locality-picker"/);\n assert.match(ui,/data-testid="immogr-locality-checkbox"/);\n assert.match(ui,/data-testid="immogr-locality-select-all"/);\n assert.match(ui,/data-testid="immogr-locality-clear-all"/);\n assert.match(ui,/selectedLocalities\.includes/);\n assert.doesNotMatch(ui,/data-testid="immogr-locality-dropdown"/);
  assert.doesNotMatch(ui,/selectorOpen|setSelectorOpen/);
  assert.match(ui,/New search/);
  assert.match(routes,/canonical_residential_property_registry/);
