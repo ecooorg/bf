@@ -18,7 +18,10 @@
       "propertyId": "backup-fb13bab89fe0b2ba85",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 listing/contact name checked; no public direct phone/email available. Existing contact evidence retained."
+      "outcome": "The exact Homegate listing identifies Luis Krättli as the contact for Dorfstrasse 15, Bonaduz. The portal provides a contact route but no public email or telephone. A similarly named local trade-business telephone was not attached because it could not be tied to this property contact. The listing's room count differs from the canonical card; no characteristics are overwritten.",
+      "researchCoverage": "Integrated into canonical card backup-fb13bab89fe0b2ba85; evidence source manual-research-2026-12-06-position-2.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 1
     },
     {
       "position": 3,
@@ -233,15 +236,15 @@
       "address": "Bahnhofstrasse 14C, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Bahnhofstrasse 14c, 7408 Cazis. EGID 192034348, EGAID 103516285, EGRID CH127723943514, parcel 55. Building year 2025-09, building footprint 287 m², floors 4, registered dwellings at entrance 7. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact listing names Claudia Bundi as advertiser for Bahnhofstrasse 14C. The public page exposes the portal contact route but no direct phone/email; advertiser status does not prove ownership or a management mandate.",
       "sourcesChecked": [
         "Lookmove exact property page",
         "Comparis Cazis listing detail",
         "Immomax indexed property listing"
       ],
-      "researchCoverage": "Integrated into canonical card other-090; evidence source manual-research-2026-12-05T13:20:00.000Z-position-21.",
+      "researchCoverage": "Integrated into canonical card other-090; evidence source manual-research-2026-12-06-position-21.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 22,
@@ -249,12 +252,15 @@
       "address": "Bota Münz 9, Tartar (Cazis)",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Lookmove listing verifies 4.5 rooms/110 m², building year 1982, CHF 1,650/month, available from 18.11.2026; electricity charged separately; named advertiser Adrian Balzer. No public phone/email exposed.",
+      "outcome": "The exact listing names Adrian Balzer as advertiser for Bota Münz 9. The public page provides a platform contact route, not a direct phone/email. No owner or agent status is inferred.",
       "sourcesChecked": [
         "Lookmove exact property page",
         "Comparis exact listing detail",
         "Cazis/Tartar portal listings"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card other-093; evidence source manual-research-2026-12-06-position-22.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 1
     },
     {
       "position": 23,
@@ -469,15 +475,15 @@
       "address": "Kreuzgasse 87, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Kreuzgasse 87, 7000 Chur. EGID 1740481, EGAID 100937447, EGRID CH836077997402, parcel 13322. Building year 1982, building footprint 506 m², floors 4, registered dwellings at entrance 20. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact listing at Kreuzgasse 87 is published by Flatfox.ch and explicitly directs enquiries to the Flatfox contact form. No individual owner/manager or direct phone/email is exposed.",
       "sourcesChecked": [
         "ImmoScout24 exact detail 4003551743",
         "Flatfox contact route",
         "Comparis exact candidate 35743251"
       ],
-      "researchCoverage": "Integrated into canonical card other-105; evidence source manual-research-2026-12-05T13:20:00.000Z-position-37.",
+      "researchCoverage": "Integrated into canonical card other-105; evidence source manual-research-2026-12-06-position-37.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 38,
@@ -1224,13 +1230,13 @@
       "address": "Chlosterhof 1, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Chlosterhof 1, 7075 Churwalden. EGID 1208321, EGAID 102000846, EGRID CH807700230894, parcel 20243. Building year not recorded, building footprint 112 m², floors 3, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact Chlosterhof 1 listing names Fabienne as the contact and directs users to contact the advertiser through ImmoScout24. No public telephone/email is displayed.",
       "sourcesChecked": [
         "exact listing detail page"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-008; evidence source manual-research-2026-12-05T13:20:00.000Z-position-87.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-008; evidence source manual-research-2026-12-06-position-87.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 88,
@@ -1658,11 +1664,13 @@
       "address": "Via Nova 22, 7013 Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Newhome listing confirms Via Nova 22, 2.5 rooms/80 m², ground-floor maisonette, CHF 1,490/month and availability 01.01.2027; advertiser Amanda Ribeiro.",
+      "outcome": "The exact Newhome listing for Via Nova 22 names Amanda Ribeiro under Provider details and provides a portal contact action. No direct phone/email or legal ownership evidence is published.",
       "sourcesChecked": [
         "exact listing detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-7c370f44ba1bf5f0da; evidence source manual-research-2026-12-06-position-120.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 1
     },
     {
       "position": 121,
@@ -1723,11 +1731,13 @@
       "address": "Via Fravi 5, 7013 Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Homegate detail confirms Via Fravi 5, 3.5 rooms/84 m², attic/third floor, CHF 1,910/month, available 15.01.2027, renovated 2019; named advertiser Pascale Stettler and viewing contact Carlo Venzin.",
+      "outcome": "The exact listing identifies Pascale Stettler as subletting advertiser and Carlo Venzin as viewing contact. This is a tenant/subletting contact route, not evidence of ownership or property management; no public phone/email is displayed.",
       "sourcesChecked": [
         "exact listing detail page"
       ],
-      "researchCoverage": "German/English exact-name/address and attribute variants; relevant local rental portals, official tourism/accommodation pages and public agency/contact pages where available."
+      "researchCoverage": "Integrated into canonical card backup-f350fcb08af94fe132; evidence source manual-research-2026-12-06-position-125.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 1
     },
     {
       "position": 126,
@@ -3045,7 +3055,7 @@
       "address": "Mühleweg 4, 7307 Jenins",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Newhome exact listing reconfirms Postgass 3, 7023 Haldenstein: 3.5-room, 52 m² duplex penthouse, 2nd floor, CHF 1,400 gross (CHF 1,320 + 80), built 1900 and renovated 2026. Advertiser explicitly remains anonymous and accepts contact only through Newhome; no direct owner identity/contact found.",
+      "outcome": "The exact listing at Postgass 3 uses an anonymous advertiser and explicitly directs enquiries through the Newhome contact form. This is a portal route only; no person, owner or manager identity is published.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
@@ -3056,25 +3066,25 @@
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-3e2da791a1d4d42e47; evidence source manual-research-2026-12-05T11:42:00Z-position-220.",
+      "researchCoverage": "Integrated into canonical card backup-3e2da791a1d4d42e47; evidence source manual-research-2026-12-06-position-220.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 221,
       "propertyId": "rental-ef7e0ed54e85fbbe5e",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "The same Newhome listing is relevant as evidence for this separately retained propertyId: Postgass 3, 3.5 rooms/52 m², CHF 1,400 gross; advertiser anonymous. Possible same-unit relationship remains an annotation only; no IDs merged.",
+      "outcome": "This separate canonical card points to the same public Newhome listing at Postgass 3. The listing uses an anonymous advertiser and a Newhome contact form. The canonical record is preserved separately; no merge or ownership inference is made.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card rental-ef7e0ed54e85fbbe5e; evidence source manual-research-2026-12-05T11:42:00Z-position-221.",
+      "researchCoverage": "Integrated into canonical card rental-ef7e0ed54e85fbbe5e; evidence source manual-research-2026-12-06-position-221.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 222,
@@ -4800,16 +4810,16 @@
       "propertyId": "backup-782dac3f4e36e67a88",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "4.5 rooms, 90 m², first floor, CHF 1,920 gross; Flatfox syndicated listing.",
+      "outcome": "The exact ImmoScout24 listing identifies Andrea Gartmann and says the current occupants are passing on their apartment. This is a private subletting/advertiser route, not evidence that Andrea is the owner or property manager; no public phone/email is shown.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-782dac3f4e36e67a88; evidence source manual-research-2026-12-05-position-336.",
+      "researchCoverage": "Integrated into canonical card backup-782dac3f4e36e67a88; evidence source manual-research-2026-12-06-position-336.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 337,
@@ -4896,16 +4906,16 @@
       "propertyId": "backup-1f690415e2ab66ab5d",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Lookmove and RealAdvisor exact-address results verify the furnished ground-floor 2.5-room/59 m² apartment at Dorfstrasse 4, Malix; listing states CHF 1,650–1,670 gross/month, garden seating, parking and availability. Lookmove names advertiser Eva Hürlimann; no public direct phone/email exposed.",
+      "outcome": "The exact listing names Eva Hürlimann as advertiser for the furnished apartment at Dorfstrasse 4. The portal provides a listing contact route but no direct phone/email. Owner or manager status is not established.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Relevant Swiss rental portals",
         "Official/regional accommodation and tourism sources where applicable",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Integrated into canonical card backup-1f690415e2ab66ab5d; evidence source manual-research-2026-12-05-position-342.",
+      "researchCoverage": "Integrated into canonical card backup-1f690415e2ab66ab5d; evidence source manual-research-2026-12-06-position-342.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 343,
@@ -6298,10 +6308,10 @@
       "propertyId": "supplied-20261203-b1-024",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact BFS/GWR level-A match for Silserweg 12, 7430 Thusis. EGID 1183119, EGAID 100750008, EGRID CH859394773565, parcel 129. Building year 1970, building footprint 470 m², floors 6, registered dwellings at entrance 29. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-024; evidence source manual-research-2026-12-05T13:20:00.000Z-position-430.",
+      "outcome": "The exact Homegate listing identifies Francesco Polti as contact for Silserweg 12. The phone number is hidden behind the portal's 'Show number' control and no public email is displayed; the verified contact route is the listing page.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b1-024; evidence source manual-research-2026-12-06-position-430.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 1
     },
     {
       "position": 431,
@@ -7828,14 +7838,14 @@
       "propertyId": "manual-discovery-rodels-domleschgerstrasse61-20261205",
       "status": "COMPLETE",
       "completedDate": "2026-12-06",
-      "outcome": "Exact official Nocasa Quattro project page confirms the Domleschgerstrasse 59/61 development and the canonical apartment at number 61. Nocasa Partner AG is recorded as project/listing intermediary only, not legal owner or verified property manager. Official company telephone +41 81 252 90 62 and email info@nocasa.ch added.",
-      "researchCoverage": "Contact-only recheck; sources manual-research-2026-12-06-position-564 and official Nocasa project/contact pages.",
-      "canonicalRegistrySync": "PENDING",
+      "outcome": "The official Nocasa project page confirms its Quattro development at Domleschgerstrasse 59/61, matching the canonical apartment at number 61. Nocasa is the project/listing intermediary, not a verified legal owner or current property manager. Its official contact page publishes +41 81 252 90 62; the official company brochure publishes info@nocasa.ch.",
+      "researchCoverage": "Integrated into canonical card manual-discovery-rodels-domleschgerstrasse61-20261205; evidence source manual-research-2026-12-06-position-564.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 2
     }
   ],
-  "note": "Targeted contact-gap pass across 13 canonical cards: 12 verified public listing routes and one direct agency phone/email for Nocasa Partner AG. Advertisers and the agency are not promoted to owner/property manager without evidence.",
-  "lastUpdatedAt": "2026-12-06T15:40:00.000Z",
+  "note": "All 13 research outcomes were applied additively to canonical cards. 13 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T15:24:30.845Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 13,
@@ -7876,26 +7886,27 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-listing-routes-and-nocasa.jsonl",
     "newPositions": [],
-    "note": "Targeted contact-gap pass across 13 canonical cards: 12 verified public listing routes and one direct agency phone/email for Nocasa Partner AG. Advertisers and the agency are not promoted to owner/property manager without evidence."
+    "note": "All 13 research outcomes were applied additively to canonical cards. 13 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 13,
+    "integratedAt": "2026-12-06T15:24:30.845Z"
   },
   "registrySync": {
     "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-two-hosts.jsonl",
-    "integratedCount": 2,
-    "completeCount": 2,
+    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-listing-routes-and-nocasa.jsonl",
+    "integratedCount": 13,
+    "completeCount": 13,
     "partialCount": 0,
     "blockedCount": 0,
-    "evidenceAdded": 2,
-    "contactsAdded": 1,
+    "evidenceAdded": 13,
+    "contactsAdded": 14,
+    "contactsEnriched": 0,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
     "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T15:17:21.162Z",
-    "contactsEnriched": 2,
-    "correctedContactRecords": 2
+    "integratedAt": "2026-12-06T15:24:30.845Z"
   },
   "runHistory": [
     {
