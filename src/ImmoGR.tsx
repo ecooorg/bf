@@ -192,7 +192,7 @@ export default function ImmoGR() {
   <nav data-testid="immogr-locality-toc" aria-label="Оглавление по населённым пунктам" style={{background:'#fff',border:'1px solid #d6dce3',borderRadius:10,padding:12,marginBottom:20}}>
    <h2 style={{fontSize:18,margin:'0 0 10px'}}>Оглавление</h2>
    <div className="immogr-toc-list">
-    <a href="#immogr-property-cards" onClick={event=>{if(selected!=='all'){event.preventDefault();setSelected('all');}}}>All-{allCards.length}</a>
+    <a href="#immogr-property-cards" onClick={event=>{if(selected!=='all'){event.preventDefault();setSelected('all');}}}>All-{filteredCards.length}</a>
     {SORTED_LOCALITIES.map(([id,name])=><a key={id} href={'#locality-'+id} onClick={event=>{if(selected!=='all'&&selected!==id){event.preventDefault();setSelected(id);}}}>{name}-{localityCounts.get(id)||0}</a>)}
    </div>
   </nav>
