@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-06T14:47:38.502Z",
+  "generatedAt": "2026-12-06T19:01:31.715Z",
   "localities": 45,
   "stagedPropertyRecords": 270,
   "legacyCardsRead": 0,
@@ -81,33 +81,5 @@
     "data/immogr/saved-cards.json"
   ],
   "excludedRecordsAuditCount": 216,
-  "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced",
-  "enrichmentApplied": {
-    "sourceManifest": "data/immogr/enrichment/review/valuation-research-candidate-manifest.json",
-    "sourceCandidateCommit": "004bdc778dc2a732c1a60c3345900b8bdef327b1",
-    "appliedAt": "2026-12-06T14:44:21.577Z",
-    "cardsEnriched": 563,
-    "officialGwrBuildingMatchesAdded": 82,
-    "buildingYearFieldsAdded": 19,
-    "buildingFootprintFieldsAdded": 30,
-    "buildingFloorsFieldsAdded": 30,
-    "uniqueRoomsAreaSignalCards": 8,
-    "provisionalGwrDwellingAttributions": 2,
-    "amenityLeadCards": 184,
-    "amenityLeadMentions": 306,
-    "gwrEvidenceRecordsAdded": 84,
-    "featureEvidenceRecordsAdded": 360,
-    "fieldConflictsAdded": 0,
-    "allOriginalPropertyIdsPreserved": true,
-    "topLevelPropertyFieldsUnchanged": 45,
-    "unitAttributionPolicy": "Only a unique exact room-count + living-area match within an exact building entrance receives a provisional EWID; every such assignment remains requires_confirmation. All other GWR candidates remain review metadata.",
-    "featurePolicy": "Amenity leads are surfaced as possible characteristics requiring confirmation, with original quotations and source URLs. No lead is promoted as confirmed.",
-    "buildingAreaPolicy": "GWR building footprint is kept separate from dwelling living area and parcel area.",
-    "integrationVersion": 2,
-    "lastReconciledAt": "2026-12-06T14:47:38.502Z",
-    "existingDwellingMatchesMarkedForReview": 6,
-    "dwellingFloorFieldsAdded": 6,
-    "dwellingStatusFieldsAdded": 6,
-    "additionalGwrEvidenceRecordsAdded": 8
-  }
+  "contactPolicy": "unique type/value per property; preserve all source provenance; remove address-associated directory, footer, parking and unrelated-business contacts unless the property relationship is evidenced"
 }
