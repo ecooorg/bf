@@ -589,7 +589,7 @@ test('valuation candidate enriches only high-probability fields and keeps every 
  assert.equal(a.dwellingFloorText,'1. OG (GWR code 3101)');
  assert.equal(a.officialGwr.dwellingAttribution.reviewStatus,'requires_confirmation');
  assert.ok(a.reviewFlags.includes('gwr_dwelling_attribution_requires_confirmation'));
- assert.ok(a.backupCharacteristics.includes('балкон'));
+ assert.ok(a.backupCharacteristics.includes('balcony'));
  assert.ok(a.reviewFlags.includes('feature_leads_require_confirmation'));
  assert.equal(a.evidence.filter(item=>item.sourceType==='valuation_feature_lead').length,1);
  assert.equal(b.buildingYear,'1900');

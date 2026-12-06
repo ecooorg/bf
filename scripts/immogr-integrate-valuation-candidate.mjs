@@ -79,9 +79,9 @@ export function enrichCanonicalRegistry(properties, candidateRows, candidateMani
     topLevelPropertyFieldsUnchanged: Object.keys(properties[0] || {}).length
   };
   const featureLabels = {
-    balcony: 'балкон', parking: 'парковка', renovated: 'ремонт/реновация',
-    garden: 'сад', view: 'вид', lift: 'лифт', terrace: 'терраса',
-    heating: 'отопление', furnished: 'меблировка', pool: 'бассейн'
+    balcony: 'balcony', parking: 'parking', renovated: 'renovated',
+    garden: 'garden', view: 'view', lift: 'lift', terrace: 'terrace',
+    heating: 'heating', furnished: 'furnished', pool: 'pool'
   };
 
   for (let index = 0; index < properties.length; index++) {
@@ -252,7 +252,7 @@ export function enrichCanonicalRegistry(properties, candidateRows, candidateMani
       stats.amenityLeadCards++;
       stats.amenityLeadMentions += leads.length;
       const features = [...new Set(leads.map(item => String(item.feature || '').trim()).filter(Boolean))];
-      const summary = 'Возможные удобства (требует уточнения): ' +
+      const summary = 'Possible features (requires confirmation): ' +
         features.map(feature => featureLabels[feature] || feature).join(', ') + '.';
       const oldCharacteristics = isEmpty(property.backupCharacteristics) ? '' : String(property.backupCharacteristics).trim();
       if (!oldCharacteristics.toLocaleLowerCase('ru').includes(summary.toLocaleLowerCase('ru'))) {
