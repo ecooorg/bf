@@ -7822,10 +7822,20 @@
       "contactsAdded": 0,
       "researchCoverage": "Integrated into canonical card rental-8cad04234038036201; evidence source manual-research-2026-12-05-position-558.",
       "canonicalRegistrySync": "APPLIED"
+    },
+    {
+      "position": 564,
+      "propertyId": "manual-discovery-rodels-domleschgerstrasse61-20261205",
+      "status": "COMPLETE",
+      "completedDate": "2026-12-06",
+      "outcome": "Exact official Nocasa Quattro project page confirms the Domleschgerstrasse 59/61 development and the canonical apartment at number 61. Nocasa Partner AG is recorded as project/listing intermediary only, not legal owner or verified property manager. Official company telephone +41 81 252 90 62 and email info@nocasa.ch added.",
+      "researchCoverage": "Contact-only recheck; sources manual-research-2026-12-06-position-564 and official Nocasa project/contact pages.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 2
     }
   ],
   "note": "Targeted contact-gap pass across 13 canonical cards: 12 verified public listing routes and one direct agency phone/email for Nocasa Partner AG. Advertisers and the agency are not promoted to owner/property manager without evidence.",
-  "lastUpdatedAt": "2026-12-06T15:35:00.000Z",
+  "lastUpdatedAt": "2026-12-06T15:40:00.000Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 13,
