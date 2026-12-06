@@ -8,11 +8,16 @@ const cards = [
   { id: 'b', title: 'Family', locality: 'B', rooms: 4, priceText: "CHF 2'400 / month", areaSqm: 105 },
   { id: 'c', title: 'Large', locality: 'A', rooms: 5, priceText: 'CHF 3,100', areaSqm: 150 },
   { id: 'd', title: 'Unknown', locality: 'B', rooms: null, priceText: null, areaSqm: null, areaSqmReported: 80 },
+  { id: 'e', title: 'Three', locality: 'A', rooms: 3 },
+  { id: 'f', title: 'Three and a half', locality: 'A', rooms: 3.5 },
+  { id: 'g', title: 'Four and a half', locality: 'A', rooms: 4.5 },
+  { id: 'h', title: 'Five and a half', locality: 'A', rooms: 5.5 },
 ];
 
-test('ImmoGR filters room counts and preserves five-plus semantics', () => {
-  assert.deepEqual(filterPropertyCards(cards, { rooms: 2 }).map(card => card.id), ['a']);
-  assert.deepEqual(filterPropertyCards(cards, { rooms: '5+' }).map(card => card.id), ['c']);
+test('ImmoGR filters inclusive room ranges, including half-room values', () => {
+  assert.deepEqual(filterPropertyCards(cards, { minRooms: 3, maxRooms: 5 }).map(card => card.id), ['b', 'c', 'e', 'f', 'g']);
+  assert.deepEqual(filterPropertyCards(cards, { minRooms: 3.5 }).map(card => card.id), ['b', 'c', 'f', 'g', 'h']);
+  assert.deepEqual(filterPropertyCards(cards, { maxRooms: 3.5 }).map(card => card.id), ['a', 'e', 'f']);
 });
 
 test('ImmoGR filters CHF price ranges from numeric and formatted price fields', () => {
@@ -24,7 +29,7 @@ test('ImmoGR filters only known dwelling area and does not mistake reported/buil
 });
 
 test('combined filters intersect and unknown values are excluded only while that field is filtered', () => {
-  assert.deepEqual(filterPropertyCards(cards, { rooms: 4, minPrice: 2000, minArea: 100 }).map(card => card.id), ['b']);
+  assert.deepEqual(filterPropertyCards(cards, { minRooms: 4, maxRooms: 4.5, minPrice: 2000, minArea: 100 }).map(card => card.id), ['b']);
   assert.deepEqual(filterPropertyCards(cards, {}).map(card => card.id), ['a', 'b', 'c', 'd']);
 });
 
@@ -32,6 +37,9 @@ test('ImmoGR all-locality screen exposes settings, apply and reset controls', ()
   const ui = readFileSync(new URL('../src/ImmoGR.tsx', import.meta.url), 'utf8');
   assert.match(ui, /data-testid="immogr-filter-settings"/);
   assert.match(ui, /data-testid="immogr-filter-dialog"/);
+  assert.match(ui, /data-testid="immogr-filter-min-rooms"/);
+  assert.match(ui, /data-testid="immogr-filter-max-rooms"/);
+  assert.match(ui, /step="0\.5"/);
   assert.match(ui, /data-testid="immogr-filter-apply"/);
   assert.match(ui, /Сбросить/);
   assert.match(ui, /filterPropertyCards\(cards,activeFilters\)/);
