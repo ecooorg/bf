@@ -51,7 +51,7 @@ A registered office at a property address is not proof of management. A director
 ### E. Building and address cross-check
 Exact street number + locality + matching listing characteristics can support a property link. Same building without apartment/unit match is only a building-level lead. Nearby address, similar name or same street is low confidence. A clinic, shop, parking-space listing or room in a shared flat is not the apartment contact unless the exact unit/role is independently linked. GWR/EGID/EGAID/EGRID identify buildings/entrances; they do not disclose owners or contacts and do not identify the apartment by themselves.
 
-Never attach a phone/email because a person/business is merely located at the same address. Keep unresolved candidates in the research finding, not in the property's contact array.
+**OWNER OVERRIDE (2026-12-06): retain every public phone number and email associated with an exact property-address match, even when the person's or organisation's role is not yet proven.** Add each value to that property's `contacts` array as an `address_candidate` with `role: public_contact_role_unverified`, `confidence: low`, `reviewStatus: requires_confirmation`, and an explicit note beginning `Requires clarification:`. Preserve the source URL/title and any available name. This is a candidate contact, not a claim of ownership, tenancy, management or mandate. Do not discard it merely because the directory entity may be another unit occupant; the uncertainty is exactly why it must be marked for clarification. Do not attach contacts for nearby/different addresses or unrelated entities without a property-address link. Keep the exact-match and building-level distinctions in the finding.
 
 ### F. Historical and non-obvious sources
 Check prior portal versions, agency PDFs, brochures, price lists, house rules, owner/host sites, municipal/tourism accommodation directories, local association publications, Wayback/public archives and public PDF metadata/contact blocks. OCR scanned material with page-level provenance. Historical contacts must be labelled historical and not represented as current without corroboration.
@@ -142,7 +142,7 @@ Write the searched families into the `finding` text, for example: `Searched S1, 
 | Agency/broker | Exact listing names agency/agent; contact comes from official business page |
 | Named advertiser | Exact listing names advertiser but no public phone/email is exposed |
 | Platform route | Exact listing has a contact mechanism but no public phone/email |
-| Address candidate | Directory entry at same address without a proven property role; review only |
+| Address candidate | Person or organisation with a public phone/email published at the exact property address, but without a proven unit/role link; must be retained in the contact array as an unverified candidate |
 | Developer / Bauherr route | A project or building-permit source names the developer, owner or builder of the exact building and publishes a business contact; unit-level mandate not proven |
 | Municipal / tourism route | A municipal or tourism-office publication lists the exact accommodation or municipally managed housing and publishes a business route |
 | Institutional owner route | Cooperative, foundation, pension fund, parish or similar owner's own page lists the exact building/unit and its management contact |
@@ -155,7 +155,7 @@ Confidence applies to the particular claim, not the whole relationship:
 - **LOW:** same-address candidate, similar name, historic-only relationship or indirect clue.
 - **UNASSESSED:** not yet sufficiently reviewed.
 
-A high-confidence agency phone does not make the agency the owner. Do not guess email patterns, construct numbers, scrape hidden/private fields, infer family links or promote data-broker guesses. A form/platform URL is a route, not a phone/email.
+A high-confidence agency phone does not make the agency the owner. Exact-address candidate phone/email values must be retained with low confidence and `requires_confirmation`; do not silently discard them. Do not guess email patterns, construct numbers, scrape hidden/private fields, infer family links or promote data-broker guesses. A form/platform URL is a route, not a phone/email.
 
 ## 5. Provenance per finding
 
@@ -172,7 +172,7 @@ Open the source page. A snippet alone is insufficient. If the page cannot be ope
 5. Commit batch + progress to `main`. The serialized `.github/workflows/immogr-compact-render.yml` integrates additively, regenerates compact HTML and verifies propertyId preservation.
 6. Verify workflow commit and deployment evidence. Staging is not integration. If integration fails, leave pending and repair/re-run; never write the large registry through GitHub Contents API.
 
-Current integration supports contact types `phone`, `email`, `website`; role/directness enums are enforced by `scripts/immogr-manual-research-fields.mjs`. Named people without phone/email belong in evidence/roles, not invented contacts.
+Current integration supports contact types `phone`, `email`, `website`; role/directness enums are enforced by `scripts/immogr-manual-research-fields.mjs`. Named people without phone/email belong in evidence/roles, not invented contacts. For an exact-address-only association, every discovered phone/email is still integrated as `address_candidate` / `public_contact_role_unverified`, `confidence: low`, `reviewStatus: requires_confirmation`, with a `Requires clarification:` note and source provenance. Never downgrade this to an evidence-only lead.
 
 A no-new-contact result is COMPLETE only when the bounded searches were actually performed and recorded. PARTIAL means a useful lead exists but a material check is unresolved/blocked; BLOCKED means identity/access prevents meaningful research. Report separately: cards researched; new phones/emails; direct owner/host; intermediary contacts; named advertisers without phone/email; platform routes; address candidates; no-public-contact outcomes. Recalculate the remaining set from canonical contacts after integration; never use `contacts.length`.
 
@@ -200,6 +200,18 @@ The Versamerstrasse 8 search surfaced a public TCM practice at the same address;
 
 These are starting points, not an exhaustive provider allowlist. Prefer the official source for each specific field.
 
+## 10. Methodology revision (2026-12-06) — exact-address candidate contacts
+
+The Owner explicitly requires a comprehensive inventory of all public phone/email values linked to a specific property. This supersedes the earlier §3.E sentence that prohibited attaching an address-only contact to the card. Exact-address association is sufficient to retain the public value as a candidate, not sufficient to assert the party's role.
+
+Mandatory handling:
+- If a public directory, register, map/business profile, company imprint, archived listing or other source publishes a phone or email for a person/organisation at the exact street number and locality of a property, add that phone/email to that property's `contacts` array.
+- Set `directness: address_candidate`, `role: public_contact_role_unverified`, `confidence: low`, `reviewStatus: requires_confirmation`. The note must begin `Requires clarification:` and state that the relationship/unit/role is not yet verified.
+- Keep each distinct public phone/email, named party, and its source URL/title. Do not collapse different people or organisations into one contact. Deduplicate only identical type+value pairs while unioning all provenance.
+- This does not assert the contact belongs to the landlord, owner, manager, or a particular apartment inside a multi-unit building. Keep the relationship unresolved until corroborated.
+- Exact building address match qualifies as an address candidate; a nearby address, same street without matching number, or locality-only result does not. Retain the precise match basis in `note`/`finding`.
+- Apply this rule retroactively to already researched cards and pending batches: any discovered exact-address phone/email left only in research findings must be promoted additively into the card contact array. Never remove or overwrite prior card data.
+
 ## 9. Methodology revision (2026-12-06) — non-portal source ladder
 
 Observed in the first manual passes: exact portal listings were reopened, but Homegate, ImmoScout24, Comparis, Flatfox, Newhome and similar portals publish the advertiser's name at most and keep phone/email behind a contact form; some listing pages were already removed. Cards were therefore left with a named advertiser or platform route but no phone/email.
@@ -213,6 +225,10 @@ Changes introduced by this revision (additive; no earlier rule removed):
 - §3.L: a minimum checklist before a card may be closed with no new contact; portal-only searching can no longer yield `COMPLETE`.
 - §4: extra attribution categories (developer/Bauherr, municipal/tourism, institutional owner, building-level lead, historical contact).
 - §6: family-level yield accounting and a two-pass campaign approach.
+
+## 11. Methodology revision (2026-12-06) — exhaustive exact-address contact retention
+
+The Owner's latest instruction requires retaining all public contacts associated with a specific property, including people/organisations found only through an exact-address match. The previous no-attachment instruction is superseded. The required `address_candidate` classification and confirmation note are now enforced by the manual contact normalizer and regression-tested.
 
 Known limits and possible future code work (not part of this documentation change):
 - The manual-research row schema has no dedicated field for searched source families; the convention in §3.L records them in `finding`. A structured field would need a separate, approved integration-script change.

@@ -129,6 +129,13 @@ export function normalizeManualContact(raw, row = {}) {
     } catch { return null; }
   } else return null;
 
+  if (directness === 'address_candidate') {
+    confidence = 'low';
+    reviewStatus = 'requires_confirmation';
+    const clarification = 'Requires clarification: exact-address association only; the person/organisation role and unit-level relationship are not verified.';
+    note = note && !note.toLowerCase().startsWith('requires clarification:') ? clarification + ' ' + note : (note || clarification);
+  }
+
   return {
     type, value, ...(name ? { name } : {}), role, directness, source, confidence, reviewStatus,
     ...(note ? { note } : {}),

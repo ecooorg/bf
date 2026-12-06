@@ -1,3 +1,17 @@
+## 2026-12-06 — P133.53 — Retain all exact-address candidate contacts
+
+### Change record
+- Owner-directed methodology update: every publicly found phone/email for a person or organisation at the exact property address must be retained in the property's `contacts` array, even if the party's role or unit-level relationship is unverified.
+- Such contacts are explicitly labelled `address_candidate`, `public_contact_role_unverified`, low confidence, and `requires_confirmation`, with a mandatory `Requires clarification:` note. This is not an ownership/management claim.
+- Superseded the former instruction to keep exact-address candidates only in research findings. Nearby-address and locality-only results remain unlinked.
+
+### Technical record
+- Updated `docs/IMMOGR_CONTACT_DISCOVERY.md` with mandatory exact-address candidate retention and a retroactive pass requirement.
+- Updated `scripts/immogr-manual-research-fields.mjs` to force address candidates to low confidence and `requires_confirmation`, preserving source provenance.
+- Added regression coverage for phone and email candidates, including attempts to pass `confirmed`/`high` values.
+- Package patch advanced to 133.53; package-lock root patch metadata synchronized.
+- NOT_RUN: Core CI and Render deployment for this commit; verify before claiming release completion.
+
 ## 2026-12-06 — P133.52 — Add verified agency contact for Cavendel 21
 
 ### Change record

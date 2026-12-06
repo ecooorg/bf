@@ -130,5 +130,22 @@ test('manual contact normalizer preserves the explicit address-candidate relatio
   });
   assert.equal(candidate.directness, 'address_candidate');
   assert.equal(candidate.role, 'public_contact_role_unverified');
-  assert.equal(candidate.confidence, 'medium');
+  assert.equal(candidate.confidence, 'low');
+  assert.equal(candidate.reviewStatus, 'requires_confirmation');
+  assert.match(candidate.note, /^Requires clarification:/);
+});
+
+test('exact-address phone and email candidates are retained but forcibly marked for clarification', () => {
+  for (const raw of [
+    { type: 'phone', value: '+41 79 432 32 01', directness: 'address_candidate', confidence: 'high', reviewStatus: 'confirmed' },
+    { type: 'email', value: 'contact@example.ch', directness: 'address_candidate', confidence: 'high', reviewStatus: 'confirmed' }
+  ]) {
+    const contact = normalizeManualContact(raw, { sourceUrl: 'https://example.ch/address', sourceTitle: 'Exact address source' });
+    assert.ok(contact);
+    assert.equal(contact.directness, 'address_candidate');
+    assert.equal(contact.confidence, 'low');
+    assert.equal(contact.reviewStatus, 'requires_confirmation');
+    assert.match(contact.note, /^Requires clarification:/);
+    assert.equal(contact.source.url, 'https://example.ch/address');
+  }
 });
