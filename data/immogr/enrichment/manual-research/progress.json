@@ -1247,13 +1247,13 @@
       "address": "Grasch 14, 7075 Churwalden",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Grasch 14, 7075 Churwalden. EGID 1208335, EGAID 100742449, EGRID CH252608770074, parcel 21058. Building year 1973, building footprint 218 m², floors 3, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact Switzerland Tourism accommodation page for Ferienwohnung Grasch 14 publishes the host contact telephone +41 76 407 46 78 and email info@geigerimmobilien.ch. These are treated as direct host contacts for the holiday accommodation, not as proof of legal ownership.",
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "Integrated into canonical card other-074; evidence source manual-research-2026-12-05T13:20:00.000Z-position-88.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Contact research staged for exact canonical card other-074; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 2
     },
     {
       "position": 89,
@@ -2035,12 +2035,14 @@
       "address": "Schulstrasse 7, Felsberg",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not surface a corroborating detail page or contact for the supplied 2.5-room/56 m² candidate.",
+      "outcome": "The exact Homegate listing for Schulstrasse 7, 7012 Felsberg identifies D. Christ as the contact. An Immomax mirror of the same listing explicitly describes it as a private advertisement directly from the owner/landlord. The Homegate route is therefore classified as direct owner/landlord contact; no phone number is publicly exposed in the page text.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
       ],
-      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+      "researchCoverage": "Contact research staged for exact canonical card other-072; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 148,
@@ -3109,16 +3111,16 @@
       "address": "Gadenzweg 17, 7206 Igis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Gadenzweg 17, 7206 Igis. EGID 160010911, EGAID 101456643, EGRID CH870078088992, parcel 1739. Building year 2007-01, building footprint 242 m², floors 4, registered dwellings at entrance 5. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact 3.5-room, 88 m² listing for Gadenzweg 17 identifies PRIVERA AG, NL Chur, and names Cadurisch Cora with telephone +41 81 258 30 86. This is a property-linked property-manager contact, not an owner attribution.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Integrated into canonical card other-087; evidence source manual-research-2026-12-05T13:20:00.000Z-position-223.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Contact research staged for exact canonical card other-087; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 224,
@@ -3171,16 +3173,16 @@
       "address": "Ziegelgut 17, 7206 Igis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Ziegelgut 17, 7206 Igis. EGID 1211737, EGAID 100740432, EGRID CH627885890085, parcel 1374. Building year not recorded, building footprint 225 m², floors 6, registered dwellings at entrance 12. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact 4.5-room, 88 m² listing for Ziegelgut 17 names PRIVERA AG as advertiser. The official Privera branch contact page publishes chur@privera.ch for its Chur office at Hartbertstrasse 10. The advertiser identity and official regional contact are linked; no specific management mandate is asserted beyond the listing relationship.",
       "sourcesChecked": [
         "Exact-name/address and room/area search variants",
         "Swiss rental/accommodation portal discovery",
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Integrated into canonical card other-088; evidence source manual-research-2026-12-05T13:20:00.000Z-position-227.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Contact research staged for exact canonical card other-088; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 228,
@@ -7848,60 +7850,42 @@
     }
   ],
   "note": "All 8 research outcomes were applied additively to canonical cards. 8 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T15:42:18.506Z",
+  "lastUpdatedAt": "2026-12-06",
   "lastRun": {
     "date": "2026-12-06",
-    "requestedCount": 8,
+    "requestedCount": 4,
     "newResearchCount": 0,
-    "recheckedCount": 8,
+    "recheckedCount": 4,
     "selectedPositions": [
-      1,
-      5,
-      35,
-      39,
-      43,
-      135,
-      553,
-      554
+      88,
+      147,
+      223,
+      227
     ],
     "selectedPropertyIds": [
-      "backup-54e37c9540c46802a4",
-      "other-084",
-      "other-104",
-      "other-101",
-      "other-103",
-      "supplied-20261203-b2-045",
-      "supplied-20261203-b2-063",
-      "supplied-20261203-b2-064"
+      "other-074",
+      "other-072",
+      "other-087",
+      "other-088"
     ],
-    "completeCount": 8,
+    "completeCount": 4,
     "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
     "newPositions": [],
-    "targetContactlessCountAtStart": 184,
-    "targetContactlessCountRemainingAfterBatch": 176,
-    "note": "All 8 research outcomes were applied additively to canonical cards. 8 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 8,
-    "integratedAt": "2026-12-06T15:42:18.506Z"
+    "targetContactlessCountAtStart": 176,
+    "targetContactlessCountRemainingAfterBatch": 172,
+    "note": "Four more cards from the remaining 176 contactless cards were researched. Five source-backed contacts were staged: two direct holiday-host channels, one private-landlord listing route and two Privera regional contacts. 172 of the original contactless cards remain unprocessed in this pass."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl",
-    "integratedCount": 8,
-    "completeCount": 8,
-    "partialCount": 0,
-    "blockedCount": 0,
-    "evidenceAdded": 8,
-    "contactsAdded": 9,
-    "contactsEnriched": 0,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
+    "integratedCount": 0,
     "propertyCountBefore": 563,
-    "propertyCountAfter": 563,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T15:42:18.506Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9321,6 +9305,35 @@
       "targetContactlessCountAtStart": 184,
       "targetContactlessCountRemainingAfterBatch": 176,
       "note": "First bounded public-web contact pass over the 184 cards with empty contacts. Added exact-listing agency/provider contacts, exact building-range manager contacts, and address candidates only where public directory records matched the property address."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 4,
+      "newResearchCount": 0,
+      "recheckedCount": 4,
+      "selectedPositions": [
+        88,
+        147,
+        223,
+        227
+      ],
+      "selectedPropertyIds": [
+        "other-074",
+        "other-072",
+        "other-087",
+        "other-088"
+      ],
+      "completeCount": 4,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
+      "contactsAdded": 5,
+      "targetContactlessCountAtStart": 176,
+      "targetContactlessCountRemainingAfterBatch": 172,
+      "note": "Second bounded public-web contact pass: direct holiday host channels for Grasch 14, direct landlord contact route for Schulstrasse 7, and Privera contacts for Gadenzweg 17 and Ziegelgut 17."
     }
   ]
 }

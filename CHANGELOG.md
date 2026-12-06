@@ -1,3 +1,14 @@
+## 2026-12-06 — P133.44 — Add direct host and property-manager contact channels
+
+### Change record
+- Researched four more cards from the remaining contactless set and staged five public contact points.
+- Added direct host phone/email for Ferienwohnung Grasch 14; a direct private-landlord Homegate contact route for Schulstrasse 7, Felsberg; and Privera regional contacts for Gadenzweg 17 and Ziegelgut 17, Igis.
+- 172 cards from the original set of 184 remain unprocessed. Listing advertisers, hosts and managers remain separate from legal owners; the landlord classification is used only where the matching listing explicitly identifies a private direct-from-owner advertisement.
+
+### Technical record
+- Added a source-backed manual research batch and progress ledger entry for the canonical integration workflow. Package patch advanced to 133.44; package-lock root identity metadata synchronized.
+- Canonical integration, compact HTML regeneration, CI and Render deployment are pending the GitHub Actions workflow.
+
 ## 2026-12-06 — P133.43 — Enrich contactless cards with agency and address candidates
 
 ### Change record
