@@ -1,3 +1,15 @@
+## 2026-12-06 — P133.55 — Retroactive exact-address contact candidates
+
+### Change record
+- Added six publicly sourced phone/email fields across five existing ImmoGR cards after rechecking exact street-address matches: Graubündner Kantonalbank (Am Platz 1), redcom AG (Sculmserstrasse 1), TCM Degiacomi (Versamerstrasse 8), Coop Pronto (Kasernenstrasse 25), and Rudolf Steiner Spielgruppe KINDERREIGEN (Masanserstrasse 45).
+- Every new value is retained only as `address_candidate` / `public_contact_role_unverified`, low confidence and `requires_confirmation`, with a mandatory `Requires clarification:` note. No owner, landlord or property-manager relationship is inferred.
+- No property card or existing card information was deleted or overwritten. Canonical integration remains pending until the serialized ImmoGR writer completes.
+
+### Technical record
+- CHANGE: staged `contact-discovery-2026-12-06-exact-address-pass-4.jsonl` and queued the five-card batch in `progress.json` for additive integration.
+- CHANGE: package patch advanced to 133.55; package-lock root identity metadata synchronized.
+- NOT_RUN: post-commit Core CI, ImmoGR archive/self-test, compact-render workflow and Render deployment; verify these gates against the final integrated commit.
+
 ## 2026-12-06 — P133.54 — Add exact-address contact candidates for four Chur cards
 
 ### Change record
