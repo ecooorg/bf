@@ -7864,7 +7864,7 @@
       "contactsAdded": 2
     }
   ],
-  "note": "Six-card expanded address/building pass. Added 17 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete.",
+  "note": "Six-card expanded address/building pass. Added 19 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete.",
   "lastUpdatedAt": "2026-12-06T18:25:41.245Z",
   "lastRun": {
     "date": "2026-12-06",
@@ -7894,10 +7894,10 @@
     "status": "PARTIAL",
     "canonicalRegistrySync": "PENDING",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
-    "contactsAdded": 17,
+    "contactsAdded": 19,
     "targetMissingPhoneEmailCountAtStart": 171,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 166,
-    "note": "Six-card expanded address/building pass. Added 17 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
+    "note": "Six-card expanded address/building pass. Added 19 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
   },
   "registrySync": {
     "status": "PENDING",
@@ -7906,7 +7906,7 @@
     "completeCount": 0,
     "partialCount": 6,
     "blockedCount": 0,
-    "contactsAdded": 17,
+    "contactsAdded": 19,
     "propertyCountBefore": 563,
     "propertyCountAfter": null,
     "propertyIdSetPreserved": null
@@ -9429,10 +9429,10 @@
       "status": "PARTIAL",
       "canonicalRegistrySync": "PENDING",
       "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
-      "contactsAdded": 17,
+      "contactsAdded": 19,
       "targetMissingPhoneEmailCountAtStart": 171,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 166,
-      "note": "Six-card expanded address/building pass. Added 17 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
+      "note": "Six-card expanded address/building pass. Added 19 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
     }
   ],
   "contactResearchHistory": [
@@ -9756,10 +9756,10 @@
       "status": "PARTIAL",
       "canonicalRegistrySync": "PENDING",
       "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
-      "contactsAdded": 17,
+      "contactsAdded": 19,
       "targetMissingPhoneEmailCountAtStart": 171,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 166,
-      "note": "Six-card expanded address/building pass. Added 17 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
+      "note": "Six-card expanded address/building pass. Added 19 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
     }
   ]
 }
