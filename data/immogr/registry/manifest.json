@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "registryType": "immogr-canonical-residential-property-registry",
-  "generatedAt": "2026-12-06T14:44:21.577Z",
+  "generatedAt": "2026-12-06T14:47:38.502Z",
   "localities": 45,
   "stagedPropertyRecords": 270,
   "legacyCardsRead": 0,
@@ -102,6 +102,12 @@
     "topLevelPropertyFieldsUnchanged": 45,
     "unitAttributionPolicy": "Only a unique exact room-count + living-area match within an exact building entrance receives a provisional EWID; every such assignment remains requires_confirmation. All other GWR candidates remain review metadata.",
     "featurePolicy": "Amenity leads are surfaced as possible characteristics requiring confirmation, with original quotations and source URLs. No lead is promoted as confirmed.",
-    "buildingAreaPolicy": "GWR building footprint is kept separate from dwelling living area and parcel area."
+    "buildingAreaPolicy": "GWR building footprint is kept separate from dwelling living area and parcel area.",
+    "integrationVersion": 2,
+    "lastReconciledAt": "2026-12-06T14:47:38.502Z",
+    "existingDwellingMatchesMarkedForReview": 6,
+    "dwellingFloorFieldsAdded": 6,
+    "dwellingStatusFieldsAdded": 6,
+    "additionalGwrEvidenceRecordsAdded": 8
   }
 }
