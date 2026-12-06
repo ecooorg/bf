@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T02:00:45.708Z",
+  "generatedAt": "2026-12-06T02:00:54.379Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -13,19 +13,19 @@
     "tschiertschen": {
       "queue": {
         "total": 127,
-        "pending": 1,
+        "pending": 0,
         "captured": 110,
         "metadata_only": 8,
-        "manual_review": 8,
+        "manual_review": 9,
         "error": 0,
         "other": 0
       },
       "byFamily": {
         "municipal_and_tourism_archives": {
-          "pending": 1,
+          "pending": 0,
           "captured": 14,
           "metadata_only": 1,
-          "manual_review": 2,
+          "manual_review": 3,
           "error": 0,
           "other": 0,
           "total": 18
