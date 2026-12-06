@@ -7849,38 +7849,39 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 4 research outcomes were applied additively to canonical cards. 4 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T15:44:19.803Z",
+  "note": "Initial five-card deep contact-discovery pass. One exact listing-to-agency employee match yielded a public work phone and email; four other cards were reviewed without attaching unverified contact data.",
+  "lastUpdatedAt": "2026-12-06T16:33:01.073Z",
   "lastRun": {
     "date": "2026-12-06",
-    "requestedCount": 4,
+    "requestedCount": 5,
     "newResearchCount": 0,
-    "recheckedCount": 4,
+    "recheckedCount": 5,
     "selectedPositions": [
-      88,
-      147,
-      223,
-      227
+      2,
+      8,
+      10,
+      21,
+      30
     ],
     "selectedPropertyIds": [
-      "other-074",
-      "other-072",
-      "other-087",
-      "other-088"
+      "backup-fb13bab89fe0b2ba85",
+      "other-085",
+      "other-180",
+      "other-090",
+      "supplied-20261203-b2-018"
     ],
-    "completeCount": 4,
+    "completeCount": 5,
     "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-1.jsonl",
     "newPositions": [],
-    "targetContactlessCountAtStart": 176,
-    "targetContactlessCountRemainingAfterBatch": 172,
-    "note": "All 4 research outcomes were applied additively to canonical cards. 4 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 4,
-    "integratedAt": "2026-12-06T15:44:19.803Z"
+    "targetMissingPhoneEmailCountAtStart": 188,
+    "targetMissingPhoneEmailCountRemainingAfterBatch": 187,
+    "contactsAdded": 2,
+    "note": "Initial five-card deep contact-discovery pass. One exact listing-to-agency employee match yielded a public work phone and email; four other cards were reviewed without attaching unverified contact data."
   },
   "registrySync": {
     "status": "APPLIED",
@@ -9218,6 +9219,38 @@
       "stagedResearchFile": "data/immogr/enrichment/manual-research/batch-2026-12-05-maienfeld-malix-five-cards.jsonl",
       "newPositions": [],
       "note": "Official Heidiland/BnB and Graubünden Tourism pages added exact addresses, room counts, area and public contact verification for CASA CASPARIS, Bergesrueh, Bergsicht Malix and Freude am Berg. The two Bergsicht canonical IDs remain separate."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 5,
+      "newResearchCount": 0,
+      "recheckedCount": 5,
+      "selectedPositions": [
+        2,
+        8,
+        10,
+        21,
+        30
+      ],
+      "selectedPropertyIds": [
+        "backup-fb13bab89fe0b2ba85",
+        "other-085",
+        "other-180",
+        "other-090",
+        "supplied-20261203-b2-018"
+      ],
+      "completeCount": 5,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-1.jsonl",
+      "newPositions": [],
+      "targetMissingPhoneEmailCountAtStart": 188,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 187,
+      "contactsAdded": 2,
+      "note": "Initial five-card deep contact-discovery pass. One exact listing-to-agency employee match yielded a public work phone and email; four other cards were reviewed without attaching unverified contact data."
     }
   ],
   "contactResearchHistory": [
@@ -9344,6 +9377,38 @@
       "targetContactlessCountAtStart": 176,
       "targetContactlessCountRemainingAfterBatch": 172,
       "note": "Second bounded public-web contact pass: direct holiday host channels for Grasch 14, direct landlord contact route for Schulstrasse 7, and Privera contacts for Gadenzweg 17 and Ziegelgut 17."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 5,
+      "newResearchCount": 0,
+      "recheckedCount": 5,
+      "selectedPositions": [
+        2,
+        8,
+        10,
+        21,
+        30
+      ],
+      "selectedPropertyIds": [
+        "backup-fb13bab89fe0b2ba85",
+        "other-085",
+        "other-180",
+        "other-090",
+        "supplied-20261203-b2-018"
+      ],
+      "completeCount": 5,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-1.jsonl",
+      "newPositions": [],
+      "targetMissingPhoneEmailCountAtStart": 188,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 187,
+      "contactsAdded": 2,
+      "note": "Initial five-card deep contact-discovery pass. One exact listing-to-agency employee match yielded a public work phone and email; four other cards were reviewed without attaching unverified contact data."
     }
   ]
 }
