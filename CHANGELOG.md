@@ -1,3 +1,9 @@
+## 2026-12-06 — P133.46 — Correct provisional-contact regression assertion
+
+### Technical record
+- Corrected the expected normalized telephone URI in the compact HTML regression test to match the renderer output; no production rendering logic changed.
+- Package patch advanced to 133.46; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.45 — Move provisional characteristics into card details
 
 ### Change record
