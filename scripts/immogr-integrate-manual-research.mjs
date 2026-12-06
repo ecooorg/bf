@@ -50,41 +50,67 @@ const missing = rows.filter(row => !byId.has(row.propertyId)).map(row => row.pro
 if (missing.length) throw new Error('Selected IDs are absent from the canonical registry: ' + missing.join(', '));
 
 if (alreadyApplied) {
-  let correctedContacts = 0;
+  let correctedContactRecords = 0;
+  let contactsAdded = 0;
+  let contactsEnriched = 0;
   for (const row of rows) {
     const property = byId.get(row.propertyId);
+    const normalizeValue = (type, value) => {
+      const compact = String(value || '').replace(/\s+/g, '').toLowerCase();
+      if (type !== 'phone') return compact;
+      return compact.replace(/\D/g, '').replace(/^410/, '41');
+    };
+    for (const raw of row.contactsAdded || []) {
+      const contact = normalizeManualContact(raw, row);
+      if (!contact) continue;
+      const candidateKey = normalizeValue(contact.type, contact.value);
+      const matches = (property.contacts || []).filter(existing =>
+        String(existing.type || '').toLowerCase() === contact.type &&
+        normalizeValue(contact.type, existing.value) === candidateKey
+      );
+      if (matches.length) {
+        let enriched = false;
+        for (const existing of matches) enriched = mergeManualContact(existing, contact) || enriched;
+        if (enriched) { contactsEnriched++; correctedContactRecords++; }
+      } else {
+        property.contacts.push(contact);
+        contactsAdded++;
+        correctedContactRecords++;
+      }
+    }
     const seen = new Map();
     const normalizedContacts = [];
     for (const contact of property.contacts || []) {
       const original = String(contact.value || '');
       const normalized = original.replace(/\s*\($/, '').trim();
-      if (normalized !== original) { contact.value = normalized; correctedContacts++; }
-      const key = String(contact.type || '') + ':' + normalized.replace(/\s+/g, '');
+      if (normalized !== original) { contact.value = normalized; correctedContactRecords++; }
+      const key = String(contact.type || '') + ':' + normalizeValue(String(contact.type || '').toLowerCase(), normalized);
       const prior = seen.get(key);
       if (prior) {
-        const sources = [...(prior.sources || []), ...(contact.sources || [])];
-        if (prior.source) sources.push(prior.source);
-        if (contact.source) sources.push(contact.source);
-        prior.sources = [...new Map(sources.filter(Boolean).map(source => [JSON.stringify(source), source])).values()];
-        correctedContacts++;
+        const changed = mergeManualContact(prior, contact);
+        if (changed) correctedContactRecords++;
       } else {
         seen.set(key, contact);
         normalizedContacts.push(contact);
       }
     }
     property.contacts = normalizedContacts;
+    if (correctedContactRecords) property.updatedAt = new Date().toISOString();
   }
-  if (correctedContacts) {
+  if (correctedContactRecords) {
     const afterIds = properties.map(property => property.propertyId);
     if (afterIds.length !== beforeIds.length || beforeIds.some(id => !afterIds.includes(id))) throw new Error('Contact repair changed the propertyId set.');
     writeAtomic(registryPath, properties.map(property => JSON.stringify(property)).join('\n') + '\n');
-    progress.registrySync.contactsAdded = Math.max(0, Number(progress.registrySync.contactsAdded || 0) - correctedContacts);
-    progress.registrySync.correctedMalformedContacts = correctedContacts;
+    progress.registrySync.contactsAdded = Number(progress.registrySync.contactsAdded || 0) + contactsAdded;
+    progress.registrySync.contactsEnriched = Number(progress.registrySync.contactsEnriched || 0) + contactsEnriched;
+    progress.registrySync.correctedContactRecords = correctedContactRecords;
     progress.registrySync.integratedAt = new Date().toISOString();
+    progress.lastRun.contactsAdded = Number(progress.lastRun.contactsAdded || 0) + contactsAdded;
+    progress.lastRun.contactsEnriched = Number(progress.lastRun.contactsEnriched || 0) + contactsEnriched;
     progress.lastUpdatedAt = progress.registrySync.integratedAt;
     writeAtomic(progressPath, JSON.stringify(progress, null, 2) + '\n');
   }
-  console.log(JSON.stringify({ alreadyApplied: true, correctedMalformedContacts: correctedContacts, propertyIdSetPreserved: true }, null, 2));
+  console.log(JSON.stringify({ alreadyApplied: true, contactsAdded, contactsEnriched, correctedContactRecords, propertyIdSetPreserved: true }, null, 2));
   process.exit(0);
 }
 
