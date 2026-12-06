@@ -1,3 +1,9 @@
+## 2026-12-06 — P133.38 — Multi-locality archive regression assertion
+
+- Updated the remaining archive self-test that still expected the retired single-locality filter expression.
+- The regression now asserts the checkbox picker's selected-locality membership filter.
+- Package patch advanced to 133.38; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.37 — English ImmoGR button labels and CI repair
 
 - Translated all ImmoGR button captions and close-button accessible labels to English, including Reset filters and Apply filters.
