@@ -12,8 +12,8 @@
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
       "outcome": "The exact Newhome listing for the 1.5-room apartment at Dorfstrasse 34 names Conrad + Magnin AG as provider and publishes the business telephone +41 81 533 05 05. This is a property-linked letting-agency contact; no legal ownership is inferred.",
-      "researchCoverage": "Contact research staged for exact canonical card backup-54e37c9540c46802a4; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card backup-54e37c9540c46802a4; evidence source manual-research-2026-12-06-position-1.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -52,8 +52,8 @@
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
       "outcome": "The public directory lists Bernhard Bieler at Via Sogn Gieri 16, 7402 Bonaduz, with telephone 079 432 32 01. The address matches the property exactly; no landlord, owner or management role is established, so this is retained only as an address candidate.",
-      "researchCoverage": "Contact research staged for exact canonical card other-084; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-084; evidence source manual-research-2026-12-06-position-5.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -456,8 +456,8 @@
         "Comparis Chur listing index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Contact research staged for exact canonical card other-104; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-104; evidence source manual-research-2026-12-06-position-35.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 2
     },
     {
@@ -515,8 +515,8 @@
         "Comparis Chur listing index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Contact research staged for exact canonical card other-101; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-101; evidence source manual-research-2026-12-06-position-39.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -577,8 +577,8 @@
         "Properstar exact listing 121329957",
         "Comparis exact candidate 38244319"
       ],
-      "researchCoverage": "Contact research staged for exact canonical card other-103; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-103; evidence source manual-research-2026-12-06-position-43.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -1871,8 +1871,8 @@
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
       ],
-      "researchCoverage": "Contact research staged for exact canonical card supplied-20261203-b2-045; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-045; evidence source manual-research-2026-12-06-position-135.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -7763,8 +7763,8 @@
         "https://www.immoscout24.ch/en/flat/rent/city-zizers?an=400"
       ],
       "contactsAdded": 1,
-      "researchCoverage": "Contact research staged for exact canonical card supplied-20261203-b2-063; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
-      "canonicalRegistrySync": "PENDING"
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-063; evidence source manual-research-2026-12-06-position-553.",
+      "canonicalRegistrySync": "APPLIED"
     },
     {
       "position": 554,
@@ -7777,8 +7777,8 @@
         "https://www.comparis.ch/immobilien/marktplatz/details/show/35266728"
       ],
       "contactsAdded": 1,
-      "researchCoverage": "Contact research staged for exact canonical card supplied-20261203-b2-064; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
-      "canonicalRegistrySync": "PENDING"
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-064; evidence source manual-research-2026-12-06-position-554.",
+      "canonicalRegistrySync": "APPLIED"
     },
     {
       "position": 555,
@@ -7847,8 +7847,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 13 research outcomes were applied additively to canonical cards. 13 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06",
+  "note": "All 8 research outcomes were applied additively to canonical cards. 8 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T15:42:18.506Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 8,
@@ -7879,19 +7879,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl",
     "newPositions": [],
     "targetContactlessCountAtStart": 184,
     "targetContactlessCountRemainingAfterBatch": 176,
-    "note": "Eight of the 184 canonical cards that had empty contact arrays were researched. Nine source-backed contact points were staged across eight cards: three agency/property-manager cards and five address-candidate contact points. The remaining 176 initially contactless cards have not yet been processed in this pass."
+    "note": "All 8 research outcomes were applied additively to canonical cards. 8 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 8,
+    "integratedAt": "2026-12-06T15:42:18.506Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 8,
+    "completeCount": 8,
+    "partialCount": 0,
+    "blockedCount": 0,
+    "evidenceAdded": 8,
+    "contactsAdded": 9,
+    "contactsEnriched": 0,
     "propertyCountBefore": 563,
-    "propertyIdSetPreserved": null
+    "propertyCountAfter": 563,
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-06T15:42:18.506Z"
   },
   "runHistory": [
     {
