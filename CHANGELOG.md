@@ -1,3 +1,16 @@
+## 2026-12-06 — P133.49a — Non-portal source ladder for deep contact discovery
+
+### Change record
+- Revised the deep public contact discovery runbook: property portals are now treated as identity/lead sources because they usually hide advertiser phone/email behind contact forms.
+- Added a source ladder and thirteen non-portal source families (advertiser and developer sites, municipal and cantonal publications, tourism directories, secondary classifieds, associations, institutional owners, directories, documents, web archives, local news, business profile pages), query templates, building-level amortisation and safe-use limits.
+- A card can no longer be closed as "no public contact" on portal-only searching; a minimum checklist (§3.L) now applies, and attribution categories and batch accounting were extended.
+
+### Technical record
+- CHANGE: `docs/IMMOGR_CONTACT_DISCOVERY.md` extended additively (§3.G–§3.L, §4 rows, §6 accounting, §9 revision record); required docs-integrity markers preserved; no earlier rule removed. `docs/AGENTS_IMMOGR.md` §12 pointer sentence updated.
+- CHANGE: package patch advanced to 133.49a (documentation-only); package-lock root identity metadata synchronized.
+- NOT_RUN: `npm run docs:integrity`, `npm run version:check` and CI in the delivery environment; the markers and version pair were checked by script locally. No registry, archive or application code changed.
+- KNOWN: the manual-research row schema has no structured field for searched source families; the convention records them in `finding`.
+
 ## 2026-12-06 — P133.49 — ImmoGR deep public contact discovery campaign
 
 ### Change record
