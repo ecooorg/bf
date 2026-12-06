@@ -7849,8 +7849,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 5 research outcomes were applied additively to canonical cards. 5 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T17:47:16.837Z",
+  "note": "All 4 research outcomes were applied additively to canonical cards. 4 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T17:48:06.215Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 4,
@@ -7873,19 +7873,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
     "contactsAdded": 5,
     "targetContactlessCountAtStart": 176,
     "targetContactlessCountRemainingAfterBatch": 172,
-    "note": "Second bounded public-web contact pass: direct holiday host channels for Grasch 14, direct landlord contact route for Schulstrasse 7, and Privera contacts for Gadenzweg 17 and Ziegelgut 17."
+    "note": "All 4 research outcomes were applied additively to canonical cards. 4 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 4,
+    "integratedAt": "2026-12-06T17:48:06.215Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 4,
+    "completeCount": 4,
+    "partialCount": 0,
+    "blockedCount": 0,
+    "evidenceAdded": 0,
+    "contactsAdded": 0,
+    "contactsEnriched": 0,
     "propertyCountBefore": 563,
-    "propertyIdSetPreserved": null
+    "propertyCountAfter": 563,
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-06T17:48:06.215Z"
   },
   "runHistory": [
     {
