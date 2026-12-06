@@ -1251,8 +1251,8 @@
       "sourcesChecked": [
         "exact-name/address search and relevant public directory/index"
       ],
-      "researchCoverage": "Contact research staged for exact canonical card other-074; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-074; evidence source manual-research-2026-12-06-position-88.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 2
     },
     {
@@ -2040,8 +2040,8 @@
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
       ],
-      "researchCoverage": "Contact research staged for exact canonical card other-072; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-072; evidence source manual-research-2026-12-06-position-147.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -3118,8 +3118,8 @@
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Contact research staged for exact canonical card other-087; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-087; evidence source manual-research-2026-12-06-position-223.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -3180,8 +3180,8 @@
         "Official accommodation/agency source discovery",
         "Exact property/listing detail page"
       ],
-      "researchCoverage": "Contact research staged for exact canonical card other-088; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl.",
-      "canonicalRegistrySync": "PENDING",
+      "researchCoverage": "Integrated into canonical card other-088; evidence source manual-research-2026-12-06-position-227.",
+      "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 1
     },
     {
@@ -7849,8 +7849,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 8 research outcomes were applied additively to canonical cards. 8 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06",
+  "note": "All 4 research outcomes were applied additively to canonical cards. 4 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T15:44:19.803Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 4,
@@ -7873,19 +7873,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
     "newPositions": [],
     "targetContactlessCountAtStart": 176,
     "targetContactlessCountRemainingAfterBatch": 172,
-    "note": "Four more cards from the remaining 176 contactless cards were researched. Five source-backed contacts were staged: two direct holiday-host channels, one private-landlord listing route and two Privera regional contacts. 172 of the original contactless cards remain unprocessed in this pass."
+    "note": "All 4 research outcomes were applied additively to canonical cards. 4 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 4,
+    "integratedAt": "2026-12-06T15:44:19.803Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-2.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 4,
+    "completeCount": 4,
+    "partialCount": 0,
+    "blockedCount": 0,
+    "evidenceAdded": 4,
+    "contactsAdded": 5,
+    "contactsEnriched": 0,
     "propertyCountBefore": 563,
-    "propertyIdSetPreserved": null
+    "propertyCountAfter": 563,
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-06T15:44:19.803Z"
   },
   "runHistory": [
     {
