@@ -119,3 +119,16 @@ test('manual contact normalizer accepts a public listing route without treating 
   assert.equal(route.directness, 'public_listing_contact');
   assert.equal(route.name, 'Amanda Ribeiro');
 });
+
+
+test('manual contact normalizer preserves the explicit address-candidate relationship category', () => {
+  const candidate = normalizeManualContact({
+    type: 'phone', value: '+41 79 432 32 01', name: 'Public directory entry',
+    role: 'public_contact_role_unverified', directness: 'address_candidate',
+    confidence: 'medium', reviewStatus: 'requires_confirmation',
+    source: { url: 'https://example.ch/directory', title: 'Exact-address public directory' }
+  });
+  assert.equal(candidate.directness, 'address_candidate');
+  assert.equal(candidate.role, 'public_contact_role_unverified');
+  assert.equal(candidate.confidence, 'medium');
+});

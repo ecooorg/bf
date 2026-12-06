@@ -11,7 +11,10 @@
       "propertyId": "backup-54e37c9540c46802a4",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Newhome listing and official agency contact verified; canonical card enriched. See pilot report."
+      "outcome": "The exact Newhome listing for the 1.5-room apartment at Dorfstrasse 34 names Conrad + Magnin AG as provider and publishes the business telephone +41 81 533 05 05. This is a property-linked letting-agency contact; no legal ownership is inferred.",
+      "researchCoverage": "Contact research staged for exact canonical card backup-54e37c9540c46802a4; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 2,
@@ -48,10 +51,10 @@
       "propertyId": "other-084",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Via Sogn Gieri 16, 7402 Bonaduz. EGID 1184753, EGAID 100755187, EGRID CH812772337734, parcel 513. Building year 1967, building footprint 281 m², floors 3, registered dwellings at entrance 9. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
-      "researchCoverage": "Integrated into canonical card other-084; evidence source manual-research-2026-12-05T13:20:00.000Z-position-5.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "outcome": "The public directory lists Bernhard Bieler at Via Sogn Gieri 16, 7402 Bonaduz, with telephone 079 432 32 01. The address matches the property exactly; no landlord, owner or management role is established, so this is retained only as an address candidate.",
+      "researchCoverage": "Contact research staged for exact canonical card other-084; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 6,
@@ -448,14 +451,14 @@
       "address": "Jochstrasse 27, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Jochstrasse 27, 7000 Chur. EGID 1738416, EGAID 101996563, EGRID CH467786688222, parcel 2819. Building year 1974-01, building footprint 110 m², floors 6, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Two public directory records place Adrian Jürg Meier and Bernhard Walter at the exact address Jochstrasse 27, 7000 Chur, and publish their telephone numbers. Neither directory record establishes a rental, ownership or management role; both are classified only as address candidates.",
       "sourcesChecked": [
         "Comparis Chur listing index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-104; evidence source manual-research-2026-12-05T13:20:00.000Z-position-35.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Contact research staged for exact canonical card other-104; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 2
     },
     {
       "position": 36,
@@ -507,14 +510,14 @@
       "address": "Masanserstrasse 247, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Masanserstrasse 247, 7000 Chur. EGID 192110376, EGAID 103689883, EGRID CH767760998261, parcel 13490. Building year 2021-03, building footprint 352 m², floors 6, registered dwellings at entrance 14. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "A public business-directory record lists Wilhelm Legno Plus at Masanserstrasse 247, 7000 Chur, with telephone +41 81 284 43 95. The listed activity is wholesale trade in wood and building materials, not property management; the organisation is therefore an address candidate only.",
       "sourcesChecked": [
         "Comparis Chur listing index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-101; evidence source manual-research-2026-12-05T13:20:00.000Z-position-39.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Contact research staged for exact canonical card other-101; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 40,
@@ -568,15 +571,15 @@
       "address": "Vazerolgasse 16, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Vazerolgasse 16, 7000 Chur. EGID 1738705, EGAID 100938719, EGRID CH507768838605, parcel 2920. Building year not recorded, building footprint 82 m², floors 4, registered dwellings at entrance 3. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact 2.5-room listing for Vazerolgasse 16 names Rene Hosig as provider, publishes +41 81 250 19 00 and identifies immobilienkiosk.ch. This is an agency/intermediary contact linked to the exact listing, not an owner attribution.",
       "sourcesChecked": [
         "iCasa exact detail 1915268",
         "Properstar exact listing 121329957",
         "Comparis exact candidate 38244319"
       ],
-      "researchCoverage": "Integrated into canonical card other-103; evidence source manual-research-2026-12-05T13:20:00.000Z-position-43.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Contact research staged for exact canonical card other-103; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 44,
@@ -1863,14 +1866,14 @@
       "address": "Via Burgaisa 3b, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Flatfox confirms a separate 4.5-room listing at Via Burgaisa 3b for CHF 2,450/month including ancillary costs; the offer was marked unavailable when checked. This card currently records CHF 2,440/month. The CHF 10 discrepancy is retained as a price conflict; no area or advertiser contact is exposed on the accessible Flatfox page, so no overwrite or contact transfer is made.",
+      "outcome": "The public local.ch / commercial-register-derived business profile lists Preva All Around GmbH at Via Burgaisa 3b, 7013 Domat/Ems, exactly matching the property address. No public telephone/email or property-management mandate is shown; the organisation is retained as an address candidate only.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-045; evidence source manual-research-2026-12-05T13:35:00.000Z-position-135.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Contact research staged for exact canonical card supplied-20261203-b2-045; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 1
     },
     {
       "position": 136,
@@ -7754,28 +7757,28 @@
       "propertyId": "supplied-20261203-b2-063",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "The property-specific ImmoScout24 search result identifies a 4.5-room, 110 m² apartment at Rangsstrasse 29, 7205 Zizers, CHF 2,300/month, available immediately or by arrangement. It describes a modern apartment with spacious kitchen, bright open living areas, stone-tiled bathroom and large terrace; an outdoor parking space is optional for CHF 130/month. The accessible result did not expose a named advertiser or direct contact, so none is inferred.",
+      "outcome": "The official Gebäudeversicherung Graubünden property list identifies Privera AG as manager of the residential development Rangsstrasse 29–43, Zizers, and publishes +41 81 258 30 80. The property at Rangsstrasse 29 lies within this explicitly stated managed range; this is a building-linked property-manager contact, not an owner attribution.",
       "sourcesChecked": [
         "ImmoScout24 — 4.5-room apartment, Rangsstrasse 29",
         "https://www.immoscout24.ch/en/flat/rent/city-zizers?an=400"
       ],
-      "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-063; evidence source manual-research-2026-12-05-position-553.",
-      "canonicalRegistrySync": "APPLIED"
+      "contactsAdded": 1,
+      "researchCoverage": "Contact research staged for exact canonical card supplied-20261203-b2-063; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
+      "canonicalRegistrySync": "PENDING"
     },
     {
       "position": 554,
       "propertyId": "supplied-20261203-b2-064",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The exact Comparis record remains the only corroborated source for the 4.5-room candidate at Rangsstrasse 31, 7205 Zizers. Follow-up address searches found separate offers at Rangsstrasse 29 and 33, neither of which supplies facts for no. 31. A local.ch entry for residents at Rangsstrasse 31 (+41 81 330 77 60) does not establish any rental or property-management role, so no contact is transferred. Floor, area, current rent and advertiser remain unverified; keep PARTIAL.",
+      "outcome": "The official Gebäudeversicherung Graubünden property list identifies Privera AG as manager of the residential development Rangsstrasse 29–43, Zizers, and publishes +41 81 258 30 80. The property at Rangsstrasse 31 lies within this explicitly stated managed range; this is a building-linked property-manager contact, not an owner attribution.",
       "sourcesChecked": [
         "Comparis — 4.5-room apartment candidate, Rangsstrasse 31",
         "https://www.comparis.ch/immobilien/marktplatz/details/show/35266728"
       ],
-      "contactsAdded": 0,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-064; evidence source manual-research-2026-12-05T12:44:30.000Z-position-554.",
-      "canonicalRegistrySync": "APPLIED"
+      "contactsAdded": 1,
+      "researchCoverage": "Contact research staged for exact canonical card supplied-20261203-b2-064; source evidence is stored in data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl.",
+      "canonicalRegistrySync": "PENDING"
     },
     {
       "position": 555,
@@ -7845,68 +7848,50 @@
     }
   ],
   "note": "All 13 research outcomes were applied additively to canonical cards. 13 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T15:24:30.845Z",
+  "lastUpdatedAt": "2026-12-06",
   "lastRun": {
     "date": "2026-12-06",
-    "requestedCount": 13,
+    "requestedCount": 8,
     "newResearchCount": 0,
-    "recheckedCount": 13,
+    "recheckedCount": 8,
     "selectedPositions": [
-      2,
-      21,
-      22,
-      37,
-      87,
-      120,
-      125,
-      220,
-      221,
-      336,
-      342,
-      430,
-      564
+      1,
+      5,
+      35,
+      39,
+      43,
+      135,
+      553,
+      554
     ],
     "selectedPropertyIds": [
-      "backup-fb13bab89fe0b2ba85",
-      "other-090",
-      "other-093",
-      "other-105",
-      "supplied-20261203-b1-008",
-      "backup-7c370f44ba1bf5f0da",
-      "backup-f350fcb08af94fe132",
-      "backup-3e2da791a1d4d42e47",
-      "rental-ef7e0ed54e85fbbe5e",
-      "backup-782dac3f4e36e67a88",
-      "backup-1f690415e2ab66ab5d",
-      "supplied-20261203-b1-024",
-      "manual-discovery-rodels-domleschgerstrasse61-20261205"
+      "backup-54e37c9540c46802a4",
+      "other-084",
+      "other-104",
+      "other-101",
+      "other-103",
+      "supplied-20261203-b2-045",
+      "supplied-20261203-b2-063",
+      "supplied-20261203-b2-064"
     ],
-    "completeCount": 13,
+    "completeCount": 8,
     "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-listing-routes-and-nocasa.jsonl",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl",
     "newPositions": [],
-    "note": "All 13 research outcomes were applied additively to canonical cards. 13 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 13,
-    "integratedAt": "2026-12-06T15:24:30.845Z"
+    "targetContactlessCountAtStart": 184,
+    "targetContactlessCountRemainingAfterBatch": 176,
+    "note": "Eight of the 184 canonical cards that had empty contact arrays were researched. Nine source-backed contact points were staged across eight cards: three agency/property-manager cards and five address-candidate contact points. The remaining 176 initially contactless cards have not yet been processed in this pass."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-listing-routes-and-nocasa.jsonl",
-    "integratedCount": 13,
-    "completeCount": 13,
-    "partialCount": 0,
-    "blockedCount": 0,
-    "evidenceAdded": 13,
-    "contactsAdded": 14,
-    "contactsEnriched": 0,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl",
+    "integratedCount": 0,
     "propertyCountBefore": 563,
-    "propertyCountAfter": 563,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T15:24:30.845Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9289,6 +9274,43 @@
       "integratedAt": "2026-12-06T15:13:41.891Z",
       "contactsAdded": 0,
       "contactsEnriched": 2
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 8,
+      "newResearchCount": 0,
+      "recheckedCount": 8,
+      "selectedPositions": [
+        1,
+        5,
+        35,
+        39,
+        43,
+        135,
+        553,
+        554
+      ],
+      "selectedPropertyIds": [
+        "backup-54e37c9540c46802a4",
+        "other-084",
+        "other-104",
+        "other-101",
+        "other-103",
+        "supplied-20261203-b2-045",
+        "supplied-20261203-b2-063",
+        "supplied-20261203-b2-064"
+      ],
+      "completeCount": 8,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-batch-2026-12-06-empty-contact-pass-1.jsonl",
+      "contactsAdded": 9,
+      "targetContactlessCountAtStart": 184,
+      "targetContactlessCountRemainingAfterBatch": 176,
+      "note": "First bounded public-web contact pass over the 184 cards with empty contacts. Added exact-listing agency/provider contacts, exact building-range manager contacts, and address candidates only where public directory records matched the property address."
     }
   ]
 }

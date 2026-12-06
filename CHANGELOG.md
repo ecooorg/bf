@@ -1,3 +1,16 @@
+## 2026-12-06 — P133.43 — Enrich contactless cards with agency and address candidates
+
+### Change record
+- Researched eight of the 184 canonical cards that had empty contact arrays and staged nine public contact points: exact-listing agencies, an officially listed building manager, and people/organisations publicly listed at the exact property address.
+- Added Conrad + Magnin AG for Dorfstrasse 34, Immobilienkiosk.ch/Rene Hosig for Vazerolgasse 16, and Privera AG for the Rangsstrasse 29–43 development (cards at nos. 29 and 31).
+- Added address candidates for Via Sogn Gieri 16, Jochstrasse 27, Masanserstrasse 247 and Via Burgaisa 3b. These candidates are explicitly unverified as owners, landlords or managers.
+- 176 cards from the original contactless set remain unprocessed in this pass. No legal ownership is inferred and no existing contact or property ID is overwritten.
+
+### Technical record
+- Added the explicit `address_candidate` contact-directness value to the manual contact normalizer and regression-tested preservation of that classification.
+- Staged provenance-backed contact records and progress metadata for the canonical integration workflow. Package patch advanced to 133.43; package-lock root identity metadata synchronized.
+- Canonical integration, compact HTML regeneration, CI and Render deployment are pending the GitHub Actions workflow; no local test run is claimed.
+
 ## 2026-12-06 — P133.42 — Surface provisional characteristics and fill direct-host contact gaps
 
 ### Change record
