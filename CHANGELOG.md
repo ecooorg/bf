@@ -2,7 +2,7 @@
 
 - Added a deterministic, idempotent integration path for the 563-card valuation candidate. High-confidence building facts, uniquely matched GWR dwelling candidates and source-quoted amenity leads are added with explicit `requires_confirmation` status; populated values and all property IDs are preserved.
 - The compact-render workflow now integrates the candidate, regenerates canonical HTML and deploys the resulting data commit through Render Auto-Deploy.
-- Technical record: regression coverage added to the existing ImmoGR canonical-registry suite. CI, workflow execution and deployment remain subject to verification.
+- Added regression coverage to the existing ImmoGR canonical-registry suite and registered the existing property-level methodology in the repository governance test allowlist. CI, workflow execution and deployment remain subject to verification.
 
 ## 2026-12-06 — P133.41 — Register property valuation methodology in docs integrity allowlist
 
