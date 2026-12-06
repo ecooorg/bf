@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'data/immogr/registry/properties.jsonl'
+      - 'data/immogr/registry/manifest.json'
       - 'data/immogr/enrichment/manual-research/**'
       - 'data/immogr/discovery/**'
       - 'scripts/immogr-integrate-manual-research.mjs'
