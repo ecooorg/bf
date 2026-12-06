@@ -898,14 +898,14 @@
       "address": "Werkstrasse 4, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Werkstrasse 4, 7000 Chur. EGID 1740916, EGAID 100942892, EGRID CH107768968605, parcel 4235. Building year 1973, building footprint 273 m², floors 3, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked Werkstrasse 4, 7000 Chur. Foto Yvonne Bollhalder's own contact page publishes +41 79 409 75 62 and info@fotobollhalder.ch at this exact address. This is a photography studio/correspondence address in the same building; no link to the residential unit or its letting/management is established. Both values are retained only as low-confidence exact-address candidates.",
       "sourcesChecked": [
         "Comparis exact detail 37045486",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-112; evidence source manual-research-2026-12-05T13:20:00.000Z-position-63.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 2
     },
     {
       "position": 64,
@@ -975,14 +975,14 @@
       "address": "Alexanderstrasse 28, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Alexanderstrasse 28, 7000 Chur. EGID 1738792, EGAID 100938784, EGRID CH946886777741, parcel 32. Building year 1907-01, building footprint 175 m², floors 3, registered dwellings at entrance 4. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked Alexanderstrasse 28, 7000 Chur. A public 2007 final report lists Stauffer & Studach AG and Beat Aliesch at this exact address, with +41 81 258 34 44 and b.aliesch@stauffer-studach.ch. Important recency qualification: official municipal planning documents from 2025 list Stauffer & Studach AG at Alexanderstrasse 38, not 28. Therefore the exact-address match is historical and the contact/email may be stale; both are retained only as low-confidence historical address candidates requiring confirmation. No relationship to the residential unit or its management is established.",
       "sourcesChecked": [
         "Comparis Chur 4–4.5-room index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-012; evidence source manual-research-2026-12-05T13:20:00.000Z-position-68.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 2
     },
     {
       "position": 69,
@@ -1006,15 +1006,15 @@
       "address": "Belmontstrasse 9, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Belmontstrasse 9, 7000 Chur. EGID 1741837, EGAID 100953192, EGRID CH216806867751, parcel 5257. Building year 1966-01, building footprint 456 m², floors 7, registered dwellings at entrance 32. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked Belmontstrasse 9, 7000 Chur. local.ch lists Bleiker Freitag Rita Antonia at this exact address with 081 284 64 72 (directory marks the entry 'Wünscht keine Werbung'). Separately, a Homegate listing for motorcycle parking spaces in the same building identifies Livit AG and contact person Melina Grimm; Livit's official imprint publishes the general company telephone +41 58 360 33 33 and info@livit.ch. All three values are retained only as address candidates. The Livit listing concerns separate parking spaces, not the apartment; no apartment-management mandate is established. Directory 'no advertising' flags are retained as cautions; no outreach was made.",
       "sourcesChecked": [
         "Comparis 4–4.5-room index",
         "ImmoStreet Rheinquartier results",
         "exact address search"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-014; evidence source manual-research-2026-12-05T13:20:00.000Z-position-70.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 3
     },
     {
       "position": 71,
@@ -1113,14 +1113,14 @@
       "address": "Scalettastrasse 131, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Scalettastrasse 131, 7000 Chur. EGID 1741634, EGAID 101022337, EGRID CH307768188674, parcel 5477. Building year 1970, building footprint 432 m², floors 9, registered dwellings at entrance 17. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked Scalettastrasse 131, 7000 Chur. Calanda Reisen GmbH's own contact page publishes its office telephone +41 81 284 62 32, mobile/WhatsApp +41 79 610 55 05, taxi line +41 78 202 24 26 and info@calandareisen.com at this exact address. This is a transport business at the same street address; no link to the residential unit or its letting/management is established. All unique public contact values are retained as low-confidence address candidates.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-033; evidence source manual-research-2026-12-05T13:20:00.000Z-position-77.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 4
     },
     {
       "position": 78,
@@ -1128,14 +1128,14 @@
       "address": "Scalettastrasse 143, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Scalettastrasse 143, 7000 Chur. EGID 1741631, EGAID 101996602, EGRID CH381886687737, parcel 5475. Building year 1970, building footprint 411 m², floors 15, registered dwellings at entrance 60. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked Scalettastrasse 143, 7000 Chur. Public local.ch/search.ch directory entries at this exact address publish phone numbers for Schmed, Tarzisi und Brigitte (+41 81 284 47 62), Tobler Gregor (+41 81 250 31 33), Schaub Markus (+41 79 742 52 62), Kesar Milan und Bozia (+41 81 404 11 53), Poltéra Chantal (+41 81 284 56 21), and Wäger Daniel u. Anna Maria (+41 81 284 84 76). The Schaub business listing also publishes maeggeschaub@hotmail.com. These are separate directory-listed people/business contacts in a 15-floor, 60-dwelling building; no unit-level relationship or property-management role is established. All seven values are retained only as low-confidence address candidates. Some directory entries explicitly request no advertising; no outreach was made. A separate Opendi listing for Majoleth Josef showed an invalid-length number and was excluded as malformed.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-005; evidence source manual-research-2026-12-05T13:20:00.000Z-position-78.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 7
     },
     {
       "position": 79,
@@ -1158,15 +1158,15 @@
       "address": "Aspermontstrasse 13, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Aspermontstrasse 13, 7000 Chur. EGID 1741844, EGAID 100953199, EGRID CH450586776894, parcel 5181. Building year 1965-01, building footprint 590 m², floors 12, registered dwellings at entrance 11. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked Aspermontstrasse 13, 7000 Chur. A public company directory lists active N. + E. Margadant Curia Immobilien AG, whose stated activity includes real estate, at this exact address and publishes +41 81 252 13 95. SwisscomDirectories entries at the same exact address publish phone numbers for Erna Maria Margadant-Beeli (+41 81 284 40 07), Netta Beer (-Camen) (+41 81 284 60 14), and Eva Maria Zschaler (-Mühlenbächer) (+41 81 284 33 71). These contacts are retained only as low-confidence address candidates; the company's real-estate activity does not prove ownership or management of this apartment, and the individual entries do not prove unit-level relationship. Eva Maria's directory entry explicitly indicates no advertising; no outreach was made.",
       "sourcesChecked": [
         "3DFlats Chur listing feed",
         "Comparis Chur rental index",
         "exact room/area/address cross-check"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-022; evidence source manual-research-2026-12-05T13:20:00.000Z-position-80.",
-      "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "researchCoverage": "Exact-address contacts staged in data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl; no unit-level/property-management relationship inferred.",
+      "canonicalRegistrySync": "PENDING",
+      "contactsAdded": 4
     },
     {
       "position": 81,
@@ -7864,55 +7864,54 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 5 research outcomes were applied additively to canonical cards. 5 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T18:22:28.919Z",
+  "note": "Six-card retroactive exact-address pass. Added 22 publicly sourced phone/email values from business and directory records. Every value is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. Several public directory records explicitly indicate no advertising; no outreach was made. Historical 2007 contact at Alexanderstrasse 28 is marked stale-risk because current 2025 documents list the company at Alexanderstrasse 38. One malformed phonebook number was excluded.",
+  "lastUpdatedAt": "2026-12-06T18:26:00.000Z",
   "lastRun": {
     "date": "2026-12-06",
-    "requestedCount": 5,
+    "requestedCount": 6,
     "newResearchCount": 0,
-    "recheckedCount": 5,
+    "recheckedCount": 6,
     "selectedPositions": [
-      6,
-      8,
-      10,
-      36,
-      40
+      63,
+      68,
+      70,
+      77,
+      78,
+      80
     ],
     "selectedPropertyIds": [
-      "other-083",
-      "other-085",
-      "other-180",
-      "supplied-20261203-b2-001",
-      "other-100"
+      "other-112",
+      "supplied-20261203-b2-012",
+      "supplied-20261203-b2-014",
+      "supplied-20261203-b2-033",
+      "supplied-20261203-b2-005",
+      "supplied-20261203-b2-022"
     ],
-    "completeCount": 5,
+    "completeCount": 6,
     "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl",
-    "contactsAdded": 6,
-    "targetMissingPhoneEmailCountAtStart": 182,
-    "targetMissingPhoneEmailCountRemainingAfterBatch": 177,
-    "note": "All 5 research outcomes were applied additively to canonical cards. 5 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 5,
-    "integratedAt": "2026-12-06T18:22:28.919Z"
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl",
+    "contactsAdded": 22,
+    "targetMissingPhoneEmailCountAtStart": 177,
+    "targetMissingPhoneEmailCountRemainingAfterBatch": 171,
+    "note": "Six-card retroactive exact-address pass. Added 22 publicly sourced phone/email values from business and directory records. Every value is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. Several public directory records explicitly indicate no advertising; no outreach was made. Historical 2007 contact at Alexanderstrasse 28 is marked stale-risk because current 2025 documents list the company at Alexanderstrasse 38. One malformed phonebook number was excluded."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-4.jsonl",
-    "integratedCount": 5,
-    "completeCount": 5,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl",
+    "integratedCount": 0,
+    "completeCount": 6,
     "partialCount": 0,
     "blockedCount": 0,
     "evidenceAdded": 0,
-    "contactsAdded": 6,
+    "contactsAdded": 0,
     "contactsEnriched": 0,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T18:22:28.919Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9370,6 +9369,39 @@
       "targetMissingPhoneEmailCountAtStart": 182,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 177,
       "note": "Five-card retroactive exact-address pass. Added six publicly sourced phone/email fields across five exact street-address matches. Every contact is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. No unit, ownership or management relationship is inferred."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 6,
+      "newResearchCount": 0,
+      "recheckedCount": 6,
+      "selectedPositions": [
+        63,
+        68,
+        70,
+        77,
+        78,
+        80
+      ],
+      "selectedPropertyIds": [
+        "other-112",
+        "supplied-20261203-b2-012",
+        "supplied-20261203-b2-014",
+        "supplied-20261203-b2-033",
+        "supplied-20261203-b2-005",
+        "supplied-20261203-b2-022"
+      ],
+      "completeCount": 6,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl",
+      "contactsAdded": 22,
+      "targetMissingPhoneEmailCountAtStart": 177,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 171,
+      "note": "Six-card retroactive exact-address pass. Added 22 publicly sourced phone/email values from business and directory records. Every value is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. Several public directory records explicitly indicate no advertising; no outreach was made. Historical 2007 contact at Alexanderstrasse 28 is marked stale-risk because current 2025 documents list the company at Alexanderstrasse 38. One malformed phonebook number was excluded."
     }
   ],
   "contactResearchHistory": [
@@ -9631,6 +9663,39 @@
       "targetMissingPhoneEmailCountAtStart": 182,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 177,
       "note": "Five-card retroactive exact-address pass. Added six publicly sourced phone/email fields across five exact street-address matches. Every contact is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. No unit, ownership or management relationship is inferred."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 6,
+      "newResearchCount": 0,
+      "recheckedCount": 6,
+      "selectedPositions": [
+        63,
+        68,
+        70,
+        77,
+        78,
+        80
+      ],
+      "selectedPropertyIds": [
+        "other-112",
+        "supplied-20261203-b2-012",
+        "supplied-20261203-b2-014",
+        "supplied-20261203-b2-033",
+        "supplied-20261203-b2-005",
+        "supplied-20261203-b2-022"
+      ],
+      "completeCount": 6,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-exact-address-pass-5.jsonl",
+      "contactsAdded": 22,
+      "targetMissingPhoneEmailCountAtStart": 177,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 171,
+      "note": "Six-card retroactive exact-address pass. Added 22 publicly sourced phone/email values from business and directory records. Every value is address_candidate, public_contact_role_unverified, low confidence, requires_confirmation and begins Requires clarification:. Several public directory records explicitly indicate no advertising; no outreach was made. Historical 2007 contact at Alexanderstrasse 28 is marked stale-risk because current 2025 documents list the company at Alexanderstrasse 38. One malformed phonebook number was excluded."
     }
   ]
 }
