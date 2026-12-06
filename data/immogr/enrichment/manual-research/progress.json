@@ -251,7 +251,7 @@
       "address": "Bahnhofstrasse 14C, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "The exact apartment listing names Claudia Bundi as advertiser, but the accessible page does not expose a public phone/email. Nocasa Partner AG publishes a public Chur office phone/email and appears on a separate parking-space listing at the same building address; no source establishes an apartment management mandate, so the Nocasa contact was not attached. Existing advertiser and portal-route evidence remains unchanged.",
+      "outcome": "Expanded the search from the apartment listing to other publicly advertised interests in the same building. Immomax identifies Nocasa Partner AG as the advertiser for underground parking spaces at the exact address Bahnhofstrasse 14C, 7408 Cazis. Nocasa's official contact page publishes +41 81 252 90 62; its privacy page publishes info@nocasa.ch; its staff page lists the Immobilien/Administration team (Vanessa Storz and Nadja Casty) but obfuscates their email addresses, so no email patterns were reconstructed. Added the company's published phone, email and official contact/team routes as building-level intermediary candidates. Nocasa's imprint explicitly objects to use of its contact addresses for advertising; this restriction is preserved and no outreach was made. The parking-space listing does not prove management of the residential apartment. Searched S1 and S9; S11 archive review not completed; PARTIAL.",
       "sourcesChecked": [
         "Lookmove exact property page",
         "Comparis Cazis listing detail",
@@ -259,7 +259,7 @@
       ],
       "researchCoverage": "Integrated into canonical card other-090; evidence source manual-research-2026-12-06-position-21.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 4
     },
     {
       "position": 22,
@@ -602,7 +602,7 @@
       "address": "Weststrasse 21, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Rechecked Weststrasse 21 through Comparis, exact-address searches across major rental portals and the official BFS/GWR building record. GWR confirms a multi-dwelling building but publishes no owner/manager contact; no exact listing with a named advertiser or public phone/email was recovered. No unverified address-based contact was attached.",
+      "outcome": "Rechecked the exact address Weststrasse 21, 7000 Chur. local.ch returns a named private-person directory entry at the address, but it is not a business/professional contact published in an offer for this apartment. Under the project's privacy rule, the private individual's phone is not copied into the property contact array. No public business contact for the building was established in this bounded pass. Searched S9 and exact-address variants; S1/S2/S3 and S11 remain uncompleted; PARTIAL.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
@@ -854,11 +854,14 @@
       "address": "Sankt Martinsplatz 6, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address and attribute searches did not establish a matching detail page/contact for Sankt Martinsplatz 6; existing 3.5-room/147 m² maisonette candidate retained.",
+      "outcome": "The exact address Sankt Martinsplatz 6, 7000 Chur is occupied by HaSe Optik. Its official contact page publishes +41 81 253 71 71 and info@hase-chur.ch. The official site states that HaSe Optik took over Fred Optiker in 2023; Chur Tourism still publishes the legacy Fred Optiker email info@fred-optiker.ch at the same address. Retained current and historical public business contacts as exact-address candidates, not as landlord/manager contacts. search.ch/local directory entries mark the phone as no advertising; this caution is retained. No residential relationship is established. Searched S1 and S9; S11 not checked; PARTIAL.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-032; evidence source manual-research-2026-12-06-position-60.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 4
     },
     {
       "position": 61,
@@ -1022,11 +1025,14 @@
       "address": "Martinsplatz 4, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not establish a matching 4.5-room/100 m² apartment detail/contact at Martinsplatz 4; candidate retained.",
+      "outcome": "The exact address Martinsplatz 4, 7000 Chur also appears in a public listing for a ground-floor retail/gastronomy unit, advertised through Eichelmann Real Estate GmbH. This is a different use/unit in the same building, but it is a concrete building-level relationship. Eichelmann's official imprint publishes +41 78 661 38 75 and info@eichelmann-re.ch; a public Swiss Property Fair exhibitor directory also publishes Thomas Eichelmann's professional email tei@eichelmann-re.ch. Added these as low-confidence building-level intermediary contacts and included the official company website. No mandate for the residential apartment is established. Searched S1 and the exact-address listing route; S11 and other building/project sources not completed; PARTIAL.",
       "sourcesChecked": [
         "Comparis 4–4.5-room index",
         "Homegate/ImmoScout24 exact-address searches"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-013; evidence source manual-research-2026-12-06-position-71.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 4
     },
     {
       "position": 72,
@@ -1034,14 +1040,14 @@
       "address": "Paradiesgasse 20, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Paradiesgasse 20, 7000 Chur. EGID 1738505, EGAID 102005523, EGRID CH516885867714, parcel 3125. Building year 1875-01, building footprint 233 m², floors 5, registered dwellings at entrance 6. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "The exact address Paradiesgasse 20, 7000 Chur has a public local.ch business entry for Controllas Cavegn GmbH (electrical inspections), publishing +41 79 920 27 67 and controllas-cavegn@hotmail.com. This is a business at the exact building address, but no relationship to the residential apartment or its management is established. The directory page states 'wünscht keine Werbung'; this opt-out caution is retained and no outreach was made. Added both values as low-confidence address candidates. Searched S9 and exact-address variants; official company site and S11 archive review not completed; PARTIAL.",
       "sourcesChecked": [
         "Comparis Graubünden/Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card other-107; evidence source manual-research-2026-12-05T13:20:00.000Z-position-72.",
+      "researchCoverage": "Integrated into canonical card other-107; evidence source manual-research-2026-12-06-position-72.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 73,
@@ -1143,14 +1149,14 @@
       "address": "Tivolistrasse 13, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Tivolistrasse 13, 7000 Chur. EGID 1738830, EGAID 103355254, EGRID CH638677689324, parcel 3996. Building year 1942, building footprint 248 m², floors 5, registered dwellings at entrance 10. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Reopened the exact 4.5-room, 111 m² apartment listing at Tivolistrasse 13, 7000 Chur. The listing names Petra Thomi as viewing contact and publishes +41 75 500 04 72; it names Helvetia Service AG as advertiser and Valentin Brunold as a further contact, publishing +41 58 280 43 55. Added both professional phone contacts and Helvetia's official property route as high-confidence intermediary contacts tied to the exact apartment listing. No legal ownership is inferred. Searched exact listing and advertiser route; Helvetia's staff/contact-page and archive checks remain incomplete; PARTIAL.",
       "sourcesChecked": [
         "Comparis Chur rental index",
         "Homegate/ImmoScout24 exact-address searches"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-028; evidence source manual-research-2026-12-05T13:20:00.000Z-position-79.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-028; evidence source manual-research-2026-12-06-position-79.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 3
     },
     {
       "position": 80,
@@ -7864,8 +7870,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "Six-card expanded address/building pass. Added 19 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete.",
-  "lastUpdatedAt": "2026-12-06T18:25:41.245Z",
+  "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-06T18:42:54.391Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 6,
@@ -7892,24 +7898,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
     "contactsAdded": 19,
     "targetMissingPhoneEmailCountAtStart": 171,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 166,
-    "note": "Six-card expanded address/building pass. Added 19 public contact routes across five cards: exact-address business candidates, same-building commercial/parking advertiser contacts, and an exact apartment listing's published agency/viewing contacts. All uncertain links are explicitly marked requires_confirmation; private-person directory data was not copied. Advertising opt-out restrictions are retained. Weststrasse 21 remains unresolved. Searched S1/S9 or exact listing sources where applicable; archive/deep-source checks remain incomplete."
+    "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 6,
+    "integratedAt": "2026-12-06T18:42:54.391Z"
   },
   "registrySync": {
-    "status": "PENDING",
+    "status": "APPLIED",
     "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
-    "integratedCount": 0,
+    "integratedCount": 6,
     "completeCount": 0,
     "partialCount": 6,
     "blockedCount": 0,
-    "contactsAdded": 19,
+    "evidenceAdded": 4,
+    "contactsAdded": 17,
+    "contactsEnriched": 0,
     "propertyCountBefore": 563,
-    "propertyCountAfter": null,
-    "propertyIdSetPreserved": null
+    "propertyCountAfter": 563,
+    "propertyIdSetPreserved": true,
+    "integratedAt": "2026-12-06T18:42:54.391Z"
   },
   "runHistory": [
     {
