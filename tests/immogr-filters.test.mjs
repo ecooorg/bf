@@ -36,6 +36,11 @@ test('combined filters intersect and unknown values are excluded only while that
 test('ImmoGR all-locality screen exposes settings, apply and reset controls', () => {
   const ui = readFileSync(new URL('../src/ImmoGR.tsx', import.meta.url), 'utf8');
   assert.match(ui, /data-testid="immogr-filter-settings"/);
+  assert.match(ui, /data-testid="immogr-save-html"/);
+  assert.match(ui, /saveCurrentViewAsHtml/);
+  assert.match(ui, /position:'sticky',top:0/);
+  assert.match(ui, /text\/html;charset=utf-8/);
+  assert.match(ui, /getComputedStyle\(node\)/);
   assert.match(ui, /data-testid="immogr-filter-dialog"/);
   assert.match(ui, /data-testid="immogr-filter-min-rooms"/);
   assert.match(ui, /data-testid="immogr-filter-max-rooms"/);
