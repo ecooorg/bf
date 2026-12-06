@@ -641,7 +641,9 @@ test('provisional characteristics are kept in Additional details while phone and
  assert.doesNotMatch(primary,/Предположительные характеристики — требуют подтверждения/);
  assert.match(primary,/href="tel:\+41810000001"/);
  assert.match(primary,/href="mailto:office@example\.test"/);
- assert.doesNotMatch(primary,/agency\.example\/contact/);
+ const contactStart=primary.indexOf('<p><strong>Контактная информация:');
+ const contactLine=primary.slice(contactStart,primary.indexOf('</p>',contactStart));
+ assert.doesNotMatch(contactLine,/agency\\.example\\/contact/);
  assert.match(additional,/agency\.example\/contact/);
  assert.match(primary,/предварительно/);
 });

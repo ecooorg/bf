@@ -1,3 +1,9 @@
+## 2026-12-06 — P133.47 — Scope contact visibility assertion to the contact field
+
+### Technical record
+- Refined the compact HTML regression assertion to ignore the non-visible search index attribute and inspect only the visible contact paragraph; website provenance remains tested in Additional details.
+- Package patch advanced to 133.47; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.46 — Correct provisional-contact regression assertion
 
 ### Technical record
