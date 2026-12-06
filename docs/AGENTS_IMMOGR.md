@@ -84,7 +84,7 @@ For every ImmoGR search review, result analysis, quality assessment or claim tha
 ## 8. UI and delivery
 
 - Application cards and compact HTML use the same canonical display model.
-- Property identity and uncertainty must not be hidden by presentation filters. Collapsed detail sections may hide supplementary fields, not the existence of a saved card.
+- Explicit user-selected presentation filters may temporarily narrow the visible result set; they must never mutate or suppress records in the canonical registry. Unknown values remain visible unless the user activates a filter on that field. Collapsed detail sections may hide supplementary fields, not the existence of an unfiltered saved card.
 - Distinguish code status, tests, CI, deployment, archive coverage and user-value outcomes.
 - For any manual research task, deliver the requested records/results before ending; do not force a “Next actions” block on every response.
 
