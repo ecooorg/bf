@@ -470,3 +470,63 @@ export function renderPropertyCardsHtml(
     '</style></head><body><main class="wrap"><nav class="toc" aria-label="Оглавление"><h1>Оглавление</h1><div class="toc-list">' + toc + '</div></nav><div id="property-cards">' +
     sections + '</div></main></body></html>';
 }
+
+
+export type PropertyCardFilters = {
+  rooms?: number | '5+' | null;
+  minPrice?: number | null;
+  maxPrice?: number | null;
+  minArea?: number | null;
+  maxArea?: number | null;
+};
+
+function filterNumber(value: unknown): number | null {
+  if (typeof value === 'number') return Number.isFinite(value) ? value : null;
+  if (typeof value !== 'string' || !value.trim()) return null;
+  const match = value.replace(/[’']/g, '').match(/\d[\d\s.,]*/u);
+  if (!match) return null;
+  let normalized = match[0].replace(/\s/g, '');
+  if (normalized.includes(',') && normalized.includes('.')) {
+    normalized = normalized.lastIndexOf(',') > normalized.lastIndexOf('.')
+      ? normalized.replace(/\./g, '').replace(',', '.')
+      : normalized.replace(/,/g, '');
+  } else if (normalized.includes(',')) {
+    const parts = normalized.split(',');
+    normalized = parts.length === 2 && parts[1].length !== 3
+      ? parts[0] + '.' + parts[1]
+      : parts.join('');
+  } else if (normalized.includes('.')) {
+    const parts = normalized.split('.');
+    normalized = parts.length === 2 && parts[1].length === 3 ? parts.join('') : normalized;
+  }
+  const parsed = Number(normalized);
+  return Number.isFinite(parsed) ? parsed : null;
+}
+
+/** Apply explicit, presentation-only filters without changing or merging canonical property records. */
+export function filterPropertyCards<T extends PropertyCardInput>(
+  cards: T[],
+  filters: PropertyCardFilters
+): T[] {
+  const has = (value: number | null | undefined): value is number =>
+    value != null && Number.isFinite(value);
+  return cards.filter(card => {
+    if (filters.rooms != null) {
+      const rooms = filterNumber(card.rooms);
+      if (rooms == null) return false;
+      if (filters.rooms === '5+' ? rooms < 5 : rooms !== filters.rooms) return false;
+    }
+    if (has(filters.minPrice) || has(filters.maxPrice)) {
+      const price = filterNumber(card.askingRentCHF) ?? filterNumber(card.priceText);
+      if (price == null || (has(filters.minPrice) && price < filters.minPrice) ||
+        (has(filters.maxPrice) && price > filters.maxPrice)) return false;
+    }
+    if (has(filters.minArea) || has(filters.maxArea)) {
+      // areaSqm is dwelling area; areaSqmReported and building area may describe something else.
+      const area = filterNumber(card.areaSqm);
+      if (area == null || (has(filters.minArea) && area < filters.minArea) ||
+        (has(filters.maxArea) && area > filters.maxArea)) return false;
+    }
+    return true;
+  });
+}
