@@ -7825,7 +7825,7 @@
     }
   ],
   "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T15:13:41.891Z",
+  "lastUpdatedAt": "2026-12-06T15:17:21.162Z",
   "lastRun": {
     "date": "2026-12-06",
     "requestedCount": 2,
@@ -7849,7 +7849,9 @@
     "newPositions": [],
     "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
     "integratedCount": 2,
-    "integratedAt": "2026-12-06T15:13:41.891Z"
+    "integratedAt": "2026-12-06T15:13:41.891Z",
+    "contactsAdded": 0,
+    "contactsEnriched": 2
   },
   "registrySync": {
     "status": "APPLIED",
@@ -7863,7 +7865,9 @@
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
     "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T15:13:41.891Z"
+    "integratedAt": "2026-12-06T15:17:21.162Z",
+    "contactsEnriched": 2,
+    "correctedContactRecords": 2
   },
   "runHistory": [
     {
