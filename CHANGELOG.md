@@ -1,3 +1,8 @@
+## 2026-12-06 — P133.41 — Register property valuation methodology in docs integrity allowlist
+
+- Added the new ImmoGR property-level valuation enrichment methodology to the canonical maintained-documents allowlist so Core CI validates it instead of rejecting it as an unregistered docs file.
+- Package patch advanced to 133.41; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.40 — Full property valuation research candidate (non-canonical)
 
 - Created a complete 563-card review candidate with dwelling/building/parcel scope, GWR dwelling-candidate review, valuation-field coverage and evidence-quoted amenity leads.
