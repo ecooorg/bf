@@ -1,3 +1,10 @@
+## 2026-12-06 — P133.33 — ImmoGR sticky toolbar and HTML snapshot export
+
+- Added a persistent sticky top toolbar with a third “Save” action alongside the locality selector and Settings/New search action.
+- Save downloads the currently rendered ImmoGR screen as a standalone HTML document, retaining the current filtered cards, text, links, open detail sections, form values and computed presentation styles (including colors, typography, spacing and layout).
+- Added regression assertions for the save control, computed-style snapshot export, HTML MIME type and sticky toolbar.
+- Package patch advanced to 133.33; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.32 — ImmoGR room-range filters and CI test repair
 
 - Replaced the discrete room-count selector with inclusive minimum/maximum fields, matching the price and area controls. Inputs accept half-room increments (0.5), so a 3–5 range includes 3, 3.5, 4, 4.5 and 5 rooms.
