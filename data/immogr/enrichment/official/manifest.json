@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "datasetId": "immogr-public-gwr-locality-enrichment",
-  "generatedAt": "2026-12-03T13:27:51Z",
+  "generatedAt": "2026-12-06T13:28:40Z",
   "scope": "Only the 45 localities listed in data/immogr/archive/locality-index.json; exact locality-name queries.",
   "source": {
     "publisher": "Swiss Federal Statistical Office (BFS)",
@@ -21,10 +21,10 @@
     ],
     "warning": "A locality with no returned records is not evidence that no buildings or properties exist. Verify spelling, administrative boundaries, and MADD query coverage."
   },
-  "recordCount": 75288,
+  "recordCount": 75291,
   "compression": "gzip",
-  "compressedBytes": 2319540,
-  "sha256": "91e6c8c7386a58700e6db98451ae49327d0fd094b57a2ba412f9d8587e5cad38",
+  "compressedBytes": 2320332,
+  "sha256": "e00ed84da80f4dc1e8216c154c61bb2bfc6936fd980723227b7f1af4123352f0",
   "file": "gwr-units.jsonl.gz",
   "localities": [
     {
@@ -78,7 +78,7 @@
     {
       "localityId": "landquart",
       "localityName": "Landquart",
-      "records": 3146,
+      "records": 3147,
       "status": "ok"
     },
     {
@@ -90,7 +90,7 @@
     {
       "localityId": "malix",
       "localityName": "Malix",
-      "records": 1204,
+      "records": 1206,
       "status": "ok"
     },
     {
@@ -162,7 +162,7 @@
     {
       "localityId": "zizers",
       "localityName": "Zizers",
-      "records": 2840,
+      "records": 2839,
       "status": "ok"
     },
     {
@@ -216,7 +216,7 @@
     {
       "localityId": "maienfeld",
       "localityName": "Maienfeld",
-      "records": 2970,
+      "records": 2971,
       "status": "ok"
     },
     {
@@ -298,5 +298,16 @@
       "status": "ok"
     }
   ],
-  "errors": []
+  "errors": [],
+  "propertyReview": {
+    "totalProperties": 563,
+    "addressParseable": 367,
+    "exactBuildingEntranceMatches": 250,
+    "multipleDwellingCandidateAddresses": 232,
+    "buildingOnlyMatches": 0,
+    "noExactAddressMatch": 117,
+    "addressNotParseable": 196,
+    "file": "data/immogr/enrichment/review/gwr-property-candidates.jsonl",
+    "unitAttribution": "NOT_ESTABLISHED for every row"
+  }
 }
