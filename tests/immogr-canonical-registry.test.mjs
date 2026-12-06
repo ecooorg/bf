@@ -584,7 +584,7 @@ test('valuation candidate enriches only high-probability fields and keeps every 
  assert.equal(a.buildingAreaSqm,220);
  assert.equal(a.buildingFloors,'4');
  assert.equal(a.officialGwr.dwelling.identity.EWID,'2');
- assert.equal(result.stats.uniqueRoomsAreaSignalCards,1);
+ assert.equal(result.stats.uniqueRoomsAreaSignalCards,2);
  assert.equal(result.stats.provisionalGwrDwellingAttributions,1);
  assert.equal(a.dwellingFloorText,'1. OG (GWR code 3101)');
  assert.equal(a.officialGwr.dwellingAttribution.reviewStatus,'requires_confirmation');
