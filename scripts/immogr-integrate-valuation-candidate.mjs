@@ -69,6 +69,9 @@ export function enrichCanonicalRegistry(properties, candidateRows, candidateMani
     buildingFootprintFieldsAdded: 0,
     buildingFloorsFieldsAdded: 0,
     uniqueRoomsAreaSignalCards: 0,
+    existingDwellingMatchesMarkedForReview: 0,
+    dwellingFloorFieldsAdded: 0,
+    dwellingStatusFieldsAdded: 0,
     provisionalGwrDwellingAttributions: 0,
     amenityLeadCards: 0,
     amenityLeadMentions: 0,
@@ -98,7 +101,8 @@ export function enrichCanonicalRegistry(properties, candidateRows, candidateMani
       reviewStatus: 'requires_confirmation',
       sourceManifest: CANDIDATE_MANIFEST,
       sourceGeneratedAt: candidateManifest.generatedAt,
-      sourceCommit: candidateManifest.sourceCommit
+      sourceCommit: candidateManifest.sourceCommit,
+      integrationVersion: 2
     };
 
     const candidateGwr = candidate.officialGwr;
@@ -165,6 +169,63 @@ export function enrichCanonicalRegistry(properties, candidateRows, candidateMani
       numberValue(row.rooms) === numberValue(property.rooms) &&
       numberValue(row.areaSqm) === numberValue(property.areaSqm)
     );
+    if (unit.uniqueRoomsAreaSignal === true && matching.length === 1 && matching[0].EWID) {
+      const row = matching[0];
+      const official = property.officialGwr && typeof property.officialGwr === 'object' ? property.officialGwr : {};
+      const existingEwid = official.identity?.EWID || official.dwelling?.identity?.EWID;
+      const existingEgid = official.identity?.EGID || official.dwelling?.identity?.EGID;
+      const existingDwelling = official.dwelling?.dwelling || official.dwelling || {};
+      const alreadyReviewed = official.dwellingAttribution?.reviewStatus === 'requires_confirmation';
+      if (!isEmpty(official.dwelling) && String(existingEwid) === String(row.EWID) &&
+          (!existingEgid || String(existingEgid) === String(row.EGID))) {
+        if (!alreadyReviewed) stats.existingDwellingMatchesMarkedForReview++;
+        const source = official.source || official.dwelling?.source || candidateGwr?.source ||
+          { sourceUrl: SOURCE_URL, dataset: 'Federal Register of Buildings and Dwellings (GWR), public access level A' };
+        const sourceMeta = { url: source.sourceUrl || SOURCE_URL, title: 'Swiss Federal Statistical Office — GWR public access level A' };
+        official.dwellingAttribution = {
+          ...(official.dwellingAttribution || {}),
+          status: 'PROVISIONAL_REQUIRES_CONFIRMATION',
+          method: 'unique_exact_rooms_and_area_match_within_exact_building_entrance',
+          confidence: 'high', reviewStatus: 'requires_confirmation',
+          candidateCount: gwrCandidates.length,
+          note: 'Existing GWR EWID agrees with the unique candidate matching both canonical rooms and dwelling area at the exact building entrance. Human confirmation remains required.'
+        };
+        official.reviewStatus = 'requires_confirmation';
+        official.reviewNote = 'Existing GWR dwelling match aligns with the unique exact room-count + living-area candidate. Human confirmation required.';
+        addFlag(property, 'gwr_dwelling_attribution_requires_confirmation');
+        fieldEvidence(property, 'gwrDwellingAttribution', {
+          source: sourceMeta, confidence: 'high', reviewStatus: 'requires_confirmation',
+          note: 'Existing EWID ' + row.EWID + ' agrees with the only candidate matching rooms ' + row.rooms + ' and area ' + row.areaSqm + ' m² at the exact matched entrance.'
+        });
+        const floor = floorLabel(row.floorCode);
+        const floorEvidence = {
+          source: sourceMeta, confidence: 'high', reviewStatus: 'requires_confirmation',
+          note: 'GWR floor code ' + row.floorCode + ' for EWID ' + row.EWID + '; the dwelling match remains provisional.'
+        };
+        if (isEmpty(property.dwellingFloorText)) {
+          property.dwellingFloorText = floor;
+          fieldEvidence(property, 'dwellingFloorText', floorEvidence);
+          stats.dwellingFloorFieldsAdded++;
+        }
+        const statusCode = existingDwelling.status || existingDwelling.dwellingStatus;
+        if (isEmpty(property.dwellingStatusText) && String(statusCode || '') === '3004') {
+          property.dwellingStatusText = 'GWR status 3004 — existing dwelling (requires confirmation)';
+          fieldEvidence(property, 'dwellingStatusText', floorEvidence);
+          stats.dwellingStatusFieldsAdded++;
+        }
+        const quote = 'GWR dwelling EWID ' + row.EWID + ' matches the unique room-count + area candidate: ' +
+          row.rooms + ' rooms; ' + row.areaSqm + ' m²; floor code ' + row.floorCode +
+          '; dwelling construction year ' + String(row.dwellingYear || existingDwelling.yearOfConstruction || 'not recorded') +
+          '. Existing EWID retained provisionally; requires confirmation.';
+        if (sourceEvidence(property, {
+          sourceId: 'gwr-dwelling-' + String(row.EGID) + '-' + String(row.EWID),
+          url: source.sourceUrl || SOURCE_URL, title: 'Swiss Federal Statistical Office — GWR dwelling candidate',
+          quote, retrievedAt: source.retrievedAt || null, confidence: 'high',
+          identityEligible: false, sourceType: 'provisional_gwr_dwelling_attribution',
+          reviewStatus: 'requires_confirmation'
+        })) stats.gwrEvidenceRecordsAdded++;
+      }
+    }
     if (unit.uniqueRoomsAreaSignal === true && matching.length === 1 && matching[0].EWID) {
       const row = matching[0];
       const old = property.officialGwr && typeof property.officialGwr === 'object' ? property.officialGwr : {};
@@ -302,14 +363,18 @@ async function main() {
   const candidateManifest = JSON.parse(readFileSync(join(ROOT, CANDIDATE_MANIFEST), 'utf8'));
   const existing = parseJsonl(registryText, REGISTRY);
   const alreadyApplied = existing.length === 563 && existing.every(row =>
-    row.fieldEvidence?.valuationResearch?.integrationStatus === 'INTEGRATED_AS_REVIEW_METADATA' &&
+    row.fieldEvidence?.valuationResearch?.integrationVersion === 2 &&
     row.fieldEvidence?.valuationResearch?.sourceManifest === CANDIDATE_MANIFEST
   );
   if (alreadyApplied) {
     console.log(JSON.stringify({ status: 'ALREADY_APPLIED', cards: existing.length, propertyIdSetPreserved: true }, null, 2));
     return;
   }
-  if (gitBlobSha(registryText) !== candidateManifest.sourceRegistrySha) fail('Canonical registry blob does not match sourceRegistrySha in the valuation candidate manifest.');
+  const priorApplied = existing.length === 563 && existing.every(row =>
+    row.fieldEvidence?.valuationResearch?.integrationStatus === 'INTEGRATED_AS_REVIEW_METADATA' &&
+    row.fieldEvidence?.valuationResearch?.sourceManifest === CANDIDATE_MANIFEST
+  );
+  if (!priorApplied && gitBlobSha(registryText) !== candidateManifest.sourceRegistrySha) fail('Canonical registry blob does not match sourceRegistrySha in the valuation candidate manifest.');
   if (!Array.isArray(candidateManifest.shards) || candidateManifest.shards.length !== 12) fail('Candidate manifest must reference exactly 12 JSONL shards.');
   const candidateRows = candidateManifest.shards.flatMap(readJsonl);
   const result = enrichCanonicalRegistry(existing, candidateRows, candidateManifest);
@@ -317,10 +382,21 @@ async function main() {
   parseJsonl(output, 'enriched canonical registry');
   const now = new Date().toISOString();
   registryManifest.generatedAt = now;
-  registryManifest.enrichmentApplied = {
+  const priorMetrics = registryManifest.enrichmentApplied || {};
+  registryManifest.enrichmentApplied = priorApplied ? {
+    ...priorMetrics,
+    integrationVersion: 2,
+    lastReconciledAt: now,
+    uniqueRoomsAreaSignalCards: result.stats.uniqueRoomsAreaSignalCards,
+    existingDwellingMatchesMarkedForReview: result.stats.existingDwellingMatchesMarkedForReview,
+    dwellingFloorFieldsAdded: result.stats.dwellingFloorFieldsAdded,
+    dwellingStatusFieldsAdded: result.stats.dwellingStatusFieldsAdded,
+    additionalGwrEvidenceRecordsAdded: result.stats.gwrEvidenceRecordsAdded
+  } : {
     sourceManifest: CANDIDATE_MANIFEST,
     sourceCandidateCommit: candidateManifest.sourceCommit,
     appliedAt: now,
+    integrationVersion: 2,
     ...result.stats,
     unitAttributionPolicy: 'Only a unique exact room-count + living-area match within an exact building entrance receives a provisional EWID; every such assignment remains requires_confirmation. All other GWR candidates remain review metadata.',
     featurePolicy: 'Amenity leads are surfaced as possible characteristics requiring confirmation, with original quotations and source URLs. No lead is promoted as confirmed.',
