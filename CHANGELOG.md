@@ -1,3 +1,14 @@
+## 2026-12-06 — P133.45 — Move provisional characteristics into card details
+
+### Change record
+- Moved all provisional property characteristics from the visible card body into the collapsed “Дополнительно” section of the compact HTML registry.
+- Kept only phone numbers and email addresses in the visible contact section; other contact types and all contact provenance remain available under “Дополнительно”.
+- Preserved canonical registry values, evidence, confidence, source links, and property identities.
+
+### Technical record
+- Updated the shared compact HTML renderer and added regression coverage for section placement and visible contact types.
+- Package patch advanced to 133.45; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.44 — Add direct host and property-manager contact channels
 
 ### Change record

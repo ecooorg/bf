@@ -448,7 +448,8 @@ export function renderPropertyCardsHtml(
     const mapUrl = model.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' +
       encodeURIComponent([model.address, model.locality].filter(Boolean).join(', ') || model.title));
     const missing = (value: string) => '<span class="missing-value">' + htmlEscape(value) + '</span>';
-    const contacts = model.contacts.length ? model.contacts.map(item => htmlContact(item) + (item.role !== 'unspecified' ? ' (' + htmlEscape(item.role) + ')' : '')).join(' · ') : missing('Не указаны');
+    const visibleContacts = model.contacts.filter(item => item.type === 'phone' || item.type === 'email');
+    const contacts = visibleContacts.length ? visibleContacts.map(item => htmlContact(item) + (item.role !== 'unspecified' ? ' (' + htmlEscape(item.role) + ')' : '')).join(' · ') : missing('Не указаны');
     const provisional = model.provisionalCharacteristics.length
       ? '<div class="provisional" data-testid="immogr-provisional-characteristics"><strong>Предположительные характеристики — требуют подтверждения:</strong><ul>' +
         model.provisionalCharacteristics.map(item => '<li><strong>' + htmlEscape(item.label) + ':</strong> ' + htmlEscape(item.value) +
@@ -489,14 +490,14 @@ export function renderPropertyCardsHtml(
       htmlEscape([model.title, model.locality, model.address, model.description, ...model.contacts.map(item => item.value)].join(' ').toLocaleLowerCase('de-CH')) + '">' +
       title +
       '<p><strong>Адрес:</strong> ' + (model.address ? htmlEscape(model.address) : missing('Не указан')) + '</p>' +
-      characteristics + provisional + propertyPage +
+      characteristics + propertyPage +
       '<p><strong>Количество комнат:</strong> ' + (model.rooms == null ? missing('Не указано') : htmlEscape(model.rooms) + (model.roomsRequiresConfirmation ? ' (предварительно)' : '')) + '</p>' +
       '<p><strong>Цена:</strong> ' + (model.price ? htmlEscape(model.price) : missing('Не указана')) + '</p>' +
       '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Открыть карту') + '</p>' +
       '<p><strong>Контактная информация:</strong> ' + contacts + '</p>' +
       '<p><strong>Описание:</strong> ' + (model.description ? htmlEscape(model.description) : missing('Описание не указано')) + '</p>' +
       '<details><summary>Дополнительно</summary><div class="extra">' +
-      parties + rental +
+      provisional + parties + rental +
       '<p><strong>Статус:</strong> ' + htmlEscape(model.marketingStatus) + '</p>' +
       '<p><strong>Проверка:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
       '<p><strong>Последняя проверка:</strong> ' + (model.lastChecked ? htmlEscape(model.lastChecked) : missing('Не указана')) + '</p>' +

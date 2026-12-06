@@ -605,11 +605,16 @@ test('valuation candidate enriches only high-probability fields and keeps every 
 });
 
 
-test('high-probability characteristics are visible with confidence and source instead of being hidden in additional details', () => {
+test('provisional characteristics are kept in Additional details while phone and email stay visible in contacts', () => {
  const card = {
   id:'provisional-card',title:'Wohnung Stationsstrasse 12',locality:'Igis',rooms:3,areaSqm:75,
   buildingYear:'1980',buildingAreaSqm:220,buildingFloors:'4',dwellingFloorText:'1. OG (GWR code 3101)',
   backupCharacteristics:'apartment; Possible features (requires confirmation): balcony, parking.',
+  contacts:[
+   {type:'phone',value:'+41 81 000 00 01',role:'agency'},
+   {type:'email',value:'office@example.test',role:'agency'},
+   {type:'website',value:'https://agency.example/contact',role:'agency'}
+  ],
   fieldEvidence:{
    rooms:{confidence:'high',reviewStatus:'requires_confirmation',note:'Unique exact rooms + area match.'},
    areaSqm:{confidence:'high',reviewStatus:'requires_confirmation',note:'Unique exact rooms + area match.'},
@@ -626,7 +631,17 @@ test('high-probability characteristics are visible with confidence and source in
  assert.ok(model.provisionalCharacteristics.some(item=>item.label==='Возможные удобства'&&item.value==='balcony, parking'));
  assert.ok(!model.characteristics.some(item=>item.includes('Building year')));
  const html=renderPropertyCardsHtml([card],[{id:'igis',name:'Igis'}]);
- assert.match(html,/Предположительные характеристики — требуют подтверждения/);
- assert.match(html,/example\.test\/gwr/);
- assert.match(html,/предварительно/);
-});
+ const detailsStart=html.indexOf('<details>');
+ const detailsEnd=html.indexOf('</details>',detailsStart);
+ const primary=html.slice(html.indexOf('<article'),detailsStart);
+ const additional=html.slice(detailsStart,detailsEnd);
+ assert.ok(detailsStart>0);
+ assert.match(additional,/Предположительные характеристики — требуют подтверждения/);
+ assert.match(additional,/example\.test\/gwr/);
+ assert.doesNotMatch(primary,/Предположительные характеристики — требуют подтверждения/);
+ assert.match(primary,/href="tel:\+418100000001"/);
+ assert.match(primary,/href="mailto:office@example\.test"/);
+ assert.doesNotMatch(primary,/agency\.example\/contact/);
+ assert.match(additional,/agency\.example\/contact/);
+ assert.match(primary,/предварительно/);
+});;
