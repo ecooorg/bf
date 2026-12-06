@@ -44,6 +44,7 @@ This document is the repository's navigation map. It resolves document overlap; 
 | ImmoGR data model | `docs/IMMOGR_DATA_MODEL.md` | Entity definitions and relationships |
 | ImmoGR evidence/quality | `docs/IMMOGR_QUALITY_STANDARD.md` | Evidence, confidence, quality and identity preservation |
 | ImmoGR sources/coverage | `docs/IMMOGR_SOURCE_REGISTRY.md` | Source families, collection and coverage states |
+| ImmoGR public contact discovery | `docs/IMMOGR_CONTACT_DISCOVERY.md` | Deep manual contact search, Swiss sources, attribution/confidence, provenance and batch integration |
 | ImmoGR acceptance | `docs/IMMOGR_ACCEPTANCE_CRITERIA.md` | Verifiable module acceptance criteria |
 | ImmoGR active decisions | `docs/IMMOGR_DECISIONS.md` | Latest active Owner decisions; withdrawn rules are not active |
 | ImmoGR plan | `docs/IMMOGR_ROADMAP.md` | Ordered module work and evidence-backed status |

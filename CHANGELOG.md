@@ -1,3 +1,16 @@
+## 2026-12-06 — P133.49 — ImmoGR deep public contact discovery campaign
+
+### Change record
+- Added a canonical runbook for deep public phone/email discovery on existing ImmoGR cards, covering Swiss registers/directories, exact-property matching, historical recovery, confidence, provenance and batch integration.
+- Recalculated the target using the missing-phone/email predicate: 188 of 563 cards at campaign start.
+- Began a five-card pass. Added a published work phone and email for Auwiesen employee Nadja Schellenberg, linked to the exact Welschdörfli 9 listing. Four other cards were reviewed without attaching unverified contact data.
+- Kept same-address business and same-building parking contacts separate where no apartment-level relationship was proven.
+
+### Technical record
+- Staged a five-row contact research batch; canonical integration is PENDING the serialized compact-render workflow.
+- Added the runbook to the ImmoGR authority map, module instructions and documentation integrity allowlist.
+- Package patch advanced to 133.49; package-lock root identity metadata synchronized.
+
 ## 2026-12-06 — P133.48 — Use literal assertion for non-visible website contacts
 
 ### Technical record

@@ -15,6 +15,7 @@ The mission is a Potential Landlord Register: independently identify residential
 - `docs/IMMOGR_ACCEPTANCE_CRITERIA.md` — verifiable module acceptance criteria.
 - `docs/IMMOGR_DECISIONS.md` — current and historical Owner decisions.
 - `docs/IMMOGR_KNOWLEDGE_EXTRACTION.md` — lessons and anti-regression guidance.
+- `docs/IMMOGR_CONTACT_DISCOVERY.md` — deep public-contact discovery method, Swiss source roles, attribution/confidence, provenance and batch integration.
 - `docs/IMMOGR_ROADMAP.md` — ordered module work and evidence-backed status.
 
 Use `docs/DOCUMENTATION_HIERARCHY.md` for the broader subject map and conflict resolution.
@@ -142,3 +143,7 @@ The compact-render workflow is the normal large-file writer. It is serialized wi
 
 For print-source, archive-discovery or OCR work, read `docs/IMMOGR_PRINT_SOURCE_INTELLIGENCE.md`. Discovery adapters produce bounded metadata leads, not property cards. Prefer embedded PDF text and fall back to page-rendered OCR where Poppler and Tesseract are installed. Preserve Unicode, page provenance, checksums, OCR method, language, page counts and review flags. Low OCR output is not proof that a document contains no properties. The six stages are source discovery, document capture, document intelligence, property extraction, evidence/identity review, and archive persistence/feedback. Keep New Search local-archive-only; scheduled collection remains in GitHub Actions under its writer lock. Do not store large originals without budget and rights checks.
 \n\n### Print-source intelligence execution contract\nThe scheduled archive collector is the sole writer-locked entry point for the six-stage source pipeline. Keep source discovery locality-scoped, fetch Common Crawl WARC records only through the validated byte-range adapter, and admit Swiss catalogue links only with locality evidence. OCR may process born-digital/scanned PDFs and PNG/JPEG/TIFF/BMP; preserve extraction method, language, page count, fallback pages, review flag and bounded TSV geometry. Never treat OCR errors or empty output as proof that a source contains no relevant evidence. Keep rights checks and binary-storage budgets in force. Per-provider yield/error metrics are operational diagnostics, not completeness claims.\n
+
+## 12. Deep public contact discovery
+
+For Owner-authorized searches for missing phone/email on existing canonical cards, read `docs/IMMOGR_CONTACT_DISCOVERY.md` before searching. It defines the missing-contact predicate, deep-search sequence, Swiss source roles, attribution/confidence, provenance, batch accounting and canonical integration handoff. Do not confuse the legacy sequential property-review cursor with contact-discovery selection. Keep the application button and scheduled collector unchanged; manual contact enrichment is a separate authorized mode.
