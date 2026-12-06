@@ -1,3 +1,15 @@
+## 2026-12-06 — P133.54 — Add exact-address contact candidates for four Chur cards
+
+### Change record
+- Added 11 publicly sourced contact fields across four exact-address matches: LAKI MI, Wincasa AG, Goldinger Immobilien AG / Rigon Hyseni, Kinesiologie KESSLER Pascal and OSTSCHWEIZ Immobilien Allrounder Services.
+- All such contacts are `address_candidate`, `public_contact_role_unverified`, low confidence and `requires_confirmation`; every note begins `Requires clarification:`. They are not claims of ownership or management.
+- Six other Chur/Cazis cards received source-backed no-contact outcomes. No card or existing card information was deleted.
+
+### Technical record
+- CHANGE: staged `contact-discovery-2026-12-06-chur-cazis-pass-3.jsonl` for additive canonical integration; progress set to PENDING.
+- CHANGE: package patch advanced to 133.54; package-lock root identity synchronized.
+- NOT_RUN: post-commit core-ci, archive self-test, compact-render and Render deployment; these remain release gates.
+
 ## 2026-12-06 — P133.53 — Retain all exact-address candidate contacts
 
 ### Change record

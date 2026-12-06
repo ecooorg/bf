@@ -7859,54 +7859,54 @@
     }
   ],
   "note": "All 5 research outcomes were applied additively to canonical cards. 3 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T17:50:59.123Z",
+  "lastUpdatedAt": "2026-12-06T17:55:21.231Z",
   "lastRun": {
     "date": "2026-12-06",
-    "requestedCount": 5,
+    "requestedCount": 10,
     "newResearchCount": 0,
-    "recheckedCount": 5,
+    "recheckedCount": 10,
     "selectedPositions": [
-      6,
-      15,
-      16,
-      17,
-      22
+      19,
+      33,
+      36,
+      37,
+      40,
+      41,
+      42,
+      44,
+      48,
+      49
     ],
     "selectedPropertyIds": [
-      "other-083",
-      "backup-2bf810cb1e9dcc06f8",
-      "backup-8a6bd84bdc94850658",
-      "other-089",
-      "other-093"
+      "backup-41749438767c0926c8",
+      "supplied-20261203-b2-016",
+      "supplied-20261203-b2-001",
+      "other-105",
+      "other-100",
+      "other-098",
+      "supplied-20261203-b2-002",
+      "other-099",
+      "other-110",
+      "other-108"
     ],
-    "completeCount": 3,
-    "partialCount": 2,
+    "completeCount": 10,
+    "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
-    "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-2-verified.jsonl",
-    "contactsAdded": 2,
-    "targetMissingPhoneEmailCountAtStart": 187,
-    "targetMissingPhoneEmailCountRemainingAfterBatch": 186,
-    "note": "All 5 research outcomes were applied additively to canonical cards. 3 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 5,
-    "integratedAt": "2026-12-06T17:50:59.123Z"
+    "status": "COMPLETE",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-chur-cazis-pass-3.jsonl",
+    "contactsAdded": 11,
+    "targetMissingPhoneEmailCountAtStart": 186,
+    "targetMissingPhoneEmailCountRemainingAfterBatch": 182,
+    "note": "Ten-card Chur/Cazis deep-search pass. Added 11 publicly sourced phone/email candidates across four exact-address matches; every candidate is low-confidence, requires_confirmation and explicitly labelled Requires clarification. Six other cards had no defensible public phone/email; no unrelated nearby contacts were attached."
   },
   "registrySync": {
-    "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-batch-2-verified.jsonl",
-    "integratedCount": 5,
-    "completeCount": 3,
-    "partialCount": 2,
-    "blockedCount": 0,
-    "evidenceAdded": 4,
-    "contactsAdded": 2,
-    "contactsEnriched": 0,
+    "status": "PENDING",
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-chur-cazis-pass-3.jsonl",
+    "integratedCount": 0,
     "propertyCountBefore": 563,
-    "propertyCountAfter": 563,
-    "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T17:50:59.123Z"
+    "propertyIdSetPreserved": null
   },
   "runHistory": [
     {
@@ -9292,6 +9292,47 @@
       "targetMissingPhoneEmailCountAtStart": 187,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 186,
       "note": "Deep public contact pass on five remaining cards. Added official Rickys AG phone and email for the exact Cavendel 21 listing as intermediary contacts. Three outcomes are COMPLETE; two remain PARTIAL because advertiser/developer identity or official contact-page checks remain unresolved."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 10,
+      "newResearchCount": 0,
+      "recheckedCount": 10,
+      "selectedPositions": [
+        19,
+        33,
+        36,
+        37,
+        40,
+        41,
+        42,
+        44,
+        48,
+        49
+      ],
+      "selectedPropertyIds": [
+        "backup-41749438767c0926c8",
+        "supplied-20261203-b2-016",
+        "supplied-20261203-b2-001",
+        "other-105",
+        "other-100",
+        "other-098",
+        "supplied-20261203-b2-002",
+        "other-099",
+        "other-110",
+        "other-108"
+      ],
+      "completeCount": 10,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-chur-cazis-pass-3.jsonl",
+      "contactsAdded": 11,
+      "targetMissingPhoneEmailCountAtStart": 186,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 182,
+      "note": "Ten-card Chur/Cazis deep-search pass. Added 11 publicly sourced phone/email candidates across four exact-address matches; every candidate is low-confidence, requires_confirmation and explicitly labelled Requires clarification. Six other cards had no defensible public phone/email; no unrelated nearby contacts were attached."
     }
   ],
   "contactResearchHistory": [
@@ -9481,6 +9522,47 @@
       "targetMissingPhoneEmailCountAtStart": 187,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 186,
       "note": "Deep public contact pass on five remaining cards. Added official Rickys AG phone and email for the exact Cavendel 21 listing as intermediary contacts. Three outcomes are COMPLETE; two remain PARTIAL because advertiser/developer identity or official contact-page checks remain unresolved."
+    },
+    {
+      "date": "2026-12-06",
+      "requestedCount": 10,
+      "newResearchCount": 0,
+      "recheckedCount": 10,
+      "selectedPositions": [
+        19,
+        33,
+        36,
+        37,
+        40,
+        41,
+        42,
+        44,
+        48,
+        49
+      ],
+      "selectedPropertyIds": [
+        "backup-41749438767c0926c8",
+        "supplied-20261203-b2-016",
+        "supplied-20261203-b2-001",
+        "other-105",
+        "other-100",
+        "other-098",
+        "supplied-20261203-b2-002",
+        "other-099",
+        "other-110",
+        "other-108"
+      ],
+      "completeCount": 10,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "firstUncompletedPosition": 12,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-chur-cazis-pass-3.jsonl",
+      "contactsAdded": 11,
+      "targetMissingPhoneEmailCountAtStart": 186,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 182,
+      "note": "Ten-card Chur/Cazis deep-search pass. Added 11 publicly sourced phone/email candidates across four exact-address matches; every candidate is low-confidence, requires_confirmation and explicitly labelled Requires clarification. Six other cards had no defensible public phone/email; no unrelated nearby contacts were attached."
     }
   ]
 }
