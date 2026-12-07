@@ -151,7 +151,7 @@ test('ImmoGR shows locality selection, filter settings, search action and rental
   assert.doesNotMatch(immo, /selectorOpen|setSelectorOpen/);
   assert.match(immo, /New search/);
   assert.match(immo, /data-testid="immogr-candidate-cards"/);
-  for (const label of ['Адрес:', 'Количество комнат:', 'Цена:', 'Описание:', 'Дополнительно', 'Источники:']) assert.ok(immo.includes(label), label);
+  for (const label of ['Address:', 'Number of rooms:', 'Price:', 'Description:', 'Additional details', 'Sources:']) assert.ok(immo.includes(label), label);
   assert.match(immo, /#0000ee/);
   assert.doesNotMatch(immo, /#cc0000/);
   assert.match(immo, /href=\{source\.url\}/);
