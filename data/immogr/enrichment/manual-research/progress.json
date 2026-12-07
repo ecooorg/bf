@@ -254,7 +254,7 @@
       "address": "Bahnhofstrasse 14C, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Rechecked the official Nocasa team page. It names Flurin Candinas as Partner/Verwaltungsrat and Vanessa Storz and Nadja Casty in Immobilien/Administration. Their public email strings are obfuscated, so no personal addresses were inferred. Because Nocasa advertises parking at the exact Bahnhofstrasse 14C address, these are medium-confidence building-level candidates only; no residential apartment management mandate is confirmed. Nocasa's Impressum expressly objects to advertising use of published contact addresses. The broader archive check remains PARTIAL.",
+      "outcome": "Correcting the earlier note: Nocasa's official Impressum expressly objects to advertising use of all contact addresses published on its website. The earlier note saying no advertising restriction applies was wrong. Retain Nocasa only as a medium-confidence building-level candidate because it advertises parking at the exact Bahnhofstrasse 14C address; no residential-apartment management mandate is established. No outreach.",
       "sourcesChecked": [
         "Lookmove exact property page",
         "Comparis Cazis listing detail",
@@ -7885,8 +7885,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 2 research outcomes were applied additively to canonical cards. 1 research outcomes are COMPLETE, 1 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-07T08:11:08.573Z",
+  "note": "All 1 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 1 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-07T08:13:05.579Z",
   "lastRun": {
     "date": "2026-12-07",
     "requestedCount": 1,
@@ -7903,28 +7903,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-nocasa-advertising-correction.jsonl",
     "contactsAdded": 1,
     "targetMissingPhoneEmailCountAtStart": 165,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
-    "note": "Corrected the Nocasa contact-page advertising restriction using the official Impressum; the prior contrary note was erroneous. Nocasa remains only a medium-confidence parking/building-level lead, not a confirmed residential manager.",
-    "integratedCount": 0
+    "note": "All 1 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 1 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 1,
+    "integratedAt": "2026-12-07T08:13:05.579Z"
   },
   "registrySync": {
     "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-visible-latest-notes.jsonl",
-    "integratedCount": 2,
-    "completeCount": 1,
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-nocasa-advertising-correction.jsonl",
+    "integratedCount": 1,
+    "completeCount": 0,
     "partialCount": 1,
     "blockedCount": 0,
     "evidenceAdded": 0,
     "contactsAdded": 0,
-    "contactsEnriched": 2,
+    "contactsEnriched": 1,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
     "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-07T08:11:08.573Z"
+    "integratedAt": "2026-12-07T08:13:05.579Z"
   },
   "runHistory": [
     {
