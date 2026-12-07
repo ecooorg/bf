@@ -7889,30 +7889,27 @@
   "lastUpdatedAt": "2026-12-07T08:11:08.573Z",
   "lastRun": {
     "date": "2026-12-07",
-    "requestedCount": 2,
+    "requestedCount": 1,
     "newResearchCount": 0,
-    "recheckedCount": 2,
+    "recheckedCount": 1,
     "selectedPositions": [
-      21,
-      140
+      21
     ],
     "selectedPropertyIds": [
-      "other-090",
-      "backup-aec50b2e5f8f1c5099"
+      "other-090"
     ],
-    "completeCount": 1,
+    "completeCount": 0,
     "partialCount": 1,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-visible-latest-notes.jsonl",
-    "contactsAdded": 2,
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-nocasa-advertising-correction.jsonl",
+    "contactsAdded": 1,
     "targetMissingPhoneEmailCountAtStart": 165,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
-    "note": "All 2 research outcomes were applied additively to canonical cards. 1 research outcomes are COMPLETE, 1 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 2,
-    "integratedAt": "2026-12-07T08:11:08.573Z"
+    "note": "Corrected the Nocasa contact-page advertising restriction using the official Impressum; the prior contrary note was erroneous. Nocasa remains only a medium-confidence parking/building-level lead, not a confirmed residential manager.",
+    "integratedCount": 0
   },
   "registrySync": {
     "status": "APPLIED",
@@ -9870,6 +9867,28 @@
       "targetMissingPhoneEmailCountAtStart": 165,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
       "note": "Added source-backed Nocasa team names without guessing obfuscated personal emails and surfaced the Soreina AG president/vice-president in the visible Via Nova 42/44 note."
+    },
+    {
+      "date": "2026-12-07",
+      "requestedCount": 1,
+      "newResearchCount": 0,
+      "recheckedCount": 1,
+      "selectedPositions": [
+        21
+      ],
+      "selectedPropertyIds": [
+        "other-090"
+      ],
+      "completeCount": 0,
+      "partialCount": 1,
+      "blockedCount": 0,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-nocasa-advertising-correction.jsonl",
+      "contactsAdded": 1,
+      "targetMissingPhoneEmailCountAtStart": 165,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
+      "note": "Corrected the Nocasa advertising restriction note from the official Impressum; no unsolicited advertising."
     }
   ]
 }

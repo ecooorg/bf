@@ -1,3 +1,13 @@
+## 2026-12-07 — P133.61 — Correct Nocasa advertising restriction note
+
+### Change record
+- Corrected the Nocasa contact-page note: the official Impressum expressly objects to advertising use of all contact addresses published on its website. The earlier note suggesting otherwise was incorrect.
+- Kept Nocasa as a medium-confidence building-level lead only because of its exact-address parking advertisement; no residential-apartment management mandate is asserted and no outreach is performed.
+
+### Technical record
+- CHANGE: staged a one-card additive provenance correction; canonical sync pending the normal integration workflow.
+- CHANGE: package patch advanced to 133.61; package-lock root identity metadata synchronized.
+
 ## 2026-12-07 — P133.60 — Surface latest source notes and named decision-makers
 
 ### Change record
