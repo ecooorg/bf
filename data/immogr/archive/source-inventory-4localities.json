@@ -23054,6 +23054,58 @@
       "finalUrl": "https://archive.org/details/citiesofclassica0000mcev",
       "captureReason": null,
       "capturedAt": "2026-12-06T09:54:39.816Z"
+    },
+    {
+      "recordId": "src-2f254cd66bee6051",
+      "locality": "trin",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Trin: /aktuell/publikationen/details.htm",
+      "url": "https://web.archive.org/web/20160624060555id_/http://www.trin.ch/aktuell/publikationen/details.htm?view_RufNews_OID=192&client_request_381_embDetailView=false",
+      "period": "Wayback CDX capture 2016",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.trin.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-a412735993163b74",
+      "locality": "trin",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Trin: /aktuell/publikationen/details.htm",
+      "url": "https://web.archive.org/web/20160623203210id_/http://www.trin.ch/aktuell/publikationen/details.htm?view_RufNews_OID=201&client_request_381_embDetailView=false",
+      "period": "Wayback CDX capture 2016",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.trin.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-ed3e0258a89a67b9",
+      "locality": "trin",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Trin: /aktuell/publikationen/details.htm",
+      "url": "https://web.archive.org/web/20160623144005id_/http://www.trin.ch/aktuell/publikationen/details.htm?view_RufNews_OID=202&client_request_381_embDetailView=false",
+      "period": "Wayback CDX capture 2016",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.trin.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-121715e6db44d0e4",
+      "locality": "trin",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Trin: VOA [Voice of America] Africa : August 19, 2019 03:00PM-04:00PM EDT",
+      "url": "https://archive.org/details/VOA_Africa_20190819_190000",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Trin%22%20OR%20description%3A%22Trin%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -23990,11 +24042,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T16:49:45.105Z",
+      "lastProbedAt": "2026-12-07T08:38:07.018Z",
       "leadsAdded": 35,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -24006,7 +24058,7 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
@@ -24021,12 +24073,12 @@
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T16:49:45.105Z",
+      "lastWaybackProbedAt": "2026-12-07T08:38:07.018Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -24049,41 +24101,45 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T16:49:45.105Z",
+      "lastProbedAt": "2026-12-07T08:38:07.018Z",
       "leadsAdded": 43,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "leads_added",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "provider_error",
+        "common_crawl": "error:HTTP_503",
         "swiss_archive_catalogue": "provider_error"
       },
-      "lastStatus": "leads_added",
+      "lastStatus": "provider_error",
       "lastErrorProviders": [
+        [
+          "wayback",
+          "http_503"
+        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ],
         [
           "common_crawl",
-          "provider_error"
+          "error:HTTP_503"
         ],
         [
           "swiss_archive_catalogue",
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T16:49:45.105Z",
+      "lastWaybackProbedAt": "2026-12-07T08:38:07.018Z",
       "leadYieldByProvider": {
-        "wayback": 3,
+        "wayback": 0,
         "e_periodica": 0,
         "swisscollections": 0,
         "internet_archive": 0,
@@ -24104,48 +24160,44 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T16:49:45.105Z",
-      "leadsAdded": 50,
+      "lastProbedAt": "2026-12-07T08:38:07.018Z",
+      "leadsAdded": 54,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
+        "internet_archive": "leads_added",
         "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "provider_error",
+        "common_crawl": "error:HTTP_503",
         "swiss_archive_catalogue": "provider_error"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "http_503"
-        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ],
         [
           "common_crawl",
-          "provider_error"
+          "error:HTTP_503"
         ],
         [
           "swiss_archive_catalogue",
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T16:49:45.105Z",
+      "lastWaybackProbedAt": "2026-12-07T08:38:07.018Z",
       "leadYieldByProvider": {
-        "wayback": 0,
+        "wayback": 3,
         "e_periodica": 0,
         "swisscollections": 0,
-        "internet_archive": 0,
+        "internet_archive": 1,
         "swiss_newspapers": 0,
         "common_crawl": 0,
         "swiss_archive_catalogue": 0
@@ -24163,11 +24215,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T16:49:45.105Z",
+      "lastProbedAt": "2026-12-07T08:38:07.018Z",
       "leadsAdded": 16,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
@@ -24179,7 +24231,7 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:The operation was aborted due to timeout"
         ],
         [
           "swiss_newspapers",
@@ -24194,12 +24246,12 @@
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T16:49:45.105Z",
+      "lastWaybackProbedAt": "2026-12-07T08:38:07.018Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -24222,23 +24274,23 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-05T16:49:45.105Z",
+      "lastProbedAt": "2026-12-07T08:38:07.018Z",
       "leadsAdded": 20,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "http_503",
+        "wayback": "error:fetch failed",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "provider_error",
+        "common_crawl": "error:HTTP_503",
         "swiss_archive_catalogue": "provider_error"
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
         [
           "wayback",
-          "http_503"
+          "error:fetch failed"
         ],
         [
           "swiss_newspapers",
@@ -24246,19 +24298,19 @@
         ],
         [
           "common_crawl",
-          "provider_error"
+          "error:HTTP_503"
         ],
         [
           "swiss_archive_catalogue",
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-05T16:49:45.105Z",
+      "lastWaybackProbedAt": "2026-12-07T08:38:07.018Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -25785,8 +25837,8 @@
       }
     }
   ],
-  "discoveryCursorLocality": "rhazuns",
-  "lastDiscoveryAt": "2026-12-07T00:24:25.991Z",
+  "discoveryCursorLocality": "trin-mulin",
+  "lastDiscoveryAt": "2026-12-07T08:38:07.018Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
