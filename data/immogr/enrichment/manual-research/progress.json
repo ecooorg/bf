@@ -254,7 +254,7 @@
       "address": "Bahnhofstrasse 14C, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Re-audited the exact-address parking-space lead and Nocasa's official contact, privacy and team pages. Nocasa is a plausible building-level route because it advertises parking at the exact address, but no residential-apartment management mandate is established. The official privacy notice objects to using contact addresses for advertising; this restriction is retained. Individual staff email addresses remain obfuscated and were not guessed. The earlier archive review still has an outstanding S11 check; PARTIAL.",
+      "outcome": "Rechecked the official Nocasa team page. It names Flurin Candinas as Partner/Verwaltungsrat and Vanessa Storz and Nadja Casty in Immobilien/Administration. Their public email strings are obfuscated, so no personal addresses were inferred. Because Nocasa advertises parking at the exact Bahnhofstrasse 14C address, these are medium-confidence building-level candidates only; no residential apartment management mandate is confirmed. Nocasa's Impressum expressly objects to advertising use of published contact addresses. The broader archive check remains PARTIAL.",
       "sourcesChecked": [
         "Lookmove exact property page",
         "Comparis Cazis listing detail",
@@ -262,7 +262,7 @@
       ],
       "researchCoverage": "Integrated into canonical card other-090; evidence source manual-research-2026-12-07-position-21.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 4
+      "contactsAdded": 1
     },
     {
       "position": 22,
@@ -1970,7 +1970,7 @@
       "address": "Via Nova 44, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Final review of Soreina AG's official portfolio/board page: it lists MFH Via Nova 42/44, Domat/Ems, under rental properties; Rolf Bühler is President and Marc Berger is Vice President. Berger Immobilien Treuhand AG is listed as Sekretariat/Verwaltung. This strengthens the medium-confidence building-level owner/decision-maker lead, but does not substitute for land-register confirmation or prove a mandate for the individual apartment.",
+      "outcome": "Rechecked the Soreina AG portfolio and board page. It lists MFH Via Nova 42/44, Domat/Ems, under rental properties, and names Rolf Bühler as President and Marc Berger as Vice President. Berger Immobilien Treuhand AG is listed as Sekretariat/Verwaltung. The building-level owner/decision-maker link remains medium-confidence; no land-register title or individual-unit mandate is asserted.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
@@ -7885,8 +7885,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-07T08:08:15.211Z",
+  "note": "All 2 research outcomes were applied additively to canonical cards. 1 research outcomes are COMPLETE, 1 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-07T08:11:08.573Z",
   "lastRun": {
     "date": "2026-12-07",
     "requestedCount": 2,
@@ -7905,28 +7905,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-visible-latest-notes.jsonl",
     "contactsAdded": 2,
     "targetMissingPhoneEmailCountAtStart": 165,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
-    "note": "Updated the Nocasa team-route note with named public staff and the Soreina AG board note with its president and vice president. Nocasa remains PARTIAL; no personal email patterns or confirmed unit-level mandates were inferred.",
-    "integratedCount": 0
+    "note": "All 2 research outcomes were applied additively to canonical cards. 1 research outcomes are COMPLETE, 1 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 2,
+    "integratedAt": "2026-12-07T08:11:08.573Z"
   },
   "registrySync": {
     "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-portfolio-decision-makers.jsonl",
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-visible-latest-notes.jsonl",
     "integratedCount": 2,
-    "completeCount": 2,
-    "partialCount": 0,
+    "completeCount": 1,
+    "partialCount": 1,
     "blockedCount": 0,
     "evidenceAdded": 0,
-    "contactsAdded": 2,
-    "contactsEnriched": 1,
+    "contactsAdded": 0,
+    "contactsEnriched": 2,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
     "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-07T08:08:15.211Z"
+    "integratedAt": "2026-12-07T08:11:08.573Z"
   },
   "runHistory": [
     {
