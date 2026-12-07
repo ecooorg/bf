@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:38:07.018Z",
-  "totalManualReview": 307,
+  "generatedAt": "2026-12-07T08:38:17.519Z",
+  "totalManualReview": 308,
   "manualDownloadCandidates": 0,
   "manualAccessCheckCandidates": 57,
-  "manualActionRequiredCandidates": 215,
+  "manualActionRequiredCandidates": 216,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -3552,6 +3552,19 @@
       "lastAttemptAt": "2026-12-05T01:36:33.495Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": true,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "trin",
+      "title": "Wayback snapshot candidate for Trin: /aktuell/publikationen/details.htm",
+      "url": "https://web.archive.org/web/20160624060555id_/http://www.trin.ch/aktuell/publikationen/details.htm?view_RufNews_OID=192&client_request_381_embDetailView=false",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-07T08:38:17.519Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
       "manualActionRequired": true,
       "originalAlreadyArchived": false
     },
