@@ -515,7 +515,7 @@ export function renderPropertyCardsHtml(
       const role = item.role !== 'unspecified' ? ' — ' + htmlEscape(item.role) : '';
       const confidence = item.confidence ? ' · Вероятность связи: ' + htmlEscape(item.confidence) : '';
       const review = item.reviewStatus === 'requires_confirmation' ? ' · требует подтверждения' : '';
-      const note = item.note ? '<div style="font-size:12px;color:#4d5660;margin-top:2px">' + htmlEscape(compactDisplayText(item.note, 280)) + '</div>' : '';
+      const note = item.note ? '<div style="font-size:12px;color:#4d5660;margin-top:2px">' + htmlEscape(compactDisplayText(item.note, 420)) + '</div>' : '';
       const source = item.sourceUrl ? '<div style="font-size:12px;margin-top:2px">' + htmlLink(item.sourceUrl, item.sourceTitle || 'Источник') + '</div>' : '';
       return '<div style="margin:5px 0;padding-left:8px;border-left:2px solid #e4e8ec"><div>' + label + role + confidence + review + '</div>' + note + source + '</div>';
     }).join('') : missing('Не указаны');

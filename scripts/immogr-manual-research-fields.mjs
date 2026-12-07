@@ -163,7 +163,7 @@ export function mergeManualContact(existing, candidate) {
   if (candidate.note) {
     if (!existing.note) { existing.note = candidate.note; changed = true; }
     else if (!String(existing.note).includes(candidate.note)) {
-      existing.note = String(existing.note) + ' Additional source note: ' + candidate.note;
+      existing.note = 'Latest source note: ' + candidate.note + ' Previous note: ' + String(existing.note);
       changed = true;
     }
   }

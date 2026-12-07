@@ -170,6 +170,7 @@ test('manual contact merge appends new provenance notes without discarding the o
   assert.equal(mergeManualContact(existing, candidate), true);
   assert.match(existing.note, /Original building-level note/);
   assert.match(existing.note, /Correction: official privacy notice prohibits advertising use/);
+  assert.ok(existing.note.indexOf('Correction: official privacy notice prohibits advertising use') < existing.note.indexOf('Original building-level note.'));
   assert.equal(existing.confidence, 'medium');
   const mergedNote = existing.note;
   assert.equal(mergeManualContact(existing, candidate), false);

@@ -1,3 +1,14 @@
+## 2026-12-07 — P133.60 — Surface latest source notes and named decision-makers
+
+### Change record
+- New contact notes now appear before older notes in the primary card, while earlier provenance is preserved. This prevents a recent correction or decision-maker qualification from being hidden by the display excerpt.
+- Expanded the exact-address Nocasa building-level lead with the names and published roles of Flurin Candinas (Partner/board member), Vanessa Storz and Nadja Casty (Immobilien/Administration). Their personal email strings remain obfuscated and were not inferred.
+- Expanded the Soreina AG board note to show Rolf Bühler (President) and Marc Berger (Vice President) alongside the Via Nova 42/44 portfolio evidence.
+
+### Technical record
+- CHANGE: staged a focused two-card additive note update; canonical sync pending the normal integration workflow.
+- CHANGE: package patch advanced to 133.60; package-lock root identity metadata synchronized.
+
 ## 2026-12-07 — P133.59 — Portfolio-level decision-maker leads
 
 ### Change record
