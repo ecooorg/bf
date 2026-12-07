@@ -7889,50 +7889,29 @@
   "lastUpdatedAt": "2026-12-07T08:05:13.498Z",
   "lastRun": {
     "date": "2026-12-07",
-    "requestedCount": 12,
+    "requestedCount": 2,
     "newResearchCount": 0,
-    "recheckedCount": 12,
+    "recheckedCount": 2,
     "selectedPositions": [
-      18,
-      21,
-      24,
-      26,
-      59,
-      76,
       140,
-      225,
-      279,
-      400,
-      553,
-      554
+      279
     ],
     "selectedPropertyIds": [
-      "rental-01462953f42b5540da",
-      "other-090",
-      "backup-0f5641729857666ddd",
-      "backup-475a747a289633eda1",
-      "supplied-20261203-b2-003",
-      "supplied-20261203-b2-015",
       "backup-aec50b2e5f8f1c5099",
-      "backup-dc67ee9d7b25005566",
-      "backup-de457a71896466c706",
-      "rental-d9ffd4636ef3213c1a",
-      "supplied-20261203-b2-063",
-      "supplied-20261203-b2-064"
+      "backup-de457a71896466c706"
     ],
-    "completeCount": 10,
-    "partialCount": 2,
+    "completeCount": 2,
+    "partialCount": 0,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
-    "status": "PARTIAL",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-conditional-building-contacts.jsonl",
-    "contactsAdded": 35,
-    "targetMissingPhoneEmailCountAtStart": 166,
+    "status": "COMPLETE",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-portfolio-decision-makers.jsonl",
+    "contactsAdded": 3,
+    "targetMissingPhoneEmailCountAtStart": 165,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
-    "note": "All 12 research outcomes were applied additively to canonical cards. 10 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 12,
-    "integratedAt": "2026-12-07T08:05:13.498Z"
+    "note": "Added Benno Patt as a medium-confidence portfolio-level decision-maker candidate for PKGR's Vilanstrasse 13 listing and expanded the Soreina AG board evidence for Via Nova 42/44. No confirmed individual-unit ownership or mandate is asserted.",
+    "integratedCount": 0
   },
   "registrySync": {
     "status": "APPLIED",
@@ -9842,6 +9821,30 @@
       "targetMissingPhoneEmailCountAtStart": 166,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
       "note": "Conditional same-building contacts and named decision-maker candidates added with qualitative confidence, source provenance and explicit unit-level caveats. No confirmed owner attribution; Soreina AG and Marc Berger remain medium-confidence candidates requiring confirmation."
+    },
+    {
+      "date": "2026-12-07",
+      "requestedCount": 2,
+      "newResearchCount": 0,
+      "recheckedCount": 2,
+      "selectedPositions": [
+        140,
+        279
+      ],
+      "selectedPropertyIds": [
+        "backup-aec50b2e5f8f1c5099",
+        "backup-de457a71896466c706"
+      ],
+      "completeCount": 2,
+      "partialCount": 0,
+      "blockedCount": 0,
+      "status": "COMPLETE",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-portfolio-decision-makers.jsonl",
+      "contactsAdded": 3,
+      "targetMissingPhoneEmailCountAtStart": 165,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
+      "note": "Added Benno Patt as a medium-confidence portfolio-level decision-maker candidate; strengthened Soreina board evidence with President Rolf Bühler and Vice President Marc Berger."
     }
   ]
 }

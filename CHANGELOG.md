@@ -1,3 +1,14 @@
+## 2026-12-07 — P133.59 — Portfolio-level decision-maker leads
+
+### Change record
+- Added Benno Patt (Head of Real Estate Investments) as a medium-confidence portfolio-level decision-maker candidate for the exact Vilanstrasse 13 / PKGR listing, with official phone/email and a clear no-building-assignment caveat.
+- Strengthened the Via Nova 42/44 Soreina AG note with the official board roles of President Rolf Bühler and Vice President Marc Berger; the company remains a medium-confidence building-level owner/decision-maker candidate, not a verified land-register attribution.
+- No contact was promoted to confirmed owner or unit manager.
+
+### Technical record
+- CHANGE: staged a focused two-card additive research batch; canonical sync pending the normal integration workflow.
+- CHANGE: package patch advanced to 133.59; package-lock root identity metadata synchronized.
+
 ## 2026-12-07 — P133.58 — Preserve compact Markdown budget
 
 ### Change record
