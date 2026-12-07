@@ -1,3 +1,13 @@
+## 2026-12-07 — P133.58 — Preserve compact Markdown budget
+
+### Change record
+- Kept the primary card and compact HTML exhaustive for contact routes and evidence-backed decision-maker candidates.
+- Restored the Markdown summary's bounded contact-list budget while retaining confidence, note and source fields for the displayed entries; overflow remains explicitly noted as retained in the canonical source record.
+
+### Technical record
+- CHANGE: package patch advanced to 133.58; package-lock root identity metadata synchronized.
+- VERIFY: ImmoGR archive tests, canonical compact export and pending manual-research integration workflow.
+
 ## 2026-12-07 — P133.57 — Contact display regression fixes
 
 ### Change record

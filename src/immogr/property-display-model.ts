@@ -431,14 +431,14 @@ export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string 
       ? listText(model.otherParties, limits.otherParties, item => [compactDisplayText(item.name, limits.partyName), compactDisplayText(item.role, limits.partyRole), item.postalAddress ? compactDisplayText(item.postalAddress, limits.partyAddress) : null].filter(Boolean).join(' — '))
       : 'Not recorded'),
     '- **Public contact details and likely responsible parties:** ' + (model.contacts.length
-      ? model.contacts.map(item => [
+      ? listText(model.contacts, limits.contacts, item => [
           item.name && item.name !== item.value ? compactDisplayText(item.name, 120) : null,
           item.type + ': ' + compactDisplayText(item.value, limits.contactValue),
           compactDisplayText(item.role, limits.contactRole),
           item.confidence ? 'link confidence: ' + item.confidence : null,
-          item.note ? compactDisplayText(item.note, 240) : null,
+          item.note ? compactDisplayText(item.note, 180) : null,
           item.sourceUrl ? 'source: ' + item.sourceUrl : null
-        ].filter(Boolean).join(' — ')).join('; ')
+        ].filter(Boolean).join(' — '))
       : 'Not recorded'),
     '- **Price / rate:** ' + (model.price ? compactDisplayText(model.price, 80) : 'Not recorded'),
     '- **Rental history:** ' + (model.rentalHistory.length
