@@ -10,6 +10,7 @@ on:
       - 'scripts/immogr-integrate-manual-research.mjs'
       - 'scripts/immogr-integrate-valuation-candidate.mjs'
       - 'tests/immogr-canonical-registry.test.mjs'
+      - 'tests/immogr-archive-collector.test.mjs'
       - 'scripts/immogr-integrate-discovery-batch.mjs'
       - 'scripts/immogr-property-card-export.mjs'
       - 'server/immogr/canonical-registry.ts'

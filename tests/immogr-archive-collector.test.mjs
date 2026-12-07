@@ -391,7 +391,7 @@ test('archive cards expose supporting manual upload documents in the user interf
  assert.match(archive, /const supportingDocuments = documentIndex\.filter/);
  assert.match(ui, /card\.supportingDocuments\?\.length/);
  assert.match(ui, /immogr-manual-supporting-documents/);
- assert.match(ui, /Документы/);
+ assert.match(ui, /Documents/);
 });
 
 test('archive admission rejects known noise and requires whole-phrase locality signals',()=>{
@@ -1188,14 +1188,14 @@ test('ImmoGR UI uses the shared display model and Russian presentation labels',a
  const canonical=await readFile(new URL('../server/immogr/canonical-registry.ts',import.meta.url),'utf8');
  assert.match(ui,/toPropertyDisplayModel\(card\)/);
  assert.doesNotMatch(ui,/card\.roles\.map\(role=>role\.name\)/);
- assert.match(ui,/Адрес:/);
- assert.match(ui,/Тип и характеристики:/);
- assert.match(ui,/Страница объекта:/);
+ assert.match(ui,/Address:/);
+ assert.match(ui,/Type and characteristics:/);
+ assert.match(ui,/Property page:/);
  assert.match(ui,/model\.propertyUrl/);
- assert.match(ui,/Владелец \/ арендодатель:/);
- assert.match(ui,/Проверка:/);
- assert.match(ui,/Дополнительно/);
- assert.doesNotMatch(ui,/Дополнительно[\s\S]{0,200}Тип и характеристики:/);
+ assert.match(ui,/Owner \/ landlord:/);
+ assert.match(ui,/Review:/);
+ assert.match(ui,/Additional details/);
+ assert.doesNotMatch(ui,/Additional details[\s\S]{0,200}Type and characteristics:/);
  assert.match(exporter,/renderCanonicalPropertyCardsHtml\(properties\)/);
  assert.match(exporter,/data\/immogr-properties-compact\.html/);
  assert.doesNotMatch(exporter,/PROPERTY_CARDS_ARCHIVE_401\.md|saved-cards\.json/);
@@ -1216,7 +1216,7 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
  assert.ok(html.indexOf('id="property-p1"')<html.indexOf('id="property-p2"'));
  assert.ok(!html.includes('<h3'));
  assert.ok(html.includes('<nav class="toc"'));
- assert.ok(html.includes('<h1>Оглавление</h1>'));
+ assert.ok(html.includes('<h1>Locality index</h1>'));
  assert.ok(html.includes('All-2'));
  assert.ok(html.includes('class="toc-list"'));
  assert.ok(html.includes('Bonaduz-2'));
@@ -1225,19 +1225,19 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
  assert.ok(html.includes('strong{color:#188038}'));
  assert.ok(html.includes('.missing-value{color:#d93025}'));
  assert.ok(html.includes('color:#000;font:14px/1.5'));
- assert.ok(html.includes('<span class="missing-value">Не указан</span>'));
- assert.ok(html.includes('<span class="missing-value">Описание не указано</span>'));
+ assert.ok(html.includes('<span class="missing-value">Not specified</span>'));
+ assert.ok(html.includes('<span class="missing-value">Description not provided</span>'));
  assert.ok(html.includes('Google Maps:'));
- assert.ok(html.includes('Контактная информация:'));
- assert.ok(html.includes('Описание:'));
- assert.ok(html.includes('Тип и характеристики:'));
- assert.ok(html.includes('Страница объекта:'));
+ assert.ok(html.includes('Contact information:'));
+ assert.ok(html.includes('Description:'));
+ assert.ok(html.includes('Type and characteristics:'));
+ assert.ok(html.includes('Property page:'));
  assert.ok(html.includes('href=\"https://example.org/property/zeta-house-1234567890abcdef\"'));
- assert.ok(html.includes('Прямая ссылка не найдена'));
+ assert.ok(html.includes('Direct link not found'));
  assert.ok(!html.includes('Source excerpt'));
- assert.ok(html.includes('<summary>Дополнительно</summary>'));
- assert.ok(html.includes('Роли и происхождение контактов'));
- assert.ok(html.includes('Объектов пока нет'));
+ assert.ok(html.includes('<summary>Additional details</summary>'));
+ assert.ok(html.includes('Contact roles and provenance'));
+ assert.ok(html.includes('No properties yet'));
  assert.equal((html.match(/class="card"/g)||[]).length,2);
 });
 
@@ -1257,7 +1257,7 @@ test('ImmoGR app groups locality links into one continuous wrapping index with l
  assert.ok(ui.includes('.immogr-card .immogr-missing{color:#d93025}'));
  assert.ok(ui.includes('.immogr-card{color:#000}'));
  assert.ok(ui.includes('className="immogr-missing"'));
- assert.ok(ui.includes('Фрагменты доказательств'));
+ assert.ok(ui.includes('Evidence excerpts'));
 });
 
 test('generated compact HTML file contains all canonical cards in the same six-field primary layout',async()=>{
@@ -1276,8 +1276,8 @@ test('generated compact HTML file contains all canonical cards in the same six-f
  const localityNames=toc.split('<a href="#locality-').slice(1).map(part=>part.split('>')[1].split('<')[0].match(/^(.*)-[0-9]+$/)[1]);
  assert.deepEqual(localityNames,[...localityNames].sort((a,b)=>a.localeCompare(b,'de-CH')));
  for(const card of cards){
-  for(const label of ['Адрес:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'])assert.ok(card.includes('<strong>'+label+'</strong>'));
-  assert.equal(card.split('<summary>Дополнительно</summary>').length-1,1);
+  for(const label of ['Address:','Number of rooms:','Price:','Google Maps:','Contact information:','Description:'])assert.ok(card.includes('<strong>'+label+'</strong>'));
+  assert.equal(card.split('<summary>Additional details</summary>').length-1,1);
  }
  assert.ok(html.indexOf('<nav class="toc"')<html.indexOf('<section class="locality"'));
  assert.ok(html.includes('flex-wrap:wrap'));
