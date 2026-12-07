@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:38:17.519Z",
+  "generatedAt": "2026-12-07T08:38:41.460Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3226,10 +3226,10 @@
     "trin": {
       "queue": {
         "total": 26,
-        "pending": 3,
+        "pending": 2,
         "captured": 6,
         "metadata_only": 1,
-        "manual_review": 16,
+        "manual_review": 17,
         "error": 0,
         "other": 0
       },
@@ -3271,10 +3271,10 @@
           "total": 6
         },
         "wayback_discovery": {
-          "pending": 2,
+          "pending": 1,
           "captured": 0,
           "metadata_only": 0,
-          "manual_review": 10,
+          "manual_review": 11,
           "error": 0,
           "other": 0,
           "total": 12
