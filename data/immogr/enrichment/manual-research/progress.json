@@ -1970,7 +1970,7 @@
       "address": "Via Nova 44, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Newhome listing at Via Nova 44 names Berger Immobilien Treuhand AG and contact Alessia Vitalini. A second official source, Soreina AG's portfolio page, lists MFH Via Nova 42/44 among its rental properties, describes Soreina as owning rental apartments, names Marc Berger as Vice President, and identifies Berger Immobilien as the secretariat/administration route. Soreina AG and Marc Berger are added as medium-confidence building-level decision-maker candidates; legal title and personal unit mandate are not independently verified.",
+      "outcome": "Final review of Soreina AG's official portfolio/board page: it lists MFH Via Nova 42/44, Domat/Ems, under rental properties; Rolf Bühler is President and Marc Berger is Vice President. Berger Immobilien Treuhand AG is listed as Sekretariat/Verwaltung. This strengthens the medium-confidence building-level owner/decision-maker lead, but does not substitute for land-register confirmation or prove a mandate for the individual apartment.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
@@ -1978,7 +1978,7 @@
       ],
       "researchCoverage": "Integrated into canonical card backup-aec50b2e5f8f1c5099; evidence source manual-research-2026-12-07-position-140.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 4
+      "contactsAdded": 1
     },
     {
       "position": 141,
@@ -3971,7 +3971,7 @@
       "propertyId": "backup-de457a71896466c706",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact Newhome listing for the 4.5-room apartment at Vilanstrasse 13 names Pensionskasse Graubünden as provider and Mayer Alfred as viewing contact. The official PKGR contact page publishes the Immobilien mailbox and switchboard; the official team page identifies Urs Bearth as Head of Property Management and Anna Bühler as Property Manager. Their individual responsibility for this building is not published, so they are medium-confidence building-level candidates only.",
+      "outcome": "Additional official PKGR team-page review: Benno Patt is Head of Real Estate Investments (Leiter Immobilienanlagen) and publishes a direct work phone and email. Because the exact Newhome listing names PKGR as provider for Vilanstrasse 13, Benno is a medium-confidence portfolio-level decision-maker candidate. No building-specific assignment or legal ownership is asserted.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
@@ -3979,7 +3979,7 @@
       ],
       "researchCoverage": "Integrated into canonical card backup-de457a71896466c706; evidence source manual-research-2026-12-07-position-279.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 6
+      "contactsAdded": 2
     },
     {
       "position": 280,
@@ -7885,8 +7885,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 12 research outcomes were applied additively to canonical cards. 10 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-07T08:05:13.498Z",
+  "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-07T08:08:15.211Z",
   "lastRun": {
     "date": "2026-12-07",
     "requestedCount": 2,
@@ -7905,28 +7905,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "COMPLETE",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-portfolio-decision-makers.jsonl",
     "contactsAdded": 3,
     "targetMissingPhoneEmailCountAtStart": 165,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
-    "note": "Added Benno Patt as a medium-confidence portfolio-level decision-maker candidate for PKGR's Vilanstrasse 13 listing and expanded the Soreina AG board evidence for Via Nova 42/44. No confirmed individual-unit ownership or mandate is asserted.",
-    "integratedCount": 0
+    "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 2,
+    "integratedAt": "2026-12-07T08:08:15.211Z"
   },
   "registrySync": {
     "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-conditional-building-contacts.jsonl",
-    "integratedCount": 12,
-    "completeCount": 10,
-    "partialCount": 2,
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-portfolio-decision-makers.jsonl",
+    "integratedCount": 2,
+    "completeCount": 2,
+    "partialCount": 0,
     "blockedCount": 0,
-    "evidenceAdded": 12,
-    "contactsAdded": 15,
-    "contactsEnriched": 20,
+    "evidenceAdded": 0,
+    "contactsAdded": 2,
+    "contactsEnriched": 1,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
     "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-07T08:05:13.498Z"
+    "integratedAt": "2026-12-07T08:08:15.211Z"
   },
   "runHistory": [
     {
