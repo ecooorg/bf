@@ -7915,7 +7915,7 @@
     "contactsAdded": 35,
     "targetMissingPhoneEmailCountAtStart": 166,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
-    "note": "Re-audited the attached contact archive, all 10 recent manual-research JSONL batches, and repository-local uploaded property batches 3–14. Added only exact-property or documented same-building candidates; adjacent house numbers and mismatched apartment units were not cross-linked. No owner attribution added.",
+    "note": "Re-audited the attached contact archive, all 10 recent manual-research JSONL batches, and repository-local uploaded property batches 3–14. Added only exact-property or documented same-building candidates; adjacent house numbers and mismatched apartment units were not cross-linked. No confirmed owner attribution was added; Soreina AG and Marc Berger are medium-confidence building-level candidates requiring confirmation.",
     "integratedCount": 6,
     "integratedAt": "2026-12-06T18:42:54.391Z"
   },
@@ -9826,7 +9826,7 @@
       "contactsAdded": 35,
       "targetMissingPhoneEmailCountAtStart": 166,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
-      "note": "Conditional same-building contacts and named decision-maker candidates added with qualitative confidence, source provenance and explicit unit-level caveats."
+      "note": "Conditional same-building contacts and named decision-maker candidates added with qualitative confidence, source provenance and explicit unit-level caveats. No confirmed owner attribution; Soreina AG and Marc Berger remain medium-confidence candidates requiring confirmation."
     }
   ]
 }

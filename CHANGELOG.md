@@ -1,8 +1,19 @@
+## 2026-12-07 — P133.57 — Contact display regression fixes
+
+### Change record
+- Kept the established primary-card label while exposing all public contact routes, evidence-backed decision-maker roles, confidence, notes and source links.
+- Restricted synthetic role-only contact entries to decision-relevant, source-backed roles; unrelated historical role metadata remains in the source record and does not inflate the visible contact list.
+- Corrected the confidence label capitalization and updated regression assertions.
+
+### Technical record
+- CHANGE: package patch advanced to 133.57; package-lock root identity metadata synchronized.
+- VERIFY: re-run ImmoGR archive tests, canonical compact export and the pending manual-research integration workflow.
+
 ## 2026-12-07 — P133.56 — Visible contact confidence and conditional building leads
 
 ### Change record
 - Expanded the contact policy to retain plausible same-building property-manager, listing-agent and decision-maker candidates with explicit building-level scope and qualitative confidence; exact-address-only leads remain low-confidence candidates.
-- Re-audited the attached archive, recent manual-research batches and repository-local uploaded property batches. Staged source-backed candidates for 12 existing canonical cards; no new property IDs or owner attributions were introduced.
+- Re-audited the attached archive, recent manual-research batches and repository-local uploaded property batches. Staged source-backed candidates for 12 existing canonical cards; no new property IDs or confirmed owner/landlord attributions were introduced; Soreina AG and Marc Berger are only medium-confidence building-level candidates requiring confirmation.
 - Property cards now surface all contact routes and named-party roles in the primary card, including confidence, review status, source link and explanatory note. Existing notes are preserved; later corrections are appended rather than replacing provenance.
 - Preserved unit/building boundaries: the DEFLORIN contact on a 4.5-room listing is not copied to unrelated 2-room/2.5-room apartments, and PKGR's Vilanstrasse 9/11/13 portfolio is not copied to Vilanstrasse 5.
 

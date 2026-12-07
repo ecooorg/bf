@@ -291,6 +291,9 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
       continue;
     }
     const role = roleLabel(item.role) || 'unclassified contact';
+    const eligibleRoles = new Set(['owner landlord','property manager','agency','host','viewing contact','listing contact route','public contact role unverified','address candidate','owner','landlord','property owner','contact person','decision maker','responsible person']);
+    const hasRoleEvidence = Boolean(clean(item.sourceUrl) || clean(item.sourceTitle) || clean(item.note) || (clean(item.confidence) && clean(item.confidence) !== 'unassessed'));
+    if (!eligibleRoles.has(role) || !hasRoleEvidence) continue;
     const directness = /agency|manager|advertiser|listing|viewing|host|property/.test(role)
       ? 'intermediary_contact' : 'public_contact_unclassified';
     mergeContact({
@@ -510,7 +513,7 @@ export function renderPropertyCardsHtml(
         ? '<strong>' + htmlEscape(item.name || item.value) + '</strong>'
         : (item.name ? '<strong>' + htmlEscape(item.name) + ':</strong> ' : '') + htmlContact(item);
       const role = item.role !== 'unspecified' ? ' — ' + htmlEscape(item.role) : '';
-      const confidence = item.confidence ? ' · вероятность связи: ' + htmlEscape(item.confidence) : '';
+      const confidence = item.confidence ? ' · Вероятность связи: ' + htmlEscape(item.confidence) : '';
       const review = item.reviewStatus === 'requires_confirmation' ? ' · требует подтверждения' : '';
       const note = item.note ? '<div style="font-size:12px;color:#4d5660;margin-top:2px">' + htmlEscape(compactDisplayText(item.note, 280)) + '</div>' : '';
       const source = item.sourceUrl ? '<div style="font-size:12px;margin-top:2px">' + htmlLink(item.sourceUrl, item.sourceTitle || 'Источник') + '</div>' : '';
@@ -560,7 +563,7 @@ export function renderPropertyCardsHtml(
       '<p><strong>Количество комнат:</strong> ' + (model.rooms == null ? missing('Не указано') : htmlEscape(model.rooms) + (model.roomsRequiresConfirmation ? ' (предварительно)' : '')) + '</p>' +
       '<p><strong>Цена:</strong> ' + (model.price ? htmlEscape(model.price) : missing('Не указана')) + '</p>' +
       '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Открыть карту') + '</p>' +
-      '<div class="contact-section"><strong>Контакты и вероятные ответственные лица:</strong> ' + contacts + '</div>' +
+      '<div class="contact-section"><strong>Контактная информация:</strong> ' + contacts + '</div>' +
       '<p><strong>Описание:</strong> ' + (model.description ? htmlEscape(model.description) : missing('Описание не указано')) + '</p>' +
       '<details><summary>Дополнительно</summary><div class="extra">' +
       provisional + parties + rental +
