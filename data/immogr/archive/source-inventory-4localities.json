@@ -23054,19 +23054,6 @@
       "finalUrl": "https://archive.org/details/citiesofclassica0000mcev",
       "captureReason": null,
       "capturedAt": "2026-12-06T09:54:39.816Z"
-    },
-    {
-      "recordId": "src-99faa10ef06bae34",
-      "locality": "reichenau",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Reichenau: Gerhard Richter (German, 1932 - )",
-      "url": "https://archive.org/details/1445611955Sxvefixmhsv50dybnifo_201903",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Reichenau%22%20OR%20description%3A%22Reichenau%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
