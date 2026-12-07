@@ -1218,7 +1218,8 @@ test('compact HTML catalogue keeps every card in one uniform primary/additional 
  assert.ok(html.includes('<nav class="toc"'));
  assert.ok(html.includes('<h1>Locality index</h1>'));
  assert.ok(html.includes('All-2'));
- assert.ok(html.includes('class="toc-list"'));
+ assert.ok(html.startsWith('<!doctype html><html lang="en">'));
+  assert.ok(html.includes('class="toc-list"'));
  assert.ok(html.includes('Bonaduz-2'));
  assert.ok(html.includes('Araschgen-0'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));

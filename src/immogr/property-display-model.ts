@@ -576,7 +576,7 @@ export function renderPropertyCardsHtml(
   const sections = groups.map(group => '<section class="locality" id="locality-' + htmlEscape(group.id) + '">' +
     '<h2>' + htmlEscape(group.name) + ' <span>(' + group.cards.length + ')</span></h2>' +
     (group.cards.length ? group.cards.map(renderCard).join('') : '<p class="empty">No properties yet.</p>') + '</section>').join('');
-  return '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<meta name="description" content="Compact catalogue of canonical ImmoGR properties.">' +
     '<title>ImmoGR — Compact Property Register</title><style>' +
     '*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f6f8;color:#000;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}' +

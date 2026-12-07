@@ -502,6 +502,7 @@ test('compact canonical HTML export mirrors the canonical registry and has all 4
   assert.equal((card.match(/<h3\b/g)||[]).length,0);
  }
  assert.ok(directObjectLinks>0,'At least one card with verified property-specific detail evidence should have a direct object link');
+ assert.ok(html.startsWith('<!doctype html><html lang="en">'));
  assert.ok(html.includes('aria-label="Locality index"'));
  for (const label of ['Address:','Type and characteristics:','Property page:','Number of rooms:','Price:','Google Maps:','Contact information:','Description:']) assert.ok(html.includes('<strong>'+label+'</strong>'),label);
  assert.ok(html.includes('<summary>Additional details</summary>'));
