@@ -8,7 +8,7 @@
 ### Technical record
 - CHANGE: added an ImmoGR interface-language boundary to the module instructions and English-label regression checks.
 - CHANGE: package patch advanced to 133.62; package-lock root identity metadata synchronized.
-- VERIFY: pending CI, compact-render workflow, ImmoGR archive tests and Render deployment for this commit.
+- VERIFY: Core CI (tests, typecheck, source-first smoke and production build), ImmoGR archive self-test, archive regression and compact HTML render passed. Canonical registry remains at 563 objects with no new cards. Render deployment of the P133.62 application and generated HTML is LIVE.
 
 ## 2026-12-07 — P133.61 — Correct Nocasa advertising restriction note
 
