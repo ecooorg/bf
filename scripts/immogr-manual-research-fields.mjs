@@ -160,7 +160,13 @@ export function mergeManualContact(existing, candidate) {
   if ((confidenceRank[candidate.confidence] ?? 0) > (confidenceRank[existing.confidence] ?? 0)) {
     existing.confidence = candidate.confidence; changed = true;
   }
-  if (!existing.note && candidate.note) { existing.note = candidate.note; changed = true; }
+  if (candidate.note) {
+    if (!existing.note) { existing.note = candidate.note; changed = true; }
+    else if (!String(existing.note).includes(candidate.note)) {
+      existing.note = String(existing.note) + ' Additional source note: ' + candidate.note;
+      changed = true;
+    }
+  }
   if (!existing.source && candidate.source) { existing.source = candidate.source; changed = true; }
   const sources = [...(existing.sources || []), ...(existing.source ? [existing.source] : []), ...(candidate.sources || []), ...(candidate.source ? [candidate.source] : [])];
   const unique = [...new Map(sources.filter(Boolean).map(item => [String(item.url || '') + '|' + String(item.title || ''), item])).values()];

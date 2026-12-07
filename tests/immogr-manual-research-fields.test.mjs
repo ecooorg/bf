@@ -149,3 +149,29 @@ test('exact-address phone and email candidates are retained but forcibly marked 
     assert.equal(contact.source.url, 'https://example.ch/address');
   }
 });
+
+
+test('manual contact merge appends new provenance notes without discarding the original note', () => {
+  const existing = {
+    type: 'website', value: 'https://nocasa.example/contact',
+    role: 'public_contact_role_unverified', directness: 'intermediary_contact',
+    confidence: 'low', note: 'Original building-level note.',
+    source: { url: 'https://nocasa.example/contact', title: 'Original source' },
+    sources: [{ url: 'https://nocasa.example/contact', title: 'Original source' }]
+  };
+  const candidate = {
+    type: 'website', value: 'https://nocasa.example/contact',
+    role: 'public_contact_role_unverified', directness: 'intermediary_contact',
+    confidence: 'medium', reviewStatus: 'requires_confirmation',
+    note: 'Correction: official privacy notice prohibits advertising use.',
+    source: { url: 'https://nocasa.example/privacy', title: 'Official privacy notice' },
+    sources: [{ url: 'https://nocasa.example/privacy', title: 'Official privacy notice' }]
+  };
+  assert.equal(mergeManualContact(existing, candidate), true);
+  assert.match(existing.note, /Original building-level note/);
+  assert.match(existing.note, /Correction: official privacy notice prohibits advertising use/);
+  assert.equal(existing.confidence, 'medium');
+  const mergedNote = existing.note;
+  assert.equal(mergeManualContact(existing, candidate), false);
+  assert.equal(existing.note, mergedNote);
+});

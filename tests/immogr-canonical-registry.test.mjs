@@ -605,7 +605,7 @@ test('valuation candidate enriches only high-probability fields and keeps every 
 });
 
 
-test('provisional characteristics are kept in Additional details while phone and email stay visible in contacts', () => {
+test('contact routes, named roles, confidence and provenance are visible on the primary property card', () => {
  const card = {
   id:'provisional-card',title:'Wohnung Stationsstrasse 12',locality:'Igis',rooms:3,areaSqm:75,
   buildingYear:'1980',buildingAreaSqm:220,buildingFloors:'4',dwellingFloorText:'1. OG (GWR code 3101)',
@@ -613,8 +613,9 @@ test('provisional characteristics are kept in Additional details while phone and
   contacts:[
    {type:'phone',value:'+41 81 000 00 01',role:'agency'},
    {type:'email',value:'office@example.test',role:'agency'},
-   {type:'website',value:'https://agency.example/contact',role:'agency'}
+   {type:'website',value:'https://agency.example/contact',name:'Agency contact route',role:'agency',confidence:'low',reviewStatus:'requires_confirmation',note:'Address candidate only; the exact building link is not a unit-level mandate.',source:{url:'https://agency.example/contact',title:'Agency contact page'}}
   ],
+  roles:[{name:'Case Manager',role:'property_manager',confidence:'medium',note:'Named on the official team page; building-level candidate only, with no confirmed unit mandate.',sourceUrl:'https://agency.example/team'}],
   fieldEvidence:{
    rooms:{confidence:'high',reviewStatus:'requires_confirmation',note:'Unique exact rooms + area match.'},
    areaSqm:{confidence:'high',reviewStatus:'requires_confirmation',note:'Unique exact rooms + area match.'},
@@ -641,9 +642,12 @@ test('provisional characteristics are kept in Additional details while phone and
  assert.doesNotMatch(primary,/Предположительные характеристики — требуют подтверждения/);
  assert.match(primary,/href="tel:\+41810000001"/);
  assert.match(primary,/href="mailto:office@example\.test"/);
- const contactStart=primary.indexOf('<p><strong>Контактная информация:');
- const contactLine=primary.slice(contactStart,primary.indexOf('</p>',contactStart));
- assert.equal(contactLine.includes('agency.example/contact'),false);
+ assert.match(primary,/agency\.example\/contact/);
+ assert.match(primary,/Agency contact route/);
+ assert.match(primary,/Case Manager/);
+ assert.match(primary,/Вероятность связи: low/);
+ assert.match(primary,/Address candidate only/);
+ assert.match(primary,/agency\.example\/team/);
  assert.match(additional,/agency\.example\/contact/);
  assert.match(primary,/предварительно/);
 });

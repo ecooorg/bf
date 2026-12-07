@@ -30,8 +30,8 @@ export type PropertyCardInput = {
   status?: string | null;
   evidence?: Array<{ sourceId?: string; documentId?: string; url?: string; title?: string; entry?: string | null; quote?: string | null; page?: number | null; confidence?: string | null; retrievedAt?: string | null; publishedAt?: string | null; sourceType?: string; feature?: string }>;
   rentalEpisodes?: Array<{ from?: string | null; to?: string | null; format?: string | null }>;
-  roles?: Array<{ name?: string | null; role: string; confidence?: string | null; contactAddress?: string | null }>;
-  contacts?: Array<{ type: string; value: string; role?: string | null; directness?: string | null; source?: { url?: string; title?: string }; sources?: Array<{ url?: string; title?: string }> }>;
+  roles?: Array<{ name?: string | null; role: string; confidence?: string | null; contactAddress?: string | null; note?: string | null; sourceUrl?: string | null; sourceTitle?: string | null; reviewStatus?: string | null }>;
+  contacts?: Array<{ type: string; value: string; name?: string | null; contactPerson?: string | null; role?: string | null; directness?: string | null; confidence?: string | null; note?: string | null; reviewStatus?: string | null; source?: { url?: string; title?: string }; sources?: Array<{ url?: string; title?: string }> }>;
   supportingDocuments?: Array<{ id: string; title: string; url: string; excerpt?: string; sourceFamily?: string; pageCount?: number; sha256?: string }>;
   aliases?: string[];
   propertyId?: string;
@@ -39,7 +39,7 @@ export type PropertyCardInput = {
   [key: string]: any;
 };
 
-export type DisplayContact = { type: string; value: string; role: string; directness: string };
+export type DisplayContact = { type: string; value: string; role: string; directness: string; name?: string; confidence?: string; note?: string; reviewStatus?: string; sourceUrl?: string; sourceTitle?: string };
 export type PropertyDisplayModel = {
   title: string;
   locality: string;
@@ -242,14 +242,64 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
     if (!otherPartyMap.has(key)) otherPartyMap.set(key, party);
   }
   const contactMap = new Map<string, DisplayContact>();
+  const mergeContact = (candidate: DisplayContact) => {
+    const key = [candidate.type, candidate.value.toLocaleLowerCase('und')].join('|');
+    const existing = contactMap.get(key);
+    if (!existing) { contactMap.set(key, candidate); return; }
+    if (!existing.name && candidate.name) existing.name = candidate.name;
+    if (!existing.confidence && candidate.confidence) existing.confidence = candidate.confidence;
+    if (!existing.note && candidate.note) existing.note = candidate.note;
+    if (!existing.reviewStatus && candidate.reviewStatus) existing.reviewStatus = candidate.reviewStatus;
+    if (!existing.sourceUrl && candidate.sourceUrl) existing.sourceUrl = candidate.sourceUrl;
+    if (!existing.sourceTitle && candidate.sourceTitle) existing.sourceTitle = candidate.sourceTitle;
+    if (existing.role === 'unspecified' && candidate.role !== 'unspecified') existing.role = candidate.role;
+    if (existing.directness === 'unknown' && candidate.directness !== 'unknown') existing.directness = candidate.directness;
+  };
+  const displayNameKey = (value: unknown) => {
+    const normalized = clean(value);
+    return normalized ? normalized.split(/\s+[—–-]\s+/u)[0].toLocaleLowerCase('und') : '';
+  };
   for (const item of card.contacts || []) {
     const value = clean(item.value);
     if (!value) continue;
-    const type = roleLabel(item.type);
-    const key = [type, value.toLocaleLowerCase('und')].join('|');
-    if (!contactMap.has(key)) contactMap.set(key, {
-      type, value, role: clean(item.role) || 'unspecified',
-      directness: clean(item.directness) || 'unknown'
+    mergeContact({
+      type: roleLabel(item.type), value,
+      name: clean(item.name) || clean(item.contactPerson) || undefined,
+      role: clean(item.role) || 'unspecified',
+      directness: clean(item.directness) || 'unknown',
+      confidence: clean(item.confidence) || undefined,
+      note: clean(item.note) || undefined,
+      reviewStatus: clean(item.reviewStatus) || undefined,
+      sourceUrl: clean(item.source?.url) || clean(item.sources?.[0]?.url) || undefined,
+      sourceTitle: clean(item.source?.title) || clean(item.sources?.[0]?.title) || undefined
+    });
+  }
+  for (const item of roles) {
+    const name = clean(item.name);
+    if (!name) continue;
+    const nameKey = name.toLocaleLowerCase('und');
+    const matchingContact = [...contactMap.values()].find(contact =>
+      [contact.name, contact.value].some(value => displayNameKey(value) === nameKey)
+    );
+    if (matchingContact) {
+      if (!matchingContact.confidence && clean(item.confidence)) matchingContact.confidence = clean(item.confidence) || undefined;
+      if (!matchingContact.note && clean(item.note)) matchingContact.note = clean(item.note) || undefined;
+      if (!matchingContact.reviewStatus && clean(item.reviewStatus)) matchingContact.reviewStatus = clean(item.reviewStatus) || undefined;
+      if (!matchingContact.sourceUrl && clean(item.sourceUrl)) matchingContact.sourceUrl = clean(item.sourceUrl) || undefined;
+      if (!matchingContact.sourceTitle && clean(item.sourceTitle)) matchingContact.sourceTitle = clean(item.sourceTitle) || undefined;
+      if (matchingContact.role === 'unspecified') matchingContact.role = roleLabel(item.role) || 'unclassified contact';
+      continue;
+    }
+    const role = roleLabel(item.role) || 'unclassified contact';
+    const directness = /agency|manager|advertiser|listing|viewing|host|property/.test(role)
+      ? 'intermediary_contact' : 'public_contact_unclassified';
+    mergeContact({
+      type: 'party', value: name, name, role, directness,
+      confidence: clean(item.confidence) || 'unassessed',
+      note: clean(item.note) || undefined,
+      reviewStatus: clean(item.reviewStatus) || undefined,
+      sourceUrl: clean(item.sourceUrl) || undefined,
+      sourceTitle: clean(item.sourceTitle) || 'Role evidence'
     });
   }
   const fieldEvidence = card.fieldEvidence && typeof card.fieldEvidence === 'object' ? card.fieldEvidence : {};
@@ -377,8 +427,15 @@ export function renderPropertyCardMarkdown(model: PropertyDisplayModel): string 
     '- **Other parties:** ' + (model.otherParties.length
       ? listText(model.otherParties, limits.otherParties, item => [compactDisplayText(item.name, limits.partyName), compactDisplayText(item.role, limits.partyRole), item.postalAddress ? compactDisplayText(item.postalAddress, limits.partyAddress) : null].filter(Boolean).join(' — '))
       : 'Not recorded'),
-    '- **Public contact details:** ' + (model.contacts.length
-      ? listText(model.contacts, limits.contacts, item => [item.type, compactDisplayText(item.value, limits.contactValue), compactDisplayText(item.role, limits.contactRole)].join(': '))
+    '- **Public contact details and likely responsible parties:** ' + (model.contacts.length
+      ? model.contacts.map(item => [
+          item.name && item.name !== item.value ? compactDisplayText(item.name, 120) : null,
+          item.type + ': ' + compactDisplayText(item.value, limits.contactValue),
+          compactDisplayText(item.role, limits.contactRole),
+          item.confidence ? 'link confidence: ' + item.confidence : null,
+          item.note ? compactDisplayText(item.note, 240) : null,
+          item.sourceUrl ? 'source: ' + item.sourceUrl : null
+        ].filter(Boolean).join(' — ')).join('; ')
       : 'Not recorded'),
     '- **Price / rate:** ' + (model.price ? compactDisplayText(model.price, 80) : 'Not recorded'),
     '- **Rental history:** ' + (model.rentalHistory.length
@@ -448,8 +505,17 @@ export function renderPropertyCardsHtml(
     const mapUrl = model.mapUrl || ('https://www.google.com/maps/search/?api=1&query=' +
       encodeURIComponent([model.address, model.locality].filter(Boolean).join(', ') || model.title));
     const missing = (value: string) => '<span class="missing-value">' + htmlEscape(value) + '</span>';
-    const visibleContacts = model.contacts.filter(item => item.type === 'phone' || item.type === 'email');
-    const contacts = visibleContacts.length ? visibleContacts.map(item => htmlContact(item) + (item.role !== 'unspecified' ? ' (' + htmlEscape(item.role) + ')' : '')).join(' · ') : missing('Не указаны');
+    const contacts = model.contacts.length ? model.contacts.map(item => {
+      const label = item.type === 'party'
+        ? '<strong>' + htmlEscape(item.name || item.value) + '</strong>'
+        : (item.name ? '<strong>' + htmlEscape(item.name) + ':</strong> ' : '') + htmlContact(item);
+      const role = item.role !== 'unspecified' ? ' — ' + htmlEscape(item.role) : '';
+      const confidence = item.confidence ? ' · вероятность связи: ' + htmlEscape(item.confidence) : '';
+      const review = item.reviewStatus === 'requires_confirmation' ? ' · требует подтверждения' : '';
+      const note = item.note ? '<div style="font-size:12px;color:#4d5660;margin-top:2px">' + htmlEscape(compactDisplayText(item.note, 280)) + '</div>' : '';
+      const source = item.sourceUrl ? '<div style="font-size:12px;margin-top:2px">' + htmlLink(item.sourceUrl, item.sourceTitle || 'Источник') + '</div>' : '';
+      return '<div style="margin:5px 0;padding-left:8px;border-left:2px solid #e4e8ec"><div>' + label + role + confidence + review + '</div>' + note + source + '</div>';
+    }).join('') : missing('Не указаны');
     const provisional = model.provisionalCharacteristics.length
       ? '<div class="provisional" data-testid="immogr-provisional-characteristics"><strong>Предположительные характеристики — требуют подтверждения:</strong><ul>' +
         model.provisionalCharacteristics.map(item => '<li><strong>' + htmlEscape(item.label) + ':</strong> ' + htmlEscape(item.value) +
@@ -494,7 +560,7 @@ export function renderPropertyCardsHtml(
       '<p><strong>Количество комнат:</strong> ' + (model.rooms == null ? missing('Не указано') : htmlEscape(model.rooms) + (model.roomsRequiresConfirmation ? ' (предварительно)' : '')) + '</p>' +
       '<p><strong>Цена:</strong> ' + (model.price ? htmlEscape(model.price) : missing('Не указана')) + '</p>' +
       '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Открыть карту') + '</p>' +
-      '<p><strong>Контактная информация:</strong> ' + contacts + '</p>' +
+      '<div class="contact-section"><strong>Контакты и вероятные ответственные лица:</strong> ' + contacts + '</div>' +
       '<p><strong>Описание:</strong> ' + (model.description ? htmlEscape(model.description) : missing('Описание не указано')) + '</p>' +
       '<details><summary>Дополнительно</summary><div class="extra">' +
       provisional + parties + rental +

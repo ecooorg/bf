@@ -1,3 +1,16 @@
+## 2026-12-07 — P133.56 — Visible contact confidence and conditional building leads
+
+### Change record
+- Expanded the contact policy to retain plausible same-building property-manager, listing-agent and decision-maker candidates with explicit building-level scope and qualitative confidence; exact-address-only leads remain low-confidence candidates.
+- Re-audited the attached archive, recent manual-research batches and repository-local uploaded property batches. Staged source-backed candidates for 12 existing canonical cards; no new property IDs or owner attributions were introduced.
+- Property cards now surface all contact routes and named-party roles in the primary card, including confidence, review status, source link and explanatory note. Existing notes are preserved; later corrections are appended rather than replacing provenance.
+- Preserved unit/building boundaries: the DEFLORIN contact on a 4.5-room listing is not copied to unrelated 2-room/2.5-room apartments, and PKGR's Vilanstrasse 9/11/13 portfolio is not copied to Vilanstrasse 5.
+
+### Technical record
+- CHANGE: staged `contact-discovery-2026-12-07-conditional-building-contacts.jsonl` for additive integration across 12 existing canonical IDs; progress is marked PENDING for the normal integration workflow.
+- CHANGE: package patch advanced to 133.56; package-lock root identity metadata synchronized.
+- CHANGE: added regression coverage for visible conditional contacts and additive provenance-note merging.
+
 ## 2026-12-06 — P133.55 — Retroactive exact-address contact candidates
 
 ### Change record
