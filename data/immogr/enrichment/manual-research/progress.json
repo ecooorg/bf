@@ -7893,26 +7893,25 @@
     "newResearchCount": 0,
     "recheckedCount": 2,
     "selectedPositions": [
-      140,
-      279
+      21,
+      140
     ],
     "selectedPropertyIds": [
-      "backup-aec50b2e5f8f1c5099",
-      "backup-de457a71896466c706"
+      "other-090",
+      "backup-aec50b2e5f8f1c5099"
     ],
-    "completeCount": 2,
-    "partialCount": 0,
+    "completeCount": 1,
+    "partialCount": 1,
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
-    "status": "COMPLETE",
-    "canonicalRegistrySync": "APPLIED",
-    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-portfolio-decision-makers.jsonl",
-    "contactsAdded": 3,
+    "status": "PARTIAL",
+    "canonicalRegistrySync": "PENDING",
+    "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-visible-latest-notes.jsonl",
+    "contactsAdded": 2,
     "targetMissingPhoneEmailCountAtStart": 165,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
-    "note": "All 2 research outcomes were applied additively to canonical cards. 2 research outcomes are COMPLETE, 0 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-    "integratedCount": 2,
-    "integratedAt": "2026-12-07T08:08:15.211Z"
+    "note": "Updated the Nocasa team-route note with named public staff and the Soreina AG board note with its president and vice president. Nocasa remains PARTIAL; no personal email patterns or confirmed unit-level mandates were inferred.",
+    "integratedCount": 0
   },
   "registrySync": {
     "status": "APPLIED",
@@ -9846,6 +9845,30 @@
       "targetMissingPhoneEmailCountAtStart": 165,
       "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
       "note": "Added Benno Patt as a medium-confidence portfolio-level decision-maker candidate; strengthened Soreina board evidence with President Rolf Bühler and Vice President Marc Berger."
+    },
+    {
+      "date": "2026-12-07",
+      "requestedCount": 2,
+      "newResearchCount": 0,
+      "recheckedCount": 2,
+      "selectedPositions": [
+        21,
+        140
+      ],
+      "selectedPropertyIds": [
+        "other-090",
+        "backup-aec50b2e5f8f1c5099"
+      ],
+      "completeCount": 1,
+      "partialCount": 1,
+      "blockedCount": 0,
+      "status": "PARTIAL",
+      "canonicalRegistrySync": "PENDING",
+      "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-visible-latest-notes.jsonl",
+      "contactsAdded": 2,
+      "targetMissingPhoneEmailCountAtStart": 165,
+      "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
+      "note": "Added source-backed Nocasa team names without guessing obfuscated personal emails and surfaced the Soreina AG president/vice-president in the visible Via Nova 42/44 note."
     }
   ]
 }
