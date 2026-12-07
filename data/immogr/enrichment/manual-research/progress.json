@@ -209,12 +209,15 @@
       "address": "Bahnhofstrasse 14b, Cazis (3.5 rooms/91 m² card)",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact-address searches did not corroborate a 3.5-room/91 m² unit at 14b. The 3.5-room/91 m² Cazis listing found is in Luvreu, not 14b, and was not transferred. Existing contacts/evidence retained; address/unit match remains unresolved.",
+      "outcome": "Rechecked the exact building address against the 4.5-room DEFLORIN listing. The present card is a separate 3.5-room unit, so Niculin Mathis is added only as a medium-confidence building-level agency contact, not as the confirmed contact for this apartment. DEFLORIN's official team page publishes his professional email and identifies him as responsible for real estate. No ownership or unit-specific mandate is inferred.",
       "sourcesChecked": [
         "Exact-address and attribute searches",
         "Comparis Cazis listing index/detail pages",
         "Newhome/ImmoScout24 Cazis listings"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card rental-01462953f42b5540da; evidence source manual-research-2026-12-07-position-18.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 1
     },
     {
       "position": 19,
@@ -251,13 +254,13 @@
       "address": "Bahnhofstrasse 14C, Cazis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Expanded the search from the apartment listing to other publicly advertised interests in the same building. Immomax identifies Nocasa Partner AG as the advertiser for underground parking spaces at the exact address Bahnhofstrasse 14C, 7408 Cazis. Nocasa's official contact page publishes +41 81 252 90 62; its privacy page publishes info@nocasa.ch; its staff page lists the Immobilien/Administration team (Vanessa Storz and Nadja Casty) but obfuscates their email addresses, so no email patterns were reconstructed. Added the company's published phone, email and official contact/team routes as building-level intermediary candidates. Nocasa's imprint explicitly objects to use of its contact addresses for advertising; this restriction is preserved and no outreach was made. The parking-space listing does not prove management of the residential apartment. Searched S1 and S9; S11 archive review not completed; PARTIAL.",
+      "outcome": "Re-audited the exact-address parking-space lead and Nocasa's official contact, privacy and team pages. Nocasa is a plausible building-level route because it advertises parking at the exact address, but no residential-apartment management mandate is established. The official privacy notice objects to using contact addresses for advertising; this restriction is retained. Individual staff email addresses remain obfuscated and were not guessed. The earlier archive review still has an outstanding S11 check; PARTIAL.",
       "sourcesChecked": [
         "Lookmove exact property page",
         "Comparis Cazis listing detail",
         "Immomax indexed property listing"
       ],
-      "researchCoverage": "Integrated into canonical card other-090; evidence source manual-research-2026-12-06-position-21.",
+      "researchCoverage": "Integrated into canonical card other-090; evidence source manual-research-2026-12-07-position-21.",
       "canonicalRegistrySync": "APPLIED",
       "contactsAdded": 4
     },
@@ -299,12 +302,15 @@
       "address": "Bahnhofstrasse 14b, Cazis (4.5 rooms; area missing)",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 listing verifies CHF 2,350 gross (2,100 + 250), 1st floor, available from 01.11.2026, first occupancy autumn 2025; DEFLORIN AG/Niculin Mathis. Detail page does not publish dwelling area.",
+      "outcome": "Rechecked the exact address and 4.5-room DEFLORIN listing. This record carries 287 m² as a building-area value rather than a confirmed apartment living area, so the unit identity is not treated as proven. DEFLORIN and Niculin Mathis are retained as medium-confidence building/listing candidates with an explicit unit-match caveat.",
       "sourcesChecked": [
         "ImmoScout24 exact detail page",
         "Comparis/Homegate Cazis listing pages",
         "DEFLORIN official contact page"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card backup-0f5641729857666ddd; evidence source manual-research-2026-12-07-position-24.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 3
     },
     {
       "position": 25,
@@ -325,12 +331,15 @@
       "address": "Bahnhofstrasse 14b, Cazis (4.5 rooms/115 m² card)",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact ImmoScout24 listing confirms CHF 2,350 gross (2,100 + 250), 1st floor, available from 01.11.2026, first occupancy autumn 2025, DEFLORIN AG/Niculin Mathis. Listing detail does not state area; existing 115 m² value not promoted by this source.",
+      "outcome": "Exact 4.5-room listing match at Bahnhofstrasse 14b. ImmoScout24 names DEFLORIN AG and contact Niculin Mathis and publishes the work phone. DEFLORIN's official team page independently publishes Niculin's professional email and real-estate role. This verifies the listing contact, not legal ownership.",
       "sourcesChecked": [
         "ImmoScout24 exact detail page",
         "Comparis/Homegate Cazis listing pages",
         "DEFLORIN official contact page"
-      ]
+      ],
+      "researchCoverage": "Integrated into canonical card backup-475a747a289633eda1; evidence source manual-research-2026-12-07-position-26.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 3
     },
     {
       "position": 27,
@@ -838,15 +847,15 @@
       "address": "Sägenstrasse 28, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Sägenstrasse 28, 7000 Chur. EGID 160011313, EGAID 101474820, EGRID CH998677876883, parcel 1701. Building year 2008, building footprint 321 m², floors 6, registered dwellings at entrance 17. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked the Wincasa building-range evidence. The archived rental plan explicitly identifies Wincasa as Bewirtschafter for Sägenstrasse 22–32, including no. 28; official Wincasa contact details are retained as a medium-confidence building-management route. Current unit-level mandate remains unconfirmed.",
       "sourcesChecked": [
         "Wincasa property plan PDF",
         "Wincasa official contact page",
         "local.ch directory"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-003; evidence source manual-research-2026-12-05T13:20:00.000Z-position-59.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-003; evidence source manual-research-2026-12-07-position-59.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 60,
@@ -1103,15 +1112,15 @@
       "address": "Sägenstrasse 30, 7000 Chur",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact BFS/GWR level-A match for Sägenstrasse 30, 7000 Chur. EGID 160011314, EGAID 101458229, EGRID CH998677876883, parcel 1701. Building year 2008, building footprint 321 m², floors 6, registered dwellings at entrance 17. Unit-level attribution remains unresolved; no dwelling area/rooms are transferred. Public level-A data contains no owner or private contact details.",
+      "outcome": "Rechecked the Wincasa building-range evidence. The archived rental plan explicitly identifies Wincasa as Bewirtschafter for Sägenstrasse 22–32, including no. 30; official Wincasa contact details are retained as a medium-confidence building-management route. Current unit-level mandate remains unconfirmed.",
       "sourcesChecked": [
         "Wincasa property plan PDF",
         "Wincasa official contact page",
         "Comparis exact candidate"
       ],
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-015; evidence source manual-research-2026-12-05T13:20:00.000Z-position-76.",
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-015; evidence source manual-research-2026-12-07-position-76.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 77,
@@ -1961,13 +1970,15 @@
       "address": "Via Nova 44, Domat/Ems",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact RealAdvisor detail verifies 4.5 rooms/120.5 m², CHF 2,180 displayed, Alessia Vitalini and Berger Immobilien Treuhand AG. Availability date 01.01.1970 is invalid; cost total inconsistent.",
+      "outcome": "Exact Newhome listing at Via Nova 44 names Berger Immobilien Treuhand AG and contact Alessia Vitalini. A second official source, Soreina AG's portfolio page, lists MFH Via Nova 42/44 among its rental properties, describes Soreina as owning rental apartments, names Marc Berger as Vice President, and identifies Berger Immobilien as the secretariat/administration route. Soreina AG and Marc Berger are added as medium-confidence building-level decision-maker candidates; legal title and personal unit mandate are not independently verified.",
       "sourcesChecked": [
         "German/English exact-name/address and room/area searches",
         "relevant property detail pages, portal indexes and official agency/accommodation pages where available",
         "exact RealAdvisor property detail page"
       ],
-      "researchCoverage": "German and English exact-name/address and attribute variants; local Swiss rental portals and official accommodation/agency pages. No contact or ownership role inferred from an address alone."
+      "researchCoverage": "Integrated into canonical card backup-aec50b2e5f8f1c5099; evidence source manual-research-2026-12-07-position-140.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 4
     },
     {
       "position": 141,
@@ -3166,13 +3177,15 @@
       "address": "Stationsstrasse 12, 7206 Igis",
       "status": "COMPLETE",
       "completedDate": "2026-12-04",
-      "outcome": "Exact Homegate attic listing verified: 4.5 rooms/95 m², 5th floor, CHF 2,050 gross, availability 01.02.2027; named Livit contact recorded.",
+      "outcome": "Exact Homegate listing match for the 4.5-room, 95 m² penthouse at Stationsstrasse 12. The listing names Livit AG Real Estate Management and contact Franziska Marques. Livit's official website publishes the general company phone. The agency and named contact are listing/management routes, not owners.",
       "sourcesChecked": [
         "Exact property detail page",
         "Official accommodation or listing page",
         "Public business/contact context where applicable"
       ],
-      "researchCoverage": "Exact property page inspected; only property-matched facts added, with booking/agency roles kept separate from ownership."
+      "researchCoverage": "Integrated into canonical card backup-dc67ee9d7b25005566; evidence source manual-research-2026-12-07-position-225.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 2
     },
     {
       "position": 226,
@@ -3958,13 +3971,15 @@
       "propertyId": "backup-de457a71896466c706",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Exact Newhome listing confirms 4.5 rooms/110 m², 1st floor, CHF 1,945 gross/month, availability 01.03.2027; provider and Mayer Alfred contact captured.",
+      "outcome": "Exact Newhome listing for the 4.5-room apartment at Vilanstrasse 13 names Pensionskasse Graubünden as provider and Mayer Alfred as viewing contact. The official PKGR contact page publishes the Immobilien mailbox and switchboard; the official team page identifies Urs Bearth as Head of Property Management and Anna Bühler as Property Manager. Their individual responsibility for this building is not published, so they are medium-confidence building-level candidates only.",
       "sourcesChecked": [
         "Exact-name/address search (German/English)",
         "Property-specific accommodation or rental detail page",
         "Public contact and intermediary-role review"
       ],
-      "researchCoverage": "Required search and exact-page/contact review completed; source-backed facts or explicit no-finding limits recorded."
+      "researchCoverage": "Integrated into canonical card backup-de457a71896466c706; evidence source manual-research-2026-12-07-position-279.",
+      "canonicalRegistrySync": "APPLIED",
+      "contactsAdded": 6
     },
     {
       "position": 280,
@@ -5860,16 +5875,16 @@
       "propertyId": "rental-d9ffd4636ef3213c1a",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "Newhome's exact address listing describes a 3.5-room, 110 m² apartment at Dorfstrasse 15, Rothenbrunnen, CHF 1,827 gross/month, with named advertiser Nicole Noser (+41 78 619 01 73). Homegate separately lists a 101 m²/CHF 2,000 offer at the same address; conflicting offer details are preserved and no owner role is inferred.",
+      "outcome": "Exact Homegate listing 4003522739 matches Dorfstrasse 15, 3.5 rooms and 101 m². It names Marina Marugg as contact and publishes +41 78 601 85 75. The contact is attached to this matching listing/card only; it does not establish ownership, landlord status or building management.",
       "sourcesChecked": [
         "Exact-name and address searches in relevant local-language variants",
         "Relevant property/tourism catalogues and public listing sources",
         "Official property, tourism or agency contact-page review where found",
         "Public contact role and property-linkage review"
       ],
-      "researchCoverage": "Integrated into canonical card rental-d9ffd4636ef3213c1a; evidence source manual-research-2026-12-05-position-400.",
+      "researchCoverage": "Integrated into canonical card rental-d9ffd4636ef3213c1a; evidence source manual-research-2026-12-07-position-400.",
       "canonicalRegistrySync": "APPLIED",
-      "contactsAdded": 0
+      "contactsAdded": 2
     },
     {
       "position": 401,
@@ -7780,13 +7795,13 @@
       "propertyId": "supplied-20261203-b2-063",
       "status": "COMPLETE",
       "completedDate": "2026-12-05",
-      "outcome": "The official Gebäudeversicherung Graubünden property list identifies Privera AG as manager of the residential development Rangsstrasse 29–43, Zizers, and publishes +41 81 258 30 80. The property at Rangsstrasse 29 lies within this explicitly stated managed range; this is a building-linked property-manager contact, not an owner attribution.",
+      "outcome": "Rechecked the official GVG property list: Privera AG is named as manager for the Rangsstrasse 29–43 development, which includes this card's exact address. Privera's official regional-office page provides the Chur branch email and names Eveline Hägi as Head of Branch St. Gallen & Chur Property Management. Her individual assignment is not confirmed; retain as medium-confidence building-level contact. The earlier archive-review status for this card remains COMPLETE.",
       "sourcesChecked": [
         "ImmoScout24 — 4.5-room apartment, Rangsstrasse 29",
         "https://www.immoscout24.ch/en/flat/rent/city-zizers?an=400"
       ],
-      "contactsAdded": 1,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-063; evidence source manual-research-2026-12-06-position-553.",
+      "contactsAdded": 3,
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-063; evidence source manual-research-2026-12-07-position-553.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7794,13 +7809,13 @@
       "propertyId": "supplied-20261203-b2-064",
       "status": "PARTIAL",
       "completedDate": "2026-12-05",
-      "outcome": "The official Gebäudeversicherung Graubünden property list identifies Privera AG as manager of the residential development Rangsstrasse 29–43, Zizers, and publishes +41 81 258 30 80. The property at Rangsstrasse 31 lies within this explicitly stated managed range; this is a building-linked property-manager contact, not an owner attribution.",
+      "outcome": "Rechecked the official GVG property list: Privera AG is named as manager for the Rangsstrasse 29–43 development, which includes this card's exact address. Privera's official regional-office page provides the Chur branch email and names Eveline Hägi as Head of Branch St. Gallen & Chur Property Management. Her individual assignment is not confirmed; retain as medium-confidence building-level contact. The earlier archive-review status for this card remains PARTIAL.",
       "sourcesChecked": [
         "Comparis — 4.5-room apartment candidate, Rangsstrasse 31",
         "https://www.comparis.ch/immobilien/marktplatz/details/show/35266728"
       ],
-      "contactsAdded": 1,
-      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-064; evidence source manual-research-2026-12-06-position-554.",
+      "contactsAdded": 3,
+      "researchCoverage": "Integrated into canonical card supplied-20261203-b2-064; evidence source manual-research-2026-12-07-position-554.",
       "canonicalRegistrySync": "APPLIED"
     },
     {
@@ -7870,8 +7885,8 @@
       "contactsAdded": 2
     }
   ],
-  "note": "All 6 research outcomes were applied additively to canonical cards. 0 research outcomes are COMPLETE, 6 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
-  "lastUpdatedAt": "2026-12-06T18:42:54.391Z",
+  "note": "All 12 research outcomes were applied additively to canonical cards. 10 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+  "lastUpdatedAt": "2026-12-07T08:05:13.498Z",
   "lastRun": {
     "date": "2026-12-07",
     "requestedCount": 12,
@@ -7910,29 +7925,29 @@
     "blockedCount": 0,
     "firstUncompletedPosition": 12,
     "status": "PARTIAL",
-    "canonicalRegistrySync": "PENDING",
+    "canonicalRegistrySync": "APPLIED",
     "stagedResearchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-conditional-building-contacts.jsonl",
     "contactsAdded": 35,
     "targetMissingPhoneEmailCountAtStart": 166,
     "targetMissingPhoneEmailCountRemainingAfterBatch": 165,
-    "note": "Re-audited the attached contact archive, all 10 recent manual-research JSONL batches, and repository-local uploaded property batches 3–14. Added only exact-property or documented same-building candidates; adjacent house numbers and mismatched apartment units were not cross-linked. No confirmed owner attribution was added; Soreina AG and Marc Berger are medium-confidence building-level candidates requiring confirmation.",
-    "integratedCount": 6,
-    "integratedAt": "2026-12-06T18:42:54.391Z"
+    "note": "All 12 research outcomes were applied additively to canonical cards. 10 research outcomes are COMPLETE, 2 remain PARTIAL, 0 are BLOCKED. The consecutive cursor is not advanced past unresolved items.",
+    "integratedCount": 12,
+    "integratedAt": "2026-12-07T08:05:13.498Z"
   },
   "registrySync": {
     "status": "APPLIED",
-    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-06-building-address-pass-6.jsonl",
-    "integratedCount": 6,
-    "completeCount": 0,
-    "partialCount": 6,
+    "batchFile": "data/immogr/enrichment/manual-research/contact-discovery-2026-12-07-conditional-building-contacts.jsonl",
+    "integratedCount": 12,
+    "completeCount": 10,
+    "partialCount": 2,
     "blockedCount": 0,
-    "evidenceAdded": 4,
-    "contactsAdded": 17,
-    "contactsEnriched": 0,
+    "evidenceAdded": 12,
+    "contactsAdded": 15,
+    "contactsEnriched": 20,
     "propertyCountBefore": 563,
     "propertyCountAfter": 563,
     "propertyIdSetPreserved": true,
-    "integratedAt": "2026-12-06T18:42:54.391Z"
+    "integratedAt": "2026-12-07T08:05:13.498Z"
   },
   "runHistory": [
     {
