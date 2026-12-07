@@ -63,7 +63,7 @@ jobs:
           const cards = html.split('<article class="card"').slice(1).map(part => part.split("</article>")[0]);
           if (cards.length !== rows.length) throw new Error("HTML card count differs from canonical registry");
           for (const [index, card] of cards.entries()) {
-            for (const label of ["\u0422\u0438\u043f \u0438 \u0445\u0430\u0440\u0430\u043a\u0442\u0435\u0440\u0438\u0441\u0442\u0438\u043a\u0438:", "\u0421\u0442\u0440\u0430\u043d\u0438\u0446\u0430 \u043e\u0431\u044a\u0435\u043a\u0442\u0430:"]) {
+            for (const label of ["Address:", "Type and characteristics:", "Property page:", "Number of rooms:", "Price:", "Google Maps:", "Contact information:", "Description:"]) {
               if (!card.includes("<strong>" + label + "</strong>")) throw new Error("Card " + index + " lacks " + label);
             }
           }

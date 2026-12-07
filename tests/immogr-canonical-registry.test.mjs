@@ -461,13 +461,15 @@ test('saved ImmoGR cards render a direct Google Maps link for valid Swiss coordi
  assert.ok(ui.includes('const mapUrl=model.mapUrl||'));
  assert.ok(ui.includes('href={mapUrl}'));
  assert.ok(ui.includes('<strong>Google Maps:</strong>'));
- assert.ok(ui.includes('Открыть карту'));
+ assert.ok(ui.includes('Open map'));
+ for(const label of ['Address:','Type and characteristics:','Property page:','Number of rooms:','Price:','Contact information:','Description:','Additional details','Filter settings','Locality index']) assert.ok(ui.includes(label),label);
+ assert.doesNotMatch(ui,/\u0400-\u04FF/);
 });
 
 test('compact application cards show only essential fields before the additional disclosure and use standard blue links',async()=>{
  const ui=await readFile(new URL('../src/ImmoGR.tsx',import.meta.url),'utf8');
  assert.ok(!ui.includes('<h3'));
- for(const text of ['data-testid="immogr-additional-details"','<summary>Дополнительно</summary>','<strong>Адрес:</strong>','<strong>Тип и характеристики:</strong>','<strong>Страница объекта:</strong>','<strong>Количество комнат:</strong>','<strong>Цена:</strong>',"style={{color:'#0000ee'}}",'compactPropertyCharacteristics(model)','model.propertyUrlTitle','model.description','contacts.map((item,index)']) assert.ok(ui.includes(text),text);
+ for(const text of ['data-testid="immogr-additional-details"','<summary>Additional details</summary>','<strong>Address:</strong>','<strong>Type and characteristics:</strong>','<strong>Property page:</strong>','<strong>Number of rooms:</strong>','<strong>Price:</strong>',"style={{color:'#0000ee'}}",'compactPropertyCharacteristics(model)','model.propertyUrlTitle','model.description','contacts.map((item,index)']) assert.ok(ui.includes(text),text);
 });
 test('display model keeps rooms and a dedicated short description separate from the evidence excerpt',()=>{
  const model=toPropertyDisplayModel({id:'compact',title:'Flat',locality:'Chur',rooms:3.5,excerpt:'Address · verbose evidence quote',description:'Bright apartment near the centre'});
@@ -484,23 +486,25 @@ test('compact canonical HTML export mirrors the canonical registry and has all 4
  assert.equal(cards.length,registryCount);
  assert.equal((html.match(/<section class="locality"/g)||[]).length,45);
  assert.equal((html.match(/<a href="#locality-/g)||[]).length,45);
- const primaryFields=['Адрес:','Тип и характеристики:','Страница объекта:','Количество комнат:','Цена:','Google Maps:','Контактная информация:','Описание:'];
+ const primaryFields=['Address:','Type and characteristics:','Property page:','Number of rooms:','Price:','Google Maps:','Contact information:','Description:'];
  let directObjectLinks=0;
  for(const [index,card] of cards.entries()){
   const detailsAt=card.indexOf('<details>');
   const primary=card.slice(0,detailsAt<0?card.length:detailsAt);
   for(const field of primaryFields)assert.ok(primary.includes(field),'Card '+(index+1)+' is missing visible primary field: '+field);
-  const objectLink=primary.match(/<p><strong>Страница объекта:<\/strong> <a href="([^"]+)"/);
+  const objectLink=primary.match(/<p><strong>Property page:<\/strong> <a href="([^"]+)"/);
   if(objectLink){
    directObjectLinks++;
    assert.doesNotMatch(objectLink[1],/matching-list|trefferliste|marktplatz\/(?!details)|impressum|kontakt|contact/i);
   }
   assert.equal((card.match(/<details>/g)||[]).length,1);
-  assert.ok(card.includes('<summary>Дополнительно</summary>'));
+  assert.ok(card.includes('<summary>Additional details</summary>'));
   assert.equal((card.match(/<h3\b/g)||[]).length,0);
  }
  assert.ok(directObjectLinks>0,'At least one card with verified property-specific detail evidence should have a direct object link');
- assert.ok(html.includes('aria-label="Оглавление"'));
+ assert.ok(html.includes('aria-label="Locality index"'));
+ for (const label of ['Address:','Type and characteristics:','Property page:','Number of rooms:','Price:','Google Maps:','Contact information:','Description:']) assert.ok(html.includes('<strong>'+label+'</strong>'),label);
+ assert.ok(html.includes('<summary>Additional details</summary>'));
  assert.ok(html.includes('a,a:visited{color:#0000ee'));
 });
 
@@ -628,8 +632,8 @@ test('contact routes, named roles, confidence and provenance are visible on the 
  const model=toPropertyDisplayModel(card);
  assert.equal(model.roomsRequiresConfirmation,true);
  assert.equal(model.areaRequiresConfirmation,true);
- assert.ok(model.provisionalCharacteristics.some(item=>item.label==='Год постройки здания'&&item.value==='1980'));
- assert.ok(model.provisionalCharacteristics.some(item=>item.label==='Возможные удобства'&&item.value==='balcony, parking'));
+ assert.ok(model.provisionalCharacteristics.some(item=>item.label==='Building construction year'&&item.value==='1980'));
+ assert.ok(model.provisionalCharacteristics.some(item=>item.label==='Possible amenities'&&item.value==='balcony, parking'));
  assert.ok(!model.characteristics.some(item=>item.includes('Building year')));
  const html=renderPropertyCardsHtml([card],[{id:'igis',name:'Igis'}]);
  const detailsStart=html.indexOf('<details>');
@@ -637,17 +641,17 @@ test('contact routes, named roles, confidence and provenance are visible on the 
  const primary=html.slice(html.indexOf('<article'),detailsStart);
  const additional=html.slice(detailsStart,detailsEnd);
  assert.ok(detailsStart>0);
- assert.match(additional,/Предположительные характеристики — требуют подтверждения/);
+ assert.match(additional,/Provisional characteristics — confirmation required/);
  assert.match(additional,/example\.test\/gwr/);
- assert.doesNotMatch(primary,/Предположительные характеристики — требуют подтверждения/);
+ assert.doesNotMatch(primary,/Provisional characteristics — confirmation required/);
  assert.match(primary,/href="tel:\+41810000001"/);
  assert.match(primary,/href="mailto:office@example\.test"/);
  assert.match(primary,/agency\.example\/contact/);
  assert.match(primary,/Agency contact route/);
  assert.match(primary,/Case Manager/);
- assert.match(primary,/Вероятность связи: low/);
+ assert.match(primary,/Association confidence: low/);
  assert.match(primary,/Address candidate only/);
  assert.match(primary,/agency\.example\/team/);
  assert.match(additional,/agency\.example\/contact/);
- assert.match(primary,/предварительно/);
+ assert.match(primary,/\(provisional\)/);
 });

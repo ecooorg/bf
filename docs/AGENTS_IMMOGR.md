@@ -147,3 +147,12 @@ For print-source, archive-discovery or OCR work, read `docs/IMMOGR_PRINT_SOURCE_
 ## 12. Deep public contact discovery
 
 For Owner-authorized searches for missing phone/email on existing canonical cards, read `docs/IMMOGR_CONTACT_DISCOVERY.md` before searching. It defines the missing-contact predicate, deep-search sequence, the non-portal source ladder (portals are leads; contacts are sought on advertiser, developer, municipal, tourism, document, archive and registry sources), Swiss source roles, attribution/confidence, the no-contact closing checklist, provenance, batch accounting and canonical integration handoff. Do not confuse the legacy sequential property-review cursor with contact-discovery selection. Keep the application button and scheduled collector unchanged; manual contact enrichment is a separate authorized mode.
+
+
+## 13. Interface language and source-data boundary
+
+- All ImmoGR interface chrome must be English: navigation, menus, buttons, settings, accessible labels, card field names, fixed explanatory labels, empty-state messages, missing-value placeholders, and compact HTML headings/titles.
+- The application card view and compact HTML export must use the same English presentation labels through the shared display model. Do not maintain divergent translations in the two renderers.
+- Preserve source values verbatim. Property names, addresses, people and organisation names, descriptions, notes, quotations, contact values, evidence excerpts, source titles and other card text may remain in their original language. Do not translate, transliterate or rewrite these values as part of UI localization.
+- Files under `data/` remain exempt from the repository's English-source convention and may contain any language. Localization must not modify canonical records, IDs, provenance, archive content or source documents.
+- Add regression assertions for English interface labels in both the application renderer and compact HTML. Do not assert that the complete rendered card contains no non-English text, because original-language card values are intentionally preserved.

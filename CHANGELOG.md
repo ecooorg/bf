@@ -1,3 +1,15 @@
+## 2026-12-07 — P133.62 — English ImmoGR interface
+
+### Change record
+- Translated all fixed ImmoGR application and compact-card presentation labels, navigation, filter settings, empty states and field names into English.
+- Preserved original-language property values, descriptions, contact details, evidence, source titles and all canonical data unchanged.
+- Confirmed the existing deep contact-discovery runbook already documents the non-portal source ladder, 13 source families, two-pass campaign method, exact-address candidate retention, attribution confidence and provenance; no competing methodology was introduced.
+
+### Technical record
+- CHANGE: added an ImmoGR interface-language boundary to the module instructions and English-label regression checks.
+- CHANGE: package patch advanced to 133.62; package-lock root identity metadata synchronized.
+- VERIFY: pending CI, compact-render workflow, ImmoGR archive tests and Render deployment for this commit.
+
 ## 2026-12-07 — P133.61 — Correct Nocasa advertising restriction note
 
 ### Change record

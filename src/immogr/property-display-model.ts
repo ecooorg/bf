@@ -203,7 +203,7 @@ function directPropertyPage(card: PropertyCardInput): { url: string; title: stri
     const url = String(item.url).replace(/\/$/, '');
     return {
       url,
-      title: compactDisplayText(clean(item.entry) || clean(item.title) || 'Страница объекта', PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle),
+      title: compactDisplayText(clean(item.entry) || clean(item.title) || 'Property page', PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle),
       priority: propertyDetailPriority(url)
     };
   });
@@ -223,7 +223,7 @@ export function compactPropertyCharacteristics(
   const visible = items.slice(0, PROPERTY_CARD_DISPLAY_LIMITS.characteristicItems)
     .map(item => compactDisplayText(item, PROPERTY_CARD_DISPLAY_LIMITS.characteristicText));
   const omitted = Math.max(0, items.length - visible.length);
-  if (omitted) visible.push('+ ещё ' + omitted);
+  if (omitted) visible.push('+ more ' + omitted);
   return visible.join(' · ');
 }
 
@@ -308,11 +308,11 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
   const fieldEvidence = card.fieldEvidence && typeof card.fieldEvidence === 'object' ? card.fieldEvidence : {};
   const isProvisional = (field: string) => fieldEvidence[field]?.reviewStatus === 'requires_confirmation';
   const provisionalLabels: Record<string, string> = {
-    rooms: 'Количество комнат', areaSqm: 'Площадь квартиры', buildingYear: 'Год постройки здания',
-    buildingAreaSqm: 'Площадь здания (не площадь квартиры)', buildingFloors: 'Этажей в здании',
-    dwellingFloorText: 'Предполагаемый этаж квартиры', dwellingStatusText: 'Статус квартиры в GWR',
-    buildingCategoryText: 'Категория здания', buildingClassText: 'Класс здания',
-    lastRenovationYear: 'Год последнего ремонта'
+    rooms: 'Number of rooms', areaSqm: 'Apartment area', buildingYear: 'Building construction year',
+    buildingAreaSqm: 'Building area (not apartment area)', buildingFloors: 'Building floors',
+    dwellingFloorText: 'Possible apartment floor', dwellingStatusText: 'GWR dwelling status',
+    buildingCategoryText: 'Building category', buildingClassText: 'Building class',
+    lastRenovationYear: 'Last renovation year'
   };
   const provisionalCharacteristics: Array<{ label: string; value: string; confidence: string; sourceUrl: string | null; note: string | null }> = [];
   for (const [field, label] of Object.entries(provisionalLabels)) {
@@ -328,19 +328,19 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
   if (gwrAttribution?.reviewStatus === 'requires_confirmation') {
     const ewid = card.officialGwr?.identity?.EWID || card.officialGwr?.dwelling?.identity?.EWID;
     provisionalCharacteristics.push({
-      label: 'Предполагаемая идентификация квартиры GWR',
-      value: ewid ? 'EWID ' + String(ewid) : 'Кандидат квартиры в реестре GWR',
+      label: 'Possible GWR dwelling identification',
+      value: ewid ? 'EWID ' + String(ewid) : 'GWR dwelling candidate',
       confidence: clean(gwrAttribution.confidence) || 'unassessed',
       sourceUrl: clean(card.officialGwr?.source?.sourceUrl) || clean(card.officialGwr?.dwelling?.source?.sourceUrl),
-      note: clean(gwrAttribution.note) || 'Предварительное сопоставление; требуется подтверждение.'
+      note: clean(gwrAttribution.note) || 'Provisional match; confirmation required.'
     });
   }
   const featureSummary = clean(card.backupCharacteristics)?.match(/Possible features \(requires confirmation\):\s*([^.;]+)\.?/i);
   if (featureSummary) {
     const featureEvidence = (card.evidence || []).find(item => item.sourceType === 'valuation_feature_lead' && item.url);
     provisionalCharacteristics.push({
-      label: 'Возможные удобства', value: featureSummary[1].trim(), confidence: 'unassessed',
-      sourceUrl: clean(featureEvidence?.url), note: 'Ключевые слова найдены в описании источника; наличие удобства требует проверки.'
+      label: 'Possible amenities', value: featureSummary[1].trim(), confidence: 'unassessed',
+      sourceUrl: clean(featureEvidence?.url), note: 'Keywords found in the source description; amenity presence requires verification.'
     });
   }
   const characteristics = [...new Set([
@@ -371,7 +371,7 @@ export function toPropertyDisplayModel(card: PropertyCardInput): PropertyDisplay
   }
   const lastCheckedValues = (card.evidence || []).map(item => clean(item.retrievedAt)).filter((value): value is string => Boolean(value)).sort();
   const baseReviewStatus = clean(card.status) || 'unknown';
-  const reviewStatus = (card.reviewFlags || []).includes('требует подтверждение') ? baseReviewStatus + ' · требует подтверждение' : baseReviewStatus;
+  const reviewStatus = (card.reviewFlags || []).includes('\u0442\u0440\u0435\u0431\u0443\u0435\u0442 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u0435') ? baseReviewStatus + ' · confirmation required' : baseReviewStatus;
   const price = clean(card.priceText) || (card.askingRentCHF != null
     ? String(card.askingRentCHF) + ' CHF (' + (clean(card.askingRentPeriod) || 'period unknown') + '; requires confirmation)'
     : null);
@@ -513,72 +513,72 @@ export function renderPropertyCardsHtml(
         ? '<strong>' + htmlEscape(item.name || item.value) + '</strong>'
         : (item.name ? '<strong>' + htmlEscape(item.name) + ':</strong> ' : '') + htmlContact(item);
       const role = item.role !== 'unspecified' ? ' — ' + htmlEscape(item.role) : '';
-      const confidence = item.confidence ? ' · Вероятность связи: ' + htmlEscape(item.confidence) : '';
-      const review = item.reviewStatus === 'requires_confirmation' ? ' · требует подтверждения' : '';
+      const confidence = item.confidence ? ' · Association confidence: ' + htmlEscape(item.confidence) : '';
+      const review = item.reviewStatus === 'requires_confirmation' ? ' · confirmation required' : '';
       const note = item.note ? '<div style="font-size:12px;color:#4d5660;margin-top:2px">' + htmlEscape(compactDisplayText(item.note, 420)) + '</div>' : '';
-      const source = item.sourceUrl ? '<div style="font-size:12px;margin-top:2px">' + htmlLink(item.sourceUrl, item.sourceTitle || 'Источник') + '</div>' : '';
+      const source = item.sourceUrl ? '<div style="font-size:12px;margin-top:2px">' + htmlLink(item.sourceUrl, item.sourceTitle || 'Source') + '</div>' : '';
       return '<div style="margin:5px 0;padding-left:8px;border-left:2px solid #e4e8ec"><div>' + label + role + confidence + review + '</div>' + note + source + '</div>';
-    }).join('') : missing('Не указаны');
+    }).join('') : missing('Not specified');
     const provisional = model.provisionalCharacteristics.length
-      ? '<div class="provisional" data-testid="immogr-provisional-characteristics"><strong>Предположительные характеристики — требуют подтверждения:</strong><ul>' +
+      ? '<div class="provisional" data-testid="immogr-provisional-characteristics"><strong>Provisional characteristics — confirmation required:</strong><ul>' +
         model.provisionalCharacteristics.map(item => '<li><strong>' + htmlEscape(item.label) + ':</strong> ' + htmlEscape(item.value) +
-          ' · уверенность: ' + htmlEscape(item.confidence) + (item.sourceUrl ? ' · ' + htmlLink(item.sourceUrl, 'Источник') : '') +
+          ' · confidence: ' + htmlEscape(item.confidence) + (item.sourceUrl ? ' · ' + htmlLink(item.sourceUrl, 'Source') : '') +
           (item.note ? '<br><small>' + htmlEscape(item.note) + '</small>' : '') + '</li>').join('') + '</ul></div>' : '';
     const title = '';
     const characteristicText = compactPropertyCharacteristics(model);
-    const characteristics = '<p><strong>Тип и характеристики:</strong> ' + (characteristicText ? htmlEscape(characteristicText) : missing('Не указаны')) + '</p>';
+    const characteristics = '<p><strong>Type and characteristics:</strong> ' + (characteristicText ? htmlEscape(characteristicText) : missing('Not specified')) + '</p>';
     const propertyPage = model.propertyUrl
-      ? '<p><strong>Страница объекта:</strong> ' + htmlLink(model.propertyUrl, model.propertyUrlTitle || 'Открыть страницу объекта') + '</p>'
-      : '<p><strong>Страница объекта:</strong> ' + missing('Прямая ссылка не найдена') + '</p>';
+      ? '<p><strong>Property page:</strong> ' + htmlLink(model.propertyUrl, model.propertyUrlTitle || 'Open property page') + '</p>'
+      : '<p><strong>Property page:</strong> ' + missing('Direct link not found') + '</p>';
     const parties = [
-      model.ownerOrLandlord.length ? '<p><strong>Владелец / арендодатель:</strong> ' + htmlEscape(model.ownerOrLandlord.join('; ')) + '</p>' : '',
-      model.ownerPostalAddresses.length ? '<p><strong>Почтовый адрес владельца:</strong> ' + htmlEscape(model.ownerPostalAddresses.map(item => item.name + ': ' + item.address).join('; ')) + '</p>' : '',
-      model.otherParties.length ? '<p><strong>Другие лица и организации:</strong> ' + htmlEscape(model.otherParties.map(item => [item.name, item.role, item.postalAddress].filter(Boolean).join(' — ')).join('; ')) + '</p>' : ''
+      model.ownerOrLandlord.length ? '<p><strong>Owner / landlord:</strong> ' + htmlEscape(model.ownerOrLandlord.join('; ')) + '</p>' : '',
+      model.ownerPostalAddresses.length ? '<p><strong>Owner postal address:</strong> ' + htmlEscape(model.ownerPostalAddresses.map(item => item.name + ': ' + item.address).join('; ')) + '</p>' : '',
+      model.otherParties.length ? '<p><strong>Other people and organisations:</strong> ' + htmlEscape(model.otherParties.map(item => [item.name, item.role, item.postalAddress].filter(Boolean).join(' — ')).join('; ')) + '</p>' : ''
     ].join('');
-    const rental = model.rentalHistory.length ? '<p><strong>История аренды:</strong> ' + htmlEscape(model.rentalHistory.join('; ')) + '</p>' : '';
-    const sources = model.sources.length ? '<div class="extra-block"><strong>Источники:</strong><ul>' +
+    const rental = model.rentalHistory.length ? '<p><strong>Rental history:</strong> ' + htmlEscape(model.rentalHistory.join('; ')) + '</p>' : '';
+    const sources = model.sources.length ? '<div class="extra-block"><strong>Sources:</strong><ul>' +
       model.sources.map(source => '<li>' + htmlLink(source.url, source.title) + '</li>').join('') + '</ul></div>' : '';
-    const supportingDocuments = card.supportingDocuments?.length ? '<div class="extra-block"><strong>Документы:</strong><ul>' + card.supportingDocuments.map(document => '<li>' + htmlLink(document.url, compactDisplayText(document.title, PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)) + '</li>').join('') + '</ul></div>' : '';
-    const flags = card.reviewFlags?.length ? '<p><strong>Флаги проверки:</strong> ' + htmlEscape(card.reviewFlags.join('; ')) + '</p>' : '';
-    const aliases = card.aliases?.length ? '<p><strong>Другие названия объекта:</strong> ' + htmlEscape(card.aliases.join('; ')) + '</p>' : '';
-    const contactProvenance = card.contacts?.length ? '<div class="extra-block"><strong>Роли и происхождение контактов:</strong><ul>' +
+    const supportingDocuments = card.supportingDocuments?.length ? '<div class="extra-block"><strong>Documents:</strong><ul>' + card.supportingDocuments.map(document => '<li>' + htmlLink(document.url, compactDisplayText(document.title, PROPERTY_CARD_DISPLAY_LIMITS.sourceTitle)) + '</li>').join('') + '</ul></div>' : '';
+    const flags = card.reviewFlags?.length ? '<p><strong>Review flags:</strong> ' + htmlEscape(card.reviewFlags.join('; ')) + '</p>' : '';
+    const aliases = card.aliases?.length ? '<p><strong>Other property names:</strong> ' + htmlEscape(card.aliases.join('; ')) + '</p>' : '';
+    const contactProvenance = card.contacts?.length ? '<div class="extra-block"><strong>Contact roles and provenance:</strong><ul>' +
       card.contacts.map(item => {
         const sources = [...(item.sources || []), ...(item.source ? [item.source] : [])];
         return '<li>' + htmlEscape([item.type, item.value, item.role, item.directness].filter(Boolean).join(' — ')) +
-          (sources.length ? ' · ' + sources.map(source => source.url ? htmlLink(source.url, source.title || 'Источник') : '').filter(Boolean).join(', ') : '') + '</li>';
+          (sources.length ? ' · ' + sources.map(source => source.url ? htmlLink(source.url, source.title || 'Source') : '').filter(Boolean).join(', ') : '') + '</li>';
       }).join('') + '</ul></div>' : '';
     const backupDetails = ['backupCharacteristics', 'backupOtherParties', 'backupRentalHistory', 'buildingContext', 'contactPostalAddress',
       'originalUnitType', 'priceTextRaw', 'registryStatus', 'reviewStatusRaw', 'updatedAt', 'recoverySources', 'officialGwr', 'fieldEvidence', 'extraction']
       .filter(key => { const value = (card as any)[key]; return value != null && value !== '' && !(Array.isArray(value) && value.length === 0) && !(typeof value === 'object' && !Array.isArray(value) && Object.keys(value).length === 0); })
       .map(key => '<p><strong>' + htmlEscape(key) + ':</strong> ' + htmlEscape(JSON.stringify((card as any)[key])) + '</p>').join('');
-    const evidence = card.evidence?.length ? '<div class="extra-block"><strong>Фрагменты доказательств:</strong><ul>' +
-      card.evidence.map(item => '<li>' + (item.url ? htmlLink(item.url, item.title || item.entry || 'Источник') : htmlEscape(item.title || 'Источник')) +
-      (item.page != null ? ' · стр. ' + htmlEscape(item.page) : '') +
+    const evidence = card.evidence?.length ? '<div class="extra-block"><strong>Evidence excerpts:</strong><ul>' +
+      card.evidence.map(item => '<li>' + (item.url ? htmlLink(item.url, item.title || item.entry || 'Source') : htmlEscape(item.title || 'Source')) +
+      (item.page != null ? ' · p. ' + htmlEscape(item.page) : '') +
       (item.quote ? '<blockquote>' + htmlEscape(item.quote) + '</blockquote>' : '') + '</li>').join('') + '</ul></div>' : '';
     return '<article class="card" id="property-' + htmlEscape(card.id) + '" data-search="' +
       htmlEscape([model.title, model.locality, model.address, model.description, ...model.contacts.map(item => item.value)].join(' ').toLocaleLowerCase('de-CH')) + '">' +
       title +
-      '<p><strong>Адрес:</strong> ' + (model.address ? htmlEscape(model.address) : missing('Не указан')) + '</p>' +
+      '<p><strong>Address:</strong> ' + (model.address ? htmlEscape(model.address) : missing('Not specified')) + '</p>' +
       characteristics + propertyPage +
-      '<p><strong>Количество комнат:</strong> ' + (model.rooms == null ? missing('Не указано') : htmlEscape(model.rooms) + (model.roomsRequiresConfirmation ? ' (предварительно)' : '')) + '</p>' +
-      '<p><strong>Цена:</strong> ' + (model.price ? htmlEscape(model.price) : missing('Не указана')) + '</p>' +
-      '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Открыть карту') + '</p>' +
-      '<div class="contact-section"><strong>Контактная информация:</strong> ' + contacts + '</div>' +
-      '<p><strong>Описание:</strong> ' + (model.description ? htmlEscape(model.description) : missing('Описание не указано')) + '</p>' +
-      '<details><summary>Дополнительно</summary><div class="extra">' +
+      '<p><strong>Number of rooms:</strong> ' + (model.rooms == null ? missing('Not specified') : htmlEscape(model.rooms) + (model.roomsRequiresConfirmation ? ' (provisional)' : '')) + '</p>' +
+      '<p><strong>Price:</strong> ' + (model.price ? htmlEscape(model.price) : missing('Not specified')) + '</p>' +
+      '<p><strong>Google Maps:</strong> ' + htmlLink(mapUrl, 'Open map') + '</p>' +
+      '<div class="contact-section"><strong>Contact information:</strong> ' + contacts + '</div>' +
+      '<p><strong>Description:</strong> ' + (model.description ? htmlEscape(model.description) : missing('Description not provided')) + '</p>' +
+      '<details><summary>Additional details</summary><div class="extra">' +
       provisional + parties + rental +
-      '<p><strong>Статус:</strong> ' + htmlEscape(model.marketingStatus) + '</p>' +
-      '<p><strong>Проверка:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
-      '<p><strong>Последняя проверка:</strong> ' + (model.lastChecked ? htmlEscape(model.lastChecked) : missing('Не указана')) + '</p>' +
+      '<p><strong>Status:</strong> ' + htmlEscape(model.marketingStatus) + '</p>' +
+      '<p><strong>Review:</strong> ' + htmlEscape(model.reviewStatus) + '</p>' +
+      '<p><strong>Last checked:</strong> ' + (model.lastChecked ? htmlEscape(model.lastChecked) : missing('Not specified')) + '</p>' +
       aliases + contactProvenance + flags + sources + supportingDocuments + evidence + backupDetails +
       '</div></details></article>';
   };
   const sections = groups.map(group => '<section class="locality" id="locality-' + htmlEscape(group.id) + '">' +
     '<h2>' + htmlEscape(group.name) + ' <span>(' + group.cards.length + ')</span></h2>' +
-    (group.cards.length ? group.cards.map(renderCard).join('') : '<p class="empty">Объектов пока нет.</p>') + '</section>').join('');
+    (group.cards.length ? group.cards.map(renderCard).join('') : '<p class="empty">No properties yet.</p>') + '</section>').join('');
   return '<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
-    '<meta name="description" content="Компактный каталог канонических объектов ImmoGR.">' +
-    '<title>ImmoGR — компактный каталог объектов</title><style>' +
+    '<meta name="description" content="Compact catalogue of canonical ImmoGR properties.">' +
+    '<title>ImmoGR — Compact Property Register</title><style>' +
     '*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f6f8;color:#000;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}' +
     'a,a:visited{color:#0000ee;text-decoration:underline;overflow-wrap:anywhere}strong{color:#188038}.missing-value{color:#d93025}a:hover{text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:16px}' +
     '.toc{background:#fff;border:1px solid #d9e0e7;border-radius:10px;padding:12px;margin-bottom:20px}.toc h1{font-size:18px;margin:0 0 10px}' +
@@ -589,7 +589,7 @@ export function renderPropertyCardsHtml(
     '.extra{padding-top:8px}.extra-block{margin:8px 0}.extra ul{margin:4px 0;padding-left:20px}.extra li{margin:4px 0}.provisional{margin:7px 0;padding:8px 10px;border-left:3px solid #c58b25;background:#fff8e6;border-radius:4px}.provisional ul{margin:4px 0;padding-left:20px}.provisional li{margin:4px 0}.provisional small{color:#4d5660}blockquote{margin:4px 0;padding-left:9px;border-left:2px solid #d8e0e7;color:#000;font-size:12px}' +
     '.raw pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;background:#f6f7f8;padding:8px;border-radius:6px;font-size:11px} .empty{color:#000}' +
     '@media(max-width:480px){.wrap{padding:10px}}' +
-    '</style></head><body><main class="wrap"><nav class="toc" aria-label="Оглавление"><h1>Оглавление</h1><div class="toc-list">' + toc + '</div></nav><div id="property-cards">' +
+    '</style></head><body><main class="wrap"><nav class="toc" aria-label="Locality index"><h1>Locality index</h1><div class="toc-list">' + toc + '</div></nav><div id="property-cards">' +
     sections + '</div></main></body></html>';
 }
 

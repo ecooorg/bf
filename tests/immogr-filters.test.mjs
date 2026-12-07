@@ -47,13 +47,15 @@ test('ImmoGR all-locality screen exposes settings, apply and reset controls', ()
   assert.match(ui, /data-testid="immogr-save-html"/);
   assert.match(ui, /⚙ Settings/);
   assert.match(ui, /↓ Save/);
-  assert.doesNotMatch(ui, /<button[^>]*>[^<]*(?:Настройки|Сохранить|Сбросить|ОК)[^<]*<\/button>/);
+  assert.doesNotMatch(ui, /[\u0400-\u04FF]/);
   assert.match(ui, /background:'#14283e',color:'#eef4ff',fontWeight:700/);
   assert.match(ui, /saveCurrentViewAsHtml/);
   assert.match(ui, /position:'sticky',top:0/);
   assert.match(ui, /text\/html;charset=utf-8/);
   assert.match(ui, /getComputedStyle\(node\)/);
   assert.match(ui, /data-testid="immogr-filter-dialog"/);
+  for (const label of ['Filter settings','Number of rooms','Minimum number of rooms','Price (CHF)','Area (m²)','Locality index','No minimum','No maximum']) assert.ok(ui.includes(label),label);
+  assert.doesNotMatch(ui,/[\u0400-\u04FF]/);
   assert.match(ui, /data-testid="immogr-filter-min-rooms"/);
   assert.match(ui, /data-testid="immogr-filter-max-rooms"/);
   assert.match(ui, /step="0\.5"/);
