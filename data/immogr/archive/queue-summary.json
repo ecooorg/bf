@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T07:37:05.001Z",
+  "generatedAt": "2026-12-08T07:37:16.205Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -4542,8 +4542,8 @@
     },
     "flims": {
       "queue": {
-        "total": 57,
-        "pending": 3,
+        "total": 54,
+        "pending": 0,
         "captured": 33,
         "metadata_only": 1,
         "manual_review": 20,
@@ -4588,13 +4588,13 @@
           "total": 14
         },
         "internet_archive_discovery": {
-          "pending": 3,
+          "pending": 0,
           "captured": 1,
           "metadata_only": 0,
           "manual_review": 0,
           "error": 0,
           "other": 0,
-          "total": 4
+          "total": 1
         },
         "wayback_discovery": {
           "pending": 0,

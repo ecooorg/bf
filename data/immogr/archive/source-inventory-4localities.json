@@ -23108,45 +23108,6 @@
       "lastError": "fetch failed",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "failureClass": "transient"
-    },
-    {
-      "recordId": "src-88c80e696b480dd2",
-      "locality": "flims",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Flims: Beresina (or The Last Days Of Switzerland) 1999 360p Trailer",
-      "url": "https://archive.org/details/beresina-or-the-last-days-of-switzerland-1999-360p-trailer",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-741341d7311445ae",
-      "locality": "flims",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Flims: The Written Face - Das geschriebene Gesicht (1995) Schweizer Film Trailer Filmo.ch",
-      "url": "https://archive.org/details/the-written-face-1995-schweizer-film-trailer-filmo.ch",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
-    },
-    {
-      "recordId": "src-d5241b81c72347f7",
-      "locality": "flims",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Flims: Stove",
-      "url": "https://archive.org/details/mma_stove_191259",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Flims%22%20OR%20description%3A%22Flims%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
-      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -23174,8 +23135,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "trin",
-  "lastCollectionAt": "2026-12-07T08:39:28.251Z",
+  "collectionCursorLocality": "flims",
+  "lastCollectionAt": "2026-12-08T07:37:16.205Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
