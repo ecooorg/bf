@@ -23108,19 +23108,6 @@
       "lastError": "fetch failed",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "failureClass": "transient"
-    },
-    {
-      "recordId": "src-59f373dbd724d582",
-      "locality": "chur",
-      "family": "internet_archive_discovery",
-      "title": "Internet Archive record for Chur: Sect. 181. Theil von Baiern = Partie de la Baviere. Weimar, im Verlage des Geographischen Institut. (to accompany) Topographisch-militairische Charte von Teutschland : in 204 Sectionen ... 1807. = Carte topographique et militaire de L'Allemagne ... 1807-1813.",
-      "url": "https://archive.org/details/dr_sect-181-theil-von-baiern--partie-de-la-baviere-weimar-im-verlage-des-11803194",
-      "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Chur%22%20OR%20description%3A%22Chur%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=3&output=json",
-      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -23148,8 +23135,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "st-peter",
-  "lastCollectionAt": "2026-12-09T18:02:11.812Z",
+  "collectionCursorLocality": "chur",
+  "lastCollectionAt": "2026-12-10T07:23:18.666Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
