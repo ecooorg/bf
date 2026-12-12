@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T23:25:52.907Z",
-  "totalManualReview": 311,
+  "generatedAt": "2026-12-12T23:25:56.987Z",
+  "totalManualReview": 312,
   "manualDownloadCandidates": 0,
   "manualAccessCheckCandidates": 57,
-  "manualActionRequiredCandidates": 219,
+  "manualActionRequiredCandidates": 220,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -3979,6 +3979,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_429",
       "attempts": 1,
       "lastAttemptAt": "2026-12-12T23:25:52.907Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "untervaz",
+      "title": "Wayback snapshot candidate for Untervaz: /login",
+      "url": "https://web.archive.org/web/20240713000254id_/https://www.untervaz.ch/login?onLoginSuccess=publikation_20417",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_429",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-12T23:25:56.987Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,

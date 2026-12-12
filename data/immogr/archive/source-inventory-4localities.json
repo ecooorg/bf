@@ -23134,11 +23134,16 @@
       "title": "Wayback snapshot candidate for Untervaz: /login",
       "url": "https://web.archive.org/web/20240713000254id_/https://www.untervaz.ch/login?onLoginSuccess=publikation_20417",
       "period": "Wayback CDX capture 2024",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.untervaz.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-12T23:25:56.987Z",
+      "lastError": "SOURCE_HTTP_429",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_429",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-040d7564e540d359",
@@ -23180,7 +23185,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "untervaz",
-  "lastCollectionAt": "2026-12-12T23:25:52.907Z",
+  "lastCollectionAt": "2026-12-12T23:25:56.987Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
