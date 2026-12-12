@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:25:54.442Z",
+  "generatedAt": "2026-12-12T23:25:42.775Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -3702,8 +3702,8 @@
     },
     "untervaz": {
       "queue": {
-        "total": 29,
-        "pending": 0,
+        "total": 32,
+        "pending": 3,
         "captured": 11,
         "metadata_only": 1,
         "manual_review": 17,
@@ -3748,13 +3748,13 @@
           "total": 6
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 2,
           "metadata_only": 0,
           "manual_review": 13,
           "error": 0,
           "other": 0,
-          "total": 15
+          "total": 18
         }
       },
       "documents": 11,
@@ -3812,7 +3812,7 @@
           "propertyCandidates": 0
         },
         "2016": {
-          "sourcePeriodClaims": 1,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
@@ -3852,7 +3852,7 @@
           "propertyCandidates": 0
         },
         "2024": {
-          "sourcePeriodClaims": 0,
+          "sourcePeriodClaims": 2,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },
