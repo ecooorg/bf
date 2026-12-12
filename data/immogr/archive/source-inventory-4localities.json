@@ -23116,11 +23116,16 @@
       "title": "Wayback snapshot candidate for Untervaz: /includes/statistic.php",
       "url": "https://web.archive.org/web/20160305173319id_/http://www.untervaz.ch/includes/statistic.php?idsite=312&rec=1&action_name=geschichte",
       "period": "Wayback CDX capture 2016",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.untervaz.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-12T23:25:52.907Z",
+      "lastError": "SOURCE_HTTP_429",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_429",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-1eafdd4b9e9959aa",
@@ -23174,8 +23179,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "chur",
-  "lastCollectionAt": "2026-12-10T07:23:18.666Z",
+  "collectionCursorLocality": "untervaz",
+  "lastCollectionAt": "2026-12-12T23:25:52.907Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
