@@ -14,7 +14,7 @@
   "measurement": {
     "measured": true,
     "bytes": 213219574,
-    "measuredAt": "2026-12-14T01:48:56.394Z"
+    "measuredAt": "2026-12-14T05:36:42.242Z"
   },
   "rules": [
     "Deduplicate using computed SHA-256 hashes.",
