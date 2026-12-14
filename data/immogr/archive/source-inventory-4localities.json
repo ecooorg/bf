@@ -23162,6 +23162,45 @@
       "lastError": "SOURCE_HTTP_429",
       "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_429",
       "failureClass": "transient"
+    },
+    {
+      "recordId": "src-37d6e7adcf80b9bb",
+      "locality": "malans",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Malans: /de/toolbar/suchen/welcome.php",
+      "url": "https://web.archive.org/web/20121123005238id_/http://www.malans.ch:80/de/toolbar/suchen/welcome.php?sl_q=&all_words=&any_word=&sl_l=2&sl_s=1&sl_ls=0&sl_ll=10&doc_restriction=&page_restriction=icms_page&newsarchiv=&searchstyle=&help=1&dz=1353497023",
+      "period": "Wayback CDX capture 2012",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.malans.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-4b4723a1321cc338",
+      "locality": "malans",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Malans: /de/toolbar/suchen/welcome.php",
+      "url": "https://web.archive.org/web/20130122161749id_/http://www.malans.ch:80/de/toolbar/suchen/welcome.php?sl_q=&all_words=&any_word=&sl_l=2&sl_s=1&sl_ls=0&sl_ll=10&doc_restriction=&page_restriction=icms_page&newsarchiv=&searchstyle=&help=1&dz=1358771598",
+      "period": "Wayback CDX capture 2013",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.malans.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-3e3e29528e0e536a",
+      "locality": "malans",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Malans: /de/toolbar/suchen/welcome.php",
+      "url": "https://web.archive.org/web/20130604044825id_/http://www.malans.ch:80/de/toolbar/suchen/welcome.php?sl_q=&all_words=&any_word=&sl_l=2&sl_s=1&sl_ls=0&sl_ll=10&doc_restriction=&page_restriction=icms_page&newsarchiv=&searchstyle=&help=1&dz=1369267926",
+      "period": "Wayback CDX capture 2013",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.malans.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -25054,7 +25093,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-08T19:44:25.800Z",
+      "lastProbedAt": "2026-12-14T01:48:36.654Z",
       "leadsAdded": 72,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
@@ -25085,12 +25124,12 @@
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-08T19:44:25.800Z",
+      "lastWaybackProbedAt": "2026-12-14T01:48:36.654Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -25113,45 +25152,41 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-08T19:44:25.800Z",
-      "leadsAdded": 35,
+      "lastProbedAt": "2026-12-14T01:48:36.654Z",
+      "leadsAdded": 38,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "error:HTTP_503",
+        "common_crawl": "provider_error",
         "swiss_archive_catalogue": "provider_error"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ],
         [
           "common_crawl",
-          "error:HTTP_503"
+          "provider_error"
         ],
         [
           "swiss_archive_catalogue",
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-08T19:44:25.800Z",
+      "lastWaybackProbedAt": "2026-12-14T01:48:36.654Z",
       "leadYieldByProvider": {
-        "wayback": 0,
+        "wayback": 3,
         "e_periodica": 0,
         "swisscollections": 0,
         "internet_archive": 0,
@@ -25172,126 +25207,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-08T19:44:25.800Z",
+      "lastProbedAt": "2026-12-14T01:48:36.654Z",
       "leadsAdded": 32,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
-      "lastProviderStatuses": {
-        "wayback": "http_503",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "provider_error",
-        "swiss_archive_catalogue": "provider_error"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "wayback",
-          "http_503"
-        ],
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ],
-        [
-          "common_crawl",
-          "provider_error"
-        ],
-        [
-          "swiss_archive_catalogue",
-          "provider_error"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 2,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-08T19:44:25.800Z",
-      "leadYieldByProvider": {
-        "wayback": 0,
-        "e_periodica": 0,
-        "swisscollections": 0,
-        "internet_archive": 0,
-        "swiss_newspapers": 0,
-        "common_crawl": 0,
-        "swiss_archive_catalogue": 0
-      }
-    },
-    {
-      "locality": "parpan",
-      "canonicalName": "Parpan",
-      "sourceDomains": [
-        {
-          "domain": "www.churwalden.ch",
-          "localitySpecific": false,
-          "verification": "parent_domain_candidate_pending",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-08T19:44:25.800Z",
-      "leadsAdded": 24,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
-      "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "error:HTTP_503",
-        "swiss_archive_catalogue": "provider_error"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ],
-        [
-          "common_crawl",
-          "error:HTTP_503"
-        ],
-        [
-          "swiss_archive_catalogue",
-          "provider_error"
-        ]
-      ],
-      "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-08T19:44:25.800Z",
-      "leadYieldByProvider": {
-        "wayback": 0,
-        "e_periodica": 0,
-        "swisscollections": 0,
-        "internet_archive": 0,
-        "swiss_newspapers": 0,
-        "common_crawl": 0,
-        "swiss_archive_catalogue": 0
-      }
-    },
-    {
-      "locality": "pratval",
-      "canonicalName": "Pratval",
-      "sourceDomains": [
-        {
-          "domain": "www.domleschg.ch",
-          "localitySpecific": false,
-          "verification": "parent_domain_candidate_pending",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-08T19:44:25.800Z",
-      "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
@@ -25322,11 +25239,129 @@
         ]
       ],
       "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 3,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-14T01:48:36.654Z",
+      "leadYieldByProvider": {
+        "wayback": 0,
+        "e_periodica": 0,
+        "swisscollections": 0,
+        "internet_archive": 0,
+        "swiss_newspapers": 0,
+        "common_crawl": 0,
+        "swiss_archive_catalogue": 0
+      }
+    },
+    {
+      "locality": "parpan",
+      "canonicalName": "Parpan",
+      "sourceDomains": [
+        {
+          "domain": "www.churwalden.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-14T01:48:36.654Z",
+      "leadsAdded": 24,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "swiss_newspapers": "archive_home_http_403",
+        "common_crawl": "provider_error",
+        "swiss_archive_catalogue": "provider_error"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ],
+        [
+          "common_crawl",
+          "provider_error"
+        ],
+        [
+          "swiss_archive_catalogue",
+          "provider_error"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-08T19:44:25.800Z",
+      "lastWaybackProbedAt": "2026-12-14T01:48:36.654Z",
+      "leadYieldByProvider": {
+        "wayback": 0,
+        "e_periodica": 0,
+        "swisscollections": 0,
+        "internet_archive": 0,
+        "swiss_newspapers": 0,
+        "common_crawl": 0,
+        "swiss_archive_catalogue": 0
+      }
+    },
+    {
+      "locality": "pratval",
+      "canonicalName": "Pratval",
+      "sourceDomains": [
+        {
+          "domain": "www.domleschg.ch",
+          "localitySpecific": false,
+          "verification": "parent_domain_candidate_pending",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-14T01:48:36.654Z",
+      "leadsAdded": 22,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "swiss_newspapers": "archive_home_http_403",
+        "common_crawl": "provider_error",
+        "swiss_archive_catalogue": "provider_error"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ],
+        [
+          "common_crawl",
+          "provider_error"
+        ],
+        [
+          "swiss_archive_catalogue",
+          "provider_error"
+        ]
+      ],
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-14T01:48:36.654Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -25869,8 +25904,8 @@
       }
     }
   ],
-  "discoveryCursorLocality": "lenzerheide",
-  "lastDiscoveryAt": "2026-12-13T10:06:36.786Z",
+  "discoveryCursorLocality": "pratval",
+  "lastDiscoveryAt": "2026-12-14T01:48:36.654Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
