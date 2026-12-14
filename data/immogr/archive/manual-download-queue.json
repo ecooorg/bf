@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:48:51.919Z",
-  "totalManualReview": 315,
+  "generatedAt": "2026-12-14T01:48:56.394Z",
+  "totalManualReview": 316,
   "manualDownloadCandidates": 0,
   "manualAccessCheckCandidates": 57,
-  "manualActionRequiredCandidates": 223,
+  "manualActionRequiredCandidates": 224,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -2302,6 +2302,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_429",
       "attempts": 1,
       "lastAttemptAt": "2026-12-14T01:48:51.919Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "malans",
+      "title": "Wayback snapshot candidate for Malans: /de/toolbar/suchen/welcome.php",
+      "url": "https://web.archive.org/web/20130604044825id_/http://www.malans.ch:80/de/toolbar/suchen/welcome.php?sl_q=&all_words=&any_word=&sl_l=2&sl_s=1&sl_ls=0&sl_ll=10&doc_restriction=&page_restriction=icms_page&newsarchiv=&searchstyle=&help=1&dz=1369267926",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: SOURCE_HTTP_429",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-14T01:48:56.394Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
