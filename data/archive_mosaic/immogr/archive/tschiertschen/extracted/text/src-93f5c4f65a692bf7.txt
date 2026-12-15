@@ -1,0 +1,194 @@
+Kreuzlingen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Kreuzlingen 
+
+ Kreuzlingen: Konstanz - Mainau - Meersburg
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Kreuzlingen : Konstanz - Mainau - Meersburg - Wabern , [2016] 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 13 cm 
+
+ Bern, UB Speichermagazin , BeM KAF 76 
+
+ Solothurn, Zentralbibliothek , ZBS GB 326/1034 F 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1034 Ed 2016 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1034:2016 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991037469379705501 
+
+ 005 
+ 20201126043723.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201012t20162016sz |||| a | ger d 
+
+ 020 
+
+ |a  9783302010342 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0090608 
+ |e  E0092020 
+ |f  N0474455 
+ |g  N0473814 
+
+ 035 
+
+ |a  (swissbib)238866718-41slsp_network 
+
+ 035 
+
+ |a  238866718 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)006621033DSV01 
+
+ 035 
+
+ |a  (NEBIS)010677788EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991037469379705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9966210330105504 
+ |9  (41SLSP_UBS)9966210330105504 
+
+ 035 
+
+ |a  (41SLSP_UZB)990106777880205508 
+ |9  (41SLSP_UZB)990106777880205508 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9966210330105528 
+ |9  (41SLSP_ZBS)9966210330105528 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116708331305511 
+ |9  (41SLSP_UBE)99116708331305511 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A100 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 082 
+ 1 
+ 4 
+
+ |a  910 
+ |2  15 
+
+ 082 
+ 1 
+ 4 
+
+ |a  914.94 
+ |2  15 
+
+ 084 
+
+ |a  910 
+ |2  sdnb 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Kreuzlingen 
+ |b  

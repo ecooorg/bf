@@ -1,0 +1,465 @@
+Flims, Trin, Laax, Falera, Schluein, Sagogn 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Flims, Trin, Laax, Falera, Sch... 
+
+ Flims, Trin, Laax, Falera, Schluein, Sagogn: Ortsplan
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Flims, Trin, Laax, Falera, Schluein, Sagogn : Ortsplan - Teufen , 2007 
+
+ 2 Pläne auf 1 Blatt : mehrfarbig ; 66 x 76 cm, 19 x 29 cm, auf Blatt 66 x 96 cm, gef. 22 x 10 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 28 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991147805959705501 
+
+ 005 
+ 20240927203643.0 
+
+ 008 
+ 080715s2007 sz | | ger 
+
+ 034 
+ 3 
+
+ |a  a 
+ |b  11764 
+ |b  12500 
+ |d  E0091200 
+ |e  E0092200 
+ |f  N0465000 
+ |g  N0464600 
+
+ 035 
+
+ |a  (swissbib)167114808-41slsp_network 
+
+ 035 
+
+ |a  167114808 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)005632996EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991147805959705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990056329960205508 
+ |9  (41SLSP_UZB)990056329960205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Flims, Trin, Laax, Falera, Schluein, Sagogn 
+ |b  Ortsplan 
+
+ 250 
+
+ |a  [Aktualisierte Neuausg.] 
+
+ 255 
+
+ |a  [Ca. 1:11 764 und ca. 1:12 500] 
+ |c  E 9°12'-E 9°22'/N 46°50'-N 46°46' 
+
+ 264 
+
+ 1 
+
+ |a  Teufen 
+ |b  Media Swiss AG 
+ |c  2007 
+
+ 300 
+
+ |a  2 Pläne auf 1 Blatt 
+ |b  mehrfarbig 
+ |c  66 x 76 cm, 19 x 29 cm, auf Blatt 66 x 96 cm, gef. 22 x 10 cm 
+
+ 500 
+
+ |a  Bewilligung: Swisstopo (VM072697) 
+
+ 500 
+
+ |a  Massstäbe: Flims-Laax-Sagogn-Schluein ca. 1:11 764, Trin ca. 1:12 500 
+
+ 500 
+
+ |a  Rückseite: 2 Nebenkarten (Lagekarte; Flims Dorf ca. 1:5 882), Strassenverzeichnis, Verzeichnis öffentlicher Gebäude und Anlagen, ortskundliche und statistische Informationen; Abb. 
+
+ 651 
+
+ 7 
+
+ |a  Falera (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Flims (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Laax (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Sagogn (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Schluein (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Trin (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Flims 
+ |z  Region 
+ |0  (DE-588)4124983-5 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Laax 
+ |z  Region 
+ |0  (DE-588)4125723-6 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  Stadtplan 
+ |2  gnd-content 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 09: 28 
+ |9  (41SLSP_UZB)990056329960205508 
+
+ 900 
+
+ |a  IDSZ2zbzkar200807e 
+ |c  IDSZ2gern 
+ |d  IDSZ2zbzswk200807c 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 09: 28 
+ |b  Z04 
+ |9  (41SLSP_UZB)990056329960205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990056329960205508 
+ |9  (41SLSP_UZB)990056329960205508 
+
+ 990 
+
+ |a  ZB912 
+ |2  Z01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990056329960205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 28 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Flims, Trin, Laax, Falera, Schluein, Sagogn : Ortsplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Teufen , Media Swiss AG , 2007 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Auflage / Ausgabenvermerk /Entstehungsstufe: 
+
+ [Aktualisierte Neuausg.] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ [Ca. 1:11 764 und ca. 1:12 500] ; E 9°12&#039;-E 9°22&#039;/N 46°50&#039;-N 46°46&#039; 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 2 Pläne auf 1 Blatt : mehrfarbig ; 66 x 76 cm, 19 x 29 cm, auf Blatt 66 x 96 cm, gef. 22 x 10 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Ort: 
+
+ Teufen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Falera (Graubünden, Schweiz) 
+
+ Flims (Graubünden, Schweiz) 
+
+ Laax (Graubünden, Schweiz) 
+
+ Sagogn (Graubünden, Schweiz) 
+
+ Schluein (Graubünden, Schweiz) 
+
+ Trin (Graubünden, Schweiz) 
+
+ Flims , Region GND 
+
+ Laax , Region GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ Bewilligung: Swisstopo (VM072697) 
+
+ Massstäbe: Flims-Laax-Sagogn-Schluein ca. 1:11 764, Trin ca. 1:12 500 
+
+ Rückseite: 2 Nebenkarten (Lagekarte; Flims Dorf ca. 1:5 882), Strassenverzeichnis, Verzeichnis öffentlicher Gebäude und Anlagen, ortskundliche und statistische Informationen; Abb. 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991147805959705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)167114808-41slsp_network 
+
+ 167114808 
+
+ (NEBIS)005632996EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991147805959705501 
+
+ (41SLSP_UZB)990056329960205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

@@ -1,0 +1,345 @@
+Hotel und Kurhaus Rothenbrunnen, Kanton Graubünden - Station der Rhätischen Bahn 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Hotel und Kurhaus Rothenbrunne... 
+
+ Hotel und Kurhaus Rothenbrunnen, Kanton Graubünden - Station der Rhätischen Bahn: Altberühmtes Mineralbad, 620 Meter über dem Meeresspiegel
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Bestellen via eBooks on Demand (EOD). Basel, Universitätsbibliothek 
+
+ Kurzformat 
+
+ Hotel und Kurhaus Rothenbrunnen, Kanton Graubünden - Station der Rhätischen Bahn : Altberühmtes Mineralbad, 620 Meter über dem Meeresspiegel - Chur , [18--?] 
+
+ : 8&#039; 
+
+ Basel, Universitätsbibliothek , UBH hw V 68:1 
+
+ Basel, Universitätsbibliothek , UBH MHB B 179:6 ( In Sammelmappe "Schweizer Heilbäder" )
+
+ LEADER 
+ 00000nam a22000002c 4500 
+
+ 001 
+ 991142724969705501 
+
+ 005 
+ 20240912202425.0 
+
+ 008 
+ 041012s18uu sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)044520387-41slsp_network 
+
+ 035 
+
+ |a  044520387 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)003400944DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991142724969705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9934009440105504 
+ |9  (41SLSP_UBS)9934009440105504 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A100 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Hotel und Kurhaus Rothenbrunnen, Kanton Graubünden - Station der Rhätischen Bahn 
+ |b  Altberühmtes Mineralbad, 620 Meter über dem Meeresspiegel 
+
+ 264 
+
+ 1 
+
+ |a  Chur 
+ |c  [18--?] 
+
+ 300 
+
+ |c  8' 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 852 
+ 4 
+ # 
+
+ |b  A100 
+ |c  MAG 
+ |j  UBH hw V 68:1 
+ |9  (41SLSP_UBS)9934009440105504 
+
+ 852 
+ 4 
+
+ |b  A100 
+ |c  MAG 
+ |j  UBH MHB B 179:6 
+ |9  (41SLSP_UBS)9934009440105504 
+
+ 949 
+
+ |c  MAG 
+ |p  01 
+ |j  UBH hw V 68:1 
+ |b  A100 
+ |9  (41SLSP_UBS)9934009440105504 
+
+ 949 
+
+ |c  MAG 
+ |z  In Sammelmappe "Schweizer Heilbäder" 
+ |p  11 
+ |j  UBH MHB B 179:6 
+ |b  A100 
+ |9  (41SLSP_UBS)9934009440105504 
+
+ 986 
+
+ |a  (41SLSP_UBS)9934009440105504 
+ |9  (41SLSP_UBS)9934009440105504 
+
+ 990 
+
+ |f  akmedea 
+ |9  LOCAL 
+ |9  (41SLSP_UBS)9934009440105504 
+
+ 991 
+
+ |a  Zuordnung des Erscheinungsjahrs aufgrund des früheren Exemplarstatus 23, resp. 24 per System 
+ |5  IZ UBS/16.09.2013/A100/bv2 
+ |9  LOCAL 
+ |9  (41SLSP_UBS)9934009440105504 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Basel, Universitätsbibliothek , UBH hw V 68:1 
+
+ Basel, Universitätsbibliothek , UBH MHB B 179:6 ( In Sammelmappe "Schweizer Heilbäder" )
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Alte Drucke und Rara 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Hotel und Kurhaus Rothenbrunnen, Kanton Graubünden - Station der Rhätischen Bahn : Altberühmtes Mineralbad, 620 Meter über dem Meeresspiegel 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Chur , [18--?] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 8&#039; 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Ort: 
+
+ Chur 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991142724969705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)044520387-41slsp_network 
+
+ 044520387 
+
+ (IDSBB)003400944DSV01 
+
+ (EXLNZ-41SLSP_NETWORK)991142724969705501 
+
+ (41SLSP_UBS)9934009440105504 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

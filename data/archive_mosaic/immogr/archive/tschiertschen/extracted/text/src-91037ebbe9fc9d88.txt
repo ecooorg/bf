@@ -1,0 +1,174 @@
+Beitrag zur Geschichte des bündnerischen Schulwesens 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Beitrag zur Geschichte des bün... 
+
+ Beitrag zur Geschichte des bündnerischen Schulwesens: (Fortsetzung)
+
+ Stocker, Johannes 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Beitrag zur Geschichte des bündnerischen Schulwesens : (Fortsetzung) 
+
+ LEADER 
+ 00000naa a22000007c 4500 
+
+ 001 
+ 991112013609705501 
+
+ 005 
+ 20201225110705.0 
+
+ 008 
+ 140514s1858 sw 00| | ger 
+
+ 035 
+
+ |a  (swissbib)064757072-41slsp_network 
+
+ 035 
+
+ |a  064757072 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)006255656DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991112013609705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972994124505504 
+ |9  (41SLSP_UBS)9972994124505504 
+
+ 035 
+
+ |a  (41SLSP_UBE)99117989529505511 
+ |9  (41SLSP_UBE)99117989529505511 
+
+ 040 
+
+ |a  SzZuIDS BS/BE B440 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Stocker, Johannes 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Beitrag zur Geschichte des bündnerischen Schulwesens 
+ |b  (Fortsetzung) 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |d  Chur 
+ |g  1858, Nr. 2, S. 19-27 
+ |q  1858/2 
+ |g  yr:1858 
+ |g  no:1858/2 
+ |w  (IDSBB)000036929DSV01 
+
+ 986 
+
+ |a  (41SLSP_UBE)99117989529505511 
+ |9  (41SLSP_UBE)99117989529505511 
+
+ 986 
+
+ |a  (41SLSP_UBS)9972994124505504 
+ |9  (41SLSP_UBS)9972994124505504 
+
+ 991 
+
+ |a  Feld 998 no_inventory_analytical maschinell eingespielt 
+ |5  20.06.2025 / UBE, IZK 
+ |9  local 
+ |9  (41SLSP_UBE)99117989529505511 
+
+ 991 
+
+ |a  Feld 998 no_inventory_analytical maschinell eingespielt 
+ |5   3.07.2025 / UBS IZG Metadata 
+ |9  local 
+ |9  (

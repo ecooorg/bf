@@ -1,0 +1,197 @@
+Beggingen 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Beggingen 
+
+ Beggingen
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Beggingen / Wabern , 2008 
+
+ 1 Karte : mehrfarbig ; 48 x 70 cm, gef. 19 x 13 cm 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 98: 1: 1011 Ed 2008 
+
+ Bern, UB Speichermagazin , BeM ZB AL 549 f : 1011:2008 
+
+ Basel, Universitätsbibliothek , UBH Kartenslg Schw A 45:1011:2008 ( Plano )
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991106719769705501 
+
+ 005 
+ 20260707151423.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 201012s2008 sz | | ger d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0082420 
+ |e  E0083829 
+ |f  N0475152 
+ |g  N0474516 
+
+ 035 
+
+ |a  (swissbib)238718859-41slsp_network 
+
+ 035 
+
+ |a  238718859 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)004699827DSV01 
+
+ 035 
+
+ |a  (NEBIS)005668082EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991106719769705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9946998270105504 
+ |9  (41SLSP_UBS)9946998270105504 
+
+ 035 
+
+ |a  (41SLSP_UBE)99116924602305511 
+ |9  (41SLSP_UBE)99116924602305511 
+
+ 035 
+
+ |a  (41SLSP_UZB)990056680820205508 
+ |9  (41SLSP_UZB)990056680820205508 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A198 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  gg 
+ |2  SzZuIDS BS/BE 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Beggingen 
+
+ 250 
+
+ |a  Stand des Karteninhaltes Schweiz 2007, [Ausg.] 2008 
+
+ 255 
+
+ |a  1:25 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 8°24'20"-E 8°38'29"/N 47°51'52"-N 47°45'16" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Bundesamt für Landestopografie 
+ |c  2008 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  48 x 70 cm, gef. 19 x 13 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |

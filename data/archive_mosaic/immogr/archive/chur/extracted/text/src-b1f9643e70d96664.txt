@@ -1,0 +1,190 @@
+Vorstand 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Vorstand 
+
+ Vorstand
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Vorstand / 1978-2007 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA PA 535 B 2 
+
+ LEADER 
+ 00000npmaa2200000 c 4500 
+
+ 001 
+ 991170432117405501 
+
+ 005 
+ 20240904182923.0 
+
+ 008 
+ 170119m19782007xx und d 
+
+ 019 
+
+ |a  Exemplarspezifische Aufnahme, gesperrt für Veränderungen und das Anhängen von Signaturen. 
+ |5  HAN/11.11.2020/bmt 
+
+ 035 
+
+ |a  (HAN)000301829DSV05 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991170432117405501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9972407798605504 
+ |9  (41SLSP_UBS)9972407798605504 
+
+ 040 
+
+ |a  CH-001880-7 
+ |b  ger 
+ |e  HAN-Katalogisierungsregeln 
+
+ 046 
+
+ |a  m 
+ |c  1978 
+ |e  2007 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Vorstand 
+
+ 264 
+
+ 0 
+
+ |c  1978-2007 
+
+ 336 
+
+ |b  xxx 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nz 
+ |2  rdacarrier 
+
+ 351 
+
+ |c  Teilserie=Sub-series=Sous-série 
+
+ 490 
+ 1 
+
+ |a  Verbandsarchiv Schweizerischer Werklehrerinnen- und Werklehrerverein. B, Gremien 
+ |v  2 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |c  19.01.2017 
+ |i  Automatisiert nach HAN-Import 
+
+ 583 
+ 0 
+
+ |b  Verzeichnung=Description=Inventaire 
+ |f  ISAD(G) / HAN Katalogisierungsregeln für Archivbestände 
+ |i  Detailliert 
+
+ 830 
+
+ 0 
+
+ |a  Verbandsarchiv Schweizerischer Werklehrerinnen- und Werklehrerverein. B, Gremien 
+ |v  2 
+ |w  (HAN)000301827DSV05 
+
+ 852 
+ 4 
+
+ |b  A125 
+ |c  125PA 
+ |j  SWA PA 535 B 2 
+ |9  (41SLSP_UBS)9972407798605504 
+
+ 900 
+
+ |f  HANcollect_this archivgut 
+
+ 900 
+
+ |a  HANunikat 
+
+ 910 
+
+ |c  Die Katalogdaten stehen unter der Lizenz CC0 zur Weiternutzung zur Verfügung. 
+
+ 986 
+
+ |a  (41SLSP_UB

@@ -1,0 +1,201 @@
+Chur 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Chur 
+
+ Chur: Touristik Stadtplan : mit Ausflugszielen ab Chur
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Chur : Touristik Stadtplan : mit Ausflugszielen ab Chur / Herausgeber: GEOTrend GmbH, Luzern, Chur Tourismus, Chur - Luzern, Chur , 08/2018 
+
+ 1 Karte : farbig ; 37 x 49 cm, gefaltet 14 x 10 cm 
+
+ Luzern, ZHB , LUZ.a 2497 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991054846729705501 
+
+ 005 
+ 20240912190553.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 180124s2018 sz |||| a | ger|d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  10000 
+ |d  E0092926 
+ |e  E0093322 
+ |f  N0465233 
+ |g  N0465031 
+
+ 035 
+
+ |a  (swissbib)017678781-41slsp_network 
+
+ 035 
+
+ |a  017678781 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)001351078ILU01 
+
+ 035 
+
+ |a  (Sz)991017944915603976 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991054846729705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9913510780105505 
+ |9  (41SLSP_RZS)9913510780105505 
+
+ 040 
+
+ |a  Sz 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  622 
+ |2  IDS LU 
+
+ 110 
+ 2 
+
+ |a  GEOTrend 
+ |0  (DE-588)1176842625 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Chur 
+ |b  Touristik Stadtplan : mit Ausflugszielen ab Chur 
+ |c  Herausgeber: GEOTrend GmbH, Luzern, Chur Tourismus, Chur 
+
+ 250 
+
+ |a  3. Auflage 
+
+ 255 
+
+ |a  1:10 000 
+ |c  E 9°29'26"-E 9°33'22"/N 46°52'33"-N 46°50'31" 
+
+ 264 
+
+ 1 
+
+ |a  Luzern 
+ |b  GEOTrend GmbH 
+ |a  Chur 
+ |b  Chur Tourismus 
+ |c  08/2018 
+
+ 264 
+
+ 2 
+
+ |a  Luzern 
+ |b  GEOTrend GmbH 
+
+ 300 
+
+ |a  1 Karte 
+ |b  farbig 
+ |c  37 x 49 cm, gefaltet 14 x 10 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 500 
+
+ |a  2 Nebenkarten: Zentrums

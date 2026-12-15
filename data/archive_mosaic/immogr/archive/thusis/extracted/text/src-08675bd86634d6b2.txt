@@ -1,0 +1,508 @@
+Thusis, Cant. Graubünden 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Thusis, Cant. Graubünden 
+
+ Thusis, Cant. Graubünden
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: graphik@zb.uzh.ch 
+
+ Kurzformat 
+
+ Thusis, Cant. Graubünden / [..]ttker dess. ; C. Huber sc. - [Chur] , [ca. 1860] 
+
+ 1 Druckgraphik : Aquatinta und Stahlstich ; Bild 15,7 x 23,3 cm, Blatt 22,4 x 28,5 cm 
+
+ Zürich, ZB, Graphische Sammlung , Thusis I, 7 
+
+ LEADER 
+ 00000nkm a2200000 c 4500 
+
+ 001 
+ 991050121969705501 
+
+ 005 
+ 20201125195700.0 
+
+ 007 
+ ki ||| 
+
+ 008 
+ 070323s1860 sz ||| i|zxx 
+
+ 019 
+
+ |a  Unikatsaufnahme 
+ |5  NEBIS/Z01/02.10.2020 
+
+ 024 
+ 7 
+
+ |a  10.3931/e-rara-36400 
+ |2  doi 
+
+ 035 
+
+ |a  (swissbib)197809464-41slsp_network 
+
+ 035 
+
+ |a  197809464 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)010087394EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991050121969705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990100873940205508 
+ |9  (41SLSP_UZB)990100873940205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Thusis, Cant. Graubünden 
+ |c  [..]ttker dess. ; C. Huber sc. 
+
+ 264 
+
+ 1 
+
+ |a  [Chur] 
+ |b  Verlag v. J. Gogel in Chur 
+ |c  [ca. 1860] 
+
+ 300 
+
+ |a  1 Druckgraphik 
+ |b  Aquatinta und Stahlstich 
+ |c  Bild 15,7 x 23,3 cm, Blatt 22,4 x 28,5 cm 
+
+ 510 
+ 0 
+
+ |a  Bruno Weber: Graubünden in alten Ansichten. Landschaftsporträts reisender Künstler vom 16. bis zum frühen 19. Jahrhundert, Chur 1983, S. 207, Nr. 199 
+
+ 510 
+ 0 
+
+ |a  Ingrid R. Metzger (Hg.): Graubünden in alten Ansichten, Chur 2002, S. 399 
+
+ 520 
+
+ |a  Thusis: Ansicht von Nordwest mit dem Muttner Horn 
+
+ 590 
+
+ |a  Rechts und in der Mitte zwei vertikale Bruchkanten 
+
+ 651 
+
+ 7 
+
+ |a  Graubünden 
+ |0  (DE-588)4021881-8 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Thusis 
+ |0  (DE-588)4136595-1 
+ |2  gnd 
+
+ 700 
+ 1 
+
+ |a  Huber, Kaspar Ulrich 
+ |d  1825-1882 
+ |0  (DE-588)129159999 
+
+ 852 
+ 4 
+
+ |b  Z02 
+ |c  GSB 
+ |j  Thusis I, 7 
+ |9  (41SLSP_UZB)990100873940205508 
+
+ 856 
+ 4 
+
+ |u  http://dx.doi.org/10.3931/e-rara-36400 
+ |z  Online via e-rara.ch 
+ |x  Z01 
+ |3  Volltext 
+
+ 900 
+
+ |a  IDSZ1ZH 
+
+ 900 
+
+ |a  IDSZ2zbzmix201402e 
+ |c  IDSZ2diet 
+ |d  IDSZ2zbzswk201402p 
+ |e  IDSZ2diet 
+
+ 900 
+
+ |a  IDSZ1Z01erara 
+
+ 900 
+
+ |a  IDSZ5GPM 
+
+ 900 
+
+ |a  IDSZ5BSO 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 949 
+
+ |c  GSB 
+ |p  70 
+ |j  Thusis I, 7 
+ |b  Z02 
+ |9  (41SLSP_UZB)990100873940205508 
+
+ 965 
+
+ |a  Ansicht [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990100873940205508 
+
+ 965 
+
+ |a  Aquatinta [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990100873940205508 
+
+ 965 
+
+ |a  Stahlstich [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZG 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990100873940205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990100873940205508 
+ |9  (41SLSP_UZB)990100873940205508 
+
+ AVD 
+ 0 
+
+ |b  12463928760005508 
+ |u  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/41SLSP_UZB/12463928760005508/13463921590005508 
+ |e  Vorschaubild 
+ |s  1 file/s (jpg) 
+ |m  2020-11-09 14:01:54 
+ |g  Z02 
+ |d  https://slsp-uzb.alma.exlibrisgroup.com/view/delivery/thumbnail/41SLSP_UZB/12463928760005508 
+ |n  2020-11-09 14:02:17 
+ |k  System 
+ |l  System 
+ |c  https://slsp-uzb.alma.exlibrisgroup.com/discovery/delivery/41SLSP_UZB:UZB/12463928760005508 
+ |9  (41SLSP_UZB)990100873940205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Graphische Sammlung , Thusis I, 7 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Aquatinta ; Stahlstich 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digitalisat: 
+
+ Online via e-rara.ch ; Volltext 
+
+ Vorschaubild , 1 file/s (jpg) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Thusis, Cant. Graubünden / [..]ttker dess. ; C. Huber sc. 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ [Chur] , Verlag v. J. Gogel in Chur , [ca. 1860] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Druckgraphik : Aquatinta und Stahlstich ; Bild 15,7 x 23,3 cm, Blatt 22,4 x 28,5 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ Huber, Kaspar Ulrich (1825-1882) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ [Chur] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Graubünden GND 
+
+ Thusis GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Ansicht [Formschlagwort Sondersammlungen] 
+
+ Aquatinta [Formschlagwort Sondersammlungen] 
+
+ Stahlstich [Formschlagwort Sondersammlungen] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Inhalt und innere Ordnung
+
+ Inhalt: 
+
+ Thusis: Ansicht von Nordwest mit dem Muttner Horn 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Kein sprachlicher Inhalt 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Bibliographischer Nachweis: 
+
+ Bruno Weber: Graubünden in alten Ansichten. Landschaftsporträts reisender Künstler vom 16. bis zum frühen 19. Jahrhundert, Chur 1983, S. 207, Nr. 199 
+
+ Ingrid R. Metzger (Hg.): Graubünden in alten Ansichten, Chur 2002, S. 399 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Angaben zum Objekt
+
+ Anmerkungen zum Exemplar: 
+
+ Rechts und in der Mitte zwei vertikale Bruchkanten 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991050121969705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)197809464-41slsp_network 
+
+ 197809464 
+
+ (NEBIS)010087394EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991050121969705501 
+
+ (41SLSP_UZB)990100873940205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digital Object Identifier: 
+
+ 10.3931/e-rara-36400 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Angaben zum Objekt 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

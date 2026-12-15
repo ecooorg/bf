@@ -1,0 +1,543 @@
+[Stiftung Gott hilft - Zizers] 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ [Stiftung Gott hilft - Zizers] 
+
+ [Stiftung Gott hilft - Zizers]
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ [Stiftung Gott hilft - Zizers] / 2016- 
+
+ 1 Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA Soz. Inst. 569 
+
+ LEADER 
+ 00000npc a2200000 c 4500 
+
+ 001 
+ 991131082519705501 
+
+ 005 
+ 20260211115951.0 
+
+ 008 
+ 020613i20169999sz 00| | ger d 
+
+ 035 
+
+ |a  (swissbib)06981273X-41slsp_network 
+
+ 035 
+
+ |a  06981273X 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)006661190DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991131082519705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9966611900105504 
+ |9  (41SLSP_UBS)9966611900105504 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A125 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 082 
+ 1 
+ 4 
+
+ |a  360 
+ |2  15 
+
+ 110 
+ 2 
+
+ |a  Stiftung Gott hilft 
+ |0  (DE-588)4645199-7 
+ |e  Verfasser 
+ |4  aut 
+
+ 245 
+ 1 
+ 0 
+
+ |a  [Stiftung Gott hilft - Zizers] 
+ |p  [Dokumentensammlung] 
+
+ 264 
+
+ 0 
+
+ |c  2016- 
+
+ 300 
+
+ |a  1 Mappe 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 337 
+
+ |b  c 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 338 
+
+ |b  cr 
+ |2  rdacarrier 
+
+ 520 
+
+ |a  Profile, Broschüren sowie Darstellungen zu Geschichte, Struktur, Organisation und Zweck der Institution (2016-); nachgedruckte (2004-2016) sowie elektronische Zeitungsausschnitte [Stiftung/Stiftungen/Soziale Organisation/Hilfswerk/Hilfswerke/Beratungsstelle/Kinder/Jugendliche/Jugendpolitik/Sozialwesen/Sozialpolitik/Gesundheitswesen/Health Care/Krankenpflege/Altersheim/Pflegeheim/Altersfürsorge/Geriatrie/Gerontologie/Senioren/Bildungswesen/Ausbildung/Bildung/Berufsbildung/Gewerbeschule/Berufsschule Schweiz (Graubünden/Kanton)] 
+ |5  IDSBB/11.01.2017/UB-Wirtschaft/SWA/mba 
+
+ 650 
+
+ 7 
+
+ |a  Altenhilfe 
+ |0  (DE-STW)16525-5 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Berufsbildende Schule 
+ |0  (DE-STW)11362-4 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Berufsbildung 
+ |0  (DE-STW)11360-1 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Bildungswesen 
+ |0  (DE-STW)11367-1 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Gemeinnützige Organisation 
+ |0  (DE-STW)18831-2 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Kinderbetreuung 
+ |0  (DE-STW)18864-1 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Sozialpolitik 
+ |0  (DE-STW)16545-6 
+ |2  stw 
+
+ 651 
+
+ 7 
+
+ |a  Deutsche Schweiz 
+ |0  (DE-588)4070352-6 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Schweiz 
+ |0  (DE-588)4053881-3 
+ |2  gnd 
+
+ 690 
+
+ |a  Kinderbetreuung 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Sozialpolitik 
+ |z  Schweiz 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Altenhilfe 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Wohlfahrtsorganisation 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Bildungswesen 
+ |z  Deutsche Schweiz 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Berufsausbildung 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Berufsbildende Schule 
+ |2  ubs-FC 
+
+ 852 
+ 4 
+
+ |b  A125 
+ |c  125DO 
+ |j  SWA Soz. Inst. 569 
+ |9  (41SLSP_UBS)9966611900105504 
+
+ 856 
+
+ |u  https://ub-zas.ub.unibas.ch/popup?popupid=9966611900105504 
+ |z  Onlinezugriff auf Volltext der einzelnen Zeitungsausschnitte, archiviert von Basel UB Wirtschaft – SWA 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 900 
+
+ |a  IDSIxhybrid-el 
+
+ 947 
+
+ |a  https://ub-zas.ub.unibas.ch/popup?popupid=9966611900105504 
+ |b  A125 
+ |c  Elektronische / digitalisierte Zeitungsartikel 
+ |u  https://slsp-ubs.primo.exlibrisgroup.com/discovery/openurl?institution=41SLSP_UBS&vid=41SLSP_UBS:live&?u.ignore_date_coverage=true&rft.mms_id=9966611900105504 
+ |9  (41SLSP_UBS)9966611900105504 
+
+ 949 
+
+ |c  125DO 
+ |p  12 
+ |j  SWA Soz. Inst. 569 
+ |b  A125 
+ |9  (41SLSP_UBS)9966611900105504 
+
+ 986 
+
+ |a  (41SLSP_UBS)9966611900105504 
+ |9  (41SLSP_UBS)9966611900105504 
+
+ 990 
+
+ |f  doksF 
+ |9  local 
+ |9  (41SLSP_UBS)9966611900105504 
+
+ 990 
+
+ |f  doksEZS 
+ |9  local 
+ |9  (41SLSP_UBS)9966611900105504 
+
+ 991 
+
+ |a  DSpace-Deskriptoren 
+ |5  UBS A125 20251212 
+ |9  local 
+ |9  (41SLSP_UBS)9966611900105504 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA Soz. Inst. 569 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Firmen und Organisationen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Link: 
+
+ Elektronische / digitalisierte Zeitungsartikel 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ [Stiftung Gott hilft - Zizers] 
+
+ [Dokumentensammlung] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Entstehungsangaben: 
+
+ 2016- 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Mappe 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ VerfasserIn 
+
+ Stiftung Gott hilft GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Altenhilfe 
+
+ Berufsbildende Schule 
+
+ Berufsbildung 
+
+ Bildungswesen 
+
+ Gemeinnützige Organisation 
+
+ Kinderbetreuung 
+
+ Sozialpolitik 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Deutsche Schweiz GND 
+
+ Schweiz GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Inhalt und innere Ordnung
+
+ Inhalt: 
+
+ Profile, Broschüren sowie Darstellungen zu Geschichte, Struktur, Organisation und Zweck der Institution (2016-); nachgedruckte (2004-2016) sowie elektronische Zeitungsausschnitte [Stiftung/Stiftungen/Soziale Organisation/Hilfswerk/Hilfswerke/Beratungsstelle/Kinder/Jugendliche/Jugendpolitik/Sozialwesen/Sozialpolitik/Gesundheitswesen/Health Care/Krankenpflege/Altersheim/Pflegeheim/Altersfürsorge/Geriatrie/Gerontologie/Senioren/Bildungswesen/Ausbildung/Bildung/Berufsbildung/Gewerbeschule/Berufsschule Schweiz (Graubünden/Kanton)] ; IDSBB/11.01.2017/UB-Wirtschaft/SWA/mba 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991131082519705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)06981273X-41slsp_network 
+
+ 06981273X 
+
+ (IDSBB)006661190DSV01 
+
+ (EXLNZ-41SLSP_NETWORK)991131082519705501 
+
+ (41SLSP_UBS)9966611900105504 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

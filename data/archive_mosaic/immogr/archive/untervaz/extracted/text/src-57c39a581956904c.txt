@@ -1,0 +1,54 @@
+Untervaz Online: Suchen 
+
+ Willkommen auf der Website der Gemeinde Untervaz
+
+ Sprungnavigation 
+
+ Von hier aus k�nnen Sie direkt zu folgenden Bereichen springen: 
+
+ Startseite Alt+0 
+ Navigation Alt+1 
+ Inhalt Alt+2 
+ Suche Alt+3 
+ Inhaltsverzeichnis Alt+4 
+ Seite drucken 
+ PDF von aktueller Seite erzeugen 
+
+ Impressum 
+
+ Datenschutz 
+
+ Index 
+
+ Links 
+
+ Home 
+
+ Gemeinde Untervaz 
+
+ Portrait 
+
+ Politik 
+
+ Verwaltung 
+
+ Gewerbe 
+
+ Vereine 
+
+ Bildung 
+
+ Aktuelles 
+
+ GA-Tageskarten 
+
+ Suchtext 
+
+ Erweiterte Suche 
+
+ &nbsp 
+
+ Hilfe ausblenden 
+
+ Allgemein : Es werden nur Suchergebnisse angezeigt, die exakt die angegebenen W&ouml;rter enthalten. Durch Verwendung des Platzhalterzeichens * (Stern) werden auch Suchergebnisse angezeigt, welche die Suchw&ouml;rter als Wortteil beinhalten. Beispiel: "Schul*" ber&uuml;cksichtigt alle W&ouml;rter, die mit "Schul" beginnen wie "Schule", "Schulpflege", usw.
+ Suchtext : Wenn mehrere W&ouml;rter angegeben werden, wird dies als Und-Verkn&uuml;pfung interpretiert (es werden nur Suchergebnisse angezeigt, welche alle W&ouml;rter beinhalten).
