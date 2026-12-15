@@ -1,14 +1,12 @@
-# Mosaic flat transfer bundle
+# Mosaic categorized transfer bundle
 
-This folder contains a flat copy of the selected ImmoGR archive files for transfer into `ecooorg/Mosaic`.
+1272 payload files (25719237 bytes), organized by category and locality. No single folder contains the entire payload.
 
-- Payload files: 1272
-- Payload size: 25719237 bytes
-- Each filename is prefixed with its locality slug (for example `chur__manifest.json`). Files not belonging to one locality use the prefix `_global__`.
-- `FLAT_TRANSFER_MANIFEST.json` maps every flat filename to its original path under `data/immogr/` and records the expected Git blob SHA.
+- `archive-text/<locality>/`: extracted locality text.
+- `archive-metadata/<locality>/`: locality manifests, source registries, document indexes.
+- `archive-operations/`: archive queues and operational files.
+- `official-enrichment/`: GWR snapshot and manifest.
+- `central-registry/`: central registry metadata.
+- `collector-state/`: global collector state.
 
-## Restore instructions
-
-Do **not** copy this flat folder directly into Mosaic's runtime data directory. Use the manifest mapping to restore each payload file to its original `data/immogr/...` path. The flat names are only to prevent collisions during manual download/transfer.
-
-This bundle does not modify or replace any existing runtime files in this repository.
+To restore, use `FLAT_TRANSFER_MANIFEST.json` and copy each file to its exact `originalPath` under `Mosaic/data/immogr/`. Category paths are transfer-only.
