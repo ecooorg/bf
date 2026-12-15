@@ -1,0 +1,452 @@
+[Höhere Fachschule für Sozialpädagogik - Zizers] 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ [Höhere Fachschule für Sozialp... 
+
+ [Höhere Fachschule für Sozialpädagogik - Zizers]
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ [Höhere Fachschule für Sozialpädagogik - Zizers] / 2015- 
+
+ : 1 Mappe 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1167 
+
+ LEADER 
+ 00000npc a2200000uc 4500 
+
+ 001 
+ 991012109039705501 
+
+ 005 
+ 20251120140423.0 
+
+ 008 
+ 871008i20159999sz 00| | ger d 
+
+ 035 
+
+ |a  (swissbib)066932858-41slsp_network 
+
+ 035 
+
+ |a  066932858 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSBB)006450070DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991012109039705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9964500700105504 
+ |9  (41SLSP_UBS)9964500700105504 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A125 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 072 
+
+ 7 
+
+ |a  wi 
+ |2  SzZuIDS BS/BE 
+
+ 082 
+ 1 
+ 4 
+
+ |a  330 
+ |2  15 
+
+ 110 
+ 2 
+
+ |a  HFS Zizers 
+ |2  gnd 
+ |0  (DE-588)1075777356 
+ |4  aut 
+
+ 245 
+ 1 
+ 0 
+
+ |a  [Höhere Fachschule für Sozialpädagogik - Zizers] 
+ |p  [Dokumentensammlung] 
+
+ 264 
+
+ 0 
+
+ |c  2015- 
+
+ 300 
+
+ |c  1 Mappe 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 520 
+
+ |a  Leitbild/Profil, Flyer (2015-2025) ; Broschüren sowie Darstellungen zu Geschichte, Struktur, Organisation und Zweck der Institution (2015->) sowie Zeitungsausschnitte (2015) [Institut/Institute/Schulwesen/Bildungswesen/Berufsbildung/Ausbildung/Bildung/Berufsschule/Heim/Heimwesen/Heimerziehung/Kinder/Pädagogik/Heilpädagogik/Sozialpolitik/Sozialwesen Schweiz (Graubünden/Kanton)] 
+ |5  IDSBB/11.09.2015/UB-Wirtschaft/SWA/mba 
+
+ 650 
+
+ 7 
+
+ |a  Berufsbildende Schule 
+ |0  (DE-STW)11362-4 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Berufsbildung 
+ |0  (DE-STW)11360-1 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Bildungswesen 
+ |0  (DE-STW)11367-1 
+ |2  stw 
+
+ 650 
+
+ 7 
+
+ |a  Sozialpolitik 
+ |0  (DE-STW)16545-6 
+ |2  stw 
+
+ 651 
+
+ 7 
+
+ |a  Deutsche Schweiz 
+ |0  (DE-588)4070352-6 
+ |2  gnd 
+
+ 690 
+
+ |a  Bildungswesen 
+ |z  Deutsche Schweiz 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Berufsausbildung 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Berufsbildende Schule 
+ |2  ubs-FC 
+
+ 690 
+
+ |a  Sozialpolitik 
+ |z  Deutsche Schweiz 
+ |2  ubs-FC 
+
+ 852 
+ 4 
+
+ |b  A125 
+ |c  125DO 
+ |j  SWA Institute 1167 
+ |9  (41SLSP_UBS)9964500700105504 
+
+ 856 
+
+ |u  https://ub-zas.ub.unibas.ch/popup?popupid=9964500700105504 
+ |z  Onlinezugriff auf Volltext der einzelnen Zeitungsausschnitte, archiviert von Basel UB Wirtschaft – SWA 
+
+ 900 
+
+ |a  IDSIxunikat 
+
+ 949 
+
+ |c  125DO 
+ |p  12 
+ |j  SWA Institute 1167 
+ |b  A125 
+ |9  (41SLSP_UBS)9964500700105504 
+
+ 986 
+
+ |a  (41SLSP_UBS)9964500700105504 
+ |9  (41SLSP_UBS)9964500700105504 
+
+ 990 
+
+ |f  doksF 
+ |9  local 
+ |9  (41SLSP_UBS)9964500700105504 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Basel, Schweiz. Wirtschaftsarchiv , SWA Institute 1167 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Firmen und Organisationen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ [Höhere Fachschule für Sozialpädagogik - Zizers] 
+
+ [Dokumentensammlung] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Entstehungsangaben: 
+
+ 2015- 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Mappe 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Körperschaft: 
+
+ VerfasserIn 
+
+ HFS Zizers , gnd GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Berufsbildende Schule 
+
+ Berufsbildung 
+
+ Bildungswesen 
+
+ Sozialpolitik 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Deutsche Schweiz GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Inhalt und innere Ordnung
+
+ Inhalt: 
+
+ Leitbild/Profil, Flyer (2015-2025) ; Broschüren sowie Darstellungen zu Geschichte, Struktur, Organisation und Zweck der Institution (2015->) sowie Zeitungsausschnitte (2015) [Institut/Institute/Schulwesen/Bildungswesen/Berufsbildung/Ausbildung/Bildung/Berufsschule/Heim/Heimwesen/Heimerziehung/Kinder/Pädagogik/Heilpädagogik/Sozialpolitik/Sozialwesen Schweiz (Graubünden/Kanton)] ; IDSBB/11.09.2015/UB-Wirtschaft/SWA/mba 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991012109039705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)066932858-41slsp_network 
+
+ 066932858 
+
+ (IDSBB)006450070DSV01 
+
+ (EXLNZ-41SLSP_NETWORK)991012109039705501 
+
+ (41SLSP_UBS)9964500700105504 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Inhalt und innere Ordnung 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

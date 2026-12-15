@@ -1,0 +1,445 @@
+Chur, Haldenstein, Maladers, Domat/Ems, Felsberg 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Chur, Haldenstein, Maladers, D... 
+
+ Chur, Haldenstein, Maladers, Domat/Ems, Felsberg: [Ortsplan]
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : [Ortsplan] - Teufen , 2011 
+
+ 2 Pläne auf 1 Blatt : beidseitig bedruckt, mehrfarbig ; 60 x 57 cm, 28 x 48 cm, auf Blatt 66 x 77 cm, gef. 22 x 10 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 44 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991116601799705501 
+
+ 005 
+ 20240912210834.0 
+
+ 008 
+ 120620s2011 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  12500 
+ |d  E0092400 
+ |e  E0093400 
+ |f  N0465300 
+ |g  N0464900 
+
+ 035 
+
+ |a  (swissbib)18258495X-41slsp_network 
+
+ 035 
+
+ |a  18258495X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)007312592EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991116601799705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990073125920205508 
+ |9  (41SLSP_UZB)990073125920205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Chur, Haldenstein, Maladers, Domat/Ems, Felsberg 
+ |b  [Ortsplan] 
+
+ 255 
+
+ |a  1:12 500 
+ |c  E 9°24'-E 9°34'/N 46°53'-N 46°49' 
+
+ 264 
+
+ 1 
+
+ |a  Teufen 
+ |b  Gate24 AG 
+ |c  2011 
+
+ 300 
+
+ |a  2 Pläne auf 1 Blatt 
+ |b  beidseitig bedruckt, mehrfarbig 
+ |c  60 x 57 cm, 28 x 48 cm, auf Blatt 66 x 77 cm, gef. 22 x 10 cm 
+
+ 490 
+ 0 
+
+ |a  Map Gate 24 
+
+ 500 
+
+ |a  "Quelle: Amtliche Vermessung (AV), Kanton Graubünden" 
+
+ 500 
+
+ |a  1 Nebenkarte (Lagekarte)Sehenswürdigkeiten 
+
+ 500 
+
+ |a  Rückseite: 1 Nebenkarten (Zentrumsausschnitt Chur), Orts- und Strassenverzeichnis 
+
+ 651 
+
+ 7 
+
+ |a  Chur (Stadt, Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Domat/Ems (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Felsberg (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Haldenstein (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Maladers 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Chur 
+ |z  Region 
+ |0  (DE-588)4480367-9 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  Stadtplan 
+ |2  gnd-content 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 09: 44 
+ |9  (41SLSP_UZB)990073125920205508 
+
+ 900 
+
+ |a  IDSZ2zbzkar201206e 
+ |c  IDSZ2gern 
+ |d  IDSZ2zbzswk201206c 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 09: 44 
+ |b  Z04 
+ |9  (41SLSP_UZB)990073125920205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990073125920205508 
+ |9  (41SLSP_UZB)990073125920205508 
+
+ 990 
+
+ |a  ZB912 
+ |2  Z01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990073125920205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 44 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Chur, Haldenstein, Maladers, Domat/Ems, Felsberg : [Ortsplan] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Teufen , Gate24 AG , 2011 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ 1:12 500 ; E 9°24&#039;-E 9°34&#039;/N 46°53&#039;-N 46°49&#039; 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 2 Pläne auf 1 Blatt : beidseitig bedruckt, mehrfarbig ; 60 x 57 cm, 28 x 48 cm, auf Blatt 66 x 77 cm, gef. 22 x 10 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Serie: 
+
+ Map Gate 24 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Ort: 
+
+ Teufen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Chur (Stadt, Graubünden, Schweiz) 
+
+ Domat/Ems (Graubünden, Schweiz) 
+
+ Felsberg (Graubünden, Schweiz) 
+
+ Haldenstein (Graubünden, Schweiz) 
+
+ Maladers 
+
+ Chur , Region GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ "Quelle: Amtliche Vermessung (AV), Kanton Graubünden" 
+
+ 1 Nebenkarte (Lagekarte)Sehenswürdigkeiten 
+
+ Rückseite: 1 Nebenkarten (Zentrumsausschnitt Chur), Orts- und Strassenverzeichnis 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991116601799705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)18258495X-41slsp_network 
+
+ 18258495X 
+
+ (NEBIS)007312592EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991116601799705501 
+
+ (41SLSP_UZB)990073125920205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

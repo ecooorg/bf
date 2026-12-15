@@ -1,0 +1,685 @@
+Disentis/Mustér 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Disentis/Mustér 
+
+ Disentis/Mustér: Oberalp - Greina - Sumvitg
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Disentis/Mustér : Oberalp - Greina - Sumvitg / Redaktion: Vital Eggenberger, Maienfeld (Skirouten); Martin Maier, Bern (Schneeschuhrouten) : mit Schneeschuh-, Ski- und Snowboardrouten - Wabern , 2016 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 13 cm 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 32/01/256 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 88: 4: 256 Ed 2016 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991019668699705501 
+
+ 005 
+ 20260701163520.0 
+
+ 007 
+ aj#||||| 
+
+ 008 
+ 161214t20162015sz |||||| | | ||ger d 
+
+ 020 
+
+ |a  9783302202563 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  50000 
+ |d  E0083645 
+ |e  E0090432 
+ |f  N0464659 
+ |g  N0463342 
+
+ 035 
+
+ |a  (swissbib)203607147-41slsp_network 
+
+ 035 
+
+ |a  203607147 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)010798690EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991019668699705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990107986900205508 
+ |9  (41SLSP_UZB)990107986900205508 
+
+ 035 
+
+ |a  (41SLSP_ZBS)9972364492905528 
+ |9  (41SLSP_ZBS)9972364492905528 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ETH-BIB 
+ |b  ger 
+ |e  rda 
+ |d  CH-ZuSLS 
+
+ 110 
+ 1 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |0  (DE-588)1084574-4 
+ |e  Kartograf 
+ |4  ctg 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Disentis/Mustér 
+ |b  Oberalp - Greina - Sumvitg 
+ |c  Redaktion: Vital Eggenberger, Maienfeld (Skirouten); Martin Maier, Bern (Schneeschuhrouten) : mit Schneeschuh-, Ski- und Snowboardrouten 
+
+ 250 
+
+ |a  Routen und Schutzgebiete 2016, [Ausgabe] 2016 
+
+ 255 
+
+ |a  1:50 000 
+ |b  winkeltreue schiefachsige Zylinderprojektion 
+ |c  E 8°36'45"-E 9°04'32"/N 46°46'59"-N 46°33'42" 
+
+ 264 
+
+ 1 
+
+ |a  Wabern 
+ |b  Bundesamt für Landestopografie 
+ |c  2016 
+
+ 264 
+
+ 4 
+
+ |c  © 2015 
+
+ 300 
+
+ |a  1 Karte 
+ |b  farbig 
+ |c  48 x 70 cm, gefaltet 19 x 13 cm 
+
+ 336 
+
+ |b  cri 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nb 
+ |2  rdacarrier 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:50 000 mit Schneeschuh-, Ski- und Snowboardrouten 
+ |v  Bl. 256S, Ed. 2016 
+
+ 500 
+
+ |a  "Autobuslinien und Haltestellen: Offizielles Kursbuch 2016" 
+
+ 500 
+
+ |a  Topogr. Grundlage: Landeskarte der Schweiz 1:50 000, Bl. 256, Stand des Karteninhaltes 2013 
+
+ 500 
+
+ |a  Rückseite: Touristische Informationen 
+
+ 500 
+
+ |a  Papier wasserfest 
+
+ 595 
+
+ |d  2 690 000 
+ |e  2 725 000 
+ |f  1 182 000 
+ |g  1 158 000 
+
+ 650 
+
+ 7 
+
+ |a  Tourenskilauf 
+ |0  (DE-588)4121784-6 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  DISENTIS/MUSTÉR (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000005215 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  GREINA (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000005218 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  OBERALPSTOCK (GLARNER ALPEN) 
+ |9  ger 
+ |0  (ETHUDK)000000474 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  SKITOURENKARTEN + SKIGEBIETSKARTEN + LOIPENKARTEN 
+ |9  ger 
+ |0  (ETHUDK)000056453 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  SURSELVA, REGION (KANTON GRAUBÜNDEN) 
+ |9  ger 
+ |0  (ETHUDK)000005213 
+ |2  ethudk 
+
+ 651 
+
+ 7 
+
+ |a  Disentis/Mustér 
+ |0  (DE-588)4012452-6 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Greina 
+ |0  (DE-588)4390437-3 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  Karte 
+ |2  gnd-content 
+
+ 700 
+ 1 
+
+ |a  Eggenberger, Vital 
+ |d  1949- 
+ |0  (DE-588)1084656191 
+ |e  Verfasser 
+ |4  aut 
+ |4  aut 
+
+ 700 
+ 1 
+
+ |a  Maier, Martin 
+ |e  Verfasser 
+ |4  aut 
+
+ 830 
+
+ 0 
+
+ |a  Landeskarte der Schweiz 1:50 000 mit Skirouten 
+ |v  256/2016 
+ |w  (NEBIS)000464566EBI01 
+
+ 852 
+ 4 
+
+ |b  A150 
+ |c  150FH 
+ |j  ZBS FH G 32/01/256 
+ |9  (41SLSP_ZBS)9972364492905528 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KL 
+ |j  4 Hb 88: 4: 256 Ed 2016 
+ |9  (41SLSP_UZB)990107986900205508 
+
+ 900 
+
+ |a  IDSZ2zbzkar201612e 
+ |c  IDSZ2staj 
+ |d  IDSZ2zbzswk201612c 
+ |e  IDSZ2staj 
+
+ 949 
+
+ |c  150FH 
+ |p  14 
+ |j  ZBS FH G 32/01/256 
+ |b  A150 
+ |9  (41SLSP_ZBS)9972364492905528 
+
+ 949 
+
+ |c  KL 
+ |p  68 
+ |j  4 Hb 88: 4: 256 Ed 2016 
+ |b  Z04 
+ |9  (41SLSP_UZB)990107986900205508 
+
+ 965 
+
+ |a  Thematische Karte [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZK 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990107986900205508 
+
+ 986 
+
+ |a  (41SLSP_ZBS)9972364492905528 
+ |9  (41SLSP_ZBS)9972364492905528 
+
+ 986 
+
+ |a  (41SLSP_UZB)990107986900205508 
+ |9  (41SLSP_UZB)990107986900205508 
+
+ 990 
+
+ |n  NELA1502111 
+ |9  local 
+ |9  (41SLSP_ZBS)9972364492905528 
+
+ 990 
+
+ |a  159 
+ |2  E01-20161226 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990107986900205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Solothurn, Zentralbibliothek , ZBS FH G 32/01/256 
+
+ Zürich, ZB, Kartensammlung , 4 Hb 88: 4: 256 Ed 2016 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Karte ; Gedruckte Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Disentis/Mustér : Oberalp - Greina - Sumvitg / Redaktion: Vital Eggenberger, Maienfeld (Skirouten); Martin Maier, Bern (Schneeschuhrouten) : mit Schneeschuh-, Ski- und Snowboardrouten 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Wabern , Bundesamt für Landestopografie , 2016 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Copyrightjahr: 
+
+ © 2015 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Auflage / Ausgabenvermerk /Entstehungsstufe: 
+
+ Routen und Schutzgebiete 2016, [Ausgabe] 2016 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ 1:50 000 ; winkeltreue schiefachsige Zylinderprojektion ; E 8°36&#039;45"-E 9°04&#039;32"/N 46°46&#039;59"-N 46°33&#039;42" 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 13 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Serie: 
+
+ Landeskarte der Schweiz 1:50 000 mit Schneeschuh-, Ski- und Snowboardrouten ; Bl. 256S, Ed. 2016 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ VerfasserIn 
+
+ Eggenberger, Vital (1949-) GND 
+
+ Maier, Martin 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Körperschaft: 
+
+ KartografIn 
+
+ Schweiz , Bundesamt für Landestopografie GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Wabern 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Tourenskilauf GND 
+
+ DISENTIS/MUSTÉR (KANTON GRAUBÜNDEN) 
+
+ GREINA (KANTON GRAUBÜNDEN) 
+
+ OBERALPSTOCK (GLARNER ALPEN) 
+
+ SKITOURENKARTEN + SKIGEBIETSKARTEN + LOIPENKARTEN 
+
+ SURSELVA, REGION (KANTON GRAUBÜNDEN) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Disentis/Mustér GND 
+
+ Greina GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Thematische Karte [Formschlagwort Sondersammlungen] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Hierarchie / Kontext (aufklappbar)
+
+ Alle Felder 
+ Titel 
+
+ Ihre Suche erzielte keine Treffer.
+
+ Ihr Suche ergab zu viele Treffer, um die gesamte Hierarchie anzeigen zu können. Es werden nur the ersten 100 Treffer angezeigt.
+
+ Wird geladen …
+
+ Wird geladen...
+
+ Gesamte Hierarchie anzeigen 
+
+ Hierarchie zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ "Autobuslinien und Haltestellen: Offizielles Kursbuch 2016" 
+
+ Topogr. Grundlage: Landeskarte der Schweiz 1:50 000, Bl. 256, Stand des Karteninhaltes 2013 
+
+ Rückseite: Touristische Informationen 
+
+ Papier wasserfest 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ ISBN: 
+
+ 9783302202563 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991019668699705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)203607147-41slsp_network 
+
+ 203607147 
+
+ (NEBIS)010798690EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991019668699705501 
+
+ (41SLSP_UZB)990107986900205508 
+
+ (41SLSP_ZBS)9972364492905528 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

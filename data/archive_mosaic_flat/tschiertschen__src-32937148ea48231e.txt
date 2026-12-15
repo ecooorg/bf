@@ -1,0 +1,198 @@
+Arosa 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Arosa 
+
+ Arosa: Churwalden - Tschiertschen - Schanfigg
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen im Katalog der Kantonsbibliothek Thurgau 
+
+ Kurzformat 
+
+ Arosa : Churwalden - Tschiertschen - Schanfigg - [Wabern] , 2024 
+
+ 1 Karte : farbig ; 48 x 70 cm, gefaltet 19 x 11 cm 
+
+ Frauenfeld, Kantonsbibliothek Thurgau , 914.94 1196 
+
+ LEADER 
+ 00000nem a2200000 i 4500 
+
+ 001 
+ KBTG877257 
+
+ 007 
+ aj 
+
+ 008 
+ 240708s2024 sz abg|bo a f| 0 ||ger|d 
+
+ 035 
+
+ |a  (KBTG-ID)877257 
+
+ 020 
+
+ |a  9783302011967 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+ |d  E0093201 
+ |e  E0094602 
+ |f  N0465240 
+ |g  N0464556 
+
+ 039 
+
+ |b  KJ 
+ |b  AG 
+
+ 040 
+
+ |a  CH-ZuSLS UZB ZB 
+ |b  ger 
+ |d  CH-FfKT 
+ |e  rda 
+
+ 041 
+
+ |a  ger 
+ |a  fre 
+ |a  ita 
+ |a  eng 
+
+ 082 
+
+ |a  914.947322 
+ |0  (CH-000086-2)A113547 
+
+ 082 
+
+ |a  912.4947322 
+ |0  (CH-000086-2)A289662 
+
+ 110 
+ 2 
+
+ |a  Schweiz 
+ |b  Bundesamt für Landestopografie 
+ |e  (Kartograf) 
+ |4  ctg 
+ |0  (DE-588)1084574-4 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Arosa 
+ |b  Churwalden - Tschiertschen - Schanfigg 
+
+ 250 
+
+ |a  Stand des Karteninhaltes: 2022 (GR), [Ausgabe] 2024 
+
+ 255 
+
+ |a  1:25 000 
+ |c  E 9°32'01"-E 9°46'02"/N 46°52'40"-N 46°45'56" 
+
+ 264 
+
+ 1 
+
+ |a  [Wabern] 
+ |b  Bundesamt für Landestopografie swisstopo 
+ |c  2024 
+
+ 300 
+
+ |a  1 Karte 
+ |b  farbig 
+ |c  48 x 70 cm, gefaltet 19 x 11 cm 
+
+ 336 
+
+ |a  kartografisches Bild 
+ |b  cri 
+ |2  rdacontent 
+ |9  NetBiblio 
+
+ 337 
+
+ |a  ohne Hilfsmittel zu benutzen 
+ |b  n 
+ |2  rdamedia 
+ |9  NetBiblio 
+
+ 338 
+
+ |a  Blatt 
+ |b  nb 
+ |2  rdacarrier 
+ |9  NetBiblio 
+
+ 490 
+ 1 
+
+ |a  Landeskarte der Schweiz 1:25 000 
+ |v  1196 
+
+ 546 
+
+ |a  Legende in Deutsch, Fra

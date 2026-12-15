@@ -1,0 +1,450 @@
+Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Thusis, Tschappina, Urmein, Fl... 
+
+ Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splüg...
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] - Teufen , 2011 
+
+ 5 Pläne auf 1 Blatt : beidseitig bedruckt, mehrfarbig ; 66 x 67 cm und kleiner, auf Blatt 66 x 77 cm, gef. 22 x 10 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 46 
+
+ LEADER 
+ 00000nem a2200000 c 4500 
+
+ 001 
+ 991037386339705501 
+
+ 005 
+ 20201229014005.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 120814s2011 sz | | ger 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  12500 
+ |d  E0092100 
+ |e  E0092800 
+ |f  N0465000 
+ |g  N0464000 
+
+ 035 
+
+ |a  (swissbib)182941671-41slsp_network 
+
+ 035 
+
+ |a  182941671 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)007341205EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991037386339705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990073412050205508 
+ |9  (41SLSP_UZB)990073412050205508 
+
+ 040 
+
+ |a  SzZuIDS NEBIS ZBZ 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer 
+ |b  [Ortsplan] 
+
+ 255 
+
+ |a  1:12 500 
+ |c  E 9°21'-E 9°28'/N 46°50'-N 46°40' 
+
+ 264 
+
+ 1 
+
+ |a  Teufen 
+ |b  Gate24 AG 
+ |c  2011 
+
+ 300 
+
+ |a  5 Pläne auf 1 Blatt 
+ |b  beidseitig bedruckt, mehrfarbig 
+ |c  66 x 67 cm und kleiner, auf Blatt 66 x 77 cm, gef. 22 x 10 cm 
+
+ 490 
+ 0 
+
+ |a  Map Gate 24 
+
+ 500 
+
+ |a  "Quelle: Amtliche Vermessung (AV), Kanton Graubünden" 
+
+ 500 
+
+ |a  2 Nebenkarten (Lagekarte; Zentrumsausschnitt Thusis), Orts- und Strassenverzeichnis, Sehenswürdigkeiten 
+
+ 651 
+
+ 7 
+
+ |a  Thusis 
+ |z  Region 
+ |0  (DE-588)7539868-0 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Domleschg 
+ |g  Talschaft 
+ |0  (DE-588)4091127-5 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Heinzenberg 
+ |g  Landschaft 
+ |0  (DE-588)4637960-5 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Splügen 
+ |g  Ort 
+ |0  (DE-588)4445232-9 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Zillis 
+ |0  (DE-588)4067787-4 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Andeer 
+ |0  (DE-588)4524210-0 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  Stadtplan 
+ |2  gnd-content 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 09: 46 
+ |9  (41SLSP_UZB)990073412050205508 
+
+ 900 
+
+ |a  IDSZ2zbzkar201208e 
+ |c  IDSZ2gern 
+ |d  IDSZ2zbzswk201208c 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 09: 46 
+ |b  Z04 
+ |9  (41SLSP_UZB)990073412050205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990073412050205508 
+ |9  (41SLSP_UZB)990073412050205508 
+
+ 990 
+
+ |a  ZB912 
+ |2  Z01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990073412050205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 09: 46 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Stadtplan ; Gedruckte Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Thusis, Tschappina, Urmein, Flerden, Masein, Tomils, Paspels, Almens, Rodels, Pratval, Fürstenau, Scharans, Sils im Domleschg, Cazis, Rothenbrunnen, Rhäzüns, Bonaduz, Tamins, Splügen, Zillis, Andeer : [Ortsplan] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Teufen , Gate24 AG , 2011 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ 1:12 500 ; E 9°21&#039;-E 9°28&#039;/N 46°50&#039;-N 46°40&#039; 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 5 Pläne auf 1 Blatt : beidseitig bedruckt, mehrfarbig ; 66 x 67 cm und kleiner, auf Blatt 66 x 77 cm, gef. 22 x 10 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Serie: 
+
+ Map Gate 24 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Ort: 
+
+ Teufen 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Thusis , Region GND 
+
+ Domleschg , Talschaft GND 
+
+ Heinzenberg , Landschaft GND 
+
+ Splügen , Ort GND 
+
+ Zillis GND 
+
+ Andeer GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Stadtplan 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ "Quelle: Amtliche Vermessung (AV), Kanton Graubünden" 
+
+ 2 Nebenkarten (Lagekarte; Zentrumsausschnitt Thusis), Orts- und Strassenverzeichnis, Sehenswürdigkeiten 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991037386339705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)182941671-41slsp_network 
+
+ 182941671 
+
+ (NEBIS)007341205EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991037386339705501 
+
+ (41SLSP_UZB)990073412050205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

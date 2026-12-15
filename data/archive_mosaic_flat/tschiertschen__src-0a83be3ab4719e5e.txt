@@ -1,0 +1,178 @@
+Landwirtschaftlich-chemische Notizen aus einem Ausflug in Brittanien und Holland 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Landwirtschaftlich-chemische N... 
+
+ Landwirtschaftlich-chemische Notizen aus einem Ausflug in Brittanien und Holland
+
+ Planta-Reichenau, Adolf von 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ Landwirtschaftlich-chemische Notizen aus einem Ausflug in Brittanien und Holland / [Erscheinungsort nicht ermittelbar] , [1853] 
+
+ 1 Bd. 
+
+ LEADER 
+ 00000naa a22000002c 4500 
+
+ 001 
+ 991143962169705501 
+
+ 005 
+ 20201223020522.0 
+
+ 008 
+ 100530s1853 sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)005761735-41slsp_network 
+
+ 035 
+
+ |a  005761735 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000885287ILU01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991143962169705501 
+
+ 035 
+
+ |a  (41SLSP_RZS)9914316265705505 
+ |9  (41SLSP_RZS)9914316265705505 
+
+ 040 
+
+ |a  SzZuIDS LU LUZHB 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Planta-Reichenau, Adolf <<von>> 
+ |d  1820-1895 
+ |0  (DE-588)116205504 
+
+ 245 
+ 1 
+ 0 
+
+ |a  Landwirtschaftlich-chemische Notizen aus einem Ausflug in Brittanien und Holland 
+
+ 264 
+
+ 1 
+
+ |a  [Erscheinungsort nicht ermittelbar] 
+ |b  [Verlag nicht ermittelbar] 
+ |c  [1853] 
+
+ 300 
+
+ |a  1 Bd. 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 773 
+ 0 
+
+ |t  Bündnerisches Monatsblatt 
+ |g  1853 
+ |g  yr:1853 
+ |g  no:1853 
+ |q  1853 
+ |w  (IDSLU)000247891ILU01 
+
+ 986 
+
+ |a  (41SLSP_RZS)9914316265705505 
+ |9  (41SLSP_RZS)9914316265705505 
+
+ 990 
+
+ |f  medea 496501 
+ |9  LOCAL 
+ |9  (41SLSP_RZS)9914316265705505 
+
+ 998 
+
+ |a  no_inventory_analytical 
+ |9  local 
+ |9  (41SLSP_RZS)9914316265705505 
+
+ E

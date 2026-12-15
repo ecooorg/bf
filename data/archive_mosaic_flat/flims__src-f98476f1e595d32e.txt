@@ -1,0 +1,366 @@
+Exkursionskarte für Flims und Umgebung 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Exkursionskarte für Flims und... 
+
+ Exkursionskarte für Flims und Umgebung
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Für die Einsichtnahme wenden Sie sich bitte an: karten@zb.uzh.ch 
+
+ Kurzformat 
+
+ Exkursionskarte für Flims und Umgebung / Zürich , [191-?] 
+
+ 1 Karte : mehrfarbig ; 37 x 33 cm 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 47: 18 
+
+ LEADER 
+ 00000nem a2200000uc 4500 
+
+ 001 
+ 991139397129705501 
+
+ 005 
+ 20240927202746.0 
+
+ 007 
+ aj ||||| 
+
+ 008 
+ 980518s191u sz c || | | ||ger|d 
+
+ 034 
+ 1 
+
+ |a  a 
+ |b  25000 
+
+ 035 
+
+ |a  (swissbib)14267396X-41slsp_network 
+
+ 035 
+
+ |a  14267396X 
+ |9  ExL 
+
+ 035 
+
+ |a  (NEBIS)001909766EBI01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991139397129705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990019097660205508 
+ |9  (41SLSP_UZB)990019097660205508 
+
+ 040 
+
+ |a  ZBZ 
+ |b  ger 
+ |e  ETHICS-ISBD 
+ |d  CH-ZuSLS 
+
+ 245 
+ 0 
+ 0 
+
+ |a  Exkursionskarte für Flims und Umgebung 
+
+ 255 
+
+ |a  1:25 000 
+
+ 264 
+
+ 1 
+
+ |a  Zürich 
+ |b  Art. Institut Orell Füssli 
+ |c  [191-?] 
+
+ 300 
+
+ |a  1 Karte 
+ |b  mehrfarbig 
+ |c  37 x 33 cm 
+
+ 650 
+
+ 7 
+
+ |a  Wandern 
+ |2  idszbzzk 
+
+ 651 
+
+ 7 
+
+ |a  Flims (Graubünden, Schweiz) 
+ |2  idszbzzk 
+
+ 852 
+ 4 
+
+ |b  Z04 
+ |c  KM05 
+ |j  16 Jh 47: 18 
+ |9  (41SLSP_UZB)990019097660205508 
+
+ 900 
+
+ |a  IDSZ1ZH 
+
+ 949 
+
+ |c  KM05 
+ |p  68 
+ |j  16 Jh 47: 18 
+ |b  Z04 
+ |9  (41SLSP_UZB)990019097660205508 
+
+ 965 
+
+ |a  Thematische Karte [Formschlagwort Sondersammlungen] 
+ |2  uzb-ZK 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990019097660205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990019097660205508 
+ |9  (41SLSP_UZB)990019097660205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Kartensammlung , 16 Jh 47: 18 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Gedruckte Karte 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Exkursionskarte für Flims und Umgebung 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Zürich , Art. Institut Orell Füssli , [191-?] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Kartendaten und Karteninformationen: 
+
+ 1:25 000 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 1 Karte : mehrfarbig ; 37 x 33 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Ort: 
+
+ Zürich 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Wandern 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Flims (Graubünden, Schweiz) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ Thematische Karte [Formschlagwort Sondersammlungen] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991139397129705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)14267396X-41slsp_network 
+
+ 14267396X 
+
+ (NEBIS)001909766EBI01 
+
+ (EXLNZ-41SLSP_NETWORK)991139397129705501 
+
+ (41SLSP_UZB)990019097660205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

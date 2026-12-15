@@ -1,0 +1,89 @@
+Digital omvandling av en skidort: En fallstudie | OpenAlex Product Help 
+ Pricing About Jobs Log in Get started 
+
+ Work
+
+ Add to collection 
+
+ Digital omvandling av en skidort: En fallstudie
+
+ HTML 
+
+ Details 
+ Locations 
+
+ Year: 2017 
+
+ Type: dissertation 
+
+ Abstract: Digital technology and new ways of benefitting from information have the potential to radically alter business models and change interaction between a company and its customers. Some leading ski resorts are becoming aware of the potential of customer data and the benefits of having a digital service offering. Weisse Arena Gruppe (WAG) is the company behind the LAAX ski resort in Switzerland. WAG formed an internal digitalisation team to professionalise data handling, increase their understanding of the digital realm and build future digital capabilities. This thesis gives reasons for why a company running a ski resort decided to assemble an internal team to build digital services, an area out of their core expertise, instead of relying on external contractors. The factors that were instrumental for the digitalisation team’s results are defined. For this purpose, key persons behind the digitalisation initiative were interviewed. Several factors were fundamental for the success of the digitalisation initiative. The digital services team worked in short development cycles, enabling quick creation of minimum viable products resulting in short feedback loops. The team had the appropriate freedom to form suitable processes and work methods, and support from the CEO throughout the process. Certain web- and mobile development technologies were essential for building impactful services with limited resources in a short time. 
+ more 
+ Source: Aaltodoc (Aalto University) 
+
+ Author: Lindroos, Niklas 
+
+ Institution: Aalto University 
+
+ Language: English 
+
+ Topic: Digital Innovation in Industries 
+
+ Subfield: Management of Technology and Innovation 
+
+ Field: Business, Management and Accounting 
+
+ Domain: Social Sciences 
+
+ Keywords: digital transformation, ski resorts, Laax, customer data, digital services, business models, customer interaction, minimum viable product, CEO support 
+ show all 9 
+ SDG: Industry, innovation and infrastructure 
+
+ Open Access status: green 
+
+ OpenAlex ID: W7113327082 
+
+ Cites: 21 
+
+ Cited by: 
+
+ Related to: 10 
+
+ Nonprofit 
+ Open Data 
+ Open Source 
+
+ Product
+ Search 
+ Compare 
+ Pricing 
+ Repositories 
+ Unpaywall 
+ Unsub 
+
+ Developers
+ API docs 
+ Data snapshot 
+ Status 
+ Source code 
+
+ Organization
+ About 
+ Team 
+ Testimonials 
+ Brand 
+ Jobs 
+
+ Community
+ Help center 
+ Contact 
+ Events 
+ Blog 
+ Mailing list 
+ Get updates 
+ Supporters 
+
+ Legal
+ Privacy 
+ Accessibility 
+ Terms 
+ Security

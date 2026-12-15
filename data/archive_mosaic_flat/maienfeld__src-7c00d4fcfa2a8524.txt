@@ -1,0 +1,1287 @@
+FremdeFrau 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ FremdeFrau 
+
+ FremdeFrau: Beiträge zur Frauen- und Gechlechtergeschichte Graubündens im 19. und 20. Jahrhundert
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Kurzformat 
+
+ FremdeFrau : Beiträge zur Frauen- und Gechlechtergeschichte Graubündens im 19. und 20. Jahrhundert / herausgegeben von Silke Redolfi, Silvia Hofmann, Ursula Jecklin ; wissenschaftliche Begleitung: Regina Wecker - Zürich , [2008] 
+
+ 336 Seiten : Illustrationen ; 27 cm 
+
+ Zürich, ZB, Verlagsbucharchiv , VAR 120: 2008:53 
+
+ Zürich, ZB, Weitere Sammlungen , GC 22371: 4 
+
+ LEADER 
+ 00000nam#a2200000#u#4500 
+
+ 001 
+ 991120173699705501 
+
+ 005 
+ 20260430155018.0 
+
+ 008 
+ 201011s2008 sz ||||| |||| 00| ||ger d 
+
+ 020 
+
+ |a  9783038230694 
+
+ 035 
+
+ |a  (swissbib)213158078-41slsp_network 
+
+ 035 
+
+ |a  213158078 
+ |9  ExL 
+
+ 035 
+
+ |a  (RERO)R004995394-41slsp 
+
+ 035 
+
+ |a  (IDSBB)004676676DSV01 
+
+ 035 
+
+ |a  (NEBIS)005701886EBI01 
+
+ 035 
+
+ |a  (IDSLU)000590156ILU01 
+
+ 035 
+
+ |a  (NEBIS)009403546EBI01 
+
+ 035 
+
+ |a  (IDSSG)000361750HSB01 
+
+ 035 
+
+ |a  (ALEX)bv001394796 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991120173699705501 
+
+ 035 
+
+ |a  (41SLSP_UZB)990094035460205508 
+ |9  (41SLSP_UZB)990094035460205508 
+
+ 040 
+
+ |a  TFLa 
+ |b  ger 
+ |d  CH-ZuSLS 
+ |e  rda 
+
+ 044 
+
+ |a  sz 
+ |c  ch-zh 
+
+ 072 
+
+ 7 
+
+ |a  ss 
+ |2  rero 
+
+ 072 
+
+ 7 
+
+ |a  gn 
+ |2  SzZuIDS BS/BE 
+
+ 072 
+
+ 7 
+
+ |a  sg 
+ |2  SzZuIDS BS/BE 
+
+ 072 
+
+ 7 
+
+ |a  660 
+ |2  IDS LU 
+
+ 082 
+ 7 
+ 4 
+
+ |a  300 
+ |2  23sdnb 
+
+ 084 
+
+ |a  S 
+ |2  23sdnb 
+
+ 245 
+ 0 
+ 0 
+
+ |a  FremdeFrau 
+ |b  Beiträge zur Frauen- und Gechlechtergeschichte Graubündens im 19. und 20. Jahrhundert 
+ |c  herausgegeben von Silke Redolfi, Silvia Hofmann, Ursula Jecklin ; wissenschaftliche Begleitung: Regina Wecker 
+
+ 246 
+ 1 
+
+ |a  Frauen- und Geschlechtergeschichte Graubünden 
+
+ 246 
+ 1 
+ 3 
+
+ |a  Fremde Frau 
+
+ 264 
+
+ 1 
+
+ |a  Zürich 
+ |b  Verlag Neue Zürcher Zeitung 
+ |c  [2008] 
+
+ 264 
+
+ 4 
+
+ |c  © 2008 
+
+ 300 
+
+ |a  336 Seiten 
+ |b  Illustrationen 
+ |c  27 cm 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 490 
+ 0 
+
+ |a  NZZ Libro 
+
+ 490 
+ 1 
+
+ |a  Beiträge zur Frauen- und Geschlechtergeschichte Graubündens im 19. und 20. Jahrhundert 
+ |v  Band 4 
+
+ 490 
+ 1 
+
+ |a  Forschungsreihe "Fraubünden" 
+ |v  Band 4 
+
+ 500 
+
+ |a  Register 
+
+ 500 
+
+ |a  Mit Abstract in Italienisch und Rätoromanisch 
+
+ 500 
+
+ |a  Abstracts auf italienisch und rätoromanisch 
+
+ 500 
+
+ |a  Gewidmet der erten Feministin der Schweiz, der Gelehrten, der frühen Schriftstellerin und Heilkundigen, Hortensia von Salis, verwitwete Gugelberg von Moos (1659-1715) von Maienfeld 
+
+ 504 
+
+ |a  Literaturverzeichnis 
+
+ 648 
+
+ 7 
+
+ |a  Geschichte (umfassend) 
+ |2  idszbz 
+
+ 648 
+
+ 7 
+
+ |a  Geschichte 
+ |2  gnd 
+
+ 648 
+
+ 7 
+
+ |a  Geschichte 1800-2000 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Schweizergeschichte 
+ |9  ger 
+ |0  (RERO)jurivoc000019922ger 
+ |2  jurivoc 
+
+ 650 
+
+ 7 
+
+ |a  Frau 
+ |9  ger 
+ |0  (RERO)jurivoc000008692ger 
+ |2  jurivoc 
+
+ 650 
+
+ 7 
+
+ |a  Ausländer 
+ |9  ger 
+ |0  (RERO)jurivoc000002245ger 
+ |2  jurivoc 
+
+ 650 
+
+ 7 
+
+ |a  19e siècle-20e siècle 
+ |2  idref 
+
+ 650 
+
+ 7 
+
+ |a  Femmes 
+ |0  (IDREF)027537242 
+ |2  idref 
+
+ 650 
+
+ 7 
+
+ |a  Feministische Geschichtswissenschaft 
+ |2  idsbb 
+
+ 650 
+
+ 7 
+
+ |a  Frau und Mann 
+ |z  Graubünden 
+ |y  Geschichte 19. Jh 
+ |2  idsbb 
+
+ 650 
+
+ 7 
+
+ |a  Frau und Mann 
+ |z  Graubünden 
+ |y  Geschichte 20. Jh 
+ |2  idsbb 
+
+ 650 
+
+ 7 
+
+ |a  Fremdheit 
+ |0  (DE-588)4018421-3 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Migration 
+ |2  idszbz 
+
+ 650 
+
+ 7 
+
+ |a  Soziale Situation 
+ |2  idszbz 
+
+ 650 
+
+ 7 
+
+ |a  Frau 
+ |2  idszbz 
+
+ 650 
+
+ 7 
+
+ |a  Einwanderer 
+ |2  idszbz 
+
+ 650 
+
+ 7 
+
+ |a  Verschiedenheit 
+ |0  (DE-588)4283474-0 
+ |2  gnd 
+
+ 650 
+
+ 0 
+
+ |a  Foreign workers 
+ |z  Switzerland 
+ |z  Graubünden 
+
+ 650 
+
+ 0 
+
+ |a  Lesbians 
+ |z  Switzerland 
+ |z  Graubünden 
+ |x  History 
+
+ 650 
+
+ 0 
+
+ |a  Single women 
+ |z  Switzerland 
+ |z  Graubünden 
+ |x  History 
+
+ 650 
+
+ 0 
+
+ |a  Women foreign workers 
+ |z  Switzerland 
+ |z  Graubünden 
+
+ 650 
+
+ 0 
+
+ |a  Women's rights 
+ |z  Switzerland 
+ |z  Graubünden 
+ |x  History 
+
+ 650 
+
+ 0 
+
+ |a  Women 
+ |x  Legal status, laws, etc 
+ |z  Switzerland 
+ |z  Graubünden 
+ |x  History 
+
+ 650 
+
+ 0 
+
+ |a  Women 
+ |z  Switzerland 
+ |z  Graubünden 
+ |x  Social conditions 
+
+ 650 
+
+ 7 
+
+ |a  AUFSATZSAMMLUNGEN (DOKUMENTENTYP) 
+ |9  ger 
+ |0  (ETHUDK)000009249 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  AUSLÄNDER UND FREMDE (PERSONEN) 
+ |9  ger 
+ |0  (ETHUDK)000008958 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  EINWANDERER + EINWANDERINNEN 
+ |9  ger 
+ |0  (ETHUDK)000055992 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  FRAUEN (PERSONEN) 
+ |9  ger 
+ |0  (ETHUDK)000008961 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  FRAUENGESCHICHTE (GESCHLECHTERFRAGEN) 
+ |9  ger 
+ |0  (ETHUDK)000042724 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  GENDERGESCHICHTE (GESCHLECHTERFRAGEN) 
+ |9  ger 
+ |0  (ETHUDK)000057693 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  KANTON GRAUBÜNDEN (SCHWEIZ) 
+ |9  ger 
+ |0  (ETHUDK)000005120 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  KULTURELLER KONTEXT DES SOZIALEN LEBENS (SOZIOLOGIE) 
+ |9  ger 
+ |0  (ETHUDK)000055622 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  MIGRATION + BEVÖLKERUNGSWANDERUNG (INNENPOLITIK) 
+ |9  ger 
+ |0  (ETHUDK)000010196 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  ROLLE + ROLLENVERTEILUNG (SOZIOLOGIE) 
+ |9  ger 
+ |0  (ETHUDK)000009981 
+ |2  ethudk 
+
+ 650 
+
+ 7 
+
+ |a  Einwanderer 
+ |0  (DE-588)4151434-8 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Migration 
+ |0  (DE-588)4120730-0 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Soziale Situation 
+ |0  (DE-588)4077575-6 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Einwanderin 
+ |0  (DE-588)4314292-8 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Lesbe 
+ |0  (DE-588)4035430-1 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Frau 
+ |0  (DE-588)4018202-2 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Fremdbild 
+ |0  (DE-588)4127240-7 
+ |2  gnd 
+
+ 650 
+
+ 7 
+
+ |a  Immigrate 
+ |z  Grigioni 
+ |y  Sec. 19.-20. 
+ |2  sbt12 
+
+ 651 
+
+ 7 
+
+ |a  Schweiz 
+ |9  ger 
+ |0  (RERO)jurivoc000019912ger 
+ |2  jurivoc 
+
+ 651 
+
+ 7 
+
+ |a  Graubünden 
+ |9  ger 
+ |0  (RERO)jurivoc000010274ger 
+ |2  jurivoc 
+
+ 651 
+
+ 7 
+
+ |a  Grisons (Suisse) 
+ |0  (IDREF)027228517 
+ |2  idref 
+
+ 651 
+
+ 7 
+
+ |a  Graubünden (Schweiz) 
+ |2  idszbz 
+
+ 651 
+
+ 0 
+
+ |a  Graubünden (Switzerland) 
+ |x  Emigration and immigration 
+
+ 651 
+
+ 7 
+
+ |a  Münstertal 
+ |g  Graubünden 
+ |0  (DE-588)4075085-1 
+ |2  gnd 
+
+ 651 
+
+ 7 
+
+ |a  Graubünden 
+ |0  (DE-588)4021881-8 
+ |2  gnd 
+
+ 655 
+
+ 7 
+
+ |a  [Études diverses] 
+ |0  (RERO)A022249905 
+ |2  rero 
+
+ 655 
+
+ 7 
+
+ |a  Aufsatzsammlung 
+ |2  gnd-content 
+
+ 690 
+
+ |a  Frauengeschichte 
+ |2  ubs-GB 
+
+ 690 
+
+ |a  Frauengeschichte / Graubünden 
+ |2  bsb-G8 
+
+ 690 
+
+ |a  109 
+ |d  Gender: Beiträge zur Geographie, Stellung der Frau, Feministische Geographie, Frauen 
+ |2  uzb-UJ 
+
+ 690 
+
+ |a  239 
+ |d  Graubünden: Ganzer Kanton 
+ |2  uzb-UJ 
+
+ 690 
+
+ |a  Frau 
+ |2  rzh-UA 
+
+ 690 
+
+ |a  Graubünden 
+ |2  rzh-UA 
+
+ 690 
+
+ |a  Weibliche Fremde 
+ |2  rzh-UA 
+
+ 700 
+ 1 
+
+ |6  880-05 
+ |a  Redolfi, Silke Margherita 
+ |d  1964- 
+ |4  edt 
+ |0  (DE-588)1079964584 
+
+ 700 
+ 1 
+
+ |a  Hofmann, Silvia 
+ |d  1954-.... 
+ |0  (IDREF)270928367 
+ |4  edt 
+
+ 700 
+ 1 
+
+ |a  Jecklin, Ursula 
+ |d  1941-.... 
+ |0  (IDREF)269690751 
+ |4  edt 
+
+ 700 
+ 1 
+
+ |6  880-04 
+ |a  Wecker, Regina 
+ |d  1944- 
+ |4  ctb 
+ |0  (DE-588)135590280 
+
+ 830 
+
+ 0 
+
+ |a  Beiträge zur Frauen- und Geschlechtergeschichte Graubündens im 19. und 20. Jahrhundert 
+ |v  4 
+ |w  (IDSLU)000358664ILU01 
+
+ 830 
+
+ 0 
+
+ |a  Fraubünden 
+ |v  4 
+ |w  (IDSSG)000292405HSB01 
+
+ 852 
+ 4 
+
+ |b  Z01 
+ |c  03 
+ |j  GC 22371: 4 
+ |9  (41SLSP_UZB)990094035460205508 
+
+ 852 
+ 4 
+
+ |b  Z08 
+ |c  ZBVAR 
+ |j  VAR 120: 2008:53 
+ |9  (41SLSP_UZB)990094035460205508 
+
+ 856 
+ 4 
+ 2 
+
+ |3  Titelblatt und Inhaltsverzeichnis 
+ |u  https://toc.library.ethz.ch/objects/pdf/z01_978-3-03823-069-4_01.pdf 
+ |q  pdf 
+
+ 856 
+ 4 
+ 2 
+
+ |3  Abstract / Autoreninformation 
+ |u  https://toc.library.ethz.ch/objects/pdf/e16_978-3-03823-069-4_02.pdf 
+ |q  pdf 
+
+ 880 
+ 1 
+
+ |6  700-05/(B 
+ |a  Redolfi, Silke 
+ |d  1964-…. 
+ |0  (IDREF)243980752 
+ |4  edt 
+
+ 880 
+ 1 
+
+ |6  700-04 
+ |a  Wecker, Regina 
+ |d  1944-.... 
+ |0  (IDREF)029277426 
+ |4  ctb 
+
+ 900 
+
+ |a  IDSZ1ZH 
+
+ 900 
+
+ |a  IDSZ2zbzmon200811e 
+ |c  IDSZ2kalh 
+ |d  IDSZ2zbzswk200812b 
+ |e  IDSZ2bucp 
+
+ 900 
+
+ |a  IDSE5E19ANH-2008 
+
+ 900 
+
+ |a  IDSERPHGR-PRIMO-INDEX 
+
+ 949 
+
+ |c  ZBVAR 
+ |p  67 
+ |j  VAR 120: 2008:53 
+ |b  Z08 
+ |9  (41SLSP_UZB)990094035460205508 
+
+ 949 
+
+ |c  03 
+ |p  01 
+ |j  GC 22371: 4 
+ |b  Z01 
+ |9  (41SLSP_UZB)990094035460205508 
+
+ 986 
+
+ |a  (41SLSP_UZB)990094035460205508 
+ |9  (41SLSP_UZB)990094035460205508 
+
+ 990 
+
+ |a  ZB305 
+ |2  Z01 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990094035460205508 
+
+ 990 
+
+ |a  03 
+ |2  E19-20081215 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990094035460205508 
+
+ 990 
+
+ |a  082 
+ |2  E01-20090218 
+ |9  LOCAL 
+ |9  (41SLSP_UZB)990094035460205508 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Hinweise 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Zürich, ZB, Verlagsbucharchiv , VAR 120: 2008:53 
+
+ Zürich, ZB, Weitere Sammlungen , GC 22371: 4 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Alte Drucke und Rara 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ FremdeFrau : Beiträge zur Frauen- und Gechlechtergeschichte Graubündens im 19. und 20. Jahrhundert / herausgegeben von Silke Redolfi, Silvia Hofmann, Ursula Jecklin ; wissenschaftliche Begleitung: Regina Wecker 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Zürich , Verlag Neue Zürcher Zeitung , [2008] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Copyrightjahr: 
+
+ © 2008 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 336 Seiten : Illustrationen ; 27 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Serie: 
+
+ NZZ Libro 
+
+ Beiträge zur Frauen- und Geschlechtergeschichte Graubündens im 19. und 20. Jahrhundert ; Band 4 
+
+ Forschungsreihe "Fraubünden" ; Band 4 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ HerausgeberIn 
+
+ Redolfi, Silke Margherita (1964-) GND 
+
+ Hofmann, Silvia (1954-....) 
+
+ Jecklin, Ursula (1941-....) 
+
+ MitwirkendeR 
+
+ Wecker, Regina (1944-) GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Zürich 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alternativtitel: 
+
+ Frauen- und Geschlechtergeschichte Graubünden 
+
+ Fremde Frau 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Sachbegriff: 
+
+ Schweizergeschichte 
+
+ Frau 
+
+ Ausländer 
+
+ 19e siècle-20e siècle 
+
+ Femmes 
+
+ Feministische Geschichtswissenschaft 
+
+ Frau und Mann , Graubünden , Geschichte 19. Jh 
+
+ Frau und Mann , Graubünden , Geschichte 20. Jh 
+
+ Fremdheit GND 
+
+ Migration 
+
+ Soziale Situation 
+
+ Frau 
+
+ Einwanderer 
+
+ Verschiedenheit GND 
+
+ Foreign workers , Switzerland , Graubünden 
+
+ Lesbians , Switzerland , Graubünden , History 
+
+ Single women , Switzerland , Graubünden , History 
+
+ Women foreign workers , Switzerland , Graubünden 
+
+ Women&#039;s rights , Switzerland , Graubünden , History 
+
+ Women , Legal status, laws, etc , History , Switzerland , Graubünden 
+
+ Women , Switzerland , Graubünden , Social conditions 
+
+ AUFSATZSAMMLUNGEN (DOKUMENTENTYP) 
+
+ AUSLÄNDER UND FREMDE (PERSONEN) 
+
+ EINWANDERER + EINWANDERINNEN 
+
+ FRAUEN (PERSONEN) 
+
+ FRAUENGESCHICHTE (GESCHLECHTERFRAGEN) 
+
+ GENDERGESCHICHTE (GESCHLECHTERFRAGEN) 
+
+ KANTON GRAUBÜNDEN (SCHWEIZ) 
+
+ KULTURELLER KONTEXT DES SOZIALEN LEBENS (SOZIOLOGIE) 
+
+ MIGRATION + BEVÖLKERUNGSWANDERUNG (INNENPOLITIK) 
+
+ ROLLE + ROLLENVERTEILUNG (SOZIOLOGIE) 
+
+ Einwanderer GND 
+
+ Migration GND 
+
+ Soziale Situation GND 
+
+ Einwanderin GND 
+
+ Lesbe GND 
+
+ Frau GND 
+
+ Fremdbild GND 
+
+ Immigrate , Grigioni , Sec. 19.-20. 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Geografikum: 
+
+ Schweiz , ger 
+
+ Graubünden , ger 
+
+ Grisons (Suisse) 
+
+ Graubünden (Schweiz) 
+
+ Graubünden (Switzerland) , Emigration and immigration 
+
+ Münstertal , Graubünden GND 
+
+ Graubünden GND 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Thema - Zeit / Zeitspanne: 
+
+ Geschichte (umfassend) 
+
+ Geschichte 
+
+ Geschichte 1800-2000 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Formschlagwort: 
+
+ [Études diverses] 
+
+ Aufsatzsammlung 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Hierarchie / Kontext (aufklappbar)
+
+ Alle Felder 
+ Titel 
+
+ Ihre Suche erzielte keine Treffer.
+
+ Ihr Suche ergab zu viele Treffer, um die gesamte Hierarchie anzeigen zu können. Es werden nur the ersten 100 Treffer angezeigt.
+
+ Wird geladen …
+
+ Wird geladen...
+
+ Gesamte Hierarchie anzeigen 
+
+ Hierarchie zuklappen 
+
+ Anmerkungen
+
+ Allgemeine Anmerkung: 
+
+ Register 
+
+ Mit Abstract in Italienisch und Rätoromanisch 
+
+ Abstracts auf italienisch und rätoromanisch 
+
+ Gewidmet der erten Feministin der Schweiz, der Gelehrten, der frühen Schriftstellerin und Heilkundigen, Hortensia von Salis, verwitwete Gugelberg von Moos (1659-1715) von Maienfeld 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ ISBN: 
+
+ 9783038230694 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Hinweise
+
+ Externer Link: 
+
+ Titelblatt und Inhaltsverzeichnis ; pdf 
+
+ Abstract / Autoreninformation ; pdf 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991120173699705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)213158078-41slsp_network 
+
+ 213158078 
+
+ (RERO)R004995394-41slsp 
+
+ (IDSBB)004676676DSV01 
+
+ (NEBIS)005701886EBI01 
+
+ (IDSLU)000590156ILU01 
+
+ (NEBIS)009403546EBI01 
+
+ (IDSSG)000361750HSB01 
+
+ (ALEX)bv001394796 
+
+ (EXLNZ-41SLSP_NETWORK)991120173699705501 
+
+ (41SLSP_UZB)990094035460205508 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Hierarchie / Kontext (aufklappbar) 
+
+ Anmerkungen 
+
+ Hinweise 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen

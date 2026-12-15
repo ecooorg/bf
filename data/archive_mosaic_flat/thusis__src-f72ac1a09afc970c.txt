@@ -1,0 +1,402 @@
+Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse 
+
+ Weiter zum Inhalt 
+
+ My swissbib : 
+
+ Abmelden 
+
+ Anmelden 
+
+ Sprache 
+
+ DE 
+
+ FR 
+
+ IT 
+
+ EN 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ swisscollections 
+
+ Menü 
+
+ Stichwortsuche 
+
+ Indexsuche 
+
+ Archivtektonik 
+
+ Bibliographien 
+
+ Suche nach 
+
+ Erweiterte Suche 
+
+ swiss collections
+
+ Die eisenhaltige Gypstherme vo... 
+
+ Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse: 3290 Fuss über Meer
+
+ Goll, Friedrich 
+
+ Bestellen 
+
+ Zitieren 
+
+ Quelltext 
+
+ Export 
+
+ Anzeigen 
+
+ Bestellen in swisscovery 
+
+ Bestellen via eBooks on Demand (EOD). Basel, Universitätsbibliothek 
+
+ Kurzformat 
+
+ Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse : 3290 Fuss über Meer / [Fr. Goll] - Zürich , 1882 
+
+ 19 S. : 19 cm 
+
+ Luzern, ZHB , Bro.15987.8 
+
+ Basel, Universitätsbibliothek , UBH hw IV 38:26 
+
+ LEADER 
+ 00000nam a22000002c 4500 
+
+ 001 
+ 991003388689705501 
+
+ 005 
+ 20240912180545.0 
+
+ 008 
+ 201012s1882 sz 00| | ger 
+
+ 035 
+
+ |a  (swissbib)242659462-41slsp_network 
+
+ 035 
+
+ |a  242659462 
+ |9  ExL 
+
+ 035 
+
+ |a  (IDSLU)000741837ILU01 
+
+ 035 
+
+ |a  (IDSBB)002994675DSV01 
+
+ 035 
+
+ |a  (EXLNZ-41SLSP_NETWORK)991003388689705501 
+
+ 035 
+
+ |a  (41SLSP_UBS)9929946750105504 
+ |9  (41SLSP_UBS)9929946750105504 
+
+ 035 
+
+ |a  (41SLSP_RZS)997418370105505 
+ |9  (41SLSP_RZS)997418370105505 
+
+ 040 
+
+ |a  SzZuIDS BS/BE A100 
+ |e  kids 
+ |d  CH-ZuSLS 
+
+ 100 
+ 1 
+
+ |a  Goll, Friedrich 
+
+ 245 
+ 1 
+ 0 
+
+ |a  <<Die>> eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse 
+ |b  3290 Fuss über Meer 
+ |c  [Fr. Goll] 
+
+ 246 
+ 1 
+ 4 
+
+ |a  <<Das>> Mineralbad Pignieu-Andeer im Schamser-Thale (Kt. Graubünden) 
+
+ 264 
+
+ 1 
+
+ |a  Zürich 
+ |b  Orell, Füssli & Co. 
+ |c  1882 
+
+ 300 
+
+ |a  19 S. 
+ |c  19 cm 
+
+ 336 
+
+ |b  txt 
+ |2  rdacontent 
+
+ 337 
+
+ |b  n 
+ |2  rdamedia 
+
+ 338 
+
+ |b  nc 
+ |2  rdacarrier 
+
+ 852 
+ 4 
+
+ |b  LUSBI 
+ |c  SBIZB 
+ |j  Bro.15987.8 
+ |9  (41SLSP_RZS)997418370105505 
+
+ 852 
+ 4 
+
+ |b  A100 
+ |c  MAG 
+ |j  UBH hw IV 38:26 
+ |9  (41SLSP_UBS)9929946750105504 
+
+ 856 
+ 4 
+ 1 
+
+ |3  Fulltext 
+ |q  GOOGLE 
+ |u  https://urn.ub.unibe.ch/urn:ch:slsp:ZHBL-00041287:full:google 
+
+ 949 
+
+ |c  SBIZB 
+ |p  11 
+ |j  Bro.15987.8 
+ |b  LUSBI 
+ |9  (41SLSP_RZS)997418370105505 
+
+ 949 
+
+ |c  MAG 
+ |p  12 
+ |j  UBH hw IV 38:26 
+ |b  A100 
+ |9  (41SLSP_UBS)9929946750105504 
+
+ 986 
+
+ |a  (41SLSP_RZS)997418370105505 
+ |9  (41SLSP_RZS)997418370105505 
+
+ 986 
+
+ |a  (41SLSP_UBS)9929946750105504 
+ |9  (41SLSP_UBS)9929946750105504 
+
+ 990 
+
+ |f  akmedea 
+ |9  LOCAL 
+ |9  (41SLSP_UBS)9929946750105504 
+
+ EndNote/Citavi 
+
+ EndNoteWeb 
+
+ BibTeX 
+
+ RefWorks 
+
+ MARCXML 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ Basisinformationen
+
+ Signatur: 
+
+ Luzern, ZHB , Bro.15987.8 
+
+ Basel, Universitätsbibliothek , UBH hw IV 38:26 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ressourcentyp: 
+
+ Alte Drucke und Rara 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Digitalisat: 
+
+ Fulltext ; GOOGLE 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Titel: 
+
+ Die eisenhaltige Gypstherme von Pignieu-Andeer oberhalb Thusis an der Splügenstrasse : 3290 Fuss über Meer / [Fr. Goll] 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Erscheinungsangaben: 
+
+ Zürich , Orell, Füssli & Co. , 1882 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Physische Beschreibung: 
+
+ 19 S. ; 19 cm 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Sucheinstiege
+
+ Person: 
+
+ Goll, Friedrich 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Ort: 
+
+ Zürich 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alternativtitel: 
+
+ Das Mineralbad Pignieu-Andeer im Schamser-Thale (Kt. Graubünden) 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Alle Sucheinstiege anzeigen 
+
+ Sucheinstiege zuklappen 
+
+ Anmerkungen
+
+ Sprache, Schrift: 
+
+ Deutsch 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Identifikatoren
+
+ Systemnummer: 
+
+ 991003388689705501 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Andere Systemnummer: 
+
+ (swissbib)242659462-41slsp_network 
+
+ 242659462 
+
+ (IDSLU)000741837ILU01 
+
+ (IDSBB)002994675DSV01 
+
+ (EXLNZ-41SLSP_NETWORK)991003388689705501 
+
+ (41SLSP_UBS)9929946750105504 
+
+ (41SLSP_RZS)997418370105505 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Quelle: 
+
+ swisscovery 
+
+ Gesamten Text anzeigen 
+
+ Text zuklappen 
+
+ Basisinformationen 
+
+ Sucheinstiege 
+
+ Anmerkungen 
+
+ Identifikatoren 
+
+ swisscollections 
+
+ Über swisscollections 
+
+ Beteiligte Institutionen 
+
+ Kontakt 
+
+ Impressum 
+
+ Datenexport 
+
+ Nutzungsbedingungen 
+
+ Datenschutzerklärung 
+
+ &times; 
+ Wird geladen
