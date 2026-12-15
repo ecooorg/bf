@@ -191,6 +191,18 @@
       "lastCheckedAt": "2026-12-15T12:54:32.050Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-50ae24f1dffe17df",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: WIA News 2012-10-14",
+      "canonicalUrl": "https://archive.org/details/wia-news_2012-10-14",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-15T12:54:41.817Z",
+      "lastCheckedAt": "2026-12-15T12:54:41.817Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }
