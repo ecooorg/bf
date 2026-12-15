@@ -1,12 +1,13 @@
-# Mosaic categorized transfer bundle
+# Mosaic ImmoGR transfer bundle
 
-1272 payload files (25719237 bytes), organized by category and locality. No single folder contains the entire payload.
+Exactly five category folders. Every payload file is directly inside one of these folders; there are no nested directories.
 
-- `archive-text/<locality>/`: extracted locality text.
-- `archive-metadata/<locality>/`: locality manifests, source registries, document indexes.
-- `archive-operations/`: archive queues and operational files.
-- `official-enrichment/`: GWR snapshot and manifest.
-- `central-registry/`: central registry metadata.
-- `collector-state/`: global collector state.
+- `archive-text/` — 1135 files
+- `archive-metadata/` — 131 files
+- `archive-operations/` — 3 files
+- `official-enrichment/` — 2 files
+- `central-registry/` — 1 files
 
-To restore, use `FLAT_TRANSFER_MANIFEST.json` and copy each file to its exact `originalPath` under `Mosaic/data/immogr/`. Category paths are transfer-only.
+Filenames are prefixed with locality where applicable (for example `chur__src-....txt`). Global files use `_global__`.
+
+Restore each file to its exact `originalPath` under `Mosaic/data/immogr/`.
