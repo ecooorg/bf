@@ -179,6 +179,18 @@
       "lastCheckedAt": "2026-12-05T00:41:14.504Z",
       "rightsStatus": "pending",
       "status": "captured_text"
+    },
+    {
+      "sourceId": "src-ef28838d66d4e1ac",
+      "localityId": "st-peter",
+      "name": "Internet Archive record for St. Peter: History of the church, from its first establishment to our own times : designed for the use of ecclesiastical seminaries and colleges",
+      "canonicalUrl": "https://archive.org/details/HistoryOfTheChurchFrom",
+      "canonicalDomain": "archive.org",
+      "sourceFamily": "internet_archive_discovery",
+      "firstSeenAt": "2026-12-15T12:54:32.050Z",
+      "lastCheckedAt": "2026-12-15T12:54:32.050Z",
+      "rightsStatus": "pending",
+      "status": "captured_text"
     }
   ]
 }

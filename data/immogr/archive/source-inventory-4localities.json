@@ -23224,11 +23224,17 @@
       "title": "Internet Archive record for St. Peter: History of the church, from its first establishment to our own times : designed for the use of ecclesiastical seminaries and colleges",
       "url": "https://archive.org/details/HistoryOfTheChurchFrom",
       "period": "Public digital archive record; locality and regional context require capture validation.",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "captured",
+      "fullCaptureStatus": "captured_text",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22St.%20Peter%22%20OR%20description%3A%22St.%20Peter%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=2&output=json",
-      "sourceType": "public_archive_catalogue_record"
+      "sourceType": "public_archive_catalogue_record",
+      "sourceId": "src-ef28838d66d4e1ac",
+      "attempts": 0,
+      "lastAttemptAt": "2026-12-15T12:54:32.050Z",
+      "finalUrl": "https://archive.org/details/HistoryOfTheChurchFrom",
+      "captureReason": null,
+      "capturedAt": "2026-12-15T12:54:32.050Z"
     },
     {
       "recordId": "src-a6871e5dfbd00a1a",
@@ -23282,8 +23288,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "malans",
-  "lastCollectionAt": "2026-12-14T01:48:56.394Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-15T12:54:32.050Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
