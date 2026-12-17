@@ -23267,6 +23267,19 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/details/wia-news_2012-10-14"
+    },
+    {
+      "recordId": "src-4e683f52bf36b76b",
+      "locality": "flasch",
+      "family": "internet_archive_discovery",
+      "title": "Internet Archive record for Fläsch: Philatelica Hu. 1980 91",
+      "url": "https://archive.org/details/philatelica-hu.-1980-91",
+      "period": "Public digital archive record; locality and regional context require capture validation.",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "https://archive.org/advancedsearch.php?q=(title%3A%22Fl%C3%A4sch%22%20OR%20description%3A%22Fl%C3%A4sch%22)%20AND%20(title%3A%22Graub%C3%BCnden%22%20OR%20description%3A%22Graub%C3%BCnden%22%20OR%20title%3A%22Switzerland%22%20OR%20description%3A%22Switzerland%22)&fl[]=identifier&fl[]=title&fl[]=date&fl[]=mediatype&fl[]=description&rows=20&page=1&output=json",
+      "sourceType": "public_archive_catalogue_record"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -24573,122 +24586,8 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-12T23:25:42.775Z",
+      "lastProbedAt": "2026-12-17T10:08:24.481Z",
       "leadsAdded": 40,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
-      "lastProviderStatuses": {
-        "wayback": "leads_added",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_results",
-        "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "provider_error",
-        "swiss_archive_catalogue": "provider_error"
-      },
-      "lastStatus": "leads_added",
-      "lastErrorProviders": [
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ],
-        [
-          "common_crawl",
-          "provider_error"
-        ],
-        [
-          "swiss_archive_catalogue",
-          "provider_error"
-        ]
-      ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-12T23:25:42.775Z",
-      "leadYieldByProvider": {
-        "wayback": 3,
-        "e_periodica": 0,
-        "swisscollections": 0,
-        "internet_archive": 0,
-        "swiss_newspapers": 0,
-        "common_crawl": 0,
-        "swiss_archive_catalogue": 0
-      }
-    },
-    {
-      "locality": "zizers",
-      "canonicalName": "Zizers",
-      "sourceDomains": [
-        {
-          "domain": "www.zizers.ch",
-          "localitySpecific": true,
-          "verification": "official_canton_directory",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-12T23:25:42.775Z",
-      "leadsAdded": 23,
-      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
-      "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
-        "e_periodica": "no_results",
-        "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
-        "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "provider_error",
-        "swiss_archive_catalogue": "provider_error"
-      },
-      "lastStatus": "provider_error",
-      "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
-        [
-          "swiss_newspapers",
-          "archive_home_http_403"
-        ],
-        [
-          "common_crawl",
-          "provider_error"
-        ],
-        [
-          "swiss_archive_catalogue",
-          "provider_error"
-        ]
-      ],
-      "ePeriodicaNextPage": 1,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
-      "openAlexCursor": "*",
-      "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-12T23:25:42.775Z",
-      "leadYieldByProvider": {
-        "wayback": 0,
-        "e_periodica": 0,
-        "swisscollections": 0,
-        "internet_archive": 0,
-        "swiss_newspapers": 0,
-        "common_crawl": 0,
-        "swiss_archive_catalogue": 0
-      }
-    },
-    {
-      "locality": "cazis",
-      "canonicalName": "Cazis",
-      "sourceDomains": [
-        {
-          "domain": "www.cazis.ch",
-          "localitySpecific": true,
-          "verification": "official_canton_directory",
-          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
-        }
-      ],
-      "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-12T23:25:42.775Z",
-      "leadsAdded": 41,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
         "wayback": "error:The operation was aborted due to timeout",
@@ -24719,11 +24618,129 @@
         ]
       ],
       "ePeriodicaNextPage": 2,
-      "swissCollectionsNextPage": 3,
+      "swissCollectionsNextPage": 1,
       "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-12T23:25:42.775Z",
+      "lastWaybackProbedAt": "2026-12-17T10:08:24.481Z",
+      "leadYieldByProvider": {
+        "wayback": 0,
+        "e_periodica": 0,
+        "swisscollections": 0,
+        "internet_archive": 0,
+        "swiss_newspapers": 0,
+        "common_crawl": 0,
+        "swiss_archive_catalogue": 0
+      }
+    },
+    {
+      "locality": "zizers",
+      "canonicalName": "Zizers",
+      "sourceDomains": [
+        {
+          "domain": "www.zizers.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-17T10:08:24.481Z",
+      "leadsAdded": 23,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
+      "lastProviderStatuses": {
+        "wayback": "http_503",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_local_matches",
+        "swiss_newspapers": "archive_home_http_403",
+        "common_crawl": "provider_error",
+        "swiss_archive_catalogue": "provider_error"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "http_503"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ],
+        [
+          "common_crawl",
+          "provider_error"
+        ],
+        [
+          "swiss_archive_catalogue",
+          "provider_error"
+        ]
+      ],
+      "ePeriodicaNextPage": 2,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-17T10:08:24.481Z",
+      "leadYieldByProvider": {
+        "wayback": 0,
+        "e_periodica": 0,
+        "swisscollections": 0,
+        "internet_archive": 0,
+        "swiss_newspapers": 0,
+        "common_crawl": 0,
+        "swiss_archive_catalogue": 0
+      }
+    },
+    {
+      "locality": "cazis",
+      "canonicalName": "Cazis",
+      "sourceDomains": [
+        {
+          "domain": "www.cazis.ch",
+          "localitySpecific": true,
+          "verification": "official_canton_directory",
+          "evidenceUrl": "https://www.gr.ch/DE/institutionen/verwaltung/dfg/afg/gemeinden/UnsereGemeinden/Seiten/InfoSeiteNeu.aspx"
+        }
+      ],
+      "status": "ready_for_archive_index_probe",
+      "lastProbedAt": "2026-12-17T10:08:24.481Z",
+      "leadsAdded": 41,
+      "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
+      "lastProviderStatuses": {
+        "wayback": "error:The operation was aborted due to timeout",
+        "e_periodica": "no_results",
+        "swisscollections": "no_results",
+        "internet_archive": "no_results",
+        "swiss_newspapers": "archive_home_http_403",
+        "common_crawl": "provider_error",
+        "swiss_archive_catalogue": "provider_error"
+      },
+      "lastStatus": "provider_error",
+      "lastErrorProviders": [
+        [
+          "wayback",
+          "error:The operation was aborted due to timeout"
+        ],
+        [
+          "swiss_newspapers",
+          "archive_home_http_403"
+        ],
+        [
+          "common_crawl",
+          "provider_error"
+        ],
+        [
+          "swiss_archive_catalogue",
+          "provider_error"
+        ]
+      ],
+      "ePeriodicaNextPage": 3,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
+      "openAlexCursor": "*",
+      "openAlexPages": 0,
+      "lastWaybackProbedAt": "2026-12-17T10:08:24.481Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -24746,11 +24763,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-12T23:25:42.775Z",
+      "lastProbedAt": "2026-12-17T10:08:24.481Z",
       "leadsAdded": 29,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "no_candidates",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -24760,10 +24777,6 @@
       },
       "lastStatus": "provider_error",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "error:The operation was aborted due to timeout"
-        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
@@ -24777,12 +24790,12 @@
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-12T23:25:42.775Z",
+      "lastWaybackProbedAt": "2026-12-17T10:08:24.481Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -24805,23 +24818,23 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-12T23:25:42.775Z",
-      "leadsAdded": 42,
+      "lastProbedAt": "2026-12-17T10:08:24.481Z",
+      "leadsAdded": 43,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "error:fetch failed",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
-        "internet_archive": "no_local_matches",
+        "internet_archive": "leads_added",
         "swiss_newspapers": "archive_home_http_403",
         "common_crawl": "provider_error",
         "swiss_archive_catalogue": "provider_error"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "error:fetch failed"
         ],
         [
           "swiss_newspapers",
@@ -24836,17 +24849,17 @@
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 3,
-      "internetArchiveNextPage": 1,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 1,
+      "internetArchiveNextPage": 2,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-12T23:25:42.775Z",
+      "lastWaybackProbedAt": "2026-12-17T10:08:24.481Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
         "swisscollections": 0,
-        "internet_archive": 0,
+        "internet_archive": 1,
         "swiss_newspapers": 0,
         "common_crawl": 0,
         "swiss_archive_catalogue": 0
@@ -26010,8 +26023,8 @@
       }
     }
   ],
-  "discoveryCursorLocality": "trin-mulin",
-  "lastDiscoveryAt": "2026-12-17T03:23:17.943Z",
+  "discoveryCursorLocality": "flasch",
+  "lastDiscoveryAt": "2026-12-17T10:08:24.481Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
