@@ -23293,11 +23293,16 @@
       "title": "Wayback snapshot candidate for Laax: /de/die-gemeinde-laax/gemeindeverwaltung/gaeste-und-tourismustaxen-kurtaxen/",
       "url": "https://web.archive.org/web/20220320082724id_/https://www.laax-gr.ch/de/die-gemeinde-laax/gemeindeverwaltung/gaeste-und-tourismustaxen-kurtaxen/",
       "period": "Wayback CDX capture 2022",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
+      "discoveryStatus": "capture_attempted",
+      "fullCaptureStatus": "manual_review",
       "rightsReview": "pending",
       "discoveredFrom": "Official municipal domain www.laax-gr.ch",
-      "sourceType": "public_archive_snapshot"
+      "sourceType": "public_archive_snapshot",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-17T16:31:09.169Z",
+      "lastError": "fetch failed",
+      "manualReviewReason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "failureClass": "transient"
     },
     {
       "recordId": "src-798d86d6d48c7ce3",
@@ -23339,7 +23344,7 @@
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
   "collectionCursorLocality": "laax",
-  "lastCollectionAt": "2026-12-17T16:30:45.009Z",
+  "lastCollectionAt": "2026-12-17T16:31:09.169Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
