@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T16:30:33.964Z",
-  "totalManualReview": 316,
+  "generatedAt": "2026-12-17T16:30:45.009Z",
+  "totalManualReview": 317,
   "manualDownloadCandidates": 0,
   "manualAccessCheckCandidates": 57,
-  "manualActionRequiredCandidates": 224,
+  "manualActionRequiredCandidates": 225,
   "manualReviewItems": [
     {
       "locality": "araschgen",
@@ -1834,6 +1834,19 @@
       "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
       "attempts": 1,
       "lastAttemptAt": "2026-12-04T22:14:28.809Z",
+      "manualDownloadRequired": false,
+      "manualAccessCheckRequired": false,
+      "manualActionRequired": true,
+      "originalAlreadyArchived": false
+    },
+    {
+      "locality": "laax",
+      "title": "Wayback snapshot candidate for Laax: /de/das-dorf-laax/geschichte-entwicklung/",
+      "url": "https://web.archive.org/web/20220319160809id_/https://www.laax-gr.ch/de/das-dorf-laax/geschichte-entwicklung/",
+      "sourceFamily": "wayback_discovery",
+      "reason": "AUTO_FETCH_FAILED_MANUAL_ACTION_REQUIRED: fetch failed",
+      "attempts": 1,
+      "lastAttemptAt": "2026-12-17T16:30:45.009Z",
       "manualDownloadRequired": false,
       "manualAccessCheckRequired": false,
       "manualActionRequired": true,
