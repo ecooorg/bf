@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:53:34.870Z",
+  "generatedAt": "2026-12-17T16:30:33.964Z",
   "period": {
     "from": 2006,
     "to": 2026
@@ -5037,8 +5037,8 @@
     },
     "laax": {
       "queue": {
-        "total": 30,
-        "pending": 0,
+        "total": 33,
+        "pending": 3,
         "captured": 25,
         "metadata_only": 1,
         "manual_review": 4,
@@ -5101,13 +5101,13 @@
           "total": 14
         },
         "wayback_discovery": {
-          "pending": 0,
+          "pending": 3,
           "captured": 0,
           "metadata_only": 0,
           "manual_review": 3,
           "error": 0,
           "other": 0,
-          "total": 3
+          "total": 6
         }
       },
       "documents": 25,
@@ -5195,7 +5195,7 @@
           "propertyCandidates": 0
         },
         "2022": {
-          "sourcePeriodClaims": 2,
+          "sourcePeriodClaims": 5,
           "publishedDocuments": 0,
           "propertyCandidates": 0
         },

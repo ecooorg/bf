@@ -23267,6 +23267,45 @@
       "fullCaptureStatus": "pending",
       "rightsReview": "pending",
       "discoveredFrom": "https://archive.org/details/wia-news_2012-10-14"
+    },
+    {
+      "recordId": "src-47587b4ce4d7575f",
+      "locality": "laax",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Laax: /de/das-dorf-laax/geschichte-entwicklung/",
+      "url": "https://web.archive.org/web/20220319160809id_/https://www.laax-gr.ch/de/das-dorf-laax/geschichte-entwicklung/",
+      "period": "Wayback CDX capture 2022",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.laax-gr.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-0d5117f70f322881",
+      "locality": "laax",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Laax: /de/die-gemeinde-laax/gemeindeverwaltung/gaeste-und-tourismustaxen-kurtaxen/",
+      "url": "https://web.archive.org/web/20220320082724id_/https://www.laax-gr.ch/de/die-gemeinde-laax/gemeindeverwaltung/gaeste-und-tourismustaxen-kurtaxen/",
+      "period": "Wayback CDX capture 2022",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.laax-gr.ch",
+      "sourceType": "public_archive_snapshot"
+    },
+    {
+      "recordId": "src-798d86d6d48c7ce3",
+      "locality": "laax",
+      "family": "wayback_discovery",
+      "title": "Wayback snapshot candidate for Laax: /de/die-gemeinde-laax/gemeindeverwaltung/verwaltung-tourismus/",
+      "url": "https://web.archive.org/web/20220319163537id_/https://www.laax-gr.ch/de/die-gemeinde-laax/gemeindeverwaltung/verwaltung-tourismus/",
+      "period": "Wayback CDX capture 2022",
+      "discoveryStatus": "metadata_lead",
+      "fullCaptureStatus": "pending",
+      "rightsReview": "pending",
+      "discoveredFrom": "Official municipal domain www.laax-gr.ch",
+      "sourceType": "public_archive_snapshot"
     }
   ],
   "capturePolicy": "Records below are leads and metadata summaries, not full source capture. Follow links to capture permitted compact text and selected originals. Respect rights, rate limits, access restrictions; never imply complete coverage.",
@@ -24864,11 +24903,11 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-13T10:06:36.786Z",
+      "lastProbedAt": "2026-12-17T16:30:33.964Z",
       "leadsAdded": 73,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "error:The operation was aborted due to timeout",
+        "wayback": "http_503",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
@@ -24880,7 +24919,7 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:The operation was aborted due to timeout"
+          "http_503"
         ],
         [
           "swiss_newspapers",
@@ -24895,12 +24934,12 @@
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-13T10:06:36.786Z",
+      "lastWaybackProbedAt": "2026-12-17T16:30:33.964Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -24923,7 +24962,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-13T10:06:36.786Z",
+      "lastProbedAt": "2026-12-17T16:30:33.964Z",
       "leadsAdded": 25,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
@@ -24932,7 +24971,7 @@
         "swisscollections": "no_results",
         "internet_archive": "no_results",
         "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "error:HTTP_503",
+        "common_crawl": "provider_error",
         "swiss_archive_catalogue": "provider_error"
       },
       "lastStatus": "provider_error",
@@ -24947,19 +24986,19 @@
         ],
         [
           "common_crawl",
-          "error:HTTP_503"
+          "provider_error"
         ],
         [
           "swiss_archive_catalogue",
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-13T10:06:36.786Z",
+      "lastWaybackProbedAt": "2026-12-17T16:30:33.964Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -24982,7 +25021,7 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-13T10:06:36.786Z",
+      "lastProbedAt": "2026-12-17T16:30:33.964Z",
       "leadsAdded": 30,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
@@ -25013,12 +25052,12 @@
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-13T10:06:36.786Z",
+      "lastWaybackProbedAt": "2026-12-17T16:30:33.964Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -25041,45 +25080,41 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-13T10:06:36.786Z",
-      "leadsAdded": 30,
+      "lastProbedAt": "2026-12-17T16:30:33.964Z",
+      "leadsAdded": 33,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "error:fetch failed",
+        "wayback": "leads_added",
         "e_periodica": "no_results",
         "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403",
-        "common_crawl": "error:HTTP_503",
+        "common_crawl": "provider_error",
         "swiss_archive_catalogue": "provider_error"
       },
-      "lastStatus": "provider_error",
+      "lastStatus": "leads_added",
       "lastErrorProviders": [
-        [
-          "wayback",
-          "error:fetch failed"
-        ],
         [
           "swiss_newspapers",
           "archive_home_http_403"
         ],
         [
           "common_crawl",
-          "error:HTTP_503"
+          "provider_error"
         ],
         [
           "swiss_archive_catalogue",
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 2,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 3,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-13T10:06:36.786Z",
+      "lastWaybackProbedAt": "2026-12-17T16:30:33.964Z",
       "leadYieldByProvider": {
-        "wayback": 0,
+        "wayback": 3,
         "e_periodica": 0,
         "swisscollections": 0,
         "internet_archive": 0,
@@ -25100,13 +25135,13 @@
         }
       ],
       "status": "ready_for_archive_index_probe",
-      "lastProbedAt": "2026-12-13T10:06:36.786Z",
+      "lastProbedAt": "2026-12-17T16:30:33.964Z",
       "leadsAdded": 22,
       "lastProvider": "wayback_e_periodica_swisscollections_internet_archive_swiss_newspapers_common_crawl_swiss_archive_catalogue",
       "lastProviderStatuses": {
-        "wayback": "error:fetch failed",
+        "wayback": "error:The operation was aborted due to timeout",
         "e_periodica": "no_results",
-        "swisscollections": "error:The operation was aborted due to timeout",
+        "swisscollections": "no_results",
         "internet_archive": "no_local_matches",
         "swiss_newspapers": "archive_home_http_403",
         "common_crawl": "provider_error",
@@ -25116,10 +25151,6 @@
       "lastErrorProviders": [
         [
           "wayback",
-          "error:fetch failed"
-        ],
-        [
-          "swisscollections",
           "error:The operation was aborted due to timeout"
         ],
         [
@@ -25135,12 +25166,12 @@
           "provider_error"
         ]
       ],
-      "ePeriodicaNextPage": 3,
-      "swissCollectionsNextPage": 1,
-      "internetArchiveNextPage": 3,
+      "ePeriodicaNextPage": 1,
+      "swissCollectionsNextPage": 2,
+      "internetArchiveNextPage": 1,
       "openAlexCursor": "*",
       "openAlexPages": 0,
-      "lastWaybackProbedAt": "2026-12-13T10:06:36.786Z",
+      "lastWaybackProbedAt": "2026-12-17T16:30:33.964Z",
       "leadYieldByProvider": {
         "wayback": 0,
         "e_periodica": 0,
@@ -26010,8 +26041,8 @@
       }
     }
   ],
-  "discoveryCursorLocality": "flasch",
-  "lastDiscoveryAt": "2026-12-17T10:08:24.481Z",
+  "discoveryCursorLocality": "lenzerheide",
+  "lastDiscoveryAt": "2026-12-17T16:30:33.964Z",
   "propertyProcessingCursorLocality": "malans",
   "newspaperDiscoveryPolicy": {
     "strategy": "Full-text discovery returns individual article permalinks; catalogue/search pages are never manual download tasks.",
