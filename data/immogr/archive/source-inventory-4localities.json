@@ -23256,19 +23256,6 @@
       "capturedAt": "2026-12-15T12:54:41.817Z"
     },
     {
-      "recordId": "src-7b2fbe31d919520b",
-      "sourceId": "src-7b2fbe31d919520b",
-      "locality": "st-peter",
-      "family": "internet_archive_discovery",
-      "title": "Graphic Violence",
-      "url": "https://archive.org/login?referer=https%3A%2F%2Farchive.org%2Fdetails%2Fwia-news_2012-10-14",
-      "period": "Discovered as a linked public archive/document from Internet Archive record for St. Peter: WIA News 2012-10-14",
-      "discoveryStatus": "metadata_lead",
-      "fullCaptureStatus": "pending",
-      "rightsReview": "pending",
-      "discoveredFrom": "https://archive.org/details/wia-news_2012-10-14"
-    },
-    {
       "recordId": "src-47587b4ce4d7575f",
       "locality": "laax",
       "family": "wayback_discovery",
@@ -23348,8 +23335,8 @@
     "swissNewspaperQuerySeeds": 41,
     "lastProbeAdjustment": "Reset locality cursor after first Wayback-only batch returned errors; multi-provider Wayback/E-Periodica/SwissCollections discovery will retry the first targets."
   },
-  "collectionCursorLocality": "maienfeld",
-  "lastCollectionAt": "2026-12-17T20:42:21.377Z",
+  "collectionCursorLocality": "st-peter",
+  "lastCollectionAt": "2026-12-18T02:48:58.603Z",
   "updatedAt": "2026-12-02T16:07:00+01:00",
   "discoveryTasks": [
     {
